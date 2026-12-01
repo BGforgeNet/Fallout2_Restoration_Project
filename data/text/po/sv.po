@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-11-27 11:38+0000\n"
+"PO-Revision-Date: 2026-12-01 14:56+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -6036,14 +6036,18 @@ msgstr "Nej. Jag vet inte vad du menar, och jag vill aldrig göra det. Hej då."
 #: dialog/absamuel.msg:402
 msgid "No. I don't know what you mean. But I think I'd rather ask you something else. "
 msgstr ""
+"Nej. Jag förstår inte vad du menar. Men jag tror att jag hellre vill fråga "
+"dig något annat. "
 
 #: dialog/absamuel.msg:403
 msgid "No. I don't know what you mean, but I'm morbidly curious..."
-msgstr ""
+msgstr "Nej. Jag vet inte vad du menar, men jag är sjukligt nyfiken..."
 
 #: dialog/absamuel.msg:404
 msgid "Hell yeah I do. Nothing turns me on like a rotten cadaver."
 msgstr ""
+"Javisst gör jag det. Jag tänder inte på något lika mycket som ett ruttnande "
+"lik."
 
 #: dialog/absamuel.msg:410
 msgid ""
