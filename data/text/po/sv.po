@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-01 14:56+0000\n"
+"PO-Revision-Date: 2026-12-01 16:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -22231,15 +22231,15 @@ msgstr ""
 
 #: dialog/dccaesar.msg:100
 msgid "You see a member of the Slaver's Guild."
-msgstr ""
+msgstr "Du ser en medlem av slavhandlargillet."
 
 #: dialog/dccaesar.msg:150
 msgid "You see Metzger, head of the Slaver's Guild."
-msgstr ""
+msgstr "Du ser Metzger, ledare för Slavhandlargillet."
 
 #: dialog/dccaesar.msg:152
 msgid "Guards! Attack!"
-msgstr ""
+msgstr "Vakter! Anfall!"
 
 #: dialog/dccaesar.msg:153 dialog/dccaesar.msg:155 dialog/dccaesar.msg:308
 #: dialog/dcpetey.msg:163
@@ -22325,6 +22325,7 @@ msgstr "Rap."
 #: dialog/dccaesar.msg:174
 msgid "I am Metzger, Head of the Slaver's Guild. Whatcha need?"
 msgstr ""
+"Jag heter Metzger och är ordförande för Slavhandlargillet. Vad behöver 'u?"
 
 #: dialog/dccaesar.msg:175 dialog/fcoz7.msg:169
 msgid "Yes, I have some questions."
@@ -22360,7 +22361,7 @@ msgstr ""
 
 #: dialog/dccaesar.msg:184
 msgid "Can I join the Slaver's Guild?"
-msgstr ""
+msgstr "Kan jag gå med i Slavhandlargillet?"
 
 #: dialog/dccaesar.msg:185
 msgid "I'd like to sell my husband into slavery."
@@ -22376,7 +22377,7 @@ msgstr ""
 
 #: dialog/dccaesar.msg:188
 msgid "Tell me about the guild."
-msgstr ""
+msgstr "Berätta om gillet."
 
 #: dialog/dccaesar.msg:189
 msgid "What cities buy your slaves?"
@@ -22463,7 +22464,7 @@ msgstr ""
 
 #: dialog/dccaesar.msg:209
 msgid "Sorry, that's private guild information."
-msgstr ""
+msgstr "Tyvärr, det är privat information om gillet."
 
 #: dialog/dccaesar.msg:210
 msgid "OK. Sign me up!"
@@ -22486,6 +22487,8 @@ msgid ""
 "We will need to brand a small marking on your forehead to show to all\n"
 " your allegiance with the slavers guild. Are you ready?"
 msgstr ""
+"Vi måste göra en liten brännmärkning på din panna för att visa alla\n"
+"att du tillhör slavhandlargillet. Är du redo?"
 
 #: dialog/dccaesar.msg:215
 msgid "Sounds great! Do it!"
@@ -22501,7 +22504,7 @@ msgstr ""
 
 #: dialog/dccaesar.msg:218
 msgid "Welcome to the guild!"
-msgstr ""
+msgstr "Välkommen till gillet!"
 
 #: dialog/dccaesar.msg:219
 msgid "Great, I have questions!"
@@ -22782,6 +22785,8 @@ msgstr ""
 #: dialog/dccaesar.msg:331
 msgid "Damn it! I hate losing any guild member on a Run. Try to watch each other's back!"
 msgstr ""
+"Fan också! Jag hatar att förlora en medlem i gillet under ett Uppdrag. Se "
+"till att ni håller koll på varandra!"
 
 #: dialog/dccaesar.msg:332
 msgid "Overall, you did well this Run. Here is $"
@@ -27425,15 +27430,15 @@ msgstr ""
 
 #: dialog/dcmetrom.msg:251
 msgid "You going to join the guild?"
-msgstr ""
+msgstr "Ska du gå med i gillet?"
 
 #: dialog/dcmetrom.msg:252
 msgid "There's good money if you're in the guild."
-msgstr ""
+msgstr "Det finns massor av pengar att tjäna om man är med i gillet."
 
 #: dialog/dcmetrom.msg:253
 msgid "You'll get a lot of action if you're in the guild."
-msgstr ""
+msgstr "Du kommer att få mycket att göra om du är med i gillet."
 
 #: dialog/dcmetrom.msg:254
 msgid "Talk to Metzger, not me, lady."
@@ -27481,29 +27486,36 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:150
 msgid "Metzger's the head of the Slaver's Guild."
-msgstr ""
+msgstr "Metzger är ledare för slavhandlargillet."
 
 #: dialog/dcmetzge.msg:200
 msgid "You'll pay for that."
 msgstr ""
 
 #: dialog/dcmetzge.msg:210
+#, fuzzy
 msgid ""
 "What the fuck do you want? This is the Slaver's Guild, not some safe\n"
 " house for you fucking jetheads."
 msgstr ""
+"Vad fan vill du? Det här är Slavhandlarnas gille, inte någon jävla\n"
+"tillflyktsort för er jävla drogtölpar."
 
 #: dialog/dcmetzge.msg:211
 msgid ""
 "What the hell do you want, you ugly bitch? This is the Slaver's\n"
 " Guild, not some fucking whorehouse."
 msgstr ""
+"Vad fan vill du, din fula subba? Det här är Slavhandlargillet,\n"
+" inte någon jävla bordell."
 
 #: dialog/dcmetzge.msg:212
 msgid ""
 "What the hell do you want, bitch? This is the Slaver's Guild, not some\n"
 " fucking whorehouse."
 msgstr ""
+"Vad fan vill du, din subba? Det här är Slavhandlargillet, inte någon\n"
+"jävla bordell."
 
 #: dialog/dcmetzge.msg:213
 msgid "You're starting to piss me off. What the hell do you want now?"
@@ -27530,16 +27542,22 @@ msgid ""
 "Do I look like your fucking dad or something? I sure as hell hope not. Now spit it\n"
 " out, what do you want?"
 msgstr ""
+"Ser jag ut som din jävla pappa eller nåt? Det hoppas jag fan inte. Nu, ut "
+"med det\n"
+", vad vill du?"
 
 #: dialog/dcmetzge.msg:220
 msgid ""
 "Oh, look who's here. You think you're special or something? Speak up or get the\n"
 " fuck out."
 msgstr ""
+"Åh, se vem som är här. Tror du att du är något speciellt eller? Säg vad du "
+"har att säga, annars kan du\n"
+" dra åt helvete."
 
 #: dialog/dcmetzge.msg:221
 msgid "What do you want now, slaver?"
-msgstr ""
+msgstr "Vad vill du nu, slavhandlare?"
 
 #: dialog/dcmetzge.msg:222
 msgid "You just going to stand there or are you going to say something?"
@@ -27552,18 +27570,27 @@ msgstr ""
 #: dialog/dcmetzge.msg:230
 msgid "Oh, and 'who' would that be? I hope you don't plan on seeing this person again..."
 msgstr ""
+"Åh, och ”vem” skulle det vara? Jag hoppas att du inte har tänkt träffa den "
+"här personen igen..."
 
 #: dialog/dcmetzge.msg:231
 msgid ""
 "You don't have anyone that I'm interested in. I'm only interested in people -\n"
 " normal ones, that is."
 msgstr ""
+"Du har ingen som jag är intresserad av. Jag är bara intresserad av människor "
+"–\n"
+"normala människor, alltså."
 
 #: dialog/dcmetzge.msg:232
 msgid ""
 "You fucking moron, what do you think I am, a fucking store or something? If you get\n"
 " a slave you'd like to sell, let me know. If you want to sell something else, go to a fucking store."
 msgstr ""
+"Din jävla idiot, vad tror du att jag är, en jävla affär eller nåt? Om du "
+"har\n"
+"en slav som du vill sälja, säg till. Om du vill sälja något annat, gå till "
+"en jävla affär."
 
 #: dialog/dcmetzge.msg:233 dialog/mcgrisha.msg:412 dialog/mcjo.msg:629
 #: game/pro_crit.msg:16400 game/scrname.msg:206
@@ -27593,11 +27620,11 @@ msgstr "Sulik"
 
 #: dialog/dcmetzge.msg:239
 msgid "Can I ask you another question instead?"
-msgstr ""
+msgstr "Får jag ställa en annan fråga istället?"
 
 #: dialog/dcmetzge.msg:240
 msgid "I changed my mind. Bye."
-msgstr ""
+msgstr "Jag har ändrat mig. Hej då."
 
 #: dialog/dcmetzge.msg:241 game/pro_crit.msg:50300 game/scrname.msg:1506
 msgid "Dex"
@@ -27614,7 +27641,7 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:245 dialog/rcmcgrew.msg:249
 msgid "Go ahead."
-msgstr ""
+msgstr "Varsågod."
 
 #: dialog/dcmetzge.msg:246 dialog/dcvicgrd.msg:254 dialog/ncchiwri.msg:245
 #: dialog/ncchrwri.msg:245 dialog/ncrenesc.msg:703 dialog/scsherif.msg:161
@@ -27631,7 +27658,7 @@ msgstr "Vad är det? Jag har inte hela dagen på mig."
 
 #: dialog/dcmetzge.msg:249 dialog/scdocjub.msg:127
 msgid "Shoot."
-msgstr ""
+msgstr "Jäklar."
 
 #: dialog/dcmetzge.msg:255
 msgid "I have someone I'd like to sell."
@@ -27651,11 +27678,11 @@ msgstr "Lara ville att jag skulle be dig om tillstånd att slåss mot Tyler."
 
 #: dialog/dcmetzge.msg:259
 msgid "Can I join the guild?"
-msgstr ""
+msgstr "Kan jag gå med i gillet?"
 
 #: dialog/dcmetzge.msg:260
 msgid "What can you tell me about your guild?"
-msgstr ""
+msgstr "Vad kan du berätta om er gille?"
 
 #: dialog/dcmetzge.msg:263
 msgid " want to ill."
@@ -27675,12 +27702,17 @@ msgid ""
 " you fuck up, I'll sell you off. You'll have to get a tattoo on your forehead\n"
 " identifying you as a slaver to everyone. It's permanent, so no second thoughts."
 msgstr ""
+"Tror du att du duger för det? Jag tar inte in vem som helst... Vad fan. Om\n"
+"du klantar dig, säljer jag dig. Du måste tatuera dig i pannan\n"
+"så att alla kan se att du är en slavhandlare. Det är permanent, så vela inte."
 
 #: dialog/dcmetzge.msg:271
 msgid ""
 "So, our delicate little flower girl returns... You changed your mind then?\n"
 " Going to get that tat after all?"
 msgstr ""
+"Så vår ömtåliga lilla blomsterflicka är tillbaka… Har du ändrat dig då?\n"
+"Ska du skaffa den där tatueringen trots allt?"
 
 #: dialog/dcmetzge.msg:272
 msgid ""
@@ -27688,36 +27720,43 @@ msgid ""
 " If you fuck up, I'll just sell you off. If you think you can cut it you'll have\n"
 " to get a tattoo on your forehead identifying you to everyone as slaver."
 msgstr ""
+"Ja, det kanske du kan... Man behöver inte vara särskilt smart för att ge sig "
+"ut på ett uppdrag.\n"
+"Om du klantat dig säljer jag bara av dig. Om du tror att du klarar det måste "
+"du\n"
+"skaffa en tatuering i pannan som visar alla att du är en slavhandlare."
 
 #: dialog/dcmetzge.msg:273 dialog/epai37.msg:501 dialog/epai37.msg:511
 #: dialog/epai37.msg:521 dialog/fcdrfung.msg:224 dialog/fcjuavki.msg:171
 #: dialog/fsface.msg:142 dialog/hcprof.msg:128 dialog/ncstulit.msg:506
 msgid "Let's do it."
-msgstr ""
+msgstr "Då kör vi."
 
 #: dialog/dcmetzge.msg:274
 msgid "I have to think about it. I'll get back to you."
-msgstr ""
+msgstr "Jag måste fundera på saken. Jag återkommer till dig."
 
 #: dialog/dcmetzge.msg:275
 msgid "Maybe not. Bye."
-msgstr ""
+msgstr "Kanske inte. Hej då."
 
 #: dialog/dcmetzge.msg:276
 msgid "Uya! [nod]"
-msgstr ""
+msgstr "Uja! [nick]"
 
 #: dialog/dcmetzge.msg:277
 msgid "No no no no no!"
-msgstr ""
+msgstr "Nej nej nej nej nej!"
 
 #: dialog/dcmetzge.msg:285
 msgid "What do you fucking think? This is a slaving guild. I buy and sell slaves."
 msgstr ""
+"Vad fan tror du egentligen? Det här är en slavgilde. Jag köper och säljer "
+"slavar."
 
 #: dialog/dcmetzge.msg:286
 msgid "Where do you get the slaves?"
-msgstr ""
+msgstr "Varifrån får ni tag på slavarna?"
 
 #: dialog/dcmetzge.msg:287
 msgid "I'd like to join."
@@ -27909,7 +27948,7 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:411
 msgid "So, it's okay?"
-msgstr ""
+msgstr "Så, är det okej?"
 
 #: dialog/dcmetzge.msg:420
 msgid ""
@@ -28327,7 +28366,7 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:800
 msgid "You've killed the leader of the Slave Guild."
-msgstr ""
+msgstr "Du har dödat ledaren för Slavgillet."
 
 #: dialog/dcmetzge.msg:900
 msgid "What you see is what you get. If you don't like my merchandise, then get the fuck out of my face and stop wasting my time."
@@ -28752,6 +28791,9 @@ msgstr ""
 #: dialog/dcmom.msg:465
 msgid "Metzger's the head of the local Slaver's Guild. He's got all kinds of people locked up in his place. It's right up the street, just north of here."
 msgstr ""
+"Metzger är ordförande för det lokala Slavhandlargillet. Han håller alla "
+"möjliga slags människor inlåsta hos sig. Det ligger längre upp på gatan, "
+"strax norrut."
 
 #: dialog/dcmom.msg:466
 msgid "Metzger used to be the head of the local Slaver's Guild. He had all kinds of people locked up in his place. But I don't know now - I heard he's been killed."
@@ -40945,7 +40987,7 @@ msgstr ""
 
 #: dialog/ecslaver.msg:107
 msgid "The guild will hear of this!"
-msgstr ""
+msgstr "Gillet kommer att få reda på det här!"
 
 #: dialog/ecslaver.msg:109
 msgid "Any luck?"
@@ -52041,14 +52083,16 @@ msgstr ""
 #: dialog/fcdjosh.msg:128
 msgid "Vic has run afoul of the slaver's guild. You can find him there. Good luck,"
 msgstr ""
+"Vic har hamnat i konflikt med slavhandlargillet. Du hittar honom där. Lycka "
+"till,"
 
 #: dialog/fcdjosh.msg:129
 msgid "Wait! Where I find guild?"
-msgstr ""
+msgstr "Vänta! Var jag hitta gille?"
 
 #: dialog/fcdjosh.msg:130
 msgid "Wait, can you tell me where the slaver's guild is?"
-msgstr ""
+msgstr "Vänta, kan du berätta var slavhandlargillet ligger?"
 
 #: dialog/fcdjosh.msg:131 dialog/fcdjosh.msg:133 dialog/fcnluke.msg:136
 #: dialog/fcnluke.msg:138
@@ -128448,7 +128492,7 @@ msgstr ""
 
 #: dialog/ncprosti.msg:456
 msgid "Didn't realize the slaver guild had women now..."
-msgstr ""
+msgstr "Jag visste inte att slavhandlargillet hade kvinnor nu..."
 
 #: dialog/ncprosti.msg:457 dialog/ncprosti.msg:1048
 msgid "Where's the fire, slaver-girl?"
@@ -183083,6 +183127,8 @@ msgstr ""
 msgctxt "lyn098"
 msgid "Your hypocrisy is quite remarkable. You have the mark of the Slaver's Guild, yet you disagree with slavery."
 msgstr ""
+"Din hyckleri är verkligen anmärkningsvärt. Du bär Slavhandlargillets märke, "
+"men ändå är du emot slaveri."
 
 #: dialog/vclynett.msg:620
 msgid "I don't disagree with slavery, I'm just pointing out they do all the real work around here."
@@ -212839,6 +212885,8 @@ msgstr ""
 #: game/editor.msg:1120
 msgid "You have been marked as a member of the Slaver's Guild. The tattoo on your forehead makes your profession evident to everyone you meet."
 msgstr ""
+"Du har markerats som medlem i Slavhandlargillet. Tatueringen på din panna "
+"avslöjar ditt yrke för alla du möter."
 
 #: game/editor.msg:1121
 msgid "You really need to get out more. Your sexual exploits have been... well, two dimensional."
@@ -225949,7 +225997,7 @@ msgstr ""
 
 #: game/pro_scen.msg:174100
 msgid "Slaver's Guild Sign"
-msgstr ""
+msgstr "Skylt för Slavhandlargillet"
 
 #: game/pro_scen.msg:174200
 msgid "Survival/Gear Locker Sign"
