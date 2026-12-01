@@ -82,7 +82,7 @@
 {456}{}{Who's Metzger and where do I find him?}
 {457}{}{That's great, Mom. Thanks.}
 {465}{}{Metzger är ordförande för det lokala Slavhandlargillet. Han håller alla möjliga slags människor inlåsta hos sig. Det ligger längre upp på gatan, strax norrut.}
-{466}{}{Metzger used to be the head of the local Slaver's Guild. He had all kinds of people locked up in his place. But I don't know now - I heard he's been killed.}
+{466}{}{Metzger var ledare för det lokala Slavhandlargillet förr. Han höll alla möjliga slags människor inlåsta hos sig. Men jag vet inte hur det är nu – jag har hört att han har blivit mördad.}
 {467}{}{Thanks for the information. Let me ask you something else, Mom.}
 {468}{}{I need to go take care of some business. Thanks, Mom.}
 {475}{}{Go on and get that meal to Smitty now.}

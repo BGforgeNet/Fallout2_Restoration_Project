@@ -1,11 +1,11 @@
-{100}{}{This is my house.}
+{100}{}{Det här är mitt hus.}
 {101}{}{Damn bandits.}
-{102}{}{Leave us alone!}
-{103}{}{I hate bandits.}
-{104}{}{We have nothing for you to steal.}
-{105}{}{Don't kill me.}
-{106}{}{I've had enough.}
-{107}{}{Take what you want.}
-{108}{}{Please, don't kill me.}
-{109}{}{I hated farming anyway.}
-{110}{}{Please don't burn the house down.}
+{102}{}{Lämna oss ifred!}
+{103}{}{Jag hatar banditer.}
+{104}{}{Vi har ingenting som du kan stjäla.}
+{105}{}{Döda mig inte.}
+{106}{}{Jag har fått nog.}
+{107}{}{Ta vad du vill.}
+{108}{}{Snälla, döda mig inte.}
+{109}{}{Jag hatade jordbruk ändå.}
+{110}{}{Snälla, bränn inte ner huset.}

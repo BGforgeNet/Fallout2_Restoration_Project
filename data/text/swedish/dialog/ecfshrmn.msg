@@ -1,5 +1,5 @@
-{100}{}{You see a Fisherman.}
-{101}{}{You are just in time to witness the blessings of the Goddess of the Sea.}
+{100}{}{Du ser en fiskare.}
+{101}{}{Du hinner precis i tid för att bevittna havsgudinnans välsignelser.}
 {102}{}{[MER]}
 {103}{}{}
 {104}{}{Just before a big storm we hurl spears into the sea to show our bravery against the elements.

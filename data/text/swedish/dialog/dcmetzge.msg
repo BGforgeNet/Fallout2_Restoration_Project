@@ -96,9 +96,9 @@ skaffa en tatuering i pannan som visar alla att du är en slavhandlare.}
 {326}{}{Good. See me when you're done.}
 {327}{}{Okej.}
 {328}{}{Eh.}
-{340}{}{Just kill all the hostile ones. If they attack you, kill them. I don't
- want to deal with them anymore, too big of a fucking hassle. Once you're done,
- the other slavers will round up and tag the rest.}
+{340}{}{Döda bara alla fientliga. Om de attackerar dig, döda dem. Jag vill inte
+ha med dem att göra längre, det är för jävla krångligt. När du är klar kommer
+de andra slavhandlarna att samla ihop och märka resten.}
 {341}{}{Okej.}
 {342}{}{Åh.}
 {350}{}{Once they start tagging the slaves, you can head back if you like. It takes
@@ -136,10 +136,10 @@ skaffa en tatuering i pannan som visar alla att du är en slavhandlare.}
  gave her a chance a while back and she couldn't cut it, but if she
  thinks she's up to it...}
 {411}{}{Så, är det okej?}
-{420}{}{Well, I did say the offer would remain open. If she finally thinks she can kick his ass and
- is better able to guard my shit...}
+{420}{}{Tja, jag sa ju att erbjudandet skulle fortsätta gälla. Om hon till slut tror att hon kan ge honom en omgång och
+är bättre på att vakta mina grejer...}
 {421}{}{Nå?}
-{422}{}{So, that's a yes?}
+{422}{}{Så, ja alltså?}
 {430}{}{Look, I don't give a shit which of them guards it. Just as long as none of my goods are
  damaged, I don't care.}
 {431}{}{Another question, please.}
