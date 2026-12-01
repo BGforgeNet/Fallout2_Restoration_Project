@@ -2652,7 +2652,7 @@
 {173800}{}{Becky's Sign}
 {173900}{}{Last Gasp Saloon Sign}
 {174000}{}{Mom's Diner Sign}
-{174100}{}{Slaver's Guild Sign}
+{174100}{}{Skylt för Slavhandlargillet}
 {174200}{}{Survival/Gear Locker Sign}
 {174300}{}{Tubby's Sign}
 {174400}{}{Tubby's Sign}

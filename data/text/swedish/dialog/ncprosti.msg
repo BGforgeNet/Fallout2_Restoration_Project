@@ -279,7 +279,7 @@
 {453}{}{Wanna fly, slaver-girl?}
 {454}{}{Lose your way, slaver-girl?}
 {455}{}{Looking for a good time, slaver-girl?}
-{456}{}{Didn't realize the slaver guild had women now...}
+{456}{}{Jag visste inte att slavhandlargillet hade kvinnor nu...}
 {457}{}{Where's the fire, slaver-girl?}
 {458}{}{That slaver girl's pretty foxy.}
 {459}{}{That slaver-girl makes my Geiger counter tick.}

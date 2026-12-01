@@ -26,9 +26,9 @@
 {125}{}{Tack.}
 {126}{}{I've heard plenty of tales about Vault 13 and none of them speak of its whereabouts. Good luck,}
 {127}{}{Tack.}
-{128}{}{Vic has run afoul of the slaver's guild. You can find him there. Good luck,}
-{129}{}{Wait! Where I find guild?}
-{130}{}{Wait, can you tell me where the slaver's guild is?}
+{128}{}{Vic har hamnat i konflikt med slavhandlargillet. Du hittar honom där. Lycka till,}
+{129}{}{Vänta! Var jag hitta gille?}
+{130}{}{Vänta, kan du berätta var slavhandlargillet ligger?}
 {131}{}{Hello again. I have nothing more to say to you.}
 {132}{}{. Well... You've certainly come a long way from the simple tribesman. You should visit our New California Republic office some time. You might find it rewarding. Now, if you'll excuse me...}
 {133}{}{Hello again. I have nothing more to say to you.}

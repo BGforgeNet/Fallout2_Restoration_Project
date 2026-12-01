@@ -81,7 +81,7 @@
 {455}{}{Trader Vic? Now that rings a bell. Yes, I think he's being held by Metzger for some reason.}
 {456}{}{Who's Metzger and where do I find him?}
 {457}{}{That's great, Mom. Thanks.}
-{465}{}{Metzger's the head of the local Slaver's Guild. He's got all kinds of people locked up in his place. It's right up the street, just north of here.}
+{465}{}{Metzger är ordförande för det lokala Slavhandlargillet. Han håller alla möjliga slags människor inlåsta hos sig. Det ligger längre upp på gatan, strax norrut.}
 {466}{}{Metzger used to be the head of the local Slaver's Guild. He had all kinds of people locked up in his place. But I don't know now - I heard he's been killed.}
 {467}{}{Thanks for the information. Let me ask you something else, Mom.}
 {468}{}{I need to go take care of some business. Thanks, Mom.}
