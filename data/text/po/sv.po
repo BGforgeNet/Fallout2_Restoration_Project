@@ -27543,7 +27543,7 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:222
 msgid "You just going to stand there or are you going to say something?"
-msgstr ""
+msgstr "Ska du bara stå där, eller tänker du säga något?"
 
 #: dialog/dcmetzge.msg:223
 msgid "Speak up. I don't have all day for this crap."
