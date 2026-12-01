@@ -79,7 +79,7 @@
 {178}{}{Berating someone? Any fool who had done their research can see that the very basis of Shi-town is the wreckage of this submarine. It seems fruitless to argue with those who would say otherwise.}
 {179}{}{That's very even-tempered of you.}
 {180}{}{It certainly is. And I deal with these people on a daily basis. Alas!}
-{181}{}{Well, I have more questions.}
+{181}{}{Tja, jag har fler frågor.}
 {182}{}{Yeah, poor you. Bye.}
 {183}{}{Du är verkligen en värdig mottagare av vårt bränsle. Jag tror att jag kan lita på dig när det gäller våra hemligheter. I det bakre rummet kommer du att se att kraftfältet till den stora datorn har stängts av. Skriv in lösenordet "CSPDMSHR-Shih-huang-ti-X9372" och du kommer att finna dig själv ansluten till Kejsardatorn. Kejsaren kommer att kunna styra vårt bränsle dit du behöver det.}
 {184}{}{Tack.}
