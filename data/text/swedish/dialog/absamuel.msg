@@ -23,9 +23,9 @@
  illa som du kan tro. Det har... fö'måner, om du fattar vad jag mena'. [Han flinar och vinkar sina buskiga
  ögonbryn mot dig.]}
 {401}{}{Nej. Jag vet inte vad du menar, och jag vill aldrig göra det. Hej då.}
-{402}{}{No. I don't know what you mean. But I think I'd rather ask you something else. }
-{403}{}{No. I don't know what you mean, but I'm morbidly curious...}
-{404}{}{Hell yeah I do. Nothing turns me on like a rotten cadaver.}
+{402}{}{Nej. Jag förstår inte vad du menar. Men jag tror att jag hellre vill fråga dig något annat. }
+{403}{}{Nej. Jag vet inte vad du menar, men jag är sjukligt nyfiken...}
+{404}{}{Javisst gör jag det. Jag tänder inte på något lika mycket som ett ruttnande lik.}
 {410}{}{Why, I get to be outdoors, and no one's 'round to tell Ol' Sammy when he's had enough. I *know* when I've
  'ad enough... when 'ere's none left! [He cackles, which quickly turns into a hideous cough. After coughing up a lung
  or two, he smiles at you.]}

@@ -19,7 +19,7 @@
 {220}{}{Oh, look who's here. You think you're special or something? Speak up or get the
  fuck out.}
 {221}{}{What do you want now, slaver?}
-{222}{}{You just going to stand there or are you going to say something?}
+{222}{}{Ska du bara stå där, eller tänker du säga något?}
 {223}{}{Speak up. I don't have all day for this crap.}
 {230}{}{Oh, and 'who' would that be? I hope you don't plan on seeing this person again...}
 {231}{}{You don't have anyone that I'm interested in. I'm only interested in people -
