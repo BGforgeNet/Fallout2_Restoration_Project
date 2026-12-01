@@ -1,55 +1,55 @@
-{100}{}{You see a tribesman.}
-{101}{}{You see a tribeswoman.}
-{150}{}{Before you stands a large warrior of your village, wearing
- pants fashioned from animal hides.}
+{100}{}{Du ser en manlig stammedlem.}
+{101}{}{Du ser en kvinnlig stammedlem.}
+{150}{}{Framför dig står en stor krigare från din by, klädd i
+byxor tillverkade av djurhudar.}
 {151}{}{[TALA]}
-{152}{}{Hello, Chosen One, can I help you in your quest?}
-{153}{}{I'm just looking around the village one last time before I leave.}
-{154}{}{What can you tell me of the traders who trade with us?}
-{155}{}{Could you tell me where I can find more healing powder?}
-{156}{}{Gods give you speed to bring back Eden before it is too late.}
-{157}{}{I do have a question for you.}
-{158}{}{Goodbye, my friend.}
-{159}{}{Oh, you're testing me. Go see Hakunin in the northern corner of the village. He makes our
- medicines.}
+{152}{}{Hej, Utvalde, kan jag hjälpa dig i ditt uppdrag?}
+{153}{}{Jag tittar mig bara runt i byn en sista gång innan jag går.}
+{154}{}{Vad kan du berätta om de handlare som handlar med oss?}
+{155}{}{Skulle du kunna berätta var jag kan hitta några läkande örter?}
+{156}{}{Må gudarna ge dig kraft att återupprätta Eden innan det är för sent.}
+{157}{}{Jag har faktiskt en fråga till dig.}
+{158}{}{Farväl, min vän.}
+{159}{}{Åh, nu testar du mig. Gå och träffa Hakunin i byns norra hörn. Det är han som tillverkar våra
+läkemedel.}
 {160}{}{Tack. Hej då.}
-{161}{}{Well, I've seen them when Mynoc has us guard the bridge, but he does all the dealing.
- Talk to him at the Great Bridge.}
+{161}{}{Ja, jag har sett dem när Mynoc låter oss bevaka bron, men det är han som sköter alla förhandlingar.
+ Prata med honom vid den stora bron.}
 {162}{}{Tack. Hej då.}
-{163}{}{Could tell me where the Great Bridge is located?}
-{164}{}{One more question, if I may.}
-{165}{}{Chosen One? The Great Bridge is at the southern end of the village. You know,
- you've been there many times.}
+{163}{}{Skulle du kunna berätta för mig var den stora bron ligger?}
+{164}{}{En fråga till, om jag får.}
+{165}{}{Den utvalde? Den stora bron ligger i byns södra ände. Det vet du,
+ du har varit där många gånger.}
 {166}{}{Tack. Hej då.}
-{167}{}{One more question, if I may.}
-{168}{}{Of course, what is it?}
-{169}{}{Could you tell me where I can find some healing herbs?}
-{170}{}{What can you tell me of the traders who trade with us?}
-{171}{}{Never mind.}
-{172}{}{Ah, dull one. They say you are the Chosen One. I must say the spirit
- of the Founder works in strange ways.}
+{167}{}{En fråga till, om jag får.}
+{168}{}{Självklart, vad är det?}
+{169}{}{Skulle du kunna berätta var jag kan hitta några läkande örter?}
+{170}{}{Vad kan du berätta om de handlare som handlar med oss?}
+{171}{}{Strunta i det.}
+{172}{}{Åh, din tröga krake. Det sägs att du är den Utvalde. Jag måste säga att
+Grundarens ande verkar på märkliga sätt.}
 {173}{}{Oon Ga.}
-{174}{}{ Have a safe journey, dull one -- for our sake.}
+{174}{}{ Ha en säker resa, din tröga krake -– för vår skull.}
 {175}{}{????}
-{176}{}{You betray us. You must die.}
-{177}{}{A traitor to your own people!}
+{176}{}{Du förråder oss. Du måste dö.}
+{177}{}{En förrädare mot ditt eget folk!}
 {178}{}{Varför gör du så här?}
-{179}{}{Death to the evil one!}
-{180}{}{They are nothing to us! They scavenge the dying corpse
- of the wastes to live.}
-{181}{}{Could you tell me where I can find some healing herbs?}
+{179}{}{Död åt den onde!}
+{180}{}{De betyder ingenting för oss! De plundrar de döende kropparna
+ i ödemarken för att överleva.}
+{181}{}{Skulle du kunna berätta var jag kan hitta några läkande örter?}
 {182}{}{Tack. Hej då.}
-{183}{}{One more question, if I may.}
-{300}{}{Hello again, Chosen One. May the warrior spirits protect and guide you.}
-{301}{}{Are you having difficulties, Chosen One? You must not fail us - please hurry.}
-{302}{}{Why do you wait so long? We must have the GECK soon. Chosen One, our village is dying.}
-{303}{}{Chosen One, our village is almost dead. Why have you not brought the holy GECK to us yet?}
-{970}{}{That is my name.}
-{971}{}{You are talking to me.}
-{972}{}{What a silly question. That's me.}
+{183}{}{En fråga till, om jag får.}
+{300}{}{Hej igen, utvalde. Må krigarandarna skydda och vägleda dig.}
+{301}{}{Har du problem, utvalde? Du får inte svika oss –- skynda dig, snälla.}
+{302}{}{Varför dröjer du så länge? Vi måste få tag på GECK:en snart. Utvalde, vår by håller på att dö ut.}
+{303}{}{Utvalde, vår by är nästan utdöd. Varför har du inte tagit med den heliga GECK till oss än?}
+{970}{}{Det är mitt namn.}
+{971}{}{Du pratar med mig.}
+{972}{}{Vilken dum fråga. Det är ju jag.}
 {980}{}{Jag vet ingenting om det.}
-{981}{}{Sorry. No clue.}
-{982}{}{Never heard of it.}
+{981}{}{Tyvärr. Jag har ingen aning.}
+{982}{}{Det har jag aldrig hört talas om.}
 {1000}{}{Äldste}
 {1001}{}{Grundare}
 {1002}{}{Valvinvånare}
@@ -69,11 +69,11 @@
 {1104}{}{Det är en handelsutpost några dagar österut.}
 {1105}{}{Valvet är himmelriket.}
 {1106}{}{Du är den Utvalde.}
-{1107}{}{He heals us with his herbs and magic. He is in the northern
- part of our village.}
-{1108}{}{He heals us with his herbs and magic. He is in the northern
- part of our village.}
-{1109}{}{It is a magic powder which will heal you, but will make
- you sleepy.}
+{1107}{}{Han läker oss med sina örter och sin magi. Han är i den
+ norra delen av vår by.}
+{1108}{}{Han läker oss med sina örter och sin magi. Han är i den
+ norra delen av vår by.}
+{1109}{}{Det är ett magiskt pulver som kommer att läka dig, men kommer
+ gör dig sömnig.}
 {1110}{}{Den stora bron leder ut ur vår by i söder.}
-{1111}{}{He guards the bridge leading into our village.}
+{1111}{}{Han vaktar bron som leder in till vår by.}
