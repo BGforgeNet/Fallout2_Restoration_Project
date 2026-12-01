@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-01 17:38+0000\n"
+"PO-Revision-Date: 2026-12-01 18:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -6059,6 +6059,8 @@ msgstr ""
 #: dialog/absamuel.msg:411
 msgid "Oh, of *course* that's what you meant. [Sigh of relief.] Let me ask you something else, though."
 msgstr ""
+"Åh, *självklart* var det vad du menade. [Lättnadssuck]. Men låt mig fråga "
+"dig en sak till."
 
 #: dialog/absamuel.msg:420
 msgid ""
@@ -38675,6 +38677,9 @@ msgid ""
 "We offer tribute to the Goddess of the Sea each year in the form of Xander root. If the\n"
 " Goddess deems us worthy, she will turn the Xander root into Broc flowers. "
 msgstr ""
+"Varje år offrar vi till havsgudinnan i form av Xander-rot. Om\n"
+" gudinnan anser oss värdiga kommer hon att förvandla Xander-roten till Broc-"
+"blommor. "
 
 #: dialog/ecfshrmn.msg:107
 msgid ""
@@ -56123,7 +56128,7 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:146
 msgid "Yes! Praise the Hub! I see the light! How do I join?"
-msgstr ""
+msgstr "Ja! Ära vare Hubben! Jag ser ljuset! Hur blir jag medlem?"
 
 #: dialog/fcjuavki.msg:148
 msgid "Him: Yes. Some might think we resemble certain people. Her: But the truth is, it's entirely coincidental."
@@ -56150,12 +56155,13 @@ msgid "Sounds great. How can I join?"
 msgstr ""
 
 #: dialog/fcjuavki.msg:154
+#, fuzzy
 msgid "Hmm. I think I'll stick with the rat race."
-msgstr ""
+msgstr "Hmm. Jag tror jag håller mig till den här stressiga tillvaron."
 
 #: dialog/fcjuavki.msg:155
 msgid "Right-o. Well, I have to run."
-msgstr ""
+msgstr "Okej då. Jag måste sticka nu."
 
 #: dialog/fcjuavki.msg:156
 msgid "Her: You dare call the Hub (praise his vision) a crackpot? Here? In a stronghold devoted to his study? Him: Get out of here. If you talk to anyone on the way out, you will be attacked. Infidel. Both: Good riddance."
@@ -56167,7 +56173,7 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:158
 msgid "Your movies suck. Bye."
-msgstr ""
+msgstr "Dina filmer suger. Hej då."
 
 #: dialog/fcjuavki.msg:160
 msgid "Her: Neurodynes are the essence of souls destroyed in the Great War, polluting your spiritual essence and guiding you astray. Him: If you want to know more about our teachings, you'll have to join our church."
@@ -56175,11 +56181,13 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:161
 msgid "Yes, this sounds fascinating."
-msgstr ""
+msgstr "Ja, det låter fascinerande."
 
 #: dialog/fcjuavki.msg:162
 msgid "I'd heard this was science fiction, but I didn't know how much. The Hub must have been quite a crackpot."
 msgstr ""
+"Jag hade hört att det här var science fiction, men jag visste inte i vilken "
+"utsträckning. Hubben måste ha varit en riktig galning."
 
 #: dialog/fcjuavki.msg:163
 msgid "Well, I'm definitely curious about what you've got. Count me in."
@@ -56191,7 +56199,7 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:165
 msgid "Umm... gotta go. Bye."
-msgstr ""
+msgstr "Öh... jag måste gå nu. Hej då."
 
 #: dialog/fcjuavki.msg:166
 msgid "Him: That's very forward-thinking of you. Her: Very enlightened. Him: We offer our opinions to people - and if our celebrity can attract more believers, we're anxious to use it."
@@ -56199,7 +56207,7 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:168
 msgid "I'm interested in joining."
-msgstr ""
+msgstr "Jag är intresserad av att gå med."
 
 #: dialog/fcjuavki.msg:170
 msgid "Him: Well, it's very simple. We just give you this informational holodisc. Her: ... you sit through a short movie... Him:... and then you go talk to AHS-7! Her: Easy, isn't it?"
@@ -56207,7 +56215,7 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:172
 msgid "I don't think I'm ready for this."
-msgstr ""
+msgstr "Jag tror inte att jag är redo för det här."
 
 #: dialog/fcjuavki.msg:173
 msgid "Her: That's your prerogative. Him: And I hope you'll understand that you can't be allowed to wander our base. Her: So you had better leave - the guards will probably shoot at you if you stick around."
@@ -56216,14 +56224,16 @@ msgstr ""
 #: dialog/fcjuavki.msg:174
 msgid "Gee, thanks. Invite me in to recruit me and shoot me if I don't sign up? Nice gig."
 msgstr ""
+"Jösses, tack. Bjuder ni in mig för att värva mig och skjuter mig om jag inte "
+"skriver på? Intressant taktik."
 
 #: dialog/fcjuavki.msg:175
 msgid "Maybe I'd better shoot you first."
-msgstr ""
+msgstr "Kanske borde jag skjuta dig först."
 
 #: dialog/fcjuavki.msg:176 dialog/scfelix.msg:124
 msgid "I'm out of here."
-msgstr ""
+msgstr "Nu sticker jag härifrån."
 
 #: dialog/fcjuavki.msg:177
 msgid "Him: This is your last chance to change your mind. Her: We'd hate to see anything bad happen to you."
@@ -56231,19 +56241,19 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:179
 msgid "Fine. How do I join?"
-msgstr ""
+msgstr "Okej. Hur går jag med?"
 
 #: dialog/fcjuavki.msg:180
 msgid "Something bad is about to happen to YOU."
-msgstr ""
+msgstr "Något hemskt är på väg att hända DIG."
 
 #: dialog/fcjuavki.msg:181
 msgid "Nope. I'll take my chances. So long."
-msgstr ""
+msgstr "Näpp. Jag tar risken. Vi hörs."
 
 #: dialog/fcjuavki.msg:182
 msgid "Him: We've done everything we can for you. Her: Good luck in your travels."
-msgstr ""
+msgstr "Han: Vi har gjort allt vi kan för dig. Hon: Lycka till på resan."
 
 #: dialog/fcjuavki.msg:184
 msgid "Her: Dave? The computer guy? Him: Ha ha! What a loser! Vikki is mine, all mine - no way he'll... excuse me, this is negative energy I'm channeling. I must have fouled my neurodynes. Her: [whispers to you] I think Dave's a cutie, but nothing can happen while Juan is around. Him: Whew. Neurodyne is all clear again."
@@ -56251,11 +56261,11 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:185 dialog/fckenlee.msg:181
 msgid "Well, I have more questions."
-msgstr ""
+msgstr "Tja, jag har fler frågor."
 
 #: dialog/fcjuavki.msg:186
 msgid "That's all. Bye."
-msgstr ""
+msgstr "Det var allt. Hej då."
 
 #: dialog/fcjuavki.msg:187
 msgid "Her: That wasn't so bad, was it? Him: Now just go talk to AHS-7 and we'll be comrades in Hubology! Her: I'm so excited! Him: Getting new recruits makes me horny. Her: Oh, honey... Him: Oh, baby..."
@@ -56263,27 +56273,29 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:188
 msgid "I'll just come back later."
-msgstr ""
+msgstr "Jag kommer tillbaka senare."
 
 #: dialog/fcjuavki.msg:189
 msgid "Him: Too bad. Her: You're committed now."
-msgstr ""
+msgstr "Han: Synd. Hon: Nu är du fast."
 
 #: dialog/fcjuavki.msg:190
 msgid "-DONE-"
-msgstr ""
+msgstr "-FÄRDIG-"
 
 #: dialog/fcjuavki.msg:191
 msgid "Him: You made a life-altering decision. Her: And sadly, it was the wrong one. Both: Guards! Guards!"
 msgstr ""
+"Han: Du fattade ett beslut som förändrade hela ditt liv. Hon: Och tyvärr var "
+"det fel beslut. Båda: Vakter! Vakter!"
 
 #: dialog/fcjuavki.msg:193
 msgid "Him: Greetings,"
-msgstr ""
+msgstr "Han: Hälsningar,"
 
 #: dialog/fcjuavki.msg:194
 msgid "So what do I do now that I'm a Hubologist?"
-msgstr ""
+msgstr "Så vad ska jag göra nu när jag är en hubolog?"
 
 #: dialog/fcjuavki.msg:195
 msgid "How can I hook up with you guys?"
