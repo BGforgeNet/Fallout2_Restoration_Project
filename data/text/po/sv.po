@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-01 16:38+0000\n"
+"PO-Revision-Date: 2026-12-01 17:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -27841,6 +27841,10 @@ msgid ""
 " want to deal with them anymore, too big of a fucking hassle. Once you're done,\n"
 " the other slavers will round up and tag the rest."
 msgstr ""
+"Döda bara alla fientliga. Om de attackerar dig, döda dem. Jag vill inte\n"
+"ha med dem att göra längre, det är för jävla krångligt. När du är klar "
+"kommer\n"
+"de andra slavhandlarna att samla ihop och märka resten."
 
 #: dialog/dcmetzge.msg:350
 msgid ""
@@ -27955,6 +27959,9 @@ msgid ""
 "Well, I did say the offer would remain open. If she finally thinks she can kick his ass and\n"
 " is better able to guard my shit..."
 msgstr ""
+"Tja, jag sa ju att erbjudandet skulle fortsätta gälla. Om hon till slut tror "
+"att hon kan ge honom en omgång och\n"
+"är bättre på att vakta mina grejer..."
 
 #: dialog/dcmetzge.msg:421 dialog/nhmyron.msg:931 dialog/scvortis.msg:117
 msgid "Well?"
@@ -27962,7 +27969,7 @@ msgstr "Nå?"
 
 #: dialog/dcmetzge.msg:422
 msgid "So, that's a yes?"
-msgstr ""
+msgstr "Så, ja alltså?"
 
 #: dialog/dcmetzge.msg:430
 msgid ""
@@ -28798,6 +28805,9 @@ msgstr ""
 #: dialog/dcmom.msg:466
 msgid "Metzger used to be the head of the local Slaver's Guild. He had all kinds of people locked up in his place. But I don't know now - I heard he's been killed."
 msgstr ""
+"Metzger var ledare för det lokala Slavhandlargillet förr. Han höll alla "
+"möjliga slags människor inlåsta hos sig. Men jag vet inte hur det är nu – "
+"jag har hört att han har blivit mördad."
 
 #: dialog/dcmom.msg:467
 msgid "Thanks for the information. Let me ask you something else, Mom."
@@ -29307,7 +29317,7 @@ msgstr ""
 
 #: dialog/dcpengrd.msg:212
 msgid "Only guild members through this door."
-msgstr ""
+msgstr "Endast gillemedlemmar får passera genom denna dörr."
 
 #: dialog/dcpengrd.msg:213
 msgid "You lookin' for a slave? Talk to Metzger."
@@ -29335,7 +29345,7 @@ msgstr ""
 
 #: dialog/dcpengrd.msg:232
 msgid "Hope you're liking the guild."
-msgstr ""
+msgstr "Hoppas att du trivs i gillet."
 
 #: dialog/dcpengrd.msg:233
 msgid "Your tat came out well."
@@ -38553,100 +38563,100 @@ msgstr ""
 
 #: dialog/ecfarmer.msg:200
 msgid "You see a lean, tanned woman."
-msgstr ""
+msgstr "Du ser en smal, solbränd kvinna."
 
 #: dialog/ecfarmer.msg:202 dialog/echomwfe.msg:102
 msgid "You notice she has a farmer's tan."
-msgstr ""
+msgstr "Du märker att hon har en bondbränna."
 
 #: dialog/ecfrmkid.msg:100 dialog/echomkid.msg:100
 msgid "Plbbt. Can't get me."
-msgstr ""
+msgstr "Plbbt. Du kan inte ta mig."
 
 #: dialog/ecfrmkid.msg:101 dialog/echomkid.msg:101
 msgid "My pa's gonna whip you."
-msgstr ""
+msgstr "Min pappa kommer att ge dig stryk."
 
 #: dialog/ecfrmkid.msg:102 dialog/echomkid.msg:102
 msgid "Take this."
-msgstr ""
+msgstr "Ta det här."
 
 #: dialog/ecfrmkid.msg:103 dialog/echermit.msg:123 dialog/echomkid.msg:103
 #: dialog/ecoutcst.msg:106 dialog/mcgrisha.msg:153
 msgid "Go away!"
-msgstr ""
+msgstr "Gå härifrån!"
 
 #: dialog/ecfrmkid.msg:104 dialog/echomkid.msg:104
 msgid "Pblbbt!"
-msgstr ""
+msgstr "Pblbbt!"
 
 #: dialog/ecfrmkid.msg:105 dialog/echomkid.msg:105
 msgid "Whaaa!"
-msgstr ""
+msgstr "Buhuuu!"
 
 #: dialog/ecfrmkid.msg:107 dialog/echomkid.msg:107 dialog/mcmiria.msg:400
 msgid "Daddy!"
-msgstr ""
+msgstr "Pappa!"
 
 #: dialog/ecfrmkid.msg:200 dialog/echomkid.msg:200
 msgid "You see a young child."
-msgstr ""
+msgstr "Du ser ett litet barn."
 
 #: dialog/ecfrmkid.msg:201 dialog/echomkid.msg:201
 msgid "It's a little boy."
-msgstr ""
+msgstr "Det är en liten pojke."
 
 #: dialog/ecfrmkid.msg:202 dialog/echomkid.msg:202
 msgid "It's a little girl."
-msgstr ""
+msgstr "Det är en liten flicka."
 
 #: dialog/ecfrmwfe.msg:100 dialog/echomwfe.msg:200
 msgid "This is my house."
-msgstr ""
+msgstr "Det här är mitt hus."
 
 #: dialog/ecfrmwfe.msg:102 dialog/echomwfe.msg:202
 msgid "Leave us alone!"
-msgstr ""
+msgstr "Lämna oss ifred!"
 
 #: dialog/ecfrmwfe.msg:103 dialog/echomwfe.msg:203
 msgid "I hate bandits."
-msgstr ""
+msgstr "Jag hatar banditer."
 
 #: dialog/ecfrmwfe.msg:104 dialog/echomwfe.msg:204
 msgid "We have nothing for you to steal."
-msgstr ""
+msgstr "Vi har ingenting som du kan stjäla."
 
 #: dialog/ecfrmwfe.msg:105 dialog/echomwfe.msg:205
 msgid "Don't kill me."
-msgstr ""
+msgstr "Döda mig inte."
 
 #: dialog/ecfrmwfe.msg:106 dialog/echomwfe.msg:206
 msgid "I've had enough."
-msgstr ""
+msgstr "Jag har fått nog."
 
 #: dialog/ecfrmwfe.msg:107 dialog/echomwfe.msg:207
 msgid "Take what you want."
-msgstr ""
+msgstr "Ta vad du vill."
 
 #: dialog/ecfrmwfe.msg:108 dialog/echomwfe.msg:208
 msgid "Please, don't kill me."
-msgstr ""
+msgstr "Snälla, döda mig inte."
 
 #: dialog/ecfrmwfe.msg:109 dialog/echomwfe.msg:209
 msgid "I hated farming anyway."
-msgstr ""
+msgstr "Jag hatade jordbruk ändå."
 
 #: dialog/ecfrmwfe.msg:110
 msgid "Please don't burn the house down."
-msgstr ""
+msgstr "Snälla, bränn inte ner huset."
 
 #: dialog/ecfshrmn.msg:100
 msgid "You see a Fisherman."
-msgstr ""
+msgstr "Du ser en fiskare."
 
 #: dialog/ecfshrmn.msg:101
 msgid "You are just in time to witness the blessings of the Goddess of the Sea."
-msgstr ""
+msgstr "Du hinner precis i tid för att bevittna havsgudinnans välsignelser."
 
 #: dialog/ecfshrmn.msg:104
 msgid ""
