@@ -17,20 +17,20 @@
 {116}{}{I am Ken Lee. I am the advisor to the Emperor. The Emperor advises me not to talk to you, and so I will not. Good day, fool.}
 {117}{}{Grrr!}
 {118}{}{Ahh, traveler, I cannot help you. Perhaps you can find the answer to your quest in another way. Good day.}
-{119}{}{Dood day!}
-{120}{}{I am Ken Lee. I am the advisor to the Emperor of the Shi. I bring forth the wisdom of the Emperor. And who are you?}
-{121}{}{I'd like to see the Emperor.}
-{122}{}{I am}
-{123}{}{You sound like an overgrown flunky to me.}
-{124}{}{No one important. Goodbye.}
-{125}{}{This is the Steel Palace of the Emperor. This is the heart of Shi-town.}
-{126}{}{And where is the Emperor?}
-{127}{}{What sort of research do you do here?}
-{128}{}{What's the history of the place?}
-{129}{}{I see. So long.}
-{130}{}{If you wish to see the Emperor then you must give me your own name.}
-{131}{}{Oh. Right. I'm}
-{132}{}{Sure. My name is}
+{119}{}{Dod dag!}
+{120}{}{Jag heter Ken Lee. Jag är rådgivare åt Shi-kejsaren. Jag förmedlar Kejsarens visdom. Och vem är du?}
+{121}{}{Jag skulle vilja träffa Kejsaren.}
+{122}{}{Jag är}
+{123}{}{Du låter som en övervuxen lakej i mina öron.}
+{124}{}{Ingen viktig. Hej då.}
+{125}{}{Detta är Kejsarens Stålpalats. Detta är hjärtat av Shi-staden.}
+{126}{}{Och var är Kejsaren?}
+{127}{}{Vilken typ av forskning bedriver ni här?}
+{128}{}{Hur ser platsens historia ut?}
+{129}{}{Jag förstår. Vi ses.}
+{130}{}{Om du vill träffa Kejsaren måste du uppge ditt eget namn för mig.}
+{131}{}{Åh. Visst. Jag är}
+{132}{}{Visst. Jag heter}
 {133}{}{Ja.}
 {134}{}{Glöm det.}
 {135}{}{Not everyone is granted a chance to see the Emperor. You must first prove your worth. Are you willing to prove yours?}
@@ -52,9 +52,9 @@
 {151}{}{I see. Thanks. Bye.}
 {152}{}{Ah, yes! I have seen some of your movies. Yet surely this is not your real name?}
 {153}{}{Sure it is.}
-{154}{}{No. My real name is}
-{155}{}{It's all the name you need, old man.}
-{156}{}{That will be quite impossible. Good day.}
+{154}{}{Nej. Mitt riktiga namn är}
+{155}{}{Det är allt du behöver veta om namnet, gamle man.}
+{156}{}{Det kommer att vara helt omöjligt. Ha en trevlig dag.}
 {157}{}{[KLAR]}
 {158}{}{Surely you must give me more credit than that. I know how the "biz" works. I have traveled to New Reno before.}
 {159}{}{Okay, my name is}

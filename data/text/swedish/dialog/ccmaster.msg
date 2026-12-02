@@ -1,7 +1,7 @@
 {100}{}{Stor överraskning -- det ser ut som en snubbe i kraftrustning.}
 {101}{}{Japp, det är fortfarande en snubbe i kraftrustning.}
 {102}{}{Han har något slags märke på bröstet som skiljer sig från alla andra du sett
- häromkring.}
+ häromkring. }
 {103}{}{<Skzzzt-spork> -vapenförrådet!}
 {104}{}{Vad i- <zzzzaaark!>>}
 {105}{}{(Så, Sergeanten skickade dig. Nåt om att behöva en kraftrustning. Tja, allt jag har är en inne för

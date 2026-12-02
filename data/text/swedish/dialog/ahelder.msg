@@ -53,7 +53,7 @@ ditt bästa, mitt barn.}
 {147}{}{There are other things I would learn.}
 {148}{}{I am ready. Goodbye.}
 {149}{aeld12}{Det heliga Tretton? Jag kan inte hjälpa dig. Bara Valvinvånaren visste. Hans berättelser har
- toner av en farofylld resa.}
+ toner av en farofylld resa. }
 {150}{}{Jag förstår. Det är mycket jag behöver veta.}
 {151}{}{Adjö, Äldste.}
 {152}{aeld13}{Att vara en fegis kommer att döda oss alla! Inklusive dig. Du klarade

@@ -1,7 +1,7 @@
 {100}{}{Du ser Cameron, en stamfrände.}
 {101}{}{Du ser Cameron.}
 {102}{}{Du ser en ung man med stora muskler och en mycket självsäker utstrålning.}
-{103}{}{Hälsningar,}
+{103}{}{Hälsningar, }
 {104}{}{. Jag har äran att vara din sista utmaning. För att fortsätta i din strävan måste du besegra
  mig i obeväpnad strid. Ska vi börja?}
 {105}{}{Ja ha frågor.}
@@ -44,7 +44,7 @@
 {136}{}{Jag är redo.}
 {137}{}{Nej, jag behöver lite tid för att förbereda mig.}
 {138}{}{Okej, då. Återvänd och säg till när du är redo för din utmaning.}
-{139}{}{Är du redo för din utmaning,}
+{139}{}{Är du redo för din utmaning, }
 {140}{}{?}
 {141}{}{Jag redo. }
 {142}{}{Jag inte redo än.}

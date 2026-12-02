@@ -27,7 +27,7 @@
 {152}{}{Om den här flintan är så viktig att du är beredd att vanära den Utvaldes namn, så ta den. Ta
  flintan och försvinn ur min åsyn.}
 {153}{}{Ja, moster Morlis.}
-{154}{}{Jaha... Åh, mycket bra. Här är flintan. Jag önskar dig en säker resa, mitt barn.}
+{154}{}{Jaha... Åh, mycket bra. Här är flintan. Jag önskar dig en säker resa, mitt barn. }
 {155}{}{Nej, det gör jag inte. Sluta slösa bort min tid och försvinn härifrån!}
 {156}{}{Ja, moster Morlis.}
 {200}{}{Så du har återvänt. Hittade du det heliga Tretton?}
@@ -42,7 +42,7 @@
 {209}{}{Ja, moster Morlis. Jag menar nej, moster Morlis. Eh, jag måste gå, moster Morlis.}
 {210}{}{Så, mitt barn. Ännu en gång står du framför mig. Är du tomhänt ännu en gång?}
 {211}{}{Ja, moster Morlis.}
-{212}{}{Lyssna,}
+{212}{}{Lyssna, }
 {213}{}{. Människor dör, boskap dör och skördarna slår fel. Alla är antingen hungriga, sjuka eller både och. Vår tid närmar sig. Om du inte hittar GECK snart, är vi dödsdömda. Förstår du vad jag säger?}
 {214}{}{Ja, moster Morlis.}
 {215}{}{Ge dig då av och hitta GECK! Folk är beroende av dig!}

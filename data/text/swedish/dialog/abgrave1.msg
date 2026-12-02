@@ -9,7 +9,7 @@
 {108}{}{"Mary Jane. Kärleksfull hustru och mor."}
 {109}{}{”'Schackmatt!' var ropet till käre gamle Jon, På livets schackbräde var han bara en bonde.}
 {110}{}{”Herr Johan Märklig, här ligger en ärlig advokat, och han är Märklig.”}
-{111}{}{"Tårar kan inte återställa henne -- därför gråter jag.}
+{111}{}{"Tårar kan inte återställa henne -- därför gråter jag."}
 {112}{}{"Varje dag på varje sätt blir jag bättre och bättre."}
 {250}{}{Det finns inget skrivet på denna gravmarkör.}
 {251}{}{Gravmarkören är för sprucken och trasig för att läsas.}

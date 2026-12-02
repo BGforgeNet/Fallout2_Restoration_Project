@@ -1,13 +1,13 @@
 {100}{}{Du ser Klint, en stamfrände.}
 {101}{}{Du ser Klint.}
 {102}{}{Du ser en ung man med stora muskler och en mycket självsäker utstrålning.}
-{103}{}{God dag på dig,}
+{103}{}{God dag på dig, }
 {104}{}{. Du har inte avklarat den Äldste prövning och får inte passera.}
 {105}{}{Eh...}
 {106}{}{Jag måste tillbaka till byn.}
 {107}{}{Jag har några frågor till dig.}
 {108}{}{Visst, nu ska jag göra prövningen.}
-{109}{}{(suck)}
+{109}{}{(suck) }
 {110}{}{. Du gå tempel. Du gör test. Du inte komma tillbaka före du har gjort prov. Lyd Äldste. Gå!}
 {111}{}{Jag gå.}
 {112}{}{Förlåt mig, }

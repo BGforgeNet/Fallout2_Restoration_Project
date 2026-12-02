@@ -37,8 +37,8 @@
 {254}{female_pc}{crippled your left arm}
 {255}{female_pc}{crippled your right arm}
 {256}{female_pc}{blinded}
-{257}{female_pc}{were killed}
-{258}{female_pc}{hit}
+{257}{female_pc}{dödades}
+{258}{female_pc}{träff}
 {259}{}{critical}
 {260}{}{on fire}
 {261}{female_pc}{had your armor bypassed}
@@ -83,8 +83,8 @@
 {404}{}{crippled her left arm}
 {405}{}{crippled her right arm}
 {406}{female_npc}{blinded}
-{407}{female_npc}{was killed}
-{408}{female_npc}{hit}
+{407}{female_npc}{dödades}
+{408}{female_npc}{träff}
 {409}{}{critical}
 {410}{}{on fire}
 {411}{}{had her armor bypassed}
