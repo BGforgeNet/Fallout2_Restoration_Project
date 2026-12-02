@@ -34,13 +34,13 @@
 {133}{}{Vad i helvetet har du emot råttor egentligen?}
 {134}{}{Har du någonsin dragit av ett av benen på en råtta?}
 {135}{}{I like guns, yeah! GUNS I LIKE! GUNS: I REALLY, REALLY LIKE THEM!}
-{136}{}{Hey, is anyone listening to me?}
+{136}{}{Hallå, är det någon som lyssnar på mig?}
 {137}{}{Oh well, I just talk to keep myself sane anyway.}
-{138}{}{Hey, anyone remember what was in a Long Island Ice Tea?}
-{139}{}{Yeah, vodka, rum, tequila, triple sec, lime, and Nuka.}
+{138}{}{Hej, är det någon som minns vad en Long Island Ice Tea innehöll?}
+{139}{}{Ja, vodka, rom, tequila, triple sec, lime och Nuka.}
 {140}{}{Hey, look -- the lights came on. What the...}
-{141}{}{Darion said he'd get the damn lights fixed. I guess he came through.}
-{142}{}{I don't think the generator just fixes itself, does it?}
+{141}{}{Darion sa att han skulle se till att de där jäkla lamporna blev fixade. Jag antar att han höll vad han lovade.}
+{142}{}{Jag tror inte att generatorn reparerar sig själv, eller hur?}
 {143}{}{That was kind of weird; now I can see. Jesus, this place looks like shit!}
-{144}{}{Wow, it's bright in here. Where's the dimmer control?}
+{144}{}{Oj, vad ljust det är här inne. Var finns dimmerreglaget?}
 {145}{}{Dö!}
