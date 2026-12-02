@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-02 22:38+0000\n"
+"PO-Revision-Date: 2026-12-02 23:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -12396,7 +12396,7 @@ msgstr ""
 
 #: dialog/bcgengrd.msg:136
 msgid "Hey, is anyone listening to me?"
-msgstr ""
+msgstr "Hallå, är det någon som lyssnar på mig?"
 
 #: dialog/bcgengrd.msg:137
 msgid "Oh well, I just talk to keep myself sane anyway."
@@ -12404,11 +12404,11 @@ msgstr ""
 
 #: dialog/bcgengrd.msg:138
 msgid "Hey, anyone remember what was in a Long Island Ice Tea?"
-msgstr ""
+msgstr "Hej, är det någon som minns vad en Long Island Ice Tea innehöll?"
 
 #: dialog/bcgengrd.msg:139
 msgid "Yeah, vodka, rum, tequila, triple sec, lime, and Nuka."
-msgstr ""
+msgstr "Ja, vodka, rom, tequila, triple sec, lime och Nuka."
 
 #: dialog/bcgengrd.msg:140
 msgid "Hey, look -- the lights came on. What the..."
@@ -12417,10 +12417,12 @@ msgstr ""
 #: dialog/bcgengrd.msg:141
 msgid "Darion said he'd get the damn lights fixed. I guess he came through."
 msgstr ""
+"Darion sa att han skulle se till att de där jäkla lamporna blev fixade. Jag "
+"antar att han höll vad han lovade."
 
 #: dialog/bcgengrd.msg:142
 msgid "I don't think the generator just fixes itself, does it?"
-msgstr ""
+msgstr "Jag tror inte att generatorn reparerar sig själv, eller hur?"
 
 #: dialog/bcgengrd.msg:143
 msgid "That was kind of weird; now I can see. Jesus, this place looks like shit!"
@@ -12428,7 +12430,7 @@ msgstr ""
 
 #: dialog/bcgengrd.msg:144
 msgid "Wow, it's bright in here. Where's the dimmer control?"
-msgstr ""
+msgstr "Oj, vad ljust det är här inne. Var finns dimmerreglaget?"
 
 #: dialog/bcgengrd.msg:145 dialog/ccqmstr.msg:106 dialog/dcatkslv.msg:307
 #: dialog/dcslvrun.msg:200 dialog/mcprotec.msg:152 game/cmbatai2.msg:2347
