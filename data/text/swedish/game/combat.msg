@@ -32,10 +32,10 @@
 {222}{}{peppered with fragments}
 {250}{female_pc}{knocked out}
 {251}{female_pc}{knocked down}
-{252}{female_pc}{crippled your left leg}
-{253}{female_pc}{crippled your right leg}
-{254}{female_pc}{crippled your left arm}
-{255}{female_pc}{crippled your right arm}
+{252}{female_pc}{förlamade ditt vänstra ben}
+{253}{female_pc}{förlamade ditt högra ben}
+{254}{female_pc}{förlamade din vänstra arm}
+{255}{female_pc}{förlamade din högra arm}
 {256}{female_pc}{blinded}
 {257}{female_pc}{dödades}
 {258}{female_pc}{träff}
@@ -46,10 +46,10 @@
 {263}{female_pc}{destroyed your weapon}
 {264}{female_pc}{dropped your weapon}
 {265}{female_pc}{lost your next turn}
-{266}{female_pc}{hit yourself}
-{267}{female_pc}{lost the rest of your ammo}
+{266}{female_pc}{träffa dig själv}
+{267}{female_pc}{förlorade resten av din ammunition}
 {268}{female_pc}{fired a dud shot}
-{269}{female_pc}{hurt yourself}
+{269}{female_pc}{skada dig själv}
 {270}{female_pc}{hit randomly}
 {271}{female_pc}{crippled a random limb}
 {272}{female_pc}{peppered with fragments}

@@ -21,16 +21,16 @@
 {166}{}{Jag vill köpa några saker.}
 {167}{}{Jag behöver lite information.}
 {168}{}{Farväl.}
-{169}{}{I would prefer that you leave, instead.}
+{169}{}{Jag skulle hellre vilja att du gick istället.}
 {170}{}{Hej då.}
 {171}{}{What would you like to know?}
-{172}{}{Who's in charge of this town?}
-{173}{}{Why is everyone selling drugs?}
+{172}{}{Vem bestämmer i den här staden?}
+{173}{}{Varför säljer alla droger?}
 {174}{}{Do you know where the Vault is located?}
 {175}{}{I would like to barter after all.}
-{176}{}{Never mind. Bye}
-{177}{}{Oh my. I can tell we will have a communication problem. Please nod
- if you would like to trade any goods.}
+{176}{}{Strunta i det. Hej då}
+{177}{}{Oj då. Jag förstår att vi kommer att få problem med kommunikationen. Snälla, nicka
+om du vill byta varor.}
 {178}{}{[Nickning]}
 {179}{}{Hej då.}
 {180}{}{No one, I'm afraid. The Den is an anarchistic place where a kind of

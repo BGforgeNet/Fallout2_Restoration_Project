@@ -15,7 +15,7 @@
 {114}{}{När passerar nästa karavan? Jag skulle behöva lite mer spänning.}
 {115}{}{Jag skulle behöva en rast.}
 {116}{}{Fan, jag har fortfarande ont efter att den där slynan Chrissy sparkade mig.}
-{117}{}{Hey, we never get any new blood around here.}
+{117}{}{Du, det kommer ju aldrig in några nya ansikten här.}
 {118}{}{När ska vi dra iväg från det här dumma stället?}
 {119}{}{Jag vet inte vad du tycker, men jag tycker att det här suger.}
 {120}{}{De' e ju inge' att döda härikring.}
@@ -30,9 +30,9 @@
 {129}{}{Det här jäkla valvet stinker. Visst hatar du det?}
 {130}{}{Hörru, vem är det vi ska hålla ögonen öppna efter?}
 {131}{}{Allt jag gör är att stå, stå, stå.}
-{132}{}{I think we should just waste everyone upstairs and say to hell with this place.}
-{133}{}{What the hell is your problem with rats?}
-{134}{}{Have you ever pulled one of the legs off of a rat?}
+{132}{}{Jag tycker att vi helt enkelt ska göra slut på alla där uppe och säga åt helvete med det här stället.}
+{133}{}{Vad i helvetet har du emot råttor egentligen?}
+{134}{}{Har du någonsin dragit av ett av benen på en råtta?}
 {135}{}{I like guns, yeah! GUNS I LIKE! GUNS: I REALLY, REALLY LIKE THEM!}
 {136}{}{Hey, is anyone listening to me?}
 {137}{}{Oh well, I just talk to keep myself sane anyway.}

@@ -47,7 +47,7 @@
 {255}{}{I suppose.}
 {256}{}{Vad?}
 {257}{}{Nej, tyvärr.}
-{258}{}{Inte just nu}
+{258}{}{Inte just nu.}
 {270}{}{I need a drink.}
 {271}{}{I'm looking for a merchant who sells Vault equipment.}
 {272}{}{Jag letar efter en handlare som heter Vic.}
