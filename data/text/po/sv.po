@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-02 21:38+0000\n"
+"PO-Revision-Date: 2026-12-02 22:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -6530,7 +6530,7 @@ msgstr "Hörru, tack för att du fixade brunnen!"
 
 #: dialog/aceric.msg:105
 msgid "Be careful."
-msgstr "Var försiktig"
+msgstr "Var försiktig."
 
 #: dialog/aceric.msg:106
 msgid "The well's fixed. You the one!"
@@ -9666,27 +9666,29 @@ msgstr ""
 msgctxt "aeld9"
 msgid "I cannot help much. So much has been lost from the Long Ago. What wisdom do you seek?"
 msgstr ""
+"Jag kan inte hjälpa dig särskilt mycket. Så mycket har gått förlorat från "
+"Den Svunna Tiden. Vilken visdom söker du?"
 
 #: dialog/ahelder.msg:138
 msgctxt "aeld9b"
 msgid "What do you need?"
-msgstr ""
+msgstr "Vad behöver du?"
 
 #: dialog/ahelder.msg:139
 msgid "Tell me more about the GECK."
-msgstr ""
+msgstr "Berätta mer om GECK."
 
 #: dialog/ahelder.msg:140
 msgid "How do I get to Klamath?"
-msgstr ""
+msgstr "Hur tar jag mig till Klamath?"
 
 #: dialog/ahelder.msg:141
 msgid "Where is Vault 13?"
-msgstr ""
+msgstr "Var ligger Valv 13?"
 
 #: dialog/ahelder.msg:142
 msgid "On second thought, I don't need any help now. Goodbye."
-msgstr ""
+msgstr "När jag tänker efter behöver jag ingen hjälp just nu. Hej då."
 
 #: dialog/ahelder.msg:143
 msgctxt "aeld10"
@@ -9697,20 +9699,20 @@ msgstr ""
 
 #: dialog/ahelder.msg:144
 msgid "There's more I want to know."
-msgstr ""
+msgstr "Det finns mer jag vill veta."
 
 #: dialog/ahelder.msg:146
 msgctxt "aeld11"
 msgid "Klamath is to the east."
-msgstr ""
+msgstr "Klamath ligger österut."
 
 #: dialog/ahelder.msg:147
 msgid "There are other things I would learn."
-msgstr ""
+msgstr "Det finns andra saker jag skulle lära mig."
 
 #: dialog/ahelder.msg:148
 msgid "I am ready. Goodbye."
-msgstr ""
+msgstr "Jag är redo. Hej då."
 
 #: dialog/ahelder.msg:149
 msgctxt "aeld12"
@@ -10044,6 +10046,9 @@ msgstr "Jag förstår."
 msgctxt "eeld13"
 msgid "That is what they call it. They stick needles into our skin, like stimpaks, but then terrible things happen. Then... (chokes up)"
 msgstr ""
+"Det är vad de kallar det. De sticker in nålar i vår hud, precis som med "
+"stimpaks, men sedan händer det fruktansvärda saker. Sen... (håller tillbaka "
+"tårar)"
 
 #: dialog/ahelder.msg:235 dialog/gcbrain.msg:381 dialog/hcmarcus.msg:139
 #: dialog/rcjane.msg:174
@@ -12145,6 +12150,8 @@ msgstr "Såg du någon ha bråttom förbi här?"
 #: dialog/bcdalia.msg:145
 msgid "I see people go by here every day. I really don't pay much attention to them."
 msgstr ""
+"Jag ser folk gå förbi här varje dag. Jag lägger egentligen inte särskilt "
+"mycket märke till dem."
 
 #: dialog/bcdalia.msg:146
 msgid "Me not have time for you crap."
@@ -12156,11 +12163,11 @@ msgstr ""
 
 #: dialog/bcdalia.msg:149
 msgid "I don't have time for your crap."
-msgstr ""
+msgstr "Jag har inte tid med ditt trams."
 
 #: dialog/bcdalia.msg:150
 msgid "Fine, bye."
-msgstr ""
+msgstr "Visst, hej då."
 
 #: dialog/bcdalia.msg:151
 msgid ""
@@ -12311,7 +12318,7 @@ msgstr "Fan, jag har fortfarande ont efter att den där slynan Chrissy sparkade 
 
 #: dialog/bcgengrd.msg:117
 msgid "Hey, we never get any new blood around here."
-msgstr ""
+msgstr "Du, det kommer ju aldrig in några nya ansikten här."
 
 #: dialog/bcgengrd.msg:118
 msgid "So when are we going to get out of this stupid place?"
@@ -12372,14 +12379,16 @@ msgstr "Allt jag gör är att stå, stå, stå."
 #: dialog/bcgengrd.msg:132
 msgid "I think we should just waste everyone upstairs and say to hell with this place."
 msgstr ""
+"Jag tycker att vi helt enkelt ska göra slut på alla där uppe och säga åt "
+"helvete med det här stället."
 
 #: dialog/bcgengrd.msg:133
 msgid "What the hell is your problem with rats?"
-msgstr ""
+msgstr "Vad i helvetet har du emot råttor egentligen?"
 
 #: dialog/bcgengrd.msg:134
 msgid "Have you ever pulled one of the legs off of a rat?"
-msgstr ""
+msgstr "Har du någonsin dragit av ett av benen på en råtta?"
 
 #: dialog/bcgengrd.msg:135
 msgid "I like guns, yeah! GUNS I LIKE! GUNS: I REALLY, REALLY LIKE THEM!"
@@ -21414,7 +21423,10 @@ msgstr "Utmärkt."
 
 #: dialog/dcanan.msg:141
 msgid "There you go! The MUMMY! (the door to the sarcophagus swings open to reveal a desiccated corpse, that looks very much like an ordinary ghoul, standing in a poorly painted, chipped and cracked paper-mache sarcophagus.)"
-msgstr "Så där ja! MUMIEN! (dörren till sarkofagen svängs upp och avslöjar ett uttorkat lik, som ser mycket ut som en vanlig ghul, som står i en dåligt målad, flisig och sprucken sarkofag av papier-maché)."
+msgstr ""
+"Så där ja! MUMIEN! (dörren till sarkofagen svängs upp och avslöjar ett "
+"uttorkat lik, som ser mycket ut som en vanlig ghul, som står i en dåligt "
+"målad, flisig och sprucken sarkofag av papier-maché.)"
 
 #: dialog/dcanan.msg:142
 msgid "There you go! Presenting, the MUMMY! (a crypt-like door swings open to reveal a jan-u-wine Egyptian mummy standing in an open sarcophagus that looks as though it's made out of pure gold!)"
@@ -23701,7 +23713,7 @@ msgstr "Vad e de' me' dig, då?"
 
 #: dialog/dcflick.msg:204
 msgid "Get the hell outta heeya."
-msgstr "Draa hääifrån, fö' i helvette"
+msgstr "Draa hääifrån, fö' i helvette."
 
 #: dialog/dcflick.msg:220
 msgid "Hey der, I'm Flick. What the fuck do you want, huh?"
@@ -29990,7 +30002,7 @@ msgstr ""
 #: dialog/dcrebecc.msg:258 dialog/fcdokgrd.msg:252 dialog/fctnkmer.msg:109
 #: dialog/hczaius.msg:137 dialog/hczaius.msg:177 dialog/ncangbis.msg:452
 msgid "Not right now."
-msgstr "Inte just nu"
+msgstr "Inte just nu."
 
 #: dialog/dcrebecc.msg:270
 msgid "I need a drink."
@@ -32853,15 +32865,15 @@ msgstr "Jag vill köpa några saker."
 
 #: dialog/dctubby.msg:169
 msgid "I would prefer that you leave, instead."
-msgstr ""
+msgstr "Jag skulle hellre vilja att du gick istället."
 
 #: dialog/dctubby.msg:172
 msgid "Who's in charge of this town?"
-msgstr ""
+msgstr "Vem bestämmer i den här staden?"
 
 #: dialog/dctubby.msg:173
 msgid "Why is everyone selling drugs?"
-msgstr ""
+msgstr "Varför säljer alla droger?"
 
 #: dialog/dctubby.msg:174
 msgid "Do you know where the Vault is located?"
@@ -32873,13 +32885,16 @@ msgstr ""
 
 #: dialog/dctubby.msg:176 dialog/ocsandy.msg:125
 msgid "Never mind. Bye"
-msgstr ""
+msgstr "Strunta i det. Hej då"
 
 #: dialog/dctubby.msg:177
 msgid ""
 "Oh my. I can tell we will have a communication problem. Please nod\n"
 " if you would like to trade any goods."
 msgstr ""
+"Oj då. Jag förstår att vi kommer att få problem med kommunikationen. Snälla, "
+"nicka\n"
+"om du vill byta varor."
 
 #: dialog/dctubby.msg:178
 msgid "[Nod]"
@@ -187845,7 +187860,7 @@ msgstr ""
 #: dialog/vcrandal.msg:146
 msgctxt "low_iq_thank_you"
 msgid "Tanks"
-msgstr "Tak."
+msgstr "Tak"
 
 #: dialog/vcrandal.msg:149
 msgid "Hey there, welcome back. Anything I can do for you?"
@@ -193814,7 +193829,7 @@ msgid ""
 "                               "
 msgstr ""
 "\n"
-"                                      "
+"                               "
 
 #: dialog/wsterm2a.msg:310
 msgid ""
@@ -202645,32 +202660,24 @@ msgid "knocked down"
 msgstr ""
 
 #: game/combat.msg:252
-#, fuzzy
-#| msgid "I'm crippled. Can you help me?"
 msgctxt "female_pc"
 msgid "crippled your left leg"
-msgstr "Jag är handikappad. Kan du hjälpa mig?"
+msgstr "förlamade ditt vänstra ben"
 
 #: game/combat.msg:253
-#, fuzzy
-#| msgid "I'm crippled. Can you help me?"
 msgctxt "female_pc"
 msgid "crippled your right leg"
-msgstr "Jag är handikappad. Kan du hjälpa mig?"
+msgstr "förlamade ditt högra ben"
 
 #: game/combat.msg:254
-#, fuzzy
-#| msgid "I'm crippled. Can you help me?"
 msgctxt "female_pc"
 msgid "crippled your left arm"
-msgstr "Jag är handikappad. Kan du hjälpa mig?"
+msgstr "förlamade din vänstra arm"
 
 #: game/combat.msg:255
-#, fuzzy
-#| msgid "I'm crippled. Can you help me?"
 msgctxt "female_pc"
 msgid "crippled your right arm"
-msgstr "Jag är handikappad. Kan du hjälpa mig?"
+msgstr "förlamade din högra arm"
 
 #: game/combat.msg:256
 msgctxt "female_pc"
@@ -202713,18 +202720,14 @@ msgid "lost your next turn"
 msgstr ""
 
 #: game/combat.msg:266
-#, fuzzy
-#| msgid "Watch yourself."
 msgctxt "female_pc"
 msgid "hit yourself"
-msgstr "Se dig för."
+msgstr "träffa dig själv"
 
 #: game/combat.msg:267
-#, fuzzy
-#| msgid "You see the Elder of your village."
 msgctxt "female_pc"
 msgid "lost the rest of your ammo"
-msgstr "Du ser din bys Äldste."
+msgstr "förlorade resten av din ammunition"
 
 #: game/combat.msg:268
 msgctxt "female_pc"
@@ -202732,11 +202735,9 @@ msgid "fired a dud shot"
 msgstr ""
 
 #: game/combat.msg:269
-#, fuzzy
-#| msgid "Watch yourself."
 msgctxt "female_pc"
 msgid "hurt yourself"
-msgstr "Se dig för."
+msgstr "skada dig själv"
 
 #: game/combat.msg:270
 msgctxt "female_pc"
