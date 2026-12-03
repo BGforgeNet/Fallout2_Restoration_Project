@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-02 23:38+0000\n"
+"PO-Revision-Date: 2026-12-03 10:08+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -12629,19 +12629,19 @@ msgstr ""
 
 #: dialog/bcjones.msg:132
 msgid "What can you tell me about Darion?"
-msgstr ""
+msgstr "Vad kan du berätta om Darion?"
 
 #: dialog/bcjones.msg:133 dialog/ocjoseph.msg:132
 msgid "How did you come to be here in the first place?"
-msgstr ""
+msgstr "Hur kom det sig egentligen att du hamnade här?"
 
 #: dialog/bcjones.msg:134
 msgid "You mentioned Darion has a dog?"
-msgstr ""
+msgstr "Du nämnde att Darion har en hund?"
 
 #: dialog/bcjones.msg:135 dialog/ocjoseph.msg:133
 msgid "Thanks for the information. I'll be heading out now."
-msgstr ""
+msgstr "Tack för informationen. Jag ska ge mig iväg nu."
 
 #: dialog/bcjones.msg:136
 msgid ""
@@ -12650,6 +12650,13 @@ msgid ""
 " be here for the people in the town above. They have no medical help at all, and there is a lot I can\n"
 " do to aid them."
 msgstr ""
+"Tja, både ja och nej. Det är inte mitt eget val. Jag är fånge här. Darion "
+"börjar bli till åren\n"
+" och han behöver en dedikerad läkare som tar hand om honom. Khan-klanen "
+"håller mig här för hans skull. Jag skulle hellre\n"
+" vara här för folket i staden där uppe. De har ingen medicinsk hjälp alls, "
+"och det finns mycket jag kan\n"
+" göra för att hjälpa dem."
 
 #: dialog/bcjones.msg:137 dialog/ocjoseph.msg:135
 msgid "Okay. Need know more."
