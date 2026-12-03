@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-03 10:08+0000\n"
+"PO-Revision-Date: 2026-12-03 10:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -12660,15 +12660,15 @@ msgstr ""
 
 #: dialog/bcjones.msg:137 dialog/ocjoseph.msg:135
 msgid "Okay. Need know more."
-msgstr ""
+msgstr "Okej. Behöv veta mer."
 
 #: dialog/bcjones.msg:139 dialog/ocjoseph.msg:137
 msgid "That's very commendable of you."
-msgstr ""
+msgstr "Det är verkligen beundransvärt av dig."
 
 #: dialog/bcjones.msg:140 dialog/ocmatt.msg:153
 msgid "I see. I'll be going now."
-msgstr ""
+msgstr "Jag förstår. Då går jag nu."
 
 #: dialog/bcjones.msg:141
 msgid "They're squatters! Let 'em die. Get on with your life."
@@ -12679,26 +12679,30 @@ msgid ""
 "No, I'm pretty much trapped here. I can't even leave to refill my medical supplies. Darion\n"
 " sends out for anything I need."
 msgstr ""
+"Nej, jag sitter i princip en fånge här. Jag kan inte ens gå ut för att fylla "
+"på mina mediciner. Darion\n"
+"beställer allt jag behöver."
 
 #: dialog/bcjones.msg:143 dialog/ocjoseph.msg:141
 msgid "Me got it. Go now."
-msgstr ""
+msgstr "Jag fixa. Gå nu."
 
 #: dialog/bcjones.msg:144 dialog/ocjoseph.msg:142
 msgid "Need ask more."
-msgstr ""
+msgstr "Behöv fråga mer."
 
 #: dialog/bcjones.msg:145
 msgid "I guess you just aren't a trustworthy enough person to be allowed freedom."
 msgstr ""
+"Jag antar att du helt enkelt inte är tillräckligt pålitlig för att få frihet."
 
 #: dialog/bcjones.msg:146
 msgid "All right. I'm sorry, but I have to get going."
-msgstr ""
+msgstr "Okej. Förlåt, men jag måste gå nu."
 
 #: dialog/bcjones.msg:147 dialog/bcjones.msg:158
 msgid "I'm sorry to hear that."
-msgstr ""
+msgstr "Det var tråkigt att höra."
 
 #: dialog/bcjones.msg:148
 msgid ""
@@ -12710,12 +12714,12 @@ msgstr ""
 
 #: dialog/bcjones.msg:149 dialog/ocjimmy.msg:149 dialog/ocjoseph.msg:147
 msgid "Uh... what you said."
-msgstr ""
+msgstr "Öh… det du sa."
 
 #: dialog/bcjones.msg:150 dialog/ocariel.msg:133 dialog/ocgordon.msg:134
 #: dialog/ocjoseph.msg:148
 msgid "Got go now."
-msgstr ""
+msgstr "Gå måste nu."
 
 #: dialog/bcjones.msg:151
 msgid "Uh-huh. Well, I'll be leaving now."
@@ -12723,7 +12727,7 @@ msgstr ""
 
 #: dialog/bcjones.msg:152
 msgid "Wow; I'm impressed with your knowledge."
-msgstr ""
+msgstr "Oj; Jag är imponerad av dina kunskaper."
 
 #: dialog/bcjones.msg:153
 msgid "Sounds like my kind of guy."
@@ -12769,23 +12773,23 @@ msgstr "Frågar mer."
 
 #: dialog/bcjones.msg:162
 msgid "Uh, bye."
-msgstr ""
+msgstr "Öh, hej då."
 
 #: dialog/bcjones.msg:163
 msgid "I see. Well, thanks for the warning."
-msgstr ""
+msgstr "Jaha. Tack för varningen, då."
 
 #: dialog/bcjones.msg:164
 msgid "Ah. Well, I've got to go."
-msgstr ""
+msgstr "Åh. Ja, jag måste gå nu."
 
 #: dialog/bcjones.msg:165 dialog/ocjoseph.msg:158
 msgid "I'll not help someone like you. Go away."
-msgstr ""
+msgstr "Jag tänker inte hjälpa någon som du. Gå härifrån."
 
 #: dialog/bcjones.msg:166
 msgid "Okay, well, you take care, and come back if you need anything."
-msgstr ""
+msgstr "Okej, ta hand om dig, och kom tillbaka om du behöver något."
 
 #: dialog/bcjones.msg:168
 msgid ""
@@ -12793,6 +12797,11 @@ msgid ""
 " wants Tandi dead. He's riddled with guilt 'cause he hid and lived, rather than dying with his\n"
 " gang... and the list goes on and on."
 msgstr ""
+"Nu är han paranoid. Han tror att Tandi är ute efter honom. Han är besatt av "
+"hämnd och han\n"
+"vill se Tandi död. Han plågas av skuldkänslor eftersom han gömde sig och "
+"överlevde, istället för att dö tillsammans med sitt\n"
+"gäng... och listan kan göras hur lång som helst."
 
 #: dialog/bcjones.msg:200
 msgid "Darion is dead."
@@ -12961,11 +12970,11 @@ msgstr ""
 
 #: dialog/bcphil.msg:117
 msgid "Nothing, me go now."
-msgstr ""
+msgstr "Inget, jag nu gå."
 
 #: dialog/bcphil.msg:118
 msgid "Why are you spying on Rebecca?"
-msgstr ""
+msgstr "Varför spionerar du på Rebecca?"
 
 #: dialog/bcphil.msg:119
 msgid "Just wanted to make sure I'm shooting the right person. Thanks, and have a nice day!"
