@@ -33,14 +33,14 @@
 {129}{}{Jag gå nu.}
 {130}{}{Do you work for Darion?}
 {131}{}{Can you leave here if you want?}
-{132}{}{What can you tell me about Darion?}
-{133}{}{How did you come to be here in the first place?}
-{134}{}{You mentioned Darion has a dog?}
-{135}{}{Thanks for the information. I'll be heading out now.}
-{136}{}{Well, yes and no. It's not by choice. I'm a prisoner here. Darion is getting up there in years
- and he needs a dedicated physician to look after him. The Khans keep me here for his needs. I'd rather
- be here for the people in the town above. They have no medical help at all, and there is a lot I can
- do to aid them.}
+{132}{}{Vad kan du berätta om Darion?}
+{133}{}{Hur kom det sig egentligen att du hamnade här?}
+{134}{}{Du nämnde att Darion har en hund?}
+{135}{}{Tack för informationen. Jag ska ge mig iväg nu.}
+{136}{}{Tja, både ja och nej. Det är inte mitt eget val. Jag är fånge här. Darion börjar bli till åren
+ och han behöver en dedikerad läkare som tar hand om honom. Khan-klanen håller mig här för hans skull. Jag skulle hellre
+ vara här för folket i staden där uppe. De har ingen medicinsk hjälp alls, och det finns mycket jag kan
+ göra för att hjälpa dem.}
 {137}{}{Okay. Need know more.}
 {138}{}{Tack. Hej då.}
 {139}{}{That's very commendable of you.}

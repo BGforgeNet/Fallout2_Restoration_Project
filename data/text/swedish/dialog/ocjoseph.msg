@@ -34,8 +34,8 @@
 {129}{}{Are you a prisoner here?}
 {130}{}{Can you leave here if you want?}
 {131}{}{What can you tell me about the deathclaws?}
-{132}{}{How did you come to be here in the first place?}
-{133}{}{Thanks for the information. I'll be heading out now.}
+{132}{}{Hur kom det sig egentligen att du hamnade här?}
+{133}{}{Tack för informationen. Jag ska ge mig iväg nu.}
 {134}{}{No, I'm not a prisoner. I stay because I'm needed here. I've learned to accept the fact that
  some of my patients are deathclaws.}
 {135}{}{Okay. Need know more.}
