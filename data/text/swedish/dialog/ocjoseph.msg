@@ -38,16 +38,16 @@
 {133}{}{Tack för informationen. Jag ska ge mig iväg nu.}
 {134}{}{No, I'm not a prisoner. I stay because I'm needed here. I've learned to accept the fact that
  some of my patients are deathclaws.}
-{135}{}{Okay. Need know more.}
+{135}{}{Okej. Behöv veta mer.}
 {136}{}{Tack. Hej då.}
-{137}{}{That's very commendable of you.}
+{137}{}{Det är verkligen beundransvärt av dig.}
 {138}{}{Jag förstår.}
 {139}{}{That's a decision that I can't agree with, but it's your life.}
 {140}{}{Yes I can, and often do. I have to collect my herbs from time to time, and I've never been
  stopped. I used to wonder if the deathclaws were secretly following me and whether or not they would
  stop me if I tried to leave. So one day I put the theory to test.}
-{141}{}{Me got it. Go now.}
-{142}{}{Need ask more.}
+{141}{}{Jag fixa. Gå nu.}
+{142}{}{Behöv fråga mer.}
 {143}{}{You took a foolish chance and you're lucky it paid off.}
 {144}{}{Okej.}
 {145}{}{Good idea. I'm glad to see it worked.}
@@ -56,8 +56,8 @@
  factor is quite high. This species is highly intelligent, about the equivalent of an eight-year-old,
  with some individuals reaching human normal level. Their learning capacity is very high and they are
  capable of abstract thought and reasoning.}
-{147}{}{Uh... what you said.}
-{148}{}{Got go now.}
+{147}{}{Öh… det du sa.}
+{148}{}{Gå måste nu.}
 {149}{}{Aha.}
 {150}{}{Wow, I'm impressed with your knowledge.}
 {151}{}{Sounds like a bunch of hogwash to me.}
@@ -69,7 +69,7 @@
 {155}{}{What a waste to be here when you could be helping others.}
 {156}{}{You are truly a dedicated man who deserves recognition.}
 {157}{}{Intressant.}
-{158}{}{I'll not help someone like you. Go away.}
+{158}{}{Jag tänker inte hjälpa någon som du. Gå härifrån.}
 {159}{}{I traveled to another town and stayed there a week or so before returning. When I got back, I was
  warmly welcomed. Gruthar, the pack leader, came to me privately and personally thanked me for coming
  back. No, I am definitely here because I want to be.}
