@@ -27,8 +27,8 @@ ditt bästa, mitt barn.}
  GECK or our people will die!}
 {125}{}{Jag behöver lite mer information.}
 {126}{}{Okej, då går jag nu.}
-{127}{aeld6}{You survived. The Chosen One cannot be weak or we are all doomed. Are you
- prepared for your quest?}
+{127}{aeld6}{Du överlevde. Den Utvalde får inte vara svag, annars är vi alla förlorade. Är du
+redo för ditt uppdrag?}
 {128}{}{Jag har klarat provet. Självklart är jag redo.}
 {129}{}{Jag måste fundera på det här.}
 {130}{}{Jag tänker inte riskera livet!}

@@ -15,7 +15,7 @@ rm -f "$RELEASE_DIR/$MOD_NAME-install.sh" "$RELEASE_DIR/$MOD_NAME-install.comman
 sed -i "s|define version .*|define version \"${VERSION}\"|" "$install_iss"
 
 rm -rf release translations
-cp -r "$RELEASE_DIR" ./
+cp -R "$RELEASE_DIR" ./
 mkdir translations
 mv "$TRANS_DIR"/*.dat translations/
 

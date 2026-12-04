@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-03 10:38+0000\n"
+"PO-Revision-Date: 2026-12-04 16:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -9642,6 +9642,9 @@ msgid ""
 "You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
 " prepared for your quest?"
 msgstr ""
+"Du överlevde. Den Utvalde får inte vara svag, annars är vi alla förlorade. "
+"Är du\n"
+"redo för ditt uppdrag?"
 
 #: dialog/ahelder.msg:128
 msgid "I've passed the test. Of course, I'm ready."
@@ -10397,6 +10400,8 @@ msgstr "Du är vis och vänlig, O Helige."
 msgctxt "hak017"
 msgid "In what way may I touch the chosen soul, Seed of the Dweller?"
 msgstr ""
+"På vilket sätt kan jag beröra den utvalda själen, Du som är den Inre "
+"Bosättarens Frö?"
 
 #: dialog/ahhakun.msg:177
 msgid "Uh, where exactly is your garden?"
@@ -10410,6 +10415,9 @@ msgstr "Åh, ingenting. Hej då."
 msgctxt "hak018"
 msgid "Ahh. You return the spirit of the Dweller to the world and bring a smile to the soul of an old man in passing. For this, I give you powders of healing. Remember, they fog the mind as they cleanse the body."
 msgstr ""
+"Åhh. Du återför Bosättarens ande till världen och får en gammal man att le i "
+"förbifarten. För detta ger jag dig läkande pulver. Kom ihåg att det "
+"fördunklar sinnet samtidigt som det renar kroppen."
 
 #: dialog/ahhakun.msg:182
 msgctxt "hak018a"
@@ -19012,7 +19020,7 @@ msgstr ""
 
 #: dialog/ccraul.msg:101
 msgid "You see Raul, the mechanic."
-msgstr ""
+msgstr "Du ser Raul, mekanikern."
 
 #: dialog/ccraul.msg:102
 msgid ""
@@ -19020,12 +19028,18 @@ msgid ""
 " spots you think he is more of a mechanic than a soldier, and a hard working\n"
 " one to boot."
 msgstr ""
+"Du ser en man i en smutsig militäruniform. Att döma av fettfläckarna\n"
+"tror du att han snarare är mekaniker än soldat, och dessutom en\n"
+"hårt arbetande sådan."
 
 #: dialog/ccraul.msg:103
+#, fuzzy
 msgid ""
 "Sorry, man, but I don't have time to chit-chat, you know? I got to get\n"
 " this bird working."
 msgstr ""
+"Ledsen, men jag har inte tid att småprata, okej? Jag måste få\n"
+" den här att fungera."
 
 #: dialog/ccraul.msg:104
 msgid "Doc want fix K-9. He say you got part."
@@ -19033,7 +19047,7 @@ msgstr ""
 
 #: dialog/ccraul.msg:105 dialog/ncsalvat.msg:556
 msgid "Uh... okay."
-msgstr ""
+msgstr "Öh... okej."
 
 #: dialog/ccraul.msg:106
 msgid "Uh, Quincy want see you. He ask me tell you."
@@ -19041,23 +19055,25 @@ msgstr ""
 
 #: dialog/ccraul.msg:107
 msgid "The doc wants to fix his dog. He sent me for the part."
-msgstr ""
+msgstr "Doktorn vill laga sin hund. Han skickade mig för att hämta reservdelen."
 
 #: dialog/ccraul.msg:108 dialog/fcdragon.msg:238 dialog/fclopan.msg:238
 #: dialog/hcrsuper.msg:141 dialog/hcrsuper.msg:146 dialog/hcsuper.msg:141
 #: dialog/hcsuper.msg:146
 msgid "Fine. Bye."
-msgstr ""
+msgstr "Visst. Hej då."
 
 #: dialog/ccraul.msg:109
 msgid "Raul, Quincy wants to see you."
-msgstr ""
+msgstr "Raul, Quincy vill träffa dig."
 
 #: dialog/ccraul.msg:110
 msgid ""
 "Quincy, huh? Well, Raul don't want to see him, man. Raul is tired of\n"
 " his shit, you know?"
 msgstr ""
+"Quincy, va? Tja, Raul vill inte träffa honom, mannen. Raul har fått nog av\n"
+"hans trams, fattar du?"
 
 #: dialog/ccraul.msg:112
 msgid "Quincy say you asshole. You no got balls see him."
@@ -19068,6 +19084,8 @@ msgid ""
 "Quincy said you were an asshole and that you wouldn't have\n"
 " the balls to report to him."
 msgstr ""
+"Quincy sa att du var en skitstövel och att du inte skulle ha\n"
+"modet att rapportera till honom."
 
 #: dialog/ccraul.msg:115
 msgid ""
@@ -19208,7 +19226,7 @@ msgstr ""
 
 #: dialog/ccraul.msg:300
 msgid "Can't you see that Raul's busy?"
-msgstr ""
+msgstr "Ser du inte att Raul är upptagen?"
 
 #: dialog/cctech.msg:100
 msgid "A soldier in a duty uniform."
@@ -19216,7 +19234,7 @@ msgstr "En soldat i tjänsteuniform."
 
 #: dialog/cctech.msg:101
 msgid "Some Pfc-Tech, grade X."
-msgstr ""
+msgstr "Någon menig-tekniker, grad X."
 
 #: dialog/cctech.msg:102
 msgid "He's wearing a military uniform, but it's clear this guy's more a technician than a soldier."
@@ -31687,14 +31705,17 @@ msgid ""
 "Ah, fresh meat.... Welcome ta the slaver's guild. The name's Aidan. Ya here on\n"
 " business? Ya better be."
 msgstr ""
+"Åh, en gröngöling... Välkommen till slavhandlargillet. Jag heter Aidan. Är "
+"du här i\n"
+"affärer? Det är bäst att du är det."
 
 #: dialog/dcslvgrt.msg:201
 msgid "What exactly does your guild do?"
-msgstr ""
+msgstr "Vad sysslar ert gille med egentligen?"
 
 #: dialog/dcslvgrt.msg:202
 msgid "Slaver's guild?"
-msgstr ""
+msgstr "Slavhandlargillet?"
 
 #: dialog/dcslvgrt.msg:203
 msgid "Save guld?"
@@ -31860,6 +31881,8 @@ msgstr ""
 #: dialog/dcslvgrt.msg:320
 msgid "Damn, you don't know Metzger? What're ya doin' in this town, if not ta see him? He's the head of the Slaver's Guild."
 msgstr ""
+"Vafan, känner 'u 'nt' te Metzger? Vad gör 'u egentli'n här i stan om du int' "
+"ska träffa honom? Han är ledar'n fö' Slavhandlargillet."
 
 #: dialog/dcslvgrt.msg:321
 msgid "How many times do I have to tell ya? He's the slave master. He runs things in this town."
@@ -35146,6 +35169,8 @@ msgstr ""
 #: dialog/dcvicgrd.msg:310
 msgid "Huh? You just in the habit of walking around into places you don't know? This is the Slaver's Guild."
 msgstr ""
+"Va? Har du för vana att bara strosa in på ställen du inte känner till? Det "
+"här är Slavhandlargillet."
 
 #: dialog/dcvicgrd.msg:311
 msgid "Oh, so that would make your boss's name..."
@@ -35325,7 +35350,7 @@ msgstr ""
 
 #: dialog/dcvicgrd.msg:501
 msgid "You should join the guild."
-msgstr ""
+msgstr "Du borde gå med i gillet."
 
 #: dialog/dcvicgrd.msg:502
 msgid "Just doing that guard thing."
@@ -35509,7 +35534,7 @@ msgstr ""
 
 #: dialog/dibulbrd.msg:204
 msgid "Slaver's Guild"
-msgstr ""
+msgstr "Slavhandlargillet"
 
 #: dialog/dibulbrd.msg:205
 msgid "Bars & Gambling"
@@ -35526,6 +35551,7 @@ msgstr ""
 #: dialog/dibulbrd.msg:225
 msgid "The Slaver's Guild is the best and only supplier of slaves in the wastes."
 msgstr ""
+"Slavhandlargillet är den bästa och enda leverantören av slavar i ödemarken."
 
 #: dialog/dibulbrd.msg:250
 msgid "For employment opportunities, buying or selling of slaves, see Slave Master Metzger."
@@ -35534,6 +35560,8 @@ msgstr ""
 #: dialog/dibulbrd.msg:275
 msgid "The Slaver's Guild is located on the east side of town, past Becky's and Frankie's."
 msgstr ""
+"Slavhandlargillet ligger på östra sidan av staden, förbi Becky’s och "
+"Frankie’s."
 
 #: dialog/dibulbrd.msg:300
 msgid "They are currently not selling slaves to the general public, due to increased demand."
@@ -35574,6 +35602,8 @@ msgstr ""
 #: dialog/dibulbrd.msg:475
 msgid "Mom's is the only restaurant in the Den. She's located on the east side of town just south of the Slaver's Guild."
 msgstr ""
+"Mamsens är den enda restaurangen i Lyan. Den ligger på stadens östra sida, "
+"strax söder om Slavhandlargillet."
 
 #: dialog/dibulbrd.msg:500
 msgid "[It looks like someone tried to set it on fire. You can't make out any of the posts.]"
