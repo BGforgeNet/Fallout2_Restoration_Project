@@ -16,8 +16,8 @@
 {114}{}{Ah, det skulle vara jag. Nu när du har hittat mig, vad händer härnäst?}
 {115}{}{Varför du spioner Rebecca?}
 {116}{}{Now me know not be shooting wrong person. Thanks!}
-{117}{}{Nothing, me go now.}
-{118}{}{Why are you spying on Rebecca?}
+{117}{}{Inget, jag nu gå.}
+{118}{}{Varför spionerar du på Rebecca?}
 {119}{}{Just wanted to make sure I'm shooting the right person. Thanks, and have a nice day!}
 {120}{}{Hmm. Nothing, I guess I'll be going now.}
 {121}{}{I can't believe that you think you can just waltz in here and get answers to your questions!

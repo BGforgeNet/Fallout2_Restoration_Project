@@ -27,7 +27,7 @@
 {312}{}{Jag tänkte att jag kanske kunde hjälpa till, men om du vill vara en skitstövel så är du välkommen att lösa det på egen hand.}
 {313}{}{Jag sa till abboten att jag gärna hjälper till, men om du vill vara en skitstövel får du gärna lösa det på egen hand.}
 {320}{}{[Han kisar på dig ett ögonblick och släpper sedan långsamt ut andan i en suck.] Ledsen vän, den här saken är en
- riktig bitch, och den ha' gjort mig helt upprörd. Jag menade inte att snäsa åt dig.}
+ riktig bitch, och den ha' gjort mig helt upprörd. Jag menade inte att snäsa åt dig. }
 {321}{}{Tja, vad verkar vara problemet då?}
 {322}{}{Visst, hej då.}
 {330}{}{Kom tillbaka och prata med mig i morgon bitti.}

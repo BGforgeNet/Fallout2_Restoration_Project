@@ -45,7 +45,7 @@
 {140}{}{Jag hade tur att Valvstaden behövde tjänare. Jag kunde ha hamnat i New Reno.}
 {141}{}{Valvstaden belönar tjänare som arbetar flitigt med extra ransoner.}
 {142}{}{Jag har hört att de gör hemska saker mot slavarna i New Reno.}
-{143}{}{Medborgarna tog med sig hela min stam in i staden för att tjäna som tjänare.}
+{143}{}{Medborgarna tog med sig hela min stam in i staden för att tjäna som tjänare. }
 {144}{}{Medborgarna tog mig in från ödemarken och lärde mig att läsa.}
 {145}{}{Medborgarna behandlar mig mycket bra. Maten här är utmärkt.}
 {146}{}{Jag får inte tala med Utomstående.}

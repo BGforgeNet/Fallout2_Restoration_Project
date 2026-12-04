@@ -1,75 +1,75 @@
 {100}{}{You see a mean looking man.}
 {101}{}{You see Metzger, the slaver master.}
-{150}{}{Metzger's the head of the Slaver's Guild.}
+{150}{}{Metzger är ledare för slavhandlargillet.}
 {200}{}{You'll pay for that.}
 {210}{}{What the fuck do you want? This is the Slaver's Guild, not some safe
  house for you fucking jetheads.}
-{211}{}{What the hell do you want, you ugly bitch? This is the Slaver's
- Guild, not some fucking whorehouse.}
-{212}{}{What the hell do you want, bitch? This is the Slaver's Guild, not some
- fucking whorehouse.}
+{211}{}{Vad fan vill du, din fula subba? Det här är Slavhandlargillet,
+ inte någon jävla bordell.}
+{212}{}{Vad fan vill du, din subba? Det här är Slavhandlargillet, inte någon
+jävla bordell.}
 {213}{}{You're starting to piss me off. What the hell do you want now?}
 {214}{}{Now what, damn it?}
 {215}{}{Vad?}
 {216}{}{Oh, you better make it quick.}
 {217}{}{You here to work for a fucking change?}
 {218}{}{I'm starting to get used to your ugly mug. So... are you here for a reason or what?}
-{219}{}{Do I look like your fucking dad or something? I sure as hell hope not. Now spit it
- out, what do you want?}
-{220}{}{Oh, look who's here. You think you're special or something? Speak up or get the
- fuck out.}
-{221}{}{What do you want now, slaver?}
-{222}{}{You just going to stand there or are you going to say something?}
+{219}{}{Ser jag ut som din jävla pappa eller nåt? Det hoppas jag fan inte. Nu, ut med det
+, vad vill du?}
+{220}{}{Åh, se vem som är här. Tror du att du är något speciellt eller? Säg vad du har att säga, annars kan du
+ dra åt helvete.}
+{221}{}{Vad vill du nu, slavhandlare?}
+{222}{}{Ska du bara stå där, eller tänker du säga något?}
 {223}{}{Speak up. I don't have all day for this crap.}
-{230}{}{Oh, and 'who' would that be? I hope you don't plan on seeing this person again...}
-{231}{}{You don't have anyone that I'm interested in. I'm only interested in people -
- normal ones, that is.}
-{232}{}{You fucking moron, what do you think I am, a fucking store or something? If you get
- a slave you'd like to sell, let me know. If you want to sell something else, go to a fucking store.}
+{230}{}{Åh, och ”vem” skulle det vara? Jag hoppas att du inte har tänkt träffa den här personen igen...}
+{231}{}{Du har ingen som jag är intresserad av. Jag är bara intresserad av människor –
+normala människor, alltså.}
+{232}{}{Din jävla idiot, vad tror du att jag är, en jävla affär eller nåt? Om du har
+en slav som du vill sälja, säg till. Om du vill sälja något annat, gå till en jävla affär.}
 {233}{}{Miria}
 {234}{}{Davin}
 {235}{}{Vic}
 {236}{}{Myron}
 {237}{}{Cassidy}
 {238}{}{Sulik}
-{239}{}{Can I ask you another question instead?}
-{240}{}{I changed my mind. Bye.}
+{239}{}{Får jag ställa en annan fråga istället?}
+{240}{}{Jag har ändrat mig. Hej då.}
 {241}{}{Dex}
 {242}{}{Cat Jules}
 {243}{}{Kitsune}
-{245}{}{Go ahead.}
+{245}{}{Varsågod.}
 {246}{}{Visst?}
 {247}{}{Jag är inte din jävla betjänt, så skynda på.}
 {248}{}{Vad är det? Jag har inte hela dagen på mig.}
-{249}{}{Shoot.}
+{249}{}{Jäklar.}
 {250}{}{Kanske.}
 {255}{}{Jag har någon jag skulle vilja sälja.}
 {256}{}{Om Vic...}
 {257}{}{Jag letar efter en handlare.}
 {258}{}{Lara ville att jag skulle be dig om tillstånd att slåss mot Tyler.}
-{259}{}{Can I join the guild?}
-{260}{}{What can you tell me about your guild?}
+{259}{}{Kan jag gå med i gillet?}
+{260}{}{Vad kan du berätta om er gille?}
 {261}{}{I'd like to go on a slave run.}
 {262}{}{Never mind. Bye.}
 {263}{}{ want to ill.}
 {264}{}{Na.}
 {265}{}{Jag tittade på slavarna du har där borta, men du förstår, jag har mycket, eh ... *selektiv * smak, och ingen av
  dem är riktigt vad jag letar efter. Är det här alla slavar du har att erbjuda?}
-{270}{}{You think you can cut it? I don't take in just anyone... What the hell. If
- you fuck up, I'll sell you off. You'll have to get a tattoo on your forehead
- identifying you as a slaver to everyone. It's permanent, so no second thoughts.}
-{271}{}{So, our delicate little flower girl returns... You changed your mind then?
- Going to get that tat after all?}
-{272}{}{Yeah, you might do... You don't need much in the way of brains to go on a run.
- If you fuck up, I'll just sell you off. If you think you can cut it you'll have
- to get a tattoo on your forehead identifying you to everyone as slaver.}
-{273}{}{Let's do it.}
-{274}{}{I have to think about it. I'll get back to you.}
-{275}{}{Maybe not. Bye.}
-{276}{}{Uya! [nod]}
-{277}{}{No no no no no!}
-{285}{}{What do you fucking think? This is a slaving guild. I buy and sell slaves.}
-{286}{}{Where do you get the slaves?}
+{270}{}{Tror du att du duger för det? Jag tar inte in vem som helst... Vad fan. Om
+du klantar dig, säljer jag dig. Du måste tatuera dig i pannan
+så att alla kan se att du är en slavhandlare. Det är permanent, så vela inte.}
+{271}{}{Så vår ömtåliga lilla blomsterflicka är tillbaka… Har du ändrat dig då?
+Ska du skaffa den där tatueringen trots allt?}
+{272}{}{Ja, det kanske du kan... Man behöver inte vara särskilt smart för att ge sig ut på ett uppdrag.
+Om du klantat dig säljer jag bara av dig. Om du tror att du klarar det måste du
+skaffa en tatuering i pannan som visar alla att du är en slavhandlare.}
+{273}{}{Då kör vi.}
+{274}{}{Jag måste fundera på saken. Jag återkommer till dig.}
+{275}{}{Kanske inte. Hej då.}
+{276}{}{Uja! [nick]}
+{277}{}{Nej nej nej nej nej!}
+{285}{}{Vad fan tror du egentligen? Det här är en slavgilde. Jag köper och säljer slavar.}
+{286}{}{Varifrån får ni tag på slavarna?}
 {287}{}{I'd like to join.}
 {288}{}{Another question please.}
 {289}{}{Oh, okay. Bye.}
@@ -96,9 +96,9 @@
 {326}{}{Good. See me when you're done.}
 {327}{}{Okej.}
 {328}{}{Eh.}
-{340}{}{Just kill all the hostile ones. If they attack you, kill them. I don't
- want to deal with them anymore, too big of a fucking hassle. Once you're done,
- the other slavers will round up and tag the rest.}
+{340}{}{Döda bara alla fientliga. Om de attackerar dig, döda dem. Jag vill inte
+ha med dem att göra längre, det är för jävla krångligt. När du är klar kommer
+de andra slavhandlarna att samla ihop och märka resten.}
 {341}{}{Okej.}
 {342}{}{Åh.}
 {350}{}{Once they start tagging the slaves, you can head back if you like. It takes
@@ -135,11 +135,11 @@
 {410}{}{Oh, don't play coy with me. I know exactly what she's planning to do. I
  gave her a chance a while back and she couldn't cut it, but if she
  thinks she's up to it...}
-{411}{}{So, it's okay?}
-{420}{}{Well, I did say the offer would remain open. If she finally thinks she can kick his ass and
- is better able to guard my shit...}
+{411}{}{Så, är det okej?}
+{420}{}{Tja, jag sa ju att erbjudandet skulle fortsätta gälla. Om hon till slut tror att hon kan ge honom en omgång och
+är bättre på att vakta mina grejer...}
 {421}{}{Nå?}
-{422}{}{So, that's a yes?}
+{422}{}{Så, ja alltså?}
 {430}{}{Look, I don't give a shit which of them guards it. Just as long as none of my goods are
  damaged, I don't care.}
 {431}{}{Another question, please.}
@@ -265,7 +265,7 @@
 {750}{}{Oh, but this will be fun. Trust me.}
 {751}{}{Fan ta dig.}
 {752}{}{Eh, okej.}
-{800}{}{You've killed the leader of the Slave Guild.}
+{800}{}{Du har dödat ledaren för Slavgillet.}
 {900}{}{What you see is what you get. If you don't like my merchandise, then get the fuck out of my face and stop wasting my time.}
 {901}{}{Uh, sorry. Let me ask you something else then.}
 {902}{}{Right. I think I'll go then.}

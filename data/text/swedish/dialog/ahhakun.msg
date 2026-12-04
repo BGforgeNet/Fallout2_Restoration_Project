@@ -55,7 +55,7 @@
 {154}{}{Så jag får en riktig sak i betalning. Det låter bra. Syns senare.}
 {155}{}{Jag tror att du har lekt med växterna alldeles för mycket. För att undvika ditt öde håller jag mig borta från trädgården.}
 {156}{hak011}{Tid kan varken slösas bort eller sparas - den måste alltid vara nu. Det är handlingarna som väver ditt livs tyg.}
-{157}{}{Ja, just det. Som jag sa, jag måste gå. Hej då.}
+{157}{}{Ja, just det. Som jag sa, jag måste gå. Hej då. }
 {158}{}{Att prata med dig får mig att fundera på idén om att tid inte kan slösas bort. Jag sticker härifrån. }
 {159}{}{Om jag bara hade din visdom, du vise. Förlåt mig - naturligtvis ska jag ta hand om det åt dig.}
 {160}{hak012}{Du må bära den Utvaldes mantel, men din mörka själ skriker inifrån.}

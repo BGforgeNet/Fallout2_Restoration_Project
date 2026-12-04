@@ -15,7 +15,7 @@
 {114}{}{När passerar nästa karavan? Jag skulle behöva lite mer spänning.}
 {115}{}{Jag skulle behöva en rast.}
 {116}{}{Fan, jag har fortfarande ont efter att den där slynan Chrissy sparkade mig.}
-{117}{}{Hey, we never get any new blood around here.}
+{117}{}{Du, det kommer ju aldrig in några nya ansikten här.}
 {118}{}{När ska vi dra iväg från det här dumma stället?}
 {119}{}{Jag vet inte vad du tycker, men jag tycker att det här suger.}
 {120}{}{De' e ju inge' att döda härikring.}
@@ -30,17 +30,17 @@
 {129}{}{Det här jäkla valvet stinker. Visst hatar du det?}
 {130}{}{Hörru, vem är det vi ska hålla ögonen öppna efter?}
 {131}{}{Allt jag gör är att stå, stå, stå.}
-{132}{}{I think we should just waste everyone upstairs and say to hell with this place.}
-{133}{}{What the hell is your problem with rats?}
-{134}{}{Have you ever pulled one of the legs off of a rat?}
+{132}{}{Jag tycker att vi helt enkelt ska göra slut på alla där uppe och säga åt helvete med det här stället.}
+{133}{}{Vad i helvetet har du emot råttor egentligen?}
+{134}{}{Har du någonsin dragit av ett av benen på en råtta?}
 {135}{}{I like guns, yeah! GUNS I LIKE! GUNS: I REALLY, REALLY LIKE THEM!}
-{136}{}{Hey, is anyone listening to me?}
+{136}{}{Hallå, är det någon som lyssnar på mig?}
 {137}{}{Oh well, I just talk to keep myself sane anyway.}
-{138}{}{Hey, anyone remember what was in a Long Island Ice Tea?}
-{139}{}{Yeah, vodka, rum, tequila, triple sec, lime, and Nuka.}
+{138}{}{Hej, är det någon som minns vad en Long Island Ice Tea innehöll?}
+{139}{}{Ja, vodka, rom, tequila, triple sec, lime och Nuka.}
 {140}{}{Hey, look -- the lights came on. What the...}
-{141}{}{Darion said he'd get the damn lights fixed. I guess he came through.}
-{142}{}{I don't think the generator just fixes itself, does it?}
+{141}{}{Darion sa att han skulle se till att de där jäkla lamporna blev fixade. Jag antar att han höll vad han lovade.}
+{142}{}{Jag tror inte att generatorn reparerar sig själv, eller hur?}
 {143}{}{That was kind of weird; now I can see. Jesus, this place looks like shit!}
-{144}{}{Wow, it's bright in here. Where's the dimmer control?}
+{144}{}{Oj, vad ljust det är här inne. Var finns dimmerreglaget?}
 {145}{}{Dö!}
