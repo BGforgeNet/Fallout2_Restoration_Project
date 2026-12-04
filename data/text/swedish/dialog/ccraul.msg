@@ -1,23 +1,23 @@
 {100}{}{You see a mechanic.}
-{101}{}{You see Raul, the mechanic.}
-{102}{}{You see a man in a filthy military uniform. Judging by the grease
- spots you think he is more of a mechanic than a soldier, and a hard working
- one to boot.}
+{101}{}{Du ser Raul, mekanikern.}
+{102}{}{Du ser en man i en smutsig militäruniform. Att döma av fettfläckarna
+tror du att han snarare är mekaniker än soldat, och dessutom en
+hårt arbetande sådan.}
 {103}{}{Sorry, man, but I don't have time to chit-chat, you know? I got to get
  this bird working.}
 {104}{}{Doc want fix K-9. He say you got part.}
-{105}{}{Uh... okay.}
+{105}{}{Öh... okej.}
 {106}{}{Uh, Quincy want see you. He ask me tell you.}
-{107}{}{The doc wants to fix his dog. He sent me for the part.}
-{108}{}{Fine. Bye.}
-{109}{}{Raul, Quincy wants to see you.}
-{110}{}{Quincy, huh? Well, Raul don't want to see him, man. Raul is tired of
- his shit, you know?}
+{107}{}{Doktorn vill laga sin hund. Han skickade mig för att hämta reservdelen.}
+{108}{}{Visst. Hej då.}
+{109}{}{Raul, Quincy vill träffa dig.}
+{110}{}{Quincy, va? Tja, Raul vill inte träffa honom, mannen. Raul har fått nog av
+hans trams, fattar du?}
 {111}{}{Okej.}
 {112}{}{Quincy say you asshole. You no got balls see him.}
 {113}{}{Bra.}
-{114}{}{Quincy said you were an asshole and that you wouldn't have
- the balls to report to him.}
+{114}{}{Quincy sa att du var en skitstövel och att du inte skulle ha
+modet att rapportera till honom.}
 {115}{}{ Hey man, Raul don't take no shit from nobody. You see Quincy working on these
  birds? No way, man. Only Raul works on these babies. You know why? Cause
  Quincy don't know DICK, man, that's why!}
@@ -68,4 +68,4 @@
 {151}{}{Raul told you not to go through his stuff! Guards!}
 {200}{}{Raul heard you were talking shit about him again.}
 {201}{}{This has happened once too often, asshole. Raul's gonna hurt you bad this time.}
-{300}{}{Can't you see that Raul's busy?}
+{300}{}{Ser du inte att Raul är upptagen?}

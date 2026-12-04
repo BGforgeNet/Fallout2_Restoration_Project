@@ -74,11 +74,11 @@
 {173}{hak015}{Att göra en människa hel ger en uppfyllande känsla som du skulle må bra av att förstå, Utvalde.}
 {174}{}{Vänta, säg det inte. Jag mår bättre och du mådde bra av att göra det, eller hur? Tack för det.}
 {175}{}{Du är vis och vänlig, O Helige.}
-{176}{hak017}{In what way may I touch the chosen soul, Seed of the Dweller?}
+{176}{hak017}{På vilket sätt kan jag beröra den utvalda själen, Du som är den Inre Bosättarens Frö?}
 {177}{}{Eh, var exakt ligger din trädgård?}
 {178}{}{Jag är skadad. Kan du läka mig?}
 {179}{}{Åh, ingenting. Hej då.}
-{180}{hak018}{Ahh. You return the spirit of the Dweller to the world and bring a smile to the soul of an old man in passing. For this, I give you powders of healing. Remember, they fog the mind as they cleanse the body.}
+{180}{hak018}{Åhh. Du återför Bosättarens ande till världen och får en gammal man att le i förbifarten. För detta ger jag dig läkande pulver. Kom ihåg att det fördunklar sinnet samtidigt som det renar kroppen.}
 {181}{}{Tack.}
 {182}{hak018a}{Och dessutom kommer jag att blanda brocblomman med xanderroten när du ger mig båda. Må dina vägar gå rätt fram och ditt hjärta följa därefter. }
 {183}{}{Var kan jag hitta dessa saker?}
