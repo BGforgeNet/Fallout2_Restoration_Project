@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-04 15:00+0000\n"
+"PO-Revision-Date: 2026-12-04 15:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -35136,6 +35136,8 @@ msgstr ""
 #: dialog/dcvicgrd.msg:310
 msgid "Huh? You just in the habit of walking around into places you don't know? This is the Slaver's Guild."
 msgstr ""
+"Va? Har du för vana att bara strosa in på ställen du inte känner till? Det "
+"här är Slavhandlargillet."
 
 #: dialog/dcvicgrd.msg:311
 msgid "Oh, so that would make your boss's name..."
@@ -35315,7 +35317,7 @@ msgstr ""
 
 #: dialog/dcvicgrd.msg:501
 msgid "You should join the guild."
-msgstr ""
+msgstr "Du borde gå med i gillet."
 
 #: dialog/dcvicgrd.msg:502
 msgid "Just doing that guard thing."
@@ -35499,7 +35501,7 @@ msgstr ""
 
 #: dialog/dibulbrd.msg:204
 msgid "Slaver's Guild"
-msgstr ""
+msgstr "Slavhandlargillet"
 
 #: dialog/dibulbrd.msg:205
 msgid "Bars & Gambling"
@@ -35516,6 +35518,7 @@ msgstr ""
 #: dialog/dibulbrd.msg:225
 msgid "The Slaver's Guild is the best and only supplier of slaves in the wastes."
 msgstr ""
+"Slavhandlargillet är den bästa och enda leverantören av slavar i ödemarken."
 
 #: dialog/dibulbrd.msg:250
 msgid "For employment opportunities, buying or selling of slaves, see Slave Master Metzger."
@@ -35524,6 +35527,8 @@ msgstr ""
 #: dialog/dibulbrd.msg:275
 msgid "The Slaver's Guild is located on the east side of town, past Becky's and Frankie's."
 msgstr ""
+"Slavhandlargillet ligger på östra sidan av staden, förbi Becky’s och "
+"Frankie’s."
 
 #: dialog/dibulbrd.msg:300
 msgid "They are currently not selling slaves to the general public, due to increased demand."
@@ -35564,6 +35569,8 @@ msgstr ""
 #: dialog/dibulbrd.msg:475
 msgid "Mom's is the only restaurant in the Den. She's located on the east side of town just south of the Slaver's Guild."
 msgstr ""
+"Mamsens är den enda restaurangen i Lyan. Den ligger på stadens östra sida, "
+"strax söder om Slavhandlargillet."
 
 #: dialog/dibulbrd.msg:500
 msgid "[It looks like someone tried to set it on fire. You can't make out any of the posts.]"
