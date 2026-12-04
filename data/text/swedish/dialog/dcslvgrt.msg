@@ -1,7 +1,7 @@
 {100}{}{You see a slaver.}
 {150}{}{He looks like he could easily take care of himself in a fight.}
-{200}{}{Ah, fresh meat.... Welcome ta the slaver's guild. The name's Aidan. Ya here on
- business? Ya better be.}
+{200}{}{Åh, en gröngöling... Välkommen till slavhandlargillet. Jag heter Aidan. Är du här i
+affärer? Det är bäst att du är det.}
 {201}{}{What exactly does your guild do?}
 {202}{}{Slaver's guild?}
 {203}{}{Save guld?}
