@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-04 14:50+0000\n"
+"PO-Revision-Date: 2026-12-04 15:00+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -31678,11 +31678,11 @@ msgstr ""
 
 #: dialog/dcslvgrt.msg:201
 msgid "What exactly does your guild do?"
-msgstr ""
+msgstr "Vad sysslar ert gille med egentligen?"
 
 #: dialog/dcslvgrt.msg:202
 msgid "Slaver's guild?"
-msgstr ""
+msgstr "Slavhandlargillet?"
 
 #: dialog/dcslvgrt.msg:203
 msgid "Save guld?"
@@ -31848,6 +31848,8 @@ msgstr ""
 #: dialog/dcslvgrt.msg:320
 msgid "Damn, you don't know Metzger? What're ya doin' in this town, if not ta see him? He's the head of the Slaver's Guild."
 msgstr ""
+"Vafan, känner 'u 'nt' te Metzger? Vad gör 'u egentli'n här i stan om du int' "
+"ska träffa honom? Han är ledar'n fö' Slavhandlargillet."
 
 #: dialog/dcslvgrt.msg:321
 msgid "How many times do I have to tell ya? He's the slave master. He runs things in this town."
