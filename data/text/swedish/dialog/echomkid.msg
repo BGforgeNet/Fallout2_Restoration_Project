@@ -1,12 +1,12 @@
-{100}{}{Plbbt. Can't get me.}
-{101}{}{My pa's gonna whip you.}
-{102}{}{Take this.}
-{103}{}{Go away!}
+{100}{}{Plbbt. Du kan inte ta mig.}
+{101}{}{Min pappa kommer att ge dig stryk.}
+{102}{}{Ta det här.}
+{103}{}{Gå härifrån!}
 {104}{}{Pblbbt!}
-{105}{}{Whaaa!}
+{105}{}{Buhuuu!}
 {106}{}{Mamma!}
-{107}{}{Daddy!}
-{200}{}{You see a young child.}
-{201}{}{It's a little boy.}
-{202}{}{It's a little girl.}
+{107}{}{Pappa!}
+{200}{}{Du ser ett litet barn.}
+{201}{}{Det är en liten pojke.}
+{202}{}{Det är en liten flicka.}
 {210}{}{Hej.}

@@ -44,7 +44,7 @@
 {298}{}{Okej, tack.}
 {305}{}{Of course. I didn't know you wanted to talk to him right now, sorry. I just thought you were curious or something.}
 {306}{}{Tack.}
-{310}{}{Huh? You just in the habit of walking around into places you don't know? This is the Slaver's Guild.}
+{310}{}{Va? Har du för vana att bara strosa in på ställen du inte känner till? Det här är Slavhandlargillet.}
 {311}{}{Oh, so that would make your boss's name...}
 {312}{}{Oh, that's where I am? I thought I was in Kansas.}
 {313}{}{Okej, tack.}
@@ -108,7 +108,7 @@
 {491}{}{I said no. Now beat it. You've got to talk to Metzger.}
 {492}{}{Okej.}
 {500}{}{Too bad you didn't join us.}
-{501}{}{You should join the guild.}
+{501}{}{Du borde gå med i gillet.}
 {502}{}{Just doing that guard thing.}
 {503}{}{Hope Vic works out for you.}
 {504}{}{Vic better be working hard for ya.}

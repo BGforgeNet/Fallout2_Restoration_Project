@@ -27,8 +27,8 @@ ditt bästa, mitt barn.}
  GECK or our people will die!}
 {125}{}{Jag behöver lite mer information.}
 {126}{}{Okej, då går jag nu.}
-{127}{aeld6}{You survived. The Chosen One cannot be weak or we are all doomed. Are you
- prepared for your quest?}
+{127}{aeld6}{Du överlevde. Den Utvalde får inte vara svag, annars är vi alla förlorade. Är du
+redo för ditt uppdrag?}
 {128}{}{Jag har klarat provet. Självklart är jag redo.}
 {129}{}{Jag måste fundera på det här.}
 {130}{}{Jag tänker inte riskera livet!}
@@ -39,21 +39,21 @@ ditt bästa, mitt barn.}
 {134}{}{Hej då. Jag kommer inte att svika stammen.}
 {135}{aeld8}{Okej. Kom och prata med mig när du har bestämt dig – men vänta inte för länge.}
 {136}{}{Farväl.}
-{137}{aeld9}{I cannot help much. So much has been lost from the Long Ago. What wisdom do you seek?}
-{138}{aeld9b}{What do you need?}
-{139}{}{Tell me more about the GECK.}
-{140}{}{How do I get to Klamath?}
-{141}{}{Where is Vault 13?}
-{142}{}{On second thought, I don't need any help now. Goodbye.}
+{137}{aeld9}{Jag kan inte hjälpa dig särskilt mycket. Så mycket har gått förlorat från Den Svunna Tiden. Vilken visdom söker du?}
+{138}{aeld9b}{Vad behöver du?}
+{139}{}{Berätta mer om GECK.}
+{140}{}{Hur tar jag mig till Klamath?}
+{141}{}{Var ligger Valv 13?}
+{142}{}{När jag tänker efter behöver jag ingen hjälp just nu. Hej då.}
 {143}{aeld10}{It is a holy artifact - the Garden of Eden Creation Kit. The disks promise it
  will make our lands green and our village prosperous. It will save us. More, I do not know.}
-{144}{}{There's more I want to know.}
+{144}{}{Det finns mer jag vill veta.}
 {145}{}{Farväl.}
-{146}{aeld11}{Klamath is to the east.}
-{147}{}{There are other things I would learn.}
-{148}{}{I am ready. Goodbye.}
+{146}{aeld11}{Klamath ligger österut.}
+{147}{}{Det finns andra saker jag skulle lära mig.}
+{148}{}{Jag är redo. Hej då.}
 {149}{aeld12}{Det heliga Tretton? Jag kan inte hjälpa dig. Bara Valvinvånaren visste. Hans berättelser har
- toner av en farofylld resa.}
+ toner av en farofylld resa. }
 {150}{}{Jag förstår. Det är mycket jag behöver veta.}
 {151}{}{Adjö, Äldste.}
 {152}{aeld13}{Att vara en fegis kommer att döda oss alla! Inklusive dig. Du klarade
@@ -133,7 +133,7 @@ ditt bästa, mitt barn.}
 {231}{eeld11}{(suck) Gå ner. Döda. Krossa maskiner. Gå nu!}
 {232}{eeld12}{Lyssna den här gången! Gå till våningarna under oss. Hitta maskinen som gör ström. Stoppa den så kan vi fly. Männen här är inte trogna till Valv-drömmen. De är onda. Och om du ännu inte har hittat GECK, sök den här. Vår frihet är ingenting om vår by inte kan räddas. Gå nu!}
 {233}{}{Jag förstår.}
-{234}{eeld13}{That is what they call it. They stick needles into our skin, like stimpaks, but then terrible things happen. Then... (chokes up)}
+{234}{eeld13}{Det är vad de kallar det. De sticker in nålar i vår hud, precis som med stimpaks, men sedan händer det fruktansvärda saker. Sen... (håller tillbaka tårar)}
 {235}{}{Sen då?}
 {236}{}{Det här kommer att få mig att må illa, eller hur?}
 {237}{eeld13a}{Sedan bubblar huden som om det vore likmaskar under den. Bölder växer och spricker. Blodet rinner ur öronen och tungan sväller. De som har tur kvävs till döds. De som inte har det...}

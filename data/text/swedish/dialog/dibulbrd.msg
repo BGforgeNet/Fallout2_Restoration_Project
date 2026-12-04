@@ -4,13 +4,13 @@
 {201}{}{Den Bulletin: Maintained by Rebecca's Casino Bar...}
 {202}{}{[Someone has scribbled something on the side of this post.]}
 {203}{}{[You notice that a part of this post has been torn off.]}
-{204}{}{Slaver's Guild}
+{204}{}{Slavhandlargillet}
 {205}{}{Bars & Gambling}
 {206}{}{Dining}
 {207}{}{Shops}
-{225}{}{The Slaver's Guild is the best and only supplier of slaves in the wastes.}
+{225}{}{Slavhandlargillet är den bästa och enda leverantören av slavar i ödemarken.}
 {250}{}{For employment opportunities, buying or selling of slaves, see Slave Master Metzger.}
-{275}{}{The Slaver's Guild is located on the east side of town, past Becky's and Frankie's.}
+{275}{}{Slavhandlargillet ligger på östra sidan av staden, förbi Becky’s och Frankie’s.}
 {300}{}{They are currently not selling slaves to the general public, due to increased demand.}
 {325}{}{[Two are listed.]}
 {350}{}{Rebecca's Casino Bar has both gambling and great affordable drinks.}
@@ -20,7 +20,7 @@
 {425}{}{Words words... by... words... Bar... words... in the Den.}
 {426}{}{You find it all very confusing and your head starts to hurt.}
 {450}{}{Frankie runs a bar, inn, and 'pleasure' business on the east side of town.}
-{475}{}{Mom's is the only restaurant in the Den. She's located on the east side of town just south of the Slaver's Guild.}
+{475}{}{Mamsens är den enda restaurangen i Lyan. Den ligger på stadens östra sida, strax söder om Slavhandlargillet.}
 {500}{}{[It looks like someone tried to set it on fire. You can't make out any of the posts.]}
 {525}{}{[There are three posts.]}
 {550}{}{Tubby sells all sorts of items, but primarily drugs and ammo.}

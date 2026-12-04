@@ -27,7 +27,7 @@
 {122}{}{Are you forced to stay here?}
 {123}{}{Do you like it here?}
 {124}{}{Are you safe here?}
-{125}{}{Never mind. Bye}
+{125}{}{Strunta i det. Hej då}
 {126}{}{Yeah. My mom always tells me where I can and can't go. She tells me where I can play and when
  to eat and when to go to bed and when to go potty and when to go to school and everything. I don't think
  it's fair that she can do anything she wants but I've gotta do what she says all the time.}

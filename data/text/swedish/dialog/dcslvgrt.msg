@@ -1,9 +1,9 @@
 {100}{}{You see a slaver.}
 {150}{}{He looks like he could easily take care of himself in a fight.}
-{200}{}{Ah, fresh meat.... Welcome ta the slaver's guild. The name's Aidan. Ya here on
- business? Ya better be.}
-{201}{}{What exactly does your guild do?}
-{202}{}{Slaver's guild?}
+{200}{}{Åh, en gröngöling... Välkommen till slavhandlargillet. Jag heter Aidan. Är du här i
+affärer? Det är bäst att du är det.}
+{201}{}{Vad sysslar ert gille med egentligen?}
+{202}{}{Slavhandlargillet?}
 {203}{}{Save guld?}
 {204}{}{Aruk kun sung?}
 {215}{}{[Aidan looks you up and down.] Well, ya look like you'd fit right in, buddy, but you'll
@@ -60,7 +60,7 @@
 {311}{}{You playing with me? He's right back there. Just go through that door.}
 {312}{}{Okej.}
 {313}{}{Tack.}
-{320}{}{Damn, you don't know Metzger? What're ya doin' in this town, if not ta see him? He's the head of the Slaver's Guild.}
+{320}{}{Vafan, känner 'u 'nt' te Metzger? Vad gör 'u egentli'n här i stan om du int' ska träffa honom? Han är ledar'n fö' Slavhandlargillet.}
 {321}{}{How many times do I have to tell ya? He's the slave master. He runs things in this town.}
 {322}{}{Can I ask you something else?}
 {323}{}{Okej, tack.}

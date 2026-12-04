@@ -3,6 +3,6 @@
 {102}{}{Buuhuu!!! Jag är väldigt törstig men brunnen är trasig!}
 {103}{}{Buuhuu!!! Brunnen behöver verkligen lagas.}
 {104}{}{Hörru, tack för att du fixade brunnen!}
-{105}{}{Var försiktig}
+{105}{}{Var försiktig.}
 {106}{}{Brunnen är lagad. Du gjorde det!}
 {200}{}{Där ser du din brorson, Feargus.}

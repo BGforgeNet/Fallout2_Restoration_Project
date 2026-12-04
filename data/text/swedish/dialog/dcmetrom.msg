@@ -9,9 +9,9 @@
 {204}{}{No bitch is going in Metzger's room. Back off.}
 {205}{}{Back off, bitch. Slaver or not, Metzger's room is off limits.}
 {250}{}{Talk to Metzger, not me, buddy.}
-{251}{}{You going to join the guild?}
-{252}{}{There's good money if you're in the guild.}
-{253}{}{You'll get a lot of action if you're in the guild.}
+{251}{}{Ska du gå med i gillet?}
+{252}{}{Det finns massor av pengar att tjäna om man är med i gillet.}
+{253}{}{Du kommer att få mycket att göra om du är med i gillet.}
 {254}{}{Talk to Metzger, not me, lady.}
 {255}{}{Metzger's not going to hire a bitch so beat it.}
 {256}{}{Stick härifrån.}

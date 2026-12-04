@@ -44,7 +44,7 @@
 {143}{}{Him: Dead? Ha ha! Perhaps. We like to think that he aligned all his neurodynes and went to join the Star Father. Her: We have extensive use of his jotted notes and barely-begun manuscripts to spread the word of the Hub. Him: For example, we found a scrap that said: "2 doz. eggs/Milk/TP". Obviously this is significant. It needs to be heard.}
 {144}{}{Err... right. I have more questions.}
 {145}{}{What, because some crackpot wrote something down you feel the need to publish EVERYTHING?}
-{146}{}{Yes! Praise the Hub! I see the light! How do I join?}
+{146}{}{Ja! Ära vare Hubben! Jag ser ljuset! Hur blir jag medlem?}
 {147}{}{Right. Bye.}
 {148}{}{Him: Yes. Some might think we resemble certain people. Her: But the truth is, it's entirely coincidental.}
 {149}{}{Whew. Well, that's a load off. Say, I have more questions.}
@@ -53,46 +53,46 @@
 {152}{}{Neurodynes? What are they?}
 {153}{}{Sounds great. How can I join?}
 {154}{}{Hmm. I think I'll stick with the rat race.}
-{155}{}{Right-o. Well, I have to run.}
+{155}{}{Okej då. Jag måste sticka nu.}
 {156}{}{Her: You dare call the Hub (praise his vision) a crackpot? Here? In a stronghold devoted to his study? Him: Get out of here. If you talk to anyone on the way out, you will be attacked. Infidel. Both: Good riddance.}
 {157}{}{Maybe I'd better jump on them. I always hated your movies anyway. Let's see you do a death scene.}
-{158}{}{Your movies suck. Bye.}
+{158}{}{Dina filmer suger. Hej då.}
 {159}{}{Hej då.}
 {160}{}{Her: Neurodynes are the essence of souls destroyed in the Great War, polluting your spiritual essence and guiding you astray. Him: If you want to know more about our teachings, you'll have to join our church.}
-{161}{}{Yes, this sounds fascinating.}
-{162}{}{I'd heard this was science fiction, but I didn't know how much. The Hub must have been quite a crackpot.}
+{161}{}{Ja, det låter fascinerande.}
+{162}{}{Jag hade hört att det här var science fiction, men jag visste inte i vilken utsträckning. Hubben måste ha varit en riktig galning.}
 {163}{}{Well, I'm definitely curious about what you've got. Count me in.}
 {164}{}{Hmm. Nah, not right now. I do have more questions, though.}
-{165}{}{Umm... gotta go. Bye.}
+{165}{}{Öh... jag måste gå nu. Hej då.}
 {166}{}{Him: That's very forward-thinking of you. Her: Very enlightened. Him: We offer our opinions to people - and if our celebrity can attract more believers, we're anxious to use it.}
 {167}{}{I have other questions.}
-{168}{}{I'm interested in joining.}
+{168}{}{Jag är intresserad av att gå med.}
 {169}{}{I see. Well, so long.}
 {170}{}{Him: Well, it's very simple. We just give you this informational holodisc. Her: ... you sit through a short movie... Him:... and then you go talk to AHS-7! Her: Easy, isn't it?}
-{171}{}{Let's do it.}
-{172}{}{I don't think I'm ready for this.}
+{171}{}{Då kör vi.}
+{172}{}{Jag tror inte att jag är redo för det här.}
 {173}{}{Her: That's your prerogative. Him: And I hope you'll understand that you can't be allowed to wander our base. Her: So you had better leave - the guards will probably shoot at you if you stick around.}
-{174}{}{Gee, thanks. Invite me in to recruit me and shoot me if I don't sign up? Nice gig.}
-{175}{}{Maybe I'd better shoot you first.}
-{176}{}{I'm out of here.}
+{174}{}{Jösses, tack. Bjuder ni in mig för att värva mig och skjuter mig om jag inte skriver på? Intressant taktik.}
+{175}{}{Kanske borde jag skjuta dig först.}
+{176}{}{Nu sticker jag härifrån.}
 {177}{}{Him: This is your last chance to change your mind. Her: We'd hate to see anything bad happen to you.}
 {178}{}{Fan ta dig.}
-{179}{}{Fine. How do I join?}
-{180}{}{Something bad is about to happen to YOU.}
-{181}{}{Nope. I'll take my chances. So long.}
-{182}{}{Him: We've done everything we can for you. Her: Good luck in your travels.}
+{179}{}{Okej. Hur går jag med?}
+{180}{}{Något hemskt är på väg att hända DIG.}
+{181}{}{Näpp. Jag tar risken. Vi hörs.}
+{182}{}{Han: Vi har gjort allt vi kan för dig. Hon: Lycka till på resan.}
 {183}{}{Hej då!}
 {184}{}{Her: Dave? The computer guy? Him: Ha ha! What a loser! Vikki is mine, all mine - no way he'll... excuse me, this is negative energy I'm channeling. I must have fouled my neurodynes. Her: [whispers to you] I think Dave's a cutie, but nothing can happen while Juan is around. Him: Whew. Neurodyne is all clear again.}
-{185}{}{Well, I have more questions.}
-{186}{}{That's all. Bye.}
+{185}{}{Tja, jag har fler frågor.}
+{186}{}{Det var allt. Hej då.}
 {187}{}{Her: That wasn't so bad, was it? Him: Now just go talk to AHS-7 and we'll be comrades in Hubology! Her: I'm so excited! Him: Getting new recruits makes me horny. Her: Oh, honey... Him: Oh, baby...}
-{188}{}{I'll just come back later.}
-{189}{}{Him: Too bad. Her: You're committed now.}
-{190}{}{-DONE-}
-{191}{}{Him: You made a life-altering decision. Her: And sadly, it was the wrong one. Both: Guards! Guards!}
+{188}{}{Jag kommer tillbaka senare.}
+{189}{}{Han: Synd. Hon: Nu är du fast.}
+{190}{}{-FÄRDIG-}
+{191}{}{Han: Du fattade ett beslut som förändrade hela ditt liv. Hon: Och tyvärr var det fel beslut. Båda: Vakter! Vakter!}
 {192}{}{Förbannat.}
-{193}{}{Him: Greetings,}
-{194}{}{So what do I do now that I'm a Hubologist?}
+{193}{}{Han: Hälsningar,}
+{194}{}{Så vad ska jag göra nu när jag är en hubolog?}
 {195}{}{How can I hook up with you guys?}
 {196}{}{That's pretty much all I wanted. So long!}
 {197}{}{}

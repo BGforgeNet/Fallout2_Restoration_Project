@@ -45,12 +45,12 @@
 {142}{}{Ingenting.}
 {143}{}{Ingenting.}
 {144}{}{Såg du någon ha bråttom förbi här?}
-{145}{}{I see people go by here every day. I really don't pay much attention to them.}
+{145}{}{Jag ser folk gå förbi här varje dag. Jag lägger egentligen inte särskilt mycket märke till dem.}
 {146}{}{Me not have time for you crap.}
 {147}{}{Åh, okej.}
 {148}{}{Girl life at stake. Young girl. Someone daughter. You please help?}
-{149}{}{I don't have time for your crap.}
-{150}{}{Fine, bye.}
+{149}{}{Jag har inte tid med ditt trams.}
+{150}{}{Visst, hej då.}
 {151}{}{Look, a young girl's life is at stake here. The daughter of a worried mother. Can you please
  help me out?}
 {152}{}{I don't give a radrat's ass... I'm sorry. I'm just a gun who was hired to stand here and guard

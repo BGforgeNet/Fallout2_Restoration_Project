@@ -19,7 +19,7 @@ for lang in $(ls $lang_dir); do
 done
 
 # duplicate cuts for english language, otherwise sfall won't display them in english
-cp -r "$lang_dir"/english/cuts{,_female}
+cp -R "$lang_dir"/english/cuts{,_female}
 
 # move texts to translation package dir
 # shellcheck disable=SC2010  # shouldn't have non-alphanumeric filenames here

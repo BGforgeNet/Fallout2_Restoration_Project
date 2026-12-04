@@ -5,7 +5,7 @@
 {104}{}{Retreat!}
 {105}{}{Maybe I'll sell furniture instead.}
 {106}{}{Fellow slavers should not attack one another.}
-{107}{}{The guild will hear of this!}
+{107}{}{Gillet kommer att få reda på det här!}
 {108}{}{Vad är det du gör?}
 {109}{}{Any luck?}
 {110}{}{Find any good slaves?}

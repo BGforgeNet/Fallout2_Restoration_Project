@@ -128,7 +128,7 @@ något i gengäld.}
 {417}{}{Du måste skynda. Saker och ting blir värre här hemma. Snart kommer det att finnas lite mat och
  den Äldste talar om att ransonera det vi har. Jag fruktar för Arroyos framtid.}
 {418}{}{Utvalde! Snälla, säg att du har slutfört ditt uppdrag. Vår by håller på att dö, och så
- gör vårt folk.}
+ gör vårt folk. }
 {419}{}{Nej, jag fortfarande leta.}
 {420}{}{Nej, jag letar fortfarande.}
 {421}{}{Hur är det?}

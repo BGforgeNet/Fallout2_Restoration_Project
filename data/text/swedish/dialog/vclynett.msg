@@ -595,7 +595,7 @@ substantial way. As an Outsider, you are in a unique position to resolve a diffi
 {616}{}{Uh... sure. Look, I had some other questions...}
 {617}{}{I'm not going to argue this with you anymore. Goodbye.}
 {618}{}{Hmmmm. I hadn't considered it that way before. I'll have to go think about this.}
-{619}{lyn098}{Your hypocrisy is quite remarkable. You have the mark of the Slaver's Guild, yet you disagree with slavery.}
+{619}{lyn098}{Din hyckleri är verkligen anmärkningsvärt. Du bär Slavhandlargillets märke, men ändå är du emot slaveri.}
 {620}{}{I don't disagree with slavery, I'm just pointing out they do all the real work around here.}
 {621}{}{Look, I got the mark only to get some information... I'm no slaver.}
 {622}{}{I was young... I needed the money...}

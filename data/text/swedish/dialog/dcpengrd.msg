@@ -4,14 +4,14 @@
 {201}{}{That's it!}
 {210}{}{Nothing but the slaves are back there.}
 {211}{}{The slaves don't get visitors.}
-{212}{}{Only guild members through this door.}
+{212}{}{Endast gillemedlemmar får passera genom denna dörr.}
 {213}{}{You lookin' for a slave? Talk to Metzger.}
 {214}{}{Talk to Metzger. Slave pens are off limits.}
 {215}{}{What are you wandering around here for? Beat it.}
 {216}{}{Beat it, bitch. Slaves get no visitors.}
 {230}{}{How's it going, buddy?}
 {231}{}{Little slow today.}
-{232}{}{Hope you're liking the guild.}
+{232}{}{Hoppas att du trivs i gillet.}
 {233}{}{Your tat came out well.}
 {234}{}{Did you go on that last run?}
 {235}{}{Hej.}

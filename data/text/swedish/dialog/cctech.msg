@@ -1,5 +1,5 @@
 {100}{}{En soldat i tjänsteuniform.}
-{101}{}{Some Pfc-Tech, grade X.}
+{101}{}{Någon menig-tekniker, grad X.}
 {102}{}{Han bär en militäruniform, men det är uppenbart att han är mer av en tekniker än en soldat.}
 {103}{}{Hörni, hur många gånger måste jag säga det till er klåpare? Stå inte i vägen!}
 {104}{}{Har du inte något att skjuta?}

@@ -84,7 +84,7 @@
 {308}{}{
                                              Varning! Inkräktare Upptäckt Nivåer: }
 {309}{}{
-                                      }
+                               }
 {310}{}{
                                              }
 {311}{}{

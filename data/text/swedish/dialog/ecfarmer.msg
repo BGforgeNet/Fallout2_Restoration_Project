@@ -38,6 +38,6 @@
 {134}{}{I didn't like farming anyway.}
 {135}{}{I'll be back.}
 {136}{}{Take my wife - please...}
-{200}{}{You see a lean, tanned woman.}
+{200}{}{Du ser en smal, solbränd kvinna.}
 {201}{}{Du ser en bonde.}
-{202}{}{You notice she has a farmer's tan.}
+{202}{}{Du märker att hon har en bondbränna.}

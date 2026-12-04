@@ -1,7 +1,7 @@
-{100}{}{You see a member of the Slaver's Guild.}
-{150}{}{You see Metzger, head of the Slaver's Guild.}
+{100}{}{Du ser en medlem av slavhandlargillet.}
+{150}{}{Du ser Metzger, ledare för Slavhandlargillet.}
 {151}{}{[TALA]}
-{152}{}{Guards! Attack!}
+{152}{}{Vakter! Anfall!}
 {153}{}{[färdig]}
 {154}{}{Come back in the morning damn it! I do my business during the day.}
 {155}{}{[färdig]}
@@ -23,7 +23,7 @@
 {171}{}{Hi Metzger. We need to talk.}
 {172}{}{You too. Bye.}
 {173}{}{Rap.}
-{174}{}{I am Metzger, Head of the Slaver's Guild. Whatcha need?}
+{174}{}{Jag heter Metzger och är ordförande för Slavhandlargillet. Vad behöver 'u?}
 {175}{}{Yes, I have some questions.}
 {176}{}{No thanks. I'll just go now.}
 {177}{}{Swavuh???}
@@ -33,11 +33,11 @@
 {181}{}{OK. Bye.}
 {182}{}{What would you like to know?}
 {183}{}{About Trader Vic...}
-{184}{}{Can I join the Slaver's Guild?}
+{184}{}{Kan jag gå med i Slavhandlargillet?}
 {185}{}{I'd like to sell my husband into slavery.}
 {186}{}{I'd like to sell my wife. How much?}
 {187}{}{I'd like to sell one of my friends here.}
-{188}{}{Tell me about the guild.}
+{188}{}{Berätta om gillet.}
 {189}{}{What cities buy your slaves?}
 {190}{}{I'd like to buy a slave.}
 {191}{}{I'm looking for Vault 13. Have you heard of it?}
@@ -60,17 +60,17 @@
 {206}{}{Sure. Sounds great.}
 {207}{}{No way.}
 {208}{}{I'll get back to you on that. What cities buy your slaves?}
-{209}{}{Sorry, that's private guild information.}
+{209}{}{Tyvärr, det är privat information om gillet.}
 {210}{}{OK. Sign me up!}
 {211}{}{No! You guys are sick people!}
 {212}{}{I'll consider that. I have more questions.}
 {213}{}{Hmm, I'll come back later.}
-{214}{}{We will need to brand a small marking on your forehead to show to all
- your allegiance with the slavers guild. Are you ready?}
+{214}{}{Vi måste göra en liten brännmärkning på din panna för att visa alla
+att du tillhör slavhandlargillet. Är du redo?}
 {215}{}{Sounds great! Do it!}
 {216}{}{I've changed my mind. Can I ask another question?}
 {217}{}{I don't have time right now. I have to go.}
-{218}{}{Welcome to the guild!}
+{218}{}{Välkommen till gillet!}
 {219}{}{Great, I have questions!}
 {220}{}{OK, thanks. I'll be back.}
 {221}{}{Vault 13? No. Wait... I think Vic's from Vault City. Maybe that's it.}
@@ -153,6 +153,6 @@
 {328}{}{Hey, it's tough work to be a Slaver!}
 {329}{}{I'd like to see you do better.}
 {330}{}{I'd like to go on a slave run.}
-{331}{}{Damn it! I hate losing any guild member on a Run. Try to watch each other's back!}
+{331}{}{Fan också! Jag hatar att förlora en medlem i gillet under ett Uppdrag. Se till att ni håller koll på varandra!}
 {332}{}{Overall, you did well this Run. Here is $}
 {333}{}{ as an incentive for you to keep up the good work.}

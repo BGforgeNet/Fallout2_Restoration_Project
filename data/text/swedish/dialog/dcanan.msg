@@ -34,7 +34,7 @@
 {138}{}{Jag vill inte spendera så mycket. Jag tror att jag överlever utan att se den. Hej då.}
 {139}{}{Öppna helt enkelt sarkofaglocket och den magnifika Mumien kommer att avslöjas i all sin antika prakt för dig. Men snälla, rör inte vid den och, eh, fotografera inte med blixt.}
 {140}{}{Utmärkt.}
-{141}{}{Så där ja! MUMIEN! (dörren till sarkofagen svängs upp och avslöjar ett uttorkat lik, som ser mycket ut som en vanlig ghul, som står i en dåligt målad, flisig och sprucken sarkofag av papier-maché).}
+{141}{}{Så där ja! MUMIEN! (dörren till sarkofagen svängs upp och avslöjar ett uttorkat lik, som ser mycket ut som en vanlig ghul, som står i en dåligt målad, flisig och sprucken sarkofag av papier-maché.)}
 {142}{}{Så där ja! Presenterar, MUMIEN! (en kryptliknande dörr svängs upp och avslöjar en e-ku-ta egyptisk mumie som står i en öppen sarkofag som ser ut att vara gjord av rent guld!)}
 {143}{}{Hallå, vänta lite. Det är inte en mumie. Det är en ghul. WOODY! Hej WOODY! Är det du?}
 {144}{}{Jag tycker att det verkligen ser ut som en ghul.}

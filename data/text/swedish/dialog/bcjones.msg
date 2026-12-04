@@ -33,34 +33,34 @@
 {129}{}{Jag gå nu.}
 {130}{}{Do you work for Darion?}
 {131}{}{Can you leave here if you want?}
-{132}{}{What can you tell me about Darion?}
-{133}{}{How did you come to be here in the first place?}
-{134}{}{You mentioned Darion has a dog?}
-{135}{}{Thanks for the information. I'll be heading out now.}
-{136}{}{Well, yes and no. It's not by choice. I'm a prisoner here. Darion is getting up there in years
- and he needs a dedicated physician to look after him. The Khans keep me here for his needs. I'd rather
- be here for the people in the town above. They have no medical help at all, and there is a lot I can
- do to aid them.}
-{137}{}{Okay. Need know more.}
+{132}{}{Vad kan du berätta om Darion?}
+{133}{}{Hur kom det sig egentligen att du hamnade här?}
+{134}{}{Du nämnde att Darion har en hund?}
+{135}{}{Tack för informationen. Jag ska ge mig iväg nu.}
+{136}{}{Tja, både ja och nej. Det är inte mitt eget val. Jag är fånge här. Darion börjar bli till åren
+ och han behöver en dedikerad läkare som tar hand om honom. Khan-klanen håller mig här för hans skull. Jag skulle hellre
+ vara här för folket i staden där uppe. De har ingen medicinsk hjälp alls, och det finns mycket jag kan
+ göra för att hjälpa dem.}
+{137}{}{Okej. Behöv veta mer.}
 {138}{}{Tack. Hej då.}
-{139}{}{That's very commendable of you.}
-{140}{}{I see. I'll be going now.}
+{139}{}{Det är verkligen beundransvärt av dig.}
+{140}{}{Jag förstår. Då går jag nu.}
 {141}{}{They're squatters! Let 'em die. Get on with your life.}
-{142}{}{No, I'm pretty much trapped here. I can't even leave to refill my medical supplies. Darion
- sends out for anything I need.}
-{143}{}{Me got it. Go now.}
-{144}{}{Need ask more.}
-{145}{}{I guess you just aren't a trustworthy enough person to be allowed freedom.}
-{146}{}{All right. I'm sorry, but I have to get going.}
-{147}{}{I'm sorry to hear that.}
+{142}{}{Nej, jag sitter i princip en fånge här. Jag kan inte ens gå ut för att fylla på mina mediciner. Darion
+beställer allt jag behöver.}
+{143}{}{Jag fixa. Gå nu.}
+{144}{}{Behöv fråga mer.}
+{145}{}{Jag antar att du helt enkelt inte är tillräckligt pålitlig för att få frihet.}
+{146}{}{Okej. Förlåt, men jag måste gå nu.}
+{147}{}{Det var tråkigt att höra.}
 {148}{}{Darion is a mental case, plain and simple. He's got more spooks in his head than his dog has
  fleas. As far as I can figure it, he was a member of another gang called the Khans. They kidnapped
  this girl, Tandi, and held her for ransom. Her father didn't take kindly to that, and hired some merc
  to get her back. Darion was the only one to come out alive.}
-{149}{}{Uh... what you said.}
-{150}{}{Got go now.}
+{149}{}{Öh… det du sa.}
+{150}{}{Gå måste nu.}
 {151}{}{Uh-huh. Well, I'll be leaving now.}
-{152}{}{Wow; I'm impressed with your knowledge.}
+{152}{}{Oj; Jag är imponerad av dina kunskaper.}
 {153}{}{Låter som min typ av kille.}
 {154}{}{Jag blev kidnappad. Jag var på väg från Valvstaden till Nya Reno för en välförtjänt semester. Gick
  till sängs en kväll och vaknade bunden och med munkavle nästa morgon. Runt en vecka senare var jag här. Har varit
@@ -68,20 +68,20 @@
 {155}{}{Ugh.}
 {156}{}{Tack. Jag gå nu.}
 {157}{}{De svaga är ofta de starkas byte.}
-{158}{}{I'm sorry to hear that.}
+{158}{}{Det var tråkigt att höra.}
 {159}{}{Intressant, men jag måste gå.}
 {160}{}{Ja, han har en hund. Personligen tycker jag att det är den elakaste, mest avskyvärda varelsen på
  jorden. Den verkar dock älska Darion, så jag antar att den inte kan vara så illa.}
 {161}{}{Frågar mer.}
-{162}{}{Uh, bye.}
-{163}{}{I see. Well, thanks for the warning.}
-{164}{}{Ah. Well, I've got to go.}
-{165}{}{I'll not help someone like you. Go away.}
-{166}{}{Okay, well, you take care, and come back if you need anything.}
+{162}{}{Öh, hej då.}
+{163}{}{Jaha. Tack för varningen, då.}
+{164}{}{Åh. Ja, jag måste gå nu.}
+{165}{}{Jag tänker inte hjälpa någon som du. Gå härifrån.}
+{166}{}{Okej, ta hand om dig, och kom tillbaka om du behöver något.}
 {167}{}{Färdigt.}
-{168}{}{Now he's paranoid. He believes that Tandi is out to get him. He's obsessed with revenge, and he
- wants Tandi dead. He's riddled with guilt 'cause he hid and lived, rather than dying with his
- gang... and the list goes on and on.}
+{168}{}{Nu är han paranoid. Han tror att Tandi är ute efter honom. Han är besatt av hämnd och han
+vill se Tandi död. Han plågas av skuldkänslor eftersom han gömde sig och överlevde, istället för att dö tillsammans med sitt
+gäng... och listan kan göras hur lång som helst.}
 {200}{}{Darion is dead.}
 {201}{}{Dar-e-on dead.}
 {202}{}{He is!? Oh, this is wonderful news.}
