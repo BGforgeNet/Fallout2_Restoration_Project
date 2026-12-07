@@ -69,8 +69,8 @@ affärer? Det är bäst att du är det.}
 {332}{}{Tell me before I blow a hole through your head.}
 {333}{}{I understand. Another question?}
 {334}{}{Okej, hej då.}
-{340}{}{Listen here, ya li'le shit head, don't you dare threaten me or anyone else in our guild, or you're dead. Get that? Dead.}
-{341}{}{Listen here, ya li'l cunt. Don't you dare threaten me or anyone else in our guild, or your dead. Get that? Dead.}
+{340}{}{Hörru, din lilla skitstövel, våga 'nte hota mig eller någon annan i vårt gille, annars är du död. Fattar 'u? Död.}
+{341}{}{Hörru, din lilla fitta, våga 'nte hota mig eller någon annan i vårt gille, annars är du död. Fattar 'u? Död.}
 {342}{}{Now, young Jet eye, you will die.}
 {343}{}{Fan ta dig.}
 {344}{}{Sorry, please don't hurt me.}
