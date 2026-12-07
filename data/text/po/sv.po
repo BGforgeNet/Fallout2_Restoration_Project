@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-24-17:41+0000\n"
-"PO-Revision-Date: 2026-12-04 16:38+0000\n"
+"PO-Revision-Date: 2026-12-07 14:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
 "Language: sv\n"
@@ -31892,10 +31892,14 @@ msgstr ""
 #: dialog/dcslvgrt.msg:340
 msgid "Listen here, ya li'le shit head, don't you dare threaten me or anyone else in our guild, or you're dead. Get that? Dead."
 msgstr ""
+"Hörru, din lilla skitstövel, våga 'nte hota mig eller någon annan i vårt "
+"gille, annars är du död. Fattar 'u? Död."
 
 #: dialog/dcslvgrt.msg:341
 msgid "Listen here, ya li'l cunt. Don't you dare threaten me or anyone else in our guild, or your dead. Get that? Dead."
 msgstr ""
+"Hörru, din lilla fitta, våga 'nte hota mig eller någon annan i vårt gille, "
+"annars är du död. Fattar 'u? Död."
 
 #: dialog/dcslvgrt.msg:342
 msgid "Now, young Jet eye, you will die."
@@ -35411,7 +35415,7 @@ msgstr ""
 
 #: dialog/denbus2.msg:100
 msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
-msgstr ""
+msgstr "*** HÄR SKA MEDDELANDET FÖR INFARTEN TILL STADEN STÅ ***."
 
 #: dialog/denres1.msg:100
 msgid "You have entered the residential end of The Den."
@@ -35419,67 +35423,67 @@ msgstr ""
 
 #: dialog/depolv1.msg:100
 msgid "Bio-storage malfunction!"
-msgstr ""
+msgstr "Biologisk lagring har misslyckats!"
 
 #: dialog/depolv1.msg:101
 msgid "Level 4 Containment breach."
-msgstr ""
+msgstr "Säkerhetsöverträdelse på våning 4."
 
 #: dialog/depolv1.msg:102
 msgid "Level 4 contaminated."
-msgstr ""
+msgstr "Våning 4 förorenad."
 
 #: dialog/depolv1.msg:103
 msgid "Biohazard seals Level 3 compromised."
-msgstr ""
+msgstr "Förseglingarna för biologiska faror, våning 3, har äventyrats."
 
 #: dialog/depolv1.msg:104
 msgid "Level 3 Containment breach."
-msgstr ""
+msgstr "Säkerhetsöverträdelse på våning 3."
 
 #: dialog/depolv1.msg:105
 msgid "Level 3 contaminated."
-msgstr ""
+msgstr "Våning 3 förorenad."
 
 #: dialog/depolv1.msg:106
 msgid "Biohazard seals Level 2 compromised."
-msgstr ""
+msgstr "Förseglingarna för biologiska faror, våning 2, har äventyrats."
 
 #: dialog/depolv1.msg:107
 msgid "Level 2 Containment breach."
-msgstr ""
+msgstr "Säkerhetsöverträdelse på våning 2."
 
 #: dialog/depolv1.msg:108
 msgid "Level 2 contaminated."
-msgstr ""
+msgstr "Våning 2 förorenad."
 
 #: dialog/depolv1.msg:109
 msgid "Biohazard seals Level 1 compromised."
-msgstr ""
+msgstr "Förseglingarna för biologiska faror, våning 1, har äventyrats."
 
 #: dialog/depolv1.msg:110
 msgid "Level 1 Containment breach."
-msgstr ""
+msgstr "Säkerhetsöverträdelse på våning 1."
 
 #: dialog/depolv1.msg:111
 msgid "Level 1 Contaminated."
-msgstr ""
+msgstr "Våning 1 förorenad."
 
 #: dialog/depolv1.msg:112
 msgid " minutes and "
-msgstr ""
+msgstr " minuter och "
 
 #: dialog/depolv1.msg:113
 msgid " seconds to evacuate."
-msgstr ""
+msgstr " sekunder på dig att evakuera."
 
 #: dialog/depolv1.msg:114
 msgid " minute and "
-msgstr ""
+msgstr " minuter och "
 
 #: dialog/depolv1.msg:115
 msgid " second to evacuate."
-msgstr ""
+msgstr " sekund på dig att evakuera."
 
 #: dialog/dianngrv.msg:101
 msgid "The name on the gravestone reads: \"Anna Winslow.\""
