@@ -35,5 +35,6 @@ export DAT3="$BIN_DIR/dat3-$DAT3_VERSION"
 # zlib level for every .dat: 6 packs in under half the time of 9, for archives about 1% larger.
 export DAT3_LEVEL=6
 
-# Inno Setup 7.1.1, pinned by digest: the tag moves.
-export INNO_IMAGE="docker.io/amake/innosetup@sha256:a95717f466f35d59fe5e0d0c0a0f15ad9eaa9d2500981a3bf5eda708a60bc71c"
+# Inno Setup 6.7.1, pinned by digest: the tag moves. The 7.1.1 image's wineserver fails to start under the GitHub
+# runner's Docker ("socket: Function not implemented").
+export INNO_IMAGE="docker.io/amake/innosetup@sha256:e003376ba818547275fe10c95e2a29be0f2d12d45e9eb8f205b6672dc5685bb1"
