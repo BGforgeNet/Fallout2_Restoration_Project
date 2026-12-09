@@ -12,6 +12,7 @@ env:
 jobs:
   build:
     if: github.actor != 'bgforge-hive' && github.actor != 'github-actions[bot]'
+    # ubuntu-26.04: wineserver in the Inno Setup container fails ("socket: Function not implemented").
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -107,7 +108,7 @@ jobs:
           path: ${{ env.MOD_NAME }}*.zip
 
       - name: Release
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         if: startsWith(github.ref, 'refs/tags/')
         with:
           files: |
@@ -120,7 +121,7 @@ jobs:
       # Create torrents
       - name: Release torrents
         if: startsWith(github.ref, 'refs/tags/')
-        uses: devopsx/action-torrent@18d1dfef495e73cb94093731e9e5c845653fbc11 # v1
+        uses: devopsx/action-torrent@c8f59dde14e6112d6eee08995703c06b0a1923df # v2.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           local: false

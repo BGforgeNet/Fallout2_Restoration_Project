@@ -12,8 +12,8 @@ permissions:
 
 jobs:
   snapshot:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: BGforgeNet/BGforge-MLS/actions/binary@2b54598c625611e68959ce2498c24f48dd681d9e # actions/binary/v1.0.8
+      - uses: BGforgeNet/BGforge-MLS/actions/binary@0d4582a63539dad3823cd4621f00e51f59cceeef # actions/binary/v1.1.0
