@@ -100,11 +100,11 @@
 {5001}{}{This is a reserved item. DO NOT USE.}
 {5100}{}{Dynamite}
 {5101}{}{A high explosive, consisting of nitroglycerin mixed with the absorbent substance kieselguhr. Includes a timer.}
-{5200}{}{Geiger Counter}
+{5200}{inactive_item}{Geiger Counter}
 {5201}{}{A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields.}
 {5300}{}{Mentats}
 {5301}{}{A pillbox of mind-altering chems. Increases memory related functions, and speeds other mental processes. Highly addictive.}
-{5400}{}{Stealth Boy}
+{5400}{inactive_item}{Stealth Boy}
 {5401}{}{A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other.}
 {5500}{}{Water Chip}
 {5501}{}{This is a Vault-Tec water chip. They are typically packaged in groups of five to a box.}
@@ -114,7 +114,7 @@
 {5701}{}{A miniature microphone and transmitting device.}
 {5800}{}{Tape}
 {5801}{}{A Wattz Electronics Holodisc tape. This particular tape looks to be into very poor condition.}
-{5900}{}{Motion Sensor}
+{5900}{inactive_item}{Motion Sensor}
 {5901}{}{A Wattz Electronics C-U model motion sensor. Detects the movement of biological material over a distance of meters using a tuned radar device. Having one in your inventory will also help you avoid outdoor encounters (+20% Outdoorsman skill).}
 {6000}{}{Bookcase}
 {6001}{}{A wooden bookcase.}
@@ -154,7 +154,7 @@
 {7701}{}{A Wattz Electronics Micromanipulator FingerStuff electronic lockpick. For defeating electronic locks and security devices.}
 {7800}{}{Fuzzy Painting}
 {7801}{}{An image of a singer. Obviously, very old. The image has a felt coating that is still in good condition.}
-{7900}{}{Flare}
+{7900}{inactive_item}{Flare}
 {7901}{}{A flare. Creates light for a short period of time. The paper is a little worn, but otherwise it is in good condition. Twist the top to activate it.}
 {8000}{}{First Aid Book}
 {8001}{}{A study book on the concepts and practical use of first aid skills.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Packets of seeds, used to grow plants. These are labeled as genetically modified corn seeds immune to both disease and insect infestation.}
 {56200}{}{Plant Spray}
 {56201}{}{A spray can full of a substance that kills various types of plants.}
-{56300}{}{Trigger activated dynamite}
+{56300}{inactive_item}{Trigger activated dynamite}
 {56301}{}{Unlike normal dynamite which is set by a timer, this dynamite is activated by a trigger.}
 {56400}{}{Trigger switch}
 {56401}{}{Trigger for dynamite.}

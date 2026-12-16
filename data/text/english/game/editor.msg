@@ -50,7 +50,7 @@
 {137}{}{Base:}
 {138}{}{TAG SKILLS}
 {139}{}{OPTIONAL TRAITS}
-{140}{}{You already have the maximum of} # 1
+{140}{tag_skills}{You already have the maximum of} # 1
 {141}{}{three tag skills!}               # 2
 {142}{}{You must select all tag skills}  # 1
 {143}{}{before starting the game!}       # 2

@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{Hero Female}
 {201}{}{}
-{300}{}{Villager}
+{300}{male_npc}{Villager}
 {400}{}{Villager}
 {500}{}{Radscorpion}
 {501}{}{A small mutated scorpion.}
@@ -27,59 +27,59 @@
 {1601}{}{A carnivorous plant.}
 {1700}{}{Cute Slave}
 {1800}{}{Handsome Slave}
-{1900}{}{Healthy Slave}
+{1900}{female_npc}{Healthy Slave}
 {2000}{}{Healthy Slave}
 {2100}{}{Strong Slave}
 {2200}{}{Strong Slave}
 {2300}{}{Combat Slave}
 {2400}{}{Combat Slave}
-{2500}{}{Clever Slave}
+{2500}{female_npc}{Clever Slave}
 {2600}{}{Clever Slave}
 {2700}{}{Generic Slave}
 {2800}{}{Generic Slave}
 {2900}{}{Anna}
-{3000}{}{Tough Thug}
+{3000}{male_npc}{Tough Thug}
 {3100}{}{Tough Thug}
-{3200}{}{Melee Thug}
+{3200}{male_npc}{Melee Thug}
 {3300}{}{Melee Thug}
-{3400}{}{Agile Thug}
+{3400}{male_npc}{Agile Thug}
 {3500}{}{Agile Thug}
-{3600}{}{Gun Thug}
+{3600}{male_npc}{Gun Thug}
 {3700}{}{Gun Thug}
-{3800}{}{Big Gun Thug}
+{3800}{male_npc}{Big Gun Thug}
 {3900}{}{Big Gun Thug}
-{4000}{}{Tough Guard}
+{4000}{male_npc}{Tough Guard}
 {4100}{}{Tough Guard}
 {4200}{}{Melee Guard}
 {4300}{}{Melee Guard}
 {4400}{}{Agile Guard}
 {4500}{}{Agile Guard}
-{4600}{}{Gun Guard}
+{4600}{male_npc}{Gun Guard}
 {4700}{}{Gun Guard}
-{4800}{}{Big Gun Guard}
+{4800}{male_npc}{Big Gun Guard}
 {4900}{}{Big Gun Guard}
 {5000}{}{Orphan (Male)}
 {5100}{}{Orphan (Female)}
 {5200}{}{Child (Male)}
 {5300}{}{Child (Female)}
-{5400}{}{Loser}
+{5400}{male_npc}{Loser}
 {5500}{}{Loser}
-{5600}{}{Bad Merchant}
+{5600}{male_npc}{Bad Merchant}
 {5700}{}{Bad Merchant}
-{5800}{}{Average Merchant}
+{5800}{male_npc}{Average Merchant}
 {5900}{}{Average Merchant}
-{6000}{}{Master Trader}
+{6000}{male_npc}{Master Trader}
 {6100}{}{Master Trader}
 {6200}{}{Vic}
-{6300}{}{Weak Peasant}
+{6300}{male_npc}{Weak Peasant}
 {6400}{}{Weak Peasant}
-{6500}{}{Average Peasant}
+{6500}{male_npc}{Average Peasant}
 {6600}{}{Average Peasant}
-{6700}{}{Strong Peasant}
+{6700}{male_npc}{Strong Peasant}
 {6800}{}{Strong Peasant}
 {6900}{}{Weak Melee Guard}
 {7000}{}{Weak Melee Guard}
-{7100}{}{Weak Gun Guard}
+{7100}{male_npc}{Weak Gun Guard}
 {7200}{}{Weak Gun Guard}
 {7300}{}{Repair Bot}
 {7400}{}{Repair Bot Mark II}
@@ -155,7 +155,7 @@
 {13900}{}{NCR Melee Guard}
 {14000}{}{Slaver Guard}
 {14100}{}{Slaver Overseer}
-{14200}{}{Grand Master Trader}
+{14200}{male_npc}{Grand Master Trader}
 {14300}{}{Grand Master Trader}
 {14400}{}{Tandi}
 {14500}{}{Merc}
@@ -181,7 +181,7 @@
 {16500}{}{Laddie}
 {16600}{}{Rondo}
 {16700}{}{Ranch Hand}
-{16800}{}{Ranch Hand}
+{16800}{female_npc}{Ranch Hand}
 {16900}{}{Ranch Hand}
 {17000}{}{Bouncer}
 {17100}{}{Bouncer}
@@ -228,7 +228,7 @@
 {21100}{}{Nomad- Med}
 {21200}{}{Bandit}
 {21300}{}{Bandit}
-{21400}{}{Farmer}
+{21400}{male_npc}{Farmer}
 {21500}{}{Farmer}
 {21600}{}{Mantis}
 {21700}{}{Slaver}
@@ -250,7 +250,7 @@
 {23300}{}{Wilder}
 {23400}{}{Bootlegger}
 {23500}{}{Bootlegger}
-{23600}{}{Prospector}
+{23600}{male_npc}{Prospector}
 {23700}{}{Prospector}
 {23800}{}{Raider}
 {23900}{}{Raider}
@@ -266,7 +266,7 @@
 {24900}{}{Mean Centaur}
 {25000}{}{Enclave Patrol}
 {25100}{}{Enclave Patrol}
-{25200}{}{Press Gang}
+{25200}{male_npc}{Press Gang}
 {25300}{}{Press Gang}
 {25400}{}{Mercenary}
 {25500}{}{Mercenary}
@@ -284,7 +284,7 @@
 {26700}{}{Vault 13 Man}
 {26800}{}{Vault 13 Woman}
 {26900}{}{Bridge Guardian}
-{27000}{}{Mysterious Stranger}
+{27000}{male_npc}{Mysterious Stranger}
 {27100}{}{Mysterious Stranger}
 {27200}{}{Hakeswill}
 {27300}{}{Big Jesus Mordino}
@@ -294,13 +294,13 @@
 {27700}{}{Lo Pan}
 {27800}{}{Hubologist}
 {27900}{}{Hubologist}
-{28000}{}{Mysterious Stranger}
+{28000}{male_npc}{Mysterious Stranger}
 {28100}{}{Mysterious Stranger}
-{28200}{}{Mysterious Stranger}
+{28200}{male_npc}{Mysterious Stranger}
 {28300}{}{Mysterious Stranger}
-{28400}{}{Mysterious Stranger}
+{28400}{male_npc}{Mysterious Stranger}
 {28500}{}{Mysterious Stranger}
-{28600}{}{Mysterious Stranger}
+{28600}{male_npc}{Mysterious Stranger}
 {28700}{}{Mysterious Stranger}
 {28800}{}{Pres. Bodyguard}
 {28900}{}{Deathclaw Egg}

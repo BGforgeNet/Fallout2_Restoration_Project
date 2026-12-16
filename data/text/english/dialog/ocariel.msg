@@ -32,7 +32,7 @@
 {131}{}{So why sad?}
 {132}{}{How you come here?}
 {133}{}{Got go now.}
-{134}{}{Are you a prisoner here?}
+{134}{female_addressee}{Are you a prisoner here?}
 {135}{}{Are you treated all right by the deathclaws?}
 {136}{}{Would you like to leave the vault?}
 {137}{}{So tell me, Ariel: Why are you so sad?}
