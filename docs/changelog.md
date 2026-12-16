@@ -51,9 +51,12 @@ All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unoffi
 
 ### Component updates
 
-- Updated sfall from 4.4.8 to 4.5.2. With DirectShow enabled, map music no longer plays over the ending slides and the credits song no longer loops.
-- Cassidy Head v2.1 improves lip sync for Joey Bracken's voice.
-- With Party Orders v1.18, party members no longer run to containers and play a looting animation without taking anything.
+- sfall 4.5.2
+- Cassidy Head v2.1
+- Party Orders v1.18
+- Hero Appearance v2.11
+- High Resolution Patch supplementary files (f2_res v0.7)
+- Russian audio v1.2
 
 ### Locations
 
@@ -74,9 +77,6 @@ All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unoffi
 
 ### Localizations
 
-- Hero Appearance v2.11 updates the Italian translation.
-- High Resolution Patch supplementary files (f2_res v0.7) update the Italian and Spanish translations.
-- Russian audio v1.2 improves lip sync, fixes clicks in the President's and narrator's speech, and restores a missing part of Sulik's dialogue.
 - Translations updated: Czech, French, Hungarian, Italian, Polish, Portuguese, Spanish, Swedish, Vietnamese.
 
 ## Version 34
