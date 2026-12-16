@@ -49,6 +49,14 @@
 
 All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unofficial_Patch/blob/master/docs/changelog.md#version-35).
 
+### Bundled components
+
+- sfall 4.5.2 and High Resolution Patch supplementary files (f2_res) v0.7
+- Hero Appearance v2.11 and Cassidy Head v2.1
+- Party Orders v1.18 and NPC Armor v3.8
+- HQ Music v9
+- Alternative low FPS animation fixes v0.3 (optional, installer only)
+
 ### Locations
 
 - Abbey
