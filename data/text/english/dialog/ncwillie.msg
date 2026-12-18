@@ -29,7 +29,7 @@
 {550}{}{There's a horrible odor flowing from the grave.}
 
 {600}{}{Hey!}
-{601}{}{I ken hear someome movin' round out there!}
+{601}{}{I ken hear someone movin' round out there!}
 {602}{}{Don't step onna grave! It packs the dirt in!}
 {603}{}{Quick, GET A SHOVEL!}
 {604}{}{Would somebody dig me up already? I need a drink!}

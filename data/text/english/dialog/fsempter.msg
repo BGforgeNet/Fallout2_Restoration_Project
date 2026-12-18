@@ -241,7 +241,7 @@ Warning! Uplink to CIN central Beijing server unavailable. Retrieving archived d
 #2072-4-18
 {350}{}{From: Biochemical Warfare Division
                           Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
- WD advises quarantine andisolation of endangered territories. Potential resettlement location for insurgents, terrorists
+ WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
  and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
 {351}{}{::back::}
 

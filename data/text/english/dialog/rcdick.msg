@@ -18,7 +18,7 @@
 {116}{}{Cain't hardly work enough to get the Jet I need to feel good. Mebbe' we can work somethin' out
  with New Reno, direct like. I heard that Ascorti might be workin' on that.}
 {117}{}{Let me ask you something else.}
-{118}{}{Asctorti? Who's that?}
+{118}{}{Ascorti? Who's that?}
 {119}{}{Jet? What's Jet?}
 {120}{}{I see. Goodbye.}
 {121}{}{I don't feel so good lately, and it seems like I ain't alone, neither. I tried to fly more Jet
