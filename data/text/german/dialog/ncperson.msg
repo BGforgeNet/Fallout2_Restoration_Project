@@ -131,8 +131,8 @@
 {353}{}{Ich hasse diese verdammte Stadt.}
 {354}{}{Ich bin schon zu lange in dieser Stadt.}
 {355}{}{Diese Stadt ist spitze... abgesehen von den Touristen.}
-{356}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
-{357}{}{Verkaufste mir die Frau von dir?}
+{356}{}{Diese Stadt ist toll... bis auf die Sklavenhändler.}
+{357}{}{Diese Stadt ist toll... Zuhälter und Huren ausgenommen.}
 {365}{}{Ist das eine Art Spielautomat, was da hinter dir herrennt? }
 {366}{}{Ist das ein einarmiger Bandit?}
 {367}{}{Kann dein Roboter auch Tricks? Äh... Zaubertricks, meine ich.}
@@ -179,8 +179,8 @@
 {420}{}{Ich hasse diese verdammte Stadt.}
 {421}{}{Ich bin schon zu lange in dieser Stadt.}
 {422}{}{Diese Stadt ist spitze... abgesehen von den Touristen.}
-{423}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
-{424}{}{Verkaufste mir die Frau von dir?}
+{423}{}{Diese Stadt ist toll... bis auf die Sklavenhändler.}
+{424}{}{Diese Stadt ist toll... Zuhälter und Huren ausgenommen.}
 {425}{}{Verkaufst du die Frau da?}
 {426}{}{Wie viel für die Frau, die du bei dir hast?}
 {427}{}{Die Frau die du bei dir hast ist echt hübsch.}
@@ -188,7 +188,7 @@
 {429}{}{Wie viel für das Weib das du bei dir hast?}
 {430}{}{Schaut den neuen Boss der Strasse an.}
 {431}{}{Heute nacht gibt's Action!}
-{432}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
+{432}{}{Mrs. Bishop hat einen echt süßen Arsch.}
 {450}{}{Mrs. Bishop hat wirklich einen süßen Arsch.}
 {451}{}{Wenn mir die Abstinenzler-Vereinigung noch einmal einen Vortrag hält...}
 {452}{}{Toll. Es ist einer dieser Stammestölpel.}
@@ -223,8 +223,8 @@
 {481}{}{Ich hasse diese verdammte Stadt.}
 {482}{}{Ich bin schon zu lange in dieser Stadt.}
 {483}{}{Diese Stadt ist spitze... abgesehen von den Touristen.}
-{484}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
-{485}{}{Verkaufste mir die Frau von dir?}
+{484}{}{Diese Stadt ist toll... bis auf die Sklavenhändler.}
+{485}{}{Diese Stadt ist toll... Zuhälter und Huren ausgenommen.}
 {486}{}{Könnte mal nach Downtown gehen, mal sehen ob's neue Gesichter in der Stadt gibt...}
 {487}{}{Wenn mir die Abstinenzler-Vereinigung noch einmal einen Vortrag hält...}
 {490}{}{Toll, wie du diese Enklaven-Spinner abgebrannt hast! Ganz toll!}
@@ -291,13 +291,13 @@
 {601}{}{Ich hab dich hier noch nie gesehen...}
 {602}{}{Wenn du Sklaven verkaufen willst, musste dich an die Mordinos halten.}
 {603}{}{Diese Stadt ist toll... bis auf die Sklavenhändler.}
-{604}{}{Wie ich höre, testen sie das Zeug an Sklaven nördlich von New Reno.}
+{604}{}{Zeig mir deine Ware.}
 {605}{}{Was willst du?}
 {606}{}{Ich hasse diese verdammte Stadt.}
 {607}{}{Ich bin schon zu lange in dieser Stadt.}
 {608}{}{Diese Stadt ist spitze... abgesehen von den Touristen.}
-{609}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
-{610}{}{Verkaufste mir die Frau von dir?}
+{609}{}{Diese Stadt ist toll... bis auf die Sklavenhändler.}
+{610}{}{Diese Stadt ist toll... Zuhälter und Huren ausgenommen.}
 {611}{}{Wie ich höre, testen sie das Zeug an Sklaven nördlich von New Reno.}
 {612}{}{Golgotha liegt südlich von Reno, in der Wüste.}
 {613}{}{Vielleicht bin ich arm, aber nicht im Geiste.}
@@ -336,8 +336,8 @@
 {657}{}{Ich hasse diese verdammte Stadt.}
 {658}{}{Ich bin schon zu lange in dieser Stadt.}
 {659}{}{Diese Stadt ist spitze... abgesehen von den Touristen.}
-{660}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
-{661}{}{Verkaufste mir die Frau von dir?}
+{660}{}{Diese Stadt ist toll... bis auf die Sklavenhändler.}
+{661}{}{Diese Stadt ist toll... Zuhälter und Huren ausgenommen.}
 {662}{}{Wie ich höre, testen sie das Zeug an Sklaven nördlich von New Reno.}
 {663}{}{Golgotha liegt südlich von Reno, in der Wüste.}
 {664}{}{Vielleicht bin ich arm, aber nicht im Geiste.}
@@ -373,10 +373,10 @@
 {694}{}{Die Frau die du bei dir hast ist echt hübsch.}
 {695}{}{Kann die Frau kochen? Wenn ja, nehm ich sie.}
 {696}{}{Wie viel für das Weib das du bei dir hast?}
-{697}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
+{697}{}{Mrs. Bishop hat einen echt süßen Arsch.}
 {700}{}{Heute nacht gibt's Action!}
 {701}{}{Ich muss raus aus dieser Stadt.}
-{702}{}{Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden.}
+{702}{}{Mrs. Bishop hat einen echt süßen Arsch.}
 {703}{}{Wie ich höre, testen sie das Zeug an Sklaven nördlich von New Reno.}
 {704}{}{Golgotha liegt südlich von Reno, in der Wüste.}
 {705}{}{Vielleicht bin ich arm, aber nicht im Geiste.}

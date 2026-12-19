@@ -17,8 +17,8 @@ Tem apenas informações médicas relatando anatomia, doenças conhecidas, trata
 {114}{}{Pesquisar por arquivos que mencionam a GECK.}
 {115}{}{Pesquisar na base de dados médica por alguma coisa interessante.}
 {116}{}{Deslogar do terminal.}
-{117}{}{Você não encontrou nenhuma mensão sobre as Vaults na base de dados.
-Tem apenas informações médicas relatando anatomia, doenças conhecidas, tratamentos, remédios e implantes.}
+{117}{}{Você não encontrou nenhuma menção à GECK na base de dados.
+Há apenas informações médicas sobre anatomia, doenças conhecidas, tratamentos, medicamentos e implantes.}
 {118}{}{Pesquisar arquivos de localização das Vaults.}
 {119}{}{Pesquisar na base de dados médica por alguma coisa interessante.}
 {120}{}{Deslogar do terminal.}

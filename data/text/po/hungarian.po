@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2025-12-20 13:18+0000\n"
 "Last-Translator: Gell Zoli <zoltan.gellerfy@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -223500,15 +223500,18 @@ msgstr ""
 msgid "RadAway Addiction"
 msgstr "RadAway függőség"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Nagy távolságú fegyver"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Pontos fegyver"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Páncéltörő fegyver"
 
@@ -223516,7 +223519,8 @@ msgstr "Páncéltörő fegyver"
 msgid "Weapon Knockback"
 msgstr "Fegyver-visszarúgás"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Erőpáncél"
 
@@ -223524,27 +223528,33 @@ msgstr "Erőpáncél"
 msgid "Combat Armor"
 msgstr "Harci páncél"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Távcsöves fegyver"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Gyorsabb újratöltés"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Éjjellátós fegyver"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Tüzes fegyver"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Fejlesztett páncél I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Fejlesztett páncél II"
 
@@ -223560,7 +223570,8 @@ msgstr "Jet-ellenszer"
 msgid "Tragic Addiction"
 msgstr "Vasútállomás"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Páncél karizma"
 
@@ -223740,7 +223751,8 @@ msgstr "Autodoki által lecsökkent életerő II"
 msgid "Expert Excrement Expeditor"
 msgstr "Szakavatott ürülékkutató"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Fegyver általi kiütés"
 
@@ -223990,6 +224002,46 @@ msgstr "Szédülsz."
 msgid "You feel nauseous."
 msgstr "Émelyegsz."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Nagy távolságú fegyver"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Pontos fegyver"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Páncéltörő fegyver"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Erőpáncél"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Távcsöves fegyver"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Gyorsabb újratöltés"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Éjjellátós fegyver"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Tüzes fegyver"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Fejlesztett páncél I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Fejlesztett páncél II"
+
 #: game/perk.msg:1171
 msgid "Everything is moving so slowly... you need to get some more Jet, right NOW!"
 msgstr "Minden olyan lassan mozog... kellene még egy kis Jet, AZONNAL!"
@@ -223997,6 +224049,10 @@ msgstr "Minden olyan lassan mozog... kellene még egy kis Jet, AZONNAL!"
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Égető vágyat érzel egy újabb Tragic kártyacsomag felnyitására."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Páncél karizma"
 
 #: game/perk.msg:1174
 msgid "You have the knowledge of how to skin geckos properly to get their hides."
@@ -224187,6 +224243,10 @@ msgstr "Az autodoki rendszeres használata tovább csökkentette az életpontjai
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "Ez a képesség talán még a nyelvezeteden is meglátszik majd!"
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Fegyver általi kiütés"
 
 #: game/perk.msg:1219
 msgid "The good thing is that everyone around you has more critical failures in combat. The bad thing is that you do too!"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2026-02-27 02:40+0000\n"
 "Last-Translator: Filippe Paganotto <filippef@msn.com>\n"
 "Language-Team: Portuguese <https://hive.bgforge.net/projects/fallout/rp/pt/>\n"
@@ -249054,9 +249054,9 @@ msgid ""
 "archives relating to\n"
 " anatomy, known diseases, treatments, drugs, and implants."
 msgstr ""
-"Você não encontrou nenhuma mensão sobre as Vaults na base de dados.\n"
-"Tem apenas informações médicas relatando anatomia, doenças conhecidas, "
-"tratamentos, remédios e implantes."
+"Você não encontrou nenhuma menção à GECK na base de dados.\n"
+"Há apenas informações médicas sobre anatomia, doenças conhecidas, "
+"tratamentos, medicamentos e implantes."
 
 #: dialog/vimedcom.msg:118
 msgid "Search the archives for any mention of the Vaults."
@@ -273260,7 +273260,7 @@ msgstr "Raro"
 
 #: game/options.msg:212
 msgid "Brief"
-msgstr "Sempre"
+msgstr "Breve"
 
 #: game/options.msg:213
 msgid "Targeting Only"
@@ -273552,15 +273552,18 @@ msgstr "Viciado em Psycho"
 msgid "RadAway Addiction"
 msgstr "Viciado em RadAway"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Arma de longo alcance"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Precisao da arma"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Penetracao da arma"
 
@@ -273568,7 +273571,8 @@ msgstr "Penetracao da arma"
 msgid "Weapon Knockback"
 msgstr "Recuo da arma"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Powered Armor"
 
@@ -273576,27 +273580,33 @@ msgstr "Powered Armor"
 msgid "Combat Armor"
 msgstr "Armadura de Combate"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Alcance telescopica da arma"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Recarregamento rapido da arma"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Visao noturna da arma"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Arma Lança Chamas"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Armadura Avançada I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Armadura Avançada II"
 
@@ -273608,7 +273618,8 @@ msgstr "Viciado em jet"
 msgid "Tragic Addiction"
 msgstr "Viciado em Tragic"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Armadura de Carisma"
 
@@ -273788,7 +273799,8 @@ msgstr "HP diminuido por Auto-Doc II"
 msgid "Expert Excrement Expeditor"
 msgstr "Especialista em manusear excremento"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Melhora em nocaute com arma"
 
@@ -274297,6 +274309,46 @@ msgstr "Voce se sente tonto."
 msgid "You feel nauseous."
 msgstr "Voce sente nauseas."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Arma de longo alcance"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Precisao da arma"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Penetracao da arma"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Powered Armor"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Alcance telescopica da arma"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Recarregamento rapido da arma"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Visao noturna da arma"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Arma Lança Chamas"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Armadura Avançada I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Armadura Avançada II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -274305,6 +274357,10 @@ msgstr "Tudo esta se movendo tão devagar... você precisa de mais um jet, AGORA
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Voce sente um desejo forte de abrir outra caixa de cartas de Tragic."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Armadura de Carisma"
 
 #: game/perk.msg:1174
 msgid ""
@@ -274580,6 +274636,10 @@ msgstr ""
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "Voce pode recolher merda como o melhor."
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Melhora em nocaute com arma"
 
 #: game/perk.msg:1219
 msgid ""
@@ -294115,7 +294175,7 @@ msgstr "Um grupo de plantas de esporo."
 
 #: game/worldmap.msg:3315 game/worldmap.msg:3368 game/worldmap.msg:3415
 msgid "A group of pig rats."
-msgstr "Um grupo de ratos toupeira."
+msgstr "Um grupo de ratos-porco."
 
 #: game/worldmap.msg:3316 game/worldmap.msg:3369 game/worldmap.msg:3416
 msgid "A group of rats."
@@ -294135,7 +294195,7 @@ msgstr "Um grupo de caçadores lutando contra alguns radscorpions."
 
 #: game/worldmap.msg:3320 game/worldmap.msg:3373 game/worldmap.msg:3420
 msgid "A small group of pig rats."
-msgstr "Um pequeno grupo de ratos toupeira."
+msgstr "Um pequeno grupo de ratos-porco."
 
 #: game/worldmap.msg:3321 game/worldmap.msg:3374 game/worldmap.msg:3421
 msgid "A small group of radscorpions."
@@ -294428,11 +294488,11 @@ msgstr "Alguns caçadores lutando contra alguns radscorpions."
 
 #: game/worldmap.msg:3579 game/worldmap.msg:3626
 msgid "Some trappers attacking some pig rats."
-msgstr "Alguns caçadores atacando alguns ratos toupeira."
+msgstr "Alguns caçadores atacando alguns ratos-porco."
 
 #: game/worldmap.msg:3580 game/worldmap.msg:3627
 msgid "Some farmers rooting out an infestation of pig rats."
-msgstr "Alguns fazendeiros eliminando uma infestação de ratos toupeira."
+msgstr "Alguns fazendeiros eliminando uma infestação de ratos-porco."
 
 #: game/worldmap.msg:3581 game/worldmap.msg:3628 game/worldmap.msg:3973
 #: game/worldmap.msg:6616 game/worldmap.msg:6669
@@ -294499,11 +294559,11 @@ msgstr "Alguns geckos dourados."
 
 #: game/worldmap.msg:3676
 msgid "Some trappers fighting some molerats and pig rats."
-msgstr "Alguns caçadores lutando contra alguns ratos toupeira."
+msgstr "Alguns caçadores lutando contra ratos-toupeira e ratos-porco."
 
 #: game/worldmap.msg:3677
 msgid "A merchant party fending off some molerats and pig rats."
-msgstr "Um grupo de comerciantes afastando alguns ratos toupeira."
+msgstr "Um grupo de comerciantes se defendendo de ratos-toupeira e ratos-porco."
 
 #: game/worldmap.msg:3703 game/worldmap.msg:3750 game/worldmap.msg:4003
 #: game/worldmap.msg:4065
@@ -294786,7 +294846,7 @@ msgstr "Alguns ratos toupeira mutantes."
 
 #: game/worldmap.msg:4213 game/worldmap.msg:4251
 msgid "Some mutated pig rats."
-msgstr "Alguns ratos toupeira mutantes."
+msgstr "Alguns ratos-porco mutantes."
 
 #: game/worldmap.msg:4215 game/worldmap.msg:4253
 msgid "A hermit and some dogs fighting mutated molerats."
@@ -294798,7 +294858,7 @@ msgstr "Um eremita afastando alguns cães selvagens."
 
 #: game/worldmap.msg:4217 game/worldmap.msg:4264
 msgid "A hermit fending off some mutated pig rats."
-msgstr "Um eremita afastando alguns ratos toupeira mutantes."
+msgstr "Um eremita afastando alguns ratos-porco mutantes."
 
 #: game/worldmap.msg:4218 game/worldmap.msg:4265
 msgid "A hermit with some dogs fighting mutated molerats."
@@ -294806,8 +294866,7 @@ msgstr "Um eremita com alguns cães lutando contra ratos toupeira mutantes."
 
 #: game/worldmap.msg:4219 game/worldmap.msg:4266
 msgid "Some mutated molerats fighting some mutated pig rats."
-msgstr ""
-"Alguns ratos toupeira mutantes lutando contra outros ratos toupeira mutantes."
+msgstr "Alguns ratos-toupeira mutantes lutando contra ratos-porco mutantes."
 
 #: game/worldmap.msg:4220 game/worldmap.msg:4267
 msgid "Some mutated molerats fighting some spore plants."
@@ -294815,7 +294874,7 @@ msgstr "Alguns ratos toupeira mutantes lutando contra algumas plantas esporos."
 
 #: game/worldmap.msg:4221 game/worldmap.msg:4268
 msgid "Some mutated pig rats fighting some wild dogs."
-msgstr "Alguns ratos toupeira mutantes lutando contra alguns cães selvagens."
+msgstr "Alguns ratos-porco mutantes lutando contra alguns cães selvagens."
 
 #: game/worldmap.msg:4222 game/worldmap.msg:4269 game/worldmap.msg:4575
 #: game/worldmap.msg:4622
@@ -294872,7 +294931,7 @@ msgstr "Alguns ghouls loucos. "
 
 #: game/worldmap.msg:4416 game/worldmap.msg:4469
 msgid "A bunch of mutated pig rats."
-msgstr "Um monte de ratos toupeira mutantes."
+msgstr "Um monte de ratos-porco mutantes."
 
 #: game/worldmap.msg:4417 game/worldmap.msg:4470
 msgid "A pack of mutated rats."

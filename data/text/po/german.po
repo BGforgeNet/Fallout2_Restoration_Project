@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2025-01-01 14:40+0000\n"
 "Last-Translator: None <pseudohalogen@proton.me>\n"
 "Language-Team: German <https://hive.bgforge.net/projects/fallout/rp/de/>\n"
@@ -108828,7 +108828,7 @@ msgstr "Nicht schlecht. Ich wünschte, ich hätte auch einen Fuß in der Tür vo
 
 #: dialog/ncbismen.msg:357
 msgid "Any tips for a fella like me?"
-msgstr "Soll ich dir irgendwas holen, Boss?"
+msgstr "Haste 'nen Tipp für einen wie mich?"
 
 #: dialog/ncbismen.msg:358
 msgid "Family Bishop's been good to me."
@@ -129311,12 +129311,12 @@ msgstr "Diese Stadt ist spitze... abgesehen von den Touristen."
 #: dialog/ncperson.msg:356 dialog/ncperson.msg:423 dialog/ncperson.msg:484
 #: dialog/ncperson.msg:609 dialog/ncperson.msg:660
 msgid "This town's great... except for the slavers."
-msgstr "Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden."
+msgstr "Diese Stadt ist toll... bis auf die Sklavenhändler."
 
 #: dialog/ncperson.msg:357 dialog/ncperson.msg:424 dialog/ncperson.msg:485
 #: dialog/ncperson.msg:610 dialog/ncperson.msg:661
 msgid "This town's great... except for the pimps and whores."
-msgstr "Verkaufste mir die Frau von dir?"
+msgstr "Diese Stadt ist toll... Zuhälter und Huren ausgenommen."
 
 #: dialog/ncperson.msg:375 dialog/ncprosti.msg:465 dialog/ncwritee.msg:295
 msgid "Tell me that ain't a mutant."
@@ -129429,7 +129429,7 @@ msgstr "Heute nacht gibt's Action!"
 
 #: dialog/ncperson.msg:432 dialog/ncperson.msg:697 dialog/ncperson.msg:702
 msgid "Mrs. Bishop shore got a sweet ass."
-msgstr "Hör zu, ich hab jetzt gerade keine Zeit, mit dir zu reden."
+msgstr "Mrs. Bishop hat einen echt süßen Arsch."
 
 #: dialog/ncperson.msg:450
 msgid "Mrs. Bishop's shore got a sweet ass."
@@ -129545,7 +129545,7 @@ msgstr "Diese Stadt ist toll... bis auf die Sklavenhändler."
 
 #: dialog/ncperson.msg:604
 msgid "Show me your stock."
-msgstr "Wie ich höre, testen sie das Zeug an Sklaven nördlich von New Reno."
+msgstr "Zeig mir deine Ware."
 
 #: dialog/ncperson.msg:605
 msgid "If you're looking to sell slaves, check with the Mordinos."
@@ -135305,7 +135305,8 @@ msgstr "Wo hast du gelernt, so zu kämpfen? Du bist ja teuflisch gut."
 
 #: dialog/ncsalmen.msg:286
 msgid "You know, Family Salvatore could really use someone like you."
-msgstr "Hey, Champ! Dein letzter Kampf war toll!"
+msgstr ""
+"Weißt du, die Familie Salvatore könnte jemanden wie dich gut gebrauchen."
 
 #: dialog/ncsalmen.msg:287
 msgid "You should talk to Mason about a job."
@@ -224029,15 +224030,18 @@ msgstr "Psycho-Sucht"
 msgid "RadAway Addiction"
 msgstr "RadAway-Sucht"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Waffen - Reichweite"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Waffen - Genauigkeit"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Waffen - Durchschlagskraft"
 
@@ -224045,7 +224049,8 @@ msgstr "Waffen - Durchschlagskraft"
 msgid "Weapon Knockback"
 msgstr "Waffen - Rückstoß"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Powerrüstung"
 
@@ -224053,27 +224058,33 @@ msgstr "Powerrüstung"
 msgid "Combat Armor"
 msgstr "Kampfrüstung"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Waffe Reichweite Visier"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Waffe Schnell Nachladen"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Waffe Nachtsicht"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Waffe Flammenwerfer"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Rüstung - Erweitert I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Rüstung - Erweitert II"
 
@@ -224085,7 +224096,8 @@ msgstr "Jet-Sucht"
 msgid "Tragic Addiction"
 msgstr "Tragic-Sucht"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Rüstung - Charisma"
 
@@ -224265,7 +224277,8 @@ msgstr "Durch Auto-Doc gesenkte Trefferpunkte II"
 msgid "Expert Excrement Expeditor"
 msgstr "Experten-Exkrementschleuder"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Durch Waffen verbesserter K.o."
 
@@ -224509,6 +224522,46 @@ msgstr "Du bist benommen."
 msgid "You feel nauseous."
 msgstr "Dir ist übel."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Waffen - Reichweite"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Waffen - Genauigkeit"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Waffen - Durchschlagskraft"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Powerrüstung"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Waffe Reichweite Visier"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Waffe Schnell Nachladen"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Waffe Nachtsicht"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Waffe Flammenwerfer"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Rüstung - Erweitert I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Rüstung - Erweitert II"
+
 #: game/perk.msg:1171
 msgid "Everything is moving so slowly... you need to get some more Jet, right NOW!"
 msgstr "Alles ist so zäh und langsam... du brauchst noch etwas Jet, und zwar JETZT!"
@@ -224516,6 +224569,10 @@ msgstr "Alles ist so zäh und langsam... du brauchst noch etwas Jet, und zwar JE
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Du fühlst das brennende Verlangen, noch eine Schachtel tragische Karten zu öffnen."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Rüstung - Charisma"
 
 #: game/perk.msg:1174
 msgid "You have the knowledge of how to skin geckos properly to get their hides."
@@ -224694,6 +224751,10 @@ msgstr "Deine Trefferpunkte sind aufgrund wiederholter Verwendung des Auto-Doc e
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "Im Schwafeln übertrifft dich so schnell keiner."
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Durch Waffen verbesserter K.o."
 
 #: game/perk.msg:1219
 msgid "The good thing is that everyone around you has more critical failures in combat. The bad thing is that you do too!"

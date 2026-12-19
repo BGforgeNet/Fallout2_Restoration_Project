@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
@@ -237291,15 +237291,18 @@ msgstr ""
 msgid "RadAway Addiction"
 msgstr ""
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr ""
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr ""
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr ""
 
@@ -237307,7 +237310,8 @@ msgstr ""
 msgid "Weapon Knockback"
 msgstr ""
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr ""
 
@@ -237315,27 +237319,33 @@ msgstr ""
 msgid "Combat Armor"
 msgstr ""
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr ""
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr ""
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr ""
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr ""
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr ""
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr ""
 
@@ -237347,7 +237357,8 @@ msgstr ""
 msgid "Tragic Addiction"
 msgstr ""
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr ""
 
@@ -237527,7 +237538,8 @@ msgstr ""
 msgid "Expert Excrement Expeditor"
 msgstr ""
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr ""
 
@@ -237901,6 +237913,46 @@ msgstr ""
 msgid "You feel nauseous."
 msgstr ""
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr ""
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr ""
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr ""
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr ""
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr ""
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr ""
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr ""
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr ""
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr ""
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr ""
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -237908,6 +237960,10 @@ msgstr ""
 
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
+msgstr ""
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
 msgstr ""
 
 #: game/perk.msg:1174
@@ -238132,6 +238188,10 @@ msgstr ""
 
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
+msgstr ""
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
 msgstr ""
 
 #: game/perk.msg:1219

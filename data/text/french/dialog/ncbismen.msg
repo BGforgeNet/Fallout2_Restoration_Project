@@ -67,8 +67,8 @@
 {325}{}{T'as vu le combat hier soir ?}
 {326}{}{Il faut aimer Reno...}
 {330}{}{Je croyais que le Président était un mythe, une sorte de père Fouettard pour faire peur aux enfants.}
-{331}{}{New Reno a été conçu par Chris Avellone, le scénario est de Tom French. Le bruit court qu'ils vont bientôt se marier.}
-{332}{}{J'ai entendu dire que tu avais esquinté l'Enclave au Sud. C'est courageux.}
+{331}{}{T'as l'air d'avoir traversé l'enfer. Détends-toi un peu, tu l'as bien mérité.}
+{332}{}{Ils voulaient répandre un nouveau virus dans l'air ? Les salauds. J'espère que t'en as descendu quelques-uns pour moi.}
 {333}{}{Tu devrais recommencer avec un nouveau type de personnage.}
 {334}{}{Tu dois avoir de sacrés muscles pour vaincre l'Enclave comme tu l'as fait !}
 {335}{}{Tu te fais les derniers points d'expérience disponible, hein ? Me tue pas, je ne vaux rien, mon équipement non plus.}
@@ -84,7 +84,7 @@
 {354}{}{Si tu vois "Tommy Les Boules", évite d'encombrer son chemin.}
 {355}{}{Tu passeras le bonjour à John de ma part !}
 {356}{}{Pas mal, tes fringues ! Moi aussi j'aimerais être dans les petits papiers du patron.}
-{357}{}{Je peux t'apporter quelque chose, patron ?}
+{357}{}{T'aurais un conseil pour un type comme moi ?}
 {358}{}{John Bishop m'a toujours aidé.}
 {359}{}{John Bishop va bientôt dominer la ville.}
 {360}{}{Tout a été plutôt calme aujourd'hui.}
@@ -137,7 +137,7 @@
 {415}{}{Tu as l'air mortel mon chou.}
 {416}{}{Dame fortune risque de devenir jalouse si tu continues de venir par ici.}
 {420}{}{Quoi de neuf à La Fosse ?}
-{421}{}{A quel taux s'échangent les esclaves ces jours-ci ?}
+{421}{}{Ça t'a fait mal quand on t'a marqué au fer rouge ?}
 {422}{}{Je comptais devenir esclavagiste, mais j'aime pas voyager.}
 {423}{}{Tu cherches les Etables ? C'est là qu'ils stockent la plupart des esclaves.}
 {424}{}{Devenir un membre de la famille Bishop est le meilleur moyen de dominer New Reno.}

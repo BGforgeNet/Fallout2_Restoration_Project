@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2026-10-13 15:18+0000\n"
 "Last-Translator: Andrea Bordoni <a.bordoni85@yahoo.it>\n"
 "Language-Team: Italian <https://hive.bgforge.net/projects/fallout/rp/it/>\n"
@@ -274262,15 +274262,18 @@ msgstr "Dipendenza da Psycho"
 msgid "RadAway Addiction"
 msgstr "Dipendenza da RadAway"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Arma a lungo raggio"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Arma precisa"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Penetrazione dell'arma"
 
@@ -274278,7 +274281,8 @@ msgstr "Penetrazione dell'arma"
 msgid "Weapon Knockback"
 msgstr "Rinculo dell'arma"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Powered Armor"
 
@@ -274286,27 +274290,33 @@ msgstr "Powered Armor"
 msgid "Combat Armor"
 msgstr "Armatura da Combattimento"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Portata con Mirino"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Ricarica rapida dell'arma"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Puntamento Notturno"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Arma incendiaria"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Armatura avanzata I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Armatura avanzata II"
 
@@ -274318,7 +274328,8 @@ msgstr "Dipendenza da Jet"
 msgid "Tragic Addiction"
 msgstr "Dipendenza da Tragic"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Armatura Carisma"
 
@@ -274498,7 +274509,8 @@ msgstr "Punti Vita Diminuiti dall'Autodoc II"
 msgid "Expert Excrement Expeditor"
 msgstr "Spalatore di Letame Esperto"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Colpo da KO potenziato"
 
@@ -275017,6 +275029,46 @@ msgstr "Ti gira la testa."
 msgid "You feel nauseous."
 msgstr "Ti viene da vomitare."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Arma a lungo raggio"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Arma precisa"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Penetrazione dell'arma"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Powered Armor"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Portata con Mirino"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Ricarica rapida dell'arma"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Puntamento Notturno"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Arma incendiaria"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Armatura avanzata I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Armatura avanzata II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -275026,6 +275078,10 @@ msgstr ""
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Senti l'ardente desiderio di aprire un'altra scatola di carte Tragic."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Armatura Carisma"
 
 #: game/perk.msg:1174
 msgid ""
@@ -275309,6 +275365,10 @@ msgstr ""
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "La tua abilita' nello spalare merda e' leggendaria."
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Colpo da KO potenziato"
 
 #: game/perk.msg:1219
 msgid ""

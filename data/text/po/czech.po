@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2026-08-22 14:46+0000\n"
 "Last-Translator: alium <info@aloisnespor.info>\n"
 "Language-Team: Czech <https://hive.bgforge.net/projects/fallout/rp/cs/>\n"
@@ -202435,11 +202435,11 @@ msgstr "%s jsi byl kriticky zasažen %s a ztratil %d bodů zdraví"
 
 #: game/combat.msg:512
 msgid "%s were hit in %s for %d hit points"
-msgstr "Zásah do: %s. Zasaženo: %s. Ztráta %d bodů zdraví"
+msgstr "%s jsi byl zasažen %s a ztratil %d bodů zdraví"
 
 #: game/combat.msg:513
 msgid "%s were hit for %d hit points"
-msgstr "Cíl %s byl zasažen a ztratil %d bodů zdraví"
+msgstr "%s jsi byl zasažen a ztratil %d bodů zdraví"
 
 #: game/combat.msg:514
 msgctxt "male_pc"
@@ -214758,53 +214758,63 @@ msgstr "Závislost na Psycho"
 msgid "RadAway Addiction"
 msgstr "Závislost na RadAway"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
-msgstr "Zbraň s dlouhým dosahem. Šance na zásah zvýšena o (VN-2)*8"
+msgstr "Zbraň s dlouhým dosahem"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
-msgstr "Přesnost zbraně. Šance na zásah zvýšena o 20%."
+msgstr "Přesnost zbraně"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
-msgstr "Penetrace zbraně. Snižuje TZ o 80%."
+msgstr "Penetrace zbraně"
 
 #: game/perk.msg:162 game/perk.msg:1162
 msgid "Weapon Knockback"
 msgstr "Zbraň nepřítele povalí."
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
-msgstr "Energo zbroj. +3 SÍ +30 Odol. p. radiaci (možné další efekty)"
+msgstr "Energo zbroj"
 
 #: game/perk.msg:164 game/perk.msg:1164 game/pro_item.msg:1700
 msgid "Combat Armor"
 msgstr "Kevlarová zbroj"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
-msgstr "Zbraň s optikou. Šance na zásah zvýšena o (VN-2)*12."
+msgstr "Zbraň s optikou"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
-msgstr "Zbraň s rychlonabíječem. Nabíjení trvá pouze jeden Akční bod (namísto dvou)."
+msgstr "Zbraň s rychlonabíječem"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
-msgstr "Zbraň s infrahledem. Odstraňuje penalizaci šance na zásah ve tmě."
+msgstr "Zbraň s infrahledem"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
-msgstr "Zbraň nepřítele zapálí. Zaručeně zobrazí tu nejbrutálnější animaci smrti."
+msgstr "Zbraň nepřítele zapálí"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
-msgstr "Zdokonalená zbroj I. +4 SÍ +60 Odol. p. radiaci (možné další efekty)"
+msgstr "Zdokonalená zbroj I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
-msgstr "Zdokonalená zbroj II. +4 SÍ + 75 Odol. p. radiaci (možné další efekty)"
+msgstr "Zdokonalená zbroj II"
 
 #: game/perk.msg:171
 msgid "Jet Addiction"
@@ -214814,9 +214824,10 @@ msgstr "Závislost na Jetu"
 msgid "Tragic Addiction"
 msgstr "Závislost na hře Tragic"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
-msgstr "Zbroj přidává +2 CH. (not used by any armor)."
+msgstr "Zbroj přidává charisma"
 
 #: game/perk.msg:174
 msgid "Gecko Skinning"
@@ -214994,9 +215005,10 @@ msgstr "Snížení hit bodů AutoDokem II"
 msgid "Expert Excrement Expeditor"
 msgstr "Expert Expedice Exkrementů"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
-msgstr "Zbraň nepřítele omráčí. All critical hits cause knockout in addition to their regular effects. Characters with 9 ST have a 1% chance of causing knockout on a regular hit. Characters with 10 ST have a 2% chance of causing knockout on a regular hit. Not used by any weapons in the unmodded game."
+msgstr "Zbraň nepřítele omráčí"
 
 #: game/perk.msg:219 game/trait.msg:109
 msgid "Jinxed"
@@ -215238,6 +215250,48 @@ msgstr "Motá se ti hlava."
 msgid "You feel nauseous."
 msgstr "Zvedá se ti žaludek."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Zbraň s dlouhým dosahem. Šance na zásah zvýšena o (VN-2)*8"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Přesnost zbraně. Šance na zásah zvýšena o 20%."
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Penetrace zbraně. Snižuje TZ o 80%."
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Energo zbroj. +3 SÍ +30 Odol. p. radiaci (možné další efekty)"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Zbraň s optikou. Šance na zásah zvýšena o (VN-2)*12."
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr ""
+"Zbraň s rychlonabíječem. Nabíjení trvá pouze jeden Akční bod (namísto dvou)."
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Zbraň s infrahledem. Odstraňuje penalizaci šance na zásah ve tmě."
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr ""
+"Zbraň nepřítele zapálí. Zaručeně zobrazí tu nejbrutálnější animaci smrti."
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Zdokonalená zbroj I. +4 SÍ +60 Odol. p. radiaci (možné další efekty)"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Zdokonalená zbroj II. +4 SÍ + 75 Odol. p. radiaci (možné další efekty)"
+
 #: game/perk.msg:1171
 msgid "Everything is moving so slowly... you need to get some more Jet, right NOW!"
 msgstr "Všechno se pohybuje tak pomalu... potřebuješ si vzít další Jet, teď HNED!"
@@ -215245,6 +215299,10 @@ msgstr "Všechno se pohybuje tak pomalu... potřebuješ si vzít další Jet, te
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Cítíš neodolatelné nutkání otevřít další krabičku \"Tragic\" karet."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Zbroj přidává +2 CH. (not used by any armor)."
 
 #: game/perk.msg:1174
 msgid "You have the knowledge of how to skin geckos properly to get their hides."
@@ -215423,6 +215481,14 @@ msgstr "Opakovaným používáním AutoDoku se ti ještě o trochu snížilo cel
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "Přijde-li na kydání hnoje, můžeš se směle postavit po bok těm nejlepším kydačům."
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr ""
+"Zbraň nepřítele omráčí. All critical hits cause knockout in addition to "
+"their regular effects. Characters with 9 ST have a 1% chance of causing "
+"knockout on a regular hit. Characters with 10 ST have a 2% chance of causing "
+"knockout on a regular hit. Not used by any weapons in the unmodded game."
 
 #: game/perk.msg:1219
 msgid "The good thing is that everyone around you has more critical failures in combat. The bad thing is that you do too!"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2026-10-30 23:38+0000\n"
 "Last-Translator: HawK <hawkeye.falloutgen@gmail.com>\n"
 "Language-Team: French <https://hive.bgforge.net/projects/fallout/rp/fr/>\n"
@@ -134447,15 +134447,15 @@ msgid ""
 "You look like you've been through hell and back. Relax a little. You deserve "
 "it."
 msgstr ""
-"New Reno a été conçu par Chris Avellone, le scénario est de Tom French. Le "
-"bruit court qu'ils vont bientôt se marier."
+"T'as l'air d'avoir traversé l'enfer. Détends-toi un peu, tu l'as bien mérité."
 
 #: dialog/ncbismen.msg:332
 msgid ""
 "They were gonna dump some new virus into the air? Bastards. Hope you shot a "
 "few for me."
 msgstr ""
-"J'ai entendu dire que tu avais esquinté l'Enclave au Sud. C'est courageux."
+"Ils voulaient répandre un nouveau virus dans l'air ? Les salauds. J'espère "
+"que t'en as descendu quelques-uns pour moi."
 
 #: dialog/ncbismen.msg:333
 msgid "You might want to replay the game as a different character."
@@ -134530,7 +134530,7 @@ msgstr ""
 
 #: dialog/ncbismen.msg:357
 msgid "Any tips for a fella like me?"
-msgstr "Je peux t'apporter quelque chose, patron ?"
+msgstr "T'aurais un conseil pour un type comme moi ?"
 
 #: dialog/ncbismen.msg:358
 msgid "Family Bishop's been good to me."
@@ -134744,7 +134744,7 @@ msgstr "Quoi de neuf à La Fosse ?"
 
 #: dialog/ncbismen.msg:421
 msgid "That slaver brand hurt when you got it?"
-msgstr "A quel taux s'échangent les esclaves ces jours-ci ?"
+msgstr "Ça t'a fait mal quand on t'a marqué au fer rouge ?"
 
 #: dialog/ncbismen.msg:422
 msgid "I thought about becoming a slaver, but I hate all the traveling."
@@ -272312,7 +272312,7 @@ msgstr "Rapide"
 
 #: game/options.msg:219
 msgid "Always"
-msgstr "Rapide"
+msgstr "Toujours"
 
 #: game/options.msg:220
 msgid "Lots"
@@ -272580,15 +272580,18 @@ msgstr "Dépendance au Psycho"
 msgid "RadAway Addiction"
 msgstr "Dépendance à l'Anti-Rad"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Armes à longue portée"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Armes de précision"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Armes pénétrantes"
 
@@ -272596,7 +272599,8 @@ msgstr "Armes pénétrantes"
 msgid "Weapon Knockback"
 msgstr "Armes contondantes (Pousser)"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "SuperArmure"
 
@@ -272604,27 +272608,33 @@ msgstr "SuperArmure"
 msgid "Combat Armor"
 msgstr "Armure de combat"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Arme à lunette"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Arme à recharge rapide"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Arme avec viseur de nuit"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Arme lance-flamme (Torche Humaine)"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Armure avancée I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Armure avancée II"
 
@@ -272636,7 +272646,8 @@ msgstr "Dépendance au Jet"
 msgid "Tragic Addiction"
 msgstr "Dépendance aux cartes Tragic"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Charisme d'armure"
 
@@ -272816,7 +272827,8 @@ msgstr "PI réduits par l'autodoc II"
 msgid "Expert Excrement Expeditor"
 msgstr "Expéditeur d'Excréments Expert"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Chances de K.O accrues avec l'utilisation d'une arme."
 
@@ -273336,6 +273348,46 @@ msgstr "Tu as la tête qui tourne."
 msgid "You feel nauseous."
 msgstr "Tu as la nausée."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Armes à longue portée"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Armes de précision"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Armes pénétrantes"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "SuperArmure"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Arme à lunette"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Arme à recharge rapide"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Arme avec viseur de nuit"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Arme lance-flamme (Torche Humaine)"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Armure avancée I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Armure avancée II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -273347,6 +273399,10 @@ msgstr ""
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr ""
 "Tu ressens une envie irrépressible d'ouvrir une autre boîte de cartes Tragic."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Charisme d'armure"
 
 #: game/perk.msg:1174
 msgid ""
@@ -273618,6 +273674,10 @@ msgstr ""
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "Tu sais sortir des bouses comme les meilleurs."
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Chances de K.O accrues avec l'utilisation d'une arme."
 
 #: game/perk.msg:1219
 msgid ""

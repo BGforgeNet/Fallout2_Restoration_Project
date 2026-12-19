@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2025-08-23 00:48+0000\n"
 "Last-Translator: anonymous <hive@bgforge.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -267268,7 +267268,7 @@ msgstr "Храм Ши"
 
 #: game/map.msg:646
 msgid "Brotherhood Base"
-msgstr "Храм Ши"
+msgstr "База Братства"
 
 #: game/map.msg:654
 msgid "Second Floor"
@@ -268397,15 +268397,18 @@ msgstr "Привыкание к Психо"
 msgid "RadAway Addiction"
 msgstr "Привыкание к антирадину"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Снайперский выстрел"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Точный прицел"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Увеличенная бронебойность"
 
@@ -268413,7 +268416,8 @@ msgstr "Увеличенная бронебойность"
 msgid "Weapon Knockback"
 msgstr "Оружие отбрасывает врага"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Усиленная броня"
 
@@ -268421,27 +268425,33 @@ msgstr "Усиленная броня"
 msgid "Combat Armor"
 msgstr "Боевая броня"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Оптический прицел"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Скоростная перезарядка"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Прицел ночного видения"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Горячий парень"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Улучшенная броня I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Улучшенная броня II"
 
@@ -268453,7 +268463,8 @@ msgstr "Привыкание к винту"
 msgid "Tragic Addiction"
 msgstr "Привыкание к Трэджику"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Внушительность брони"
 
@@ -268633,7 +268644,8 @@ msgstr "Авто-док понизил здоровье II"
 msgid "Expert Excrement Expeditor"
 msgstr "Эксперт по разгребанию экскрементов"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Улучшенный нокаут"
 
@@ -269138,6 +269150,46 @@ msgstr "У вас кружится голова."
 msgid "You feel nauseous."
 msgstr "Вас тошнит."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Снайперский выстрел"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Точный прицел"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Увеличенная бронебойность"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Усиленная броня"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Оптический прицел"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Скоростная перезарядка"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Прицел ночного видения"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Горячий парень"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Улучшенная броня I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Улучшенная броня II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -269149,6 +269201,10 @@ msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr ""
 "Вы чувствуете непреодолимое желание вскрыть еще одну колоду карт Tragic The "
 "Garnering."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Внушительность брони"
 
 #: game/perk.msg:1174
 msgid ""
@@ -269427,6 +269483,10 @@ msgid "You can sling bull with the best of them."
 msgstr ""
 "Теперь вы можете с полным правом говорить: \"Учись, студент, а то так всю "
 "жизнь и будешь ключи подавать...\""
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Улучшенный нокаут"
 
 #: game/perk.msg:1219
 msgid ""

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-14:50+0000\n"
+"POT-Creation-Date: 2026-12-19-17:26+0000\n"
 "PO-Revision-Date: 2026-05-19 20:14+0000\n"
 "Last-Translator: Deleted User <noreply+207@weblate.org>\n"
 "Language-Team: Spanish <https://hive.bgforge.net/projects/fallout/rp/es/>\n"
@@ -272849,15 +272849,18 @@ msgstr "Adicto al Psico"
 msgid "RadAway Addiction"
 msgstr "Adicto al RadAway"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Arma de gran distancia"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Precisión de Arma"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Penetración de Arma"
 
@@ -272865,7 +272868,8 @@ msgstr "Penetración de Arma"
 msgid "Weapon Knockback"
 msgstr "Retroceso de Arma"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Servoarmadura"
 
@@ -272873,27 +272877,33 @@ msgstr "Servoarmadura"
 msgid "Combat Armor"
 msgstr "Armadura de combate"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Mira telescópica de Arma"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Recarga Rápida de Arma"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Visión Nocturna de Arma"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Arma Lanzallamas"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Armadura avanzada I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Armadura avanzada II"
 
@@ -272905,7 +272915,8 @@ msgstr "Adicto al Jet"
 msgid "Tragic Addiction"
 msgstr "Adicto al Tragico"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Armadura de Carisma"
 
@@ -273085,7 +273096,8 @@ msgstr "Autodoc -P.S. II"
 msgid "Expert Excrement Expeditor"
 msgstr "Experto en manejo de excrementos"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Derribo Mejorado con Arma"
 
@@ -273590,6 +273602,46 @@ msgstr "Te sientes mareado."
 msgid "You feel nauseous."
 msgstr "Tienes nauseas."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Arma de gran distancia"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Precisión de Arma"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Penetración de Arma"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Servoarmadura"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Mira telescópica de Arma"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Recarga Rápida de Arma"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Visión Nocturna de Arma"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Arma Lanzallamas"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Armadura avanzada I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Armadura avanzada II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -273598,6 +273650,10 @@ msgstr "Todo se mueve tan despacio... necesitas un nuevo chute de Jet, ¡AHORA!"
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Sientes un deseo irrefrenable de abrir un nuevo sobre de cartas Tragic."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Armadura de Carisma"
 
 #: game/perk.msg:1174
 msgid ""
@@ -273870,6 +273926,10 @@ msgstr ""
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
 msgstr "Puedes recoger mierda como el mejor."
+
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Derribo Mejorado con Arma"
 
 #: game/perk.msg:1219
 msgid ""

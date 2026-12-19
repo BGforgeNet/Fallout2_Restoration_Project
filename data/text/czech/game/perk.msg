@@ -56,21 +56,21 @@
 {156}{}{Závislost na Mentats}
 {157}{}{Závislost na Psycho}
 {158}{}{Závislost na RadAway}
-{159}{}{Zbraň s dlouhým dosahem. Šance na zásah zvýšena o (VN-2)*8}
-{160}{}{Přesnost zbraně. Šance na zásah zvýšena o 20%.}
-{161}{}{Penetrace zbraně. Snižuje TZ o 80%.}
+{159}{perk_name}{Zbraň s dlouhým dosahem}
+{160}{perk_name}{Přesnost zbraně}
+{161}{perk_name}{Penetrace zbraně}
 {162}{}{Zbraň nepřítele povalí.}
-{163}{}{Energo zbroj. +3 SÍ +30 Odol. p. radiaci (možné další efekty)}
+{163}{perk_name}{Energo zbroj}
 {164}{}{Kevlarová zbroj}
-{165}{}{Zbraň s optikou. Šance na zásah zvýšena o (VN-2)*12.}
-{166}{}{Zbraň s rychlonabíječem. Nabíjení trvá pouze jeden Akční bod (namísto dvou).}
-{167}{}{Zbraň s infrahledem. Odstraňuje penalizaci šance na zásah ve tmě.}
-{168}{}{Zbraň nepřítele zapálí. Zaručeně zobrazí tu nejbrutálnější animaci smrti.}
-{169}{}{Zdokonalená zbroj I. +4 SÍ +60 Odol. p. radiaci (možné další efekty)}
-{170}{}{Zdokonalená zbroj II. +4 SÍ + 75 Odol. p. radiaci (možné další efekty)}
+{165}{perk_name}{Zbraň s optikou}
+{166}{perk_name}{Zbraň s rychlonabíječem}
+{167}{perk_name}{Zbraň s infrahledem}
+{168}{perk_name}{Zbraň nepřítele zapálí}
+{169}{perk_name}{Zdokonalená zbroj I}
+{170}{perk_name}{Zdokonalená zbroj II}
 {171}{}{Závislost na Jetu}
 {172}{}{Závislost na hře Tragic}
-{173}{}{Zbroj přidává +2 CH. (not used by any armor).}
+{173}{perk_name}{Zbroj přidává charisma}
 {174}{}{Stahování geckonů}
 {175}{}{Podkožní implantáty}
 {176}{}{Podkožní implantáty Mark II }
@@ -115,7 +115,7 @@
 {215}{}{Snížení hit bodů AutoDokem}
 {216}{}{Snížení hit bodů AutoDokem II}
 {217}{}{Expert Expedice Exkrementů}
-{218}{}{Zbraň nepřítele omráčí. All critical hits cause knockout in addition to their regular effects. Characters with 9 ST have a 1% chance of causing knockout on a regular hit. Characters with 10 ST have a 2% chance of causing knockout on a regular hit. Not used by any weapons in the unmodded game.}
+{218}{perk_name}{Zbraň nepřítele omráčí}
 {219}{}{Poznamenaný}
 {220}{}{Alkoholik}
 {221}{}{Kuřák}

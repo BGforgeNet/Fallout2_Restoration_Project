@@ -56,21 +56,21 @@
 {156}{}{Viciado em Mentats}
 {157}{}{Viciado em Psycho}
 {158}{}{Viciado em RadAway}
-{159}{}{Arma de longo alcance}
-{160}{}{Precisao da arma}
-{161}{}{Penetracao da arma}
+{159}{perk_name}{Arma de longo alcance}
+{160}{perk_name}{Precisao da arma}
+{161}{perk_name}{Penetracao da arma}
 {162}{}{Recuo da arma}
-{163}{}{Powered Armor}
+{163}{perk_name}{Powered Armor}
 {164}{}{Armadura de Combate}
-{165}{}{Alcance telescopica da arma}
-{166}{}{Recarregamento rapido da arma}
-{167}{}{Visao noturna da arma}
-{168}{}{Arma Lança Chamas}
-{169}{}{Armadura Avançada I}
-{170}{}{Armadura Avançada II}
+{165}{perk_name}{Alcance telescopica da arma}
+{166}{perk_name}{Recarregamento rapido da arma}
+{167}{perk_name}{Visao noturna da arma}
+{168}{perk_name}{Arma Lança Chamas}
+{169}{perk_name}{Armadura Avançada I}
+{170}{perk_name}{Armadura Avançada II}
 {171}{}{Viciado em jet}
 {172}{}{Viciado em Tragic}
-{173}{}{Armadura de Carisma}
+{173}{perk_name}{Armadura de Carisma}
 {174}{}{Esfolador de geckos}
 {175}{}{Armadura de Impacto Dermico}
 {176}{}{Armad. de Impac. Derm. Mel.}
@@ -115,7 +115,7 @@
 {215}{}{HP diminuido por Auto-Doc}
 {216}{}{HP diminuido por Auto-Doc II}
 {217}{}{Especialista em manusear excremento}
-{218}{}{Melhora em nocaute com arma}
+{218}{perk_name}{Melhora em nocaute com arma}
 {219}{}{Azarado}
 {220}{}{Viciado em Alcool}
 {221}{}{Fumante}

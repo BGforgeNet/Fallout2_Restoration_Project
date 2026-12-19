@@ -74,7 +74,7 @@
 {279}{}{Ich weiß nicht, was du beweisen willst, }
 {280}{}{Ich schlage vor, dass du auf der Stelle gehst.}
 {285}{}{Wo hast du gelernt, so zu kämpfen? Du bist ja teuflisch gut.}
-{286}{}{Hey, Champ! Dein letzter Kampf war toll!}
+{286}{}{Weißt du, die Familie Salvatore könnte jemanden wie dich gut gebrauchen.}
 {287}{}{Du solltest mit Mason wegen eines Jobs reden.}
 {288}{}{Wenn das Boxen seinen Zauber für dich verliert, könntest du darüber nachdenken mit uns ins Geschäft zu kommen.}
 {289}{}{Ich hab $20 auf dich gesetzt!}

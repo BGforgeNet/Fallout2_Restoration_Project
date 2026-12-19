@@ -56,21 +56,21 @@
 {156}{}{Adicto a los Mentats}
 {157}{}{Adicto al Psico}
 {158}{}{Adicto al RadAway}
-{159}{}{Arma de gran distancia}
-{160}{}{Precisión de Arma}
-{161}{}{Penetración de Arma}
+{159}{perk_name}{Arma de gran distancia}
+{160}{perk_name}{Precisión de Arma}
+{161}{perk_name}{Penetración de Arma}
 {162}{}{Retroceso de Arma}
-{163}{}{Servoarmadura}
+{163}{perk_name}{Servoarmadura}
 {164}{}{Armadura de combate}
-{165}{}{Mira telescópica de Arma}
-{166}{}{Recarga Rápida de Arma}
-{167}{}{Visión Nocturna de Arma}
-{168}{}{Arma Lanzallamas}
-{169}{}{Armadura avanzada I}
-{170}{}{Armadura avanzada II}
+{165}{perk_name}{Mira telescópica de Arma}
+{166}{perk_name}{Recarga Rápida de Arma}
+{167}{perk_name}{Visión Nocturna de Arma}
+{168}{perk_name}{Arma Lanzallamas}
+{169}{perk_name}{Armadura avanzada I}
+{170}{perk_name}{Armadura avanzada II}
 {171}{}{Adicto al Jet}
 {172}{}{Adicto al Tragico}
-{173}{}{Armadura de Carisma}
+{173}{perk_name}{Armadura de Carisma}
 {174}{}{Despellejador de geckos}
 {175}{}{Armad. Imp. Dermal}
 {176}{}{Armad. Imp. Dermal Mej.}
@@ -115,7 +115,7 @@
 {215}{}{Autodoc -P.S.}
 {216}{}{Autodoc -P.S. II}
 {217}{}{Experto en manejo de excrementos}
-{218}{}{Derribo Mejorado con Arma}
+{218}{perk_name}{Derribo Mejorado con Arma}
 {219}{}{Gafe}
 {220}{}{Adicto al alcohol}
 {221}{}{Fumador}

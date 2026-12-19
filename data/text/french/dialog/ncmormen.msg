@@ -86,7 +86,7 @@
 {358}{}{Putain de, }
 {359}{}{Il paraît que les frères Corses te cherchent.}
 {360}{}{Je croyais que ce président n'était qu'une légende.}
-{361}{}{New Reno a été conçu par Chris Avellone, le scénario est de Tom French. Le bruit court qu'ils vont bientôt se marier.}
+{361}{}{T'as l'air d'avoir traversé l'enfer. Détends-toi un peu, tu l'as bien mérité.}
 {362}{}{Mec, ces bâtards de l'Enclave ont du bol de ne pas avoir eu à faire avec les Mordino.}
 {370}{}{T'as du Jet sur toi, mec ?}
 {371}{}{Comment je me sens ? Comme un pierre, mec, c'est tout.}
