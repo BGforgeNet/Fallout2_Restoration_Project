@@ -59,7 +59,7 @@
 {1245}{}{ family! And he's armed! Call the others!}
 
 # 8. FLOAT/CLICK [FEMALE, MADE MAN, FA = NOT WRIGHT, ARMED]
-{250}{}{It's one of the }
+{250}{female_pc}{It's one of the }
 {1250}{}{ family! And she's armed! Call the others!}
 
 # 9. FLOAT/CLICK [MALE/FEMALE, MADE MAN, FA = NOT WRIGHT, SNEAK]

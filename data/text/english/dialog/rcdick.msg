@@ -143,7 +143,7 @@
  for a stretch.}
 {205}{}{Let me ask you about something else.}
 {206}{}{Oh, okay. Well, go on with the rest of your story, then.}
-{207}{}{I think I've listened to you long enough. Goodbye.}
+{207}{male_addressee}{I think I've listened to you long enough. Goodbye.}
 {208}{}{Jet is jist a little somethin' from New Reno. I jist take enough to smooth out the rough edges.}
 {209}{}{Let me ask you something else.}
 {210}{}{Interesting. Thanks and goodbye.}

@@ -51,7 +51,7 @@
  Mysterious! Deadly!}
 {254}{}{Ohmigod! }
 {1254}{}{! Sign an autograph!}
-{255}{}{Punch me! Punch me! I want to tell my kids you punched me!}
+{255}{male_speaker}{Punch me! Punch me! I want to tell my kids you punched me!}
 {256}{}{You're the best, }
 {1256}{}{! Give 'em hell!}
 {257}{}{Kill him, }
@@ -144,7 +144,7 @@
 {351}{}{I have some of your sweat in a jar at home.}
 {352}{}{Ohmigod! }
 {1352}{}{! Sign an autograph!}
-{353}{}{Punch me! Punch me! I want to tell my kids you punched me!}
+{353}{male_speaker}{Punch me! Punch me! I want to tell my kids you punched me!}
 {354}{}{You're the best }
 {1354}{}{! Give 'em hell!}
 {355}{}{You're the best, }

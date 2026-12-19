@@ -87,7 +87,7 @@
  bucks for healthy test subjects. I needed the money, and, well, it turned out to be the worst mistake of my life.
  I can't even begin to tell you the horrors they subjected me to. [His eyes shimmer with tears as he reflects. He sighs
  deeply and wipes the tears away.] Anyway, thanks to you, bud, I'm finally free of that nightmare.}
-{331}{}{Huh. Well, I'm glad I could help... I think.}
+{331}{male_pc}{Huh. Well, I'm glad I could help... I think.}
 {332}{}{Actually, asshole, your nightmare's just begun, because I'm not buying a word of this.}
 
 {340}{}{So how 'bout it, pal? Can we partner up? Not only will you get to feel cooler by hanging out me, but I can handle

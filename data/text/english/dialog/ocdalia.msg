@@ -20,7 +20,7 @@
 {117}{}{How you be here?}
 {118}{}{Why you worry safe?}
 {119}{}{Thanks. Me go.}
-{120}{}{Are you a prisoner here?}
+{120}{female_addressee}{Are you a prisoner here?}
 {121}{}{Can you leave anytime you want?}
 {122}{}{What can you tell me about the deathclaws?}
 {123}{}{How did you come to be here?}

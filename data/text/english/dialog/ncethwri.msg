@@ -29,7 +29,7 @@
 {215}{}{Who are you?}
 {216}{}{I noticed you humming to yourself and thought I would stop and speak to you a moment, ma'am. Beautiful weather we're
  having, isn't it?}
-{217}{}{Sorry. I thought you were someone else.}
+{217}{female_addressee}{Sorry. I thought you were someone else.}
 
 # 6. WHO WHO? HELLO, HELLO! (MRS. WRIGHT HAS STUFF) (5)
 {220}{}{(Looks puzzled, then looks you over.) }
