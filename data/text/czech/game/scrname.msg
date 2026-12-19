@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Máma}
-{156}{}{Vesničanka}
+{156}{generic_npc}{Místní}
 {157}{}{Hon otroků}
 {158}{}{Vůz na otroky}
 {159}{}{Obchodní zóna Denu}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Mazlavá hmota}
 {221}{}{Barkus}
-{222}{}{Vesničanka}
+{222}{generic_npc}{Místní}
 {223}{}{Stark}
 {224}{}{Strážce vstupu do Vaultu}
 {225}{}{Starej Joe}
@@ -482,7 +482,7 @@
 {582}{}{Mafián}
 {583}{}{Lovec}
 {584}{}{Lovec}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Žoldák}
 {587}{}{Žoldák}
 {588}{}{Nájezdník}
@@ -760,7 +760,7 @@
 {860}{}{Ghoul}
 {861}{}{}
 {862}{}{}
-{863}{}{Prospektorka}
+{863}{generic_npc}{Prospektor}
 {864}{}{Člen gangu}
 {865}{}{Vůdce nomádů}
 {866}{}{Hubologista}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Stráž}
-{1215}{}{Prospektorka}
+{1215}{generic_npc}{Prospektor}
 {1216}{}{Pašeráci}
 {1217}{}{}
 {1218}{}{Dan}

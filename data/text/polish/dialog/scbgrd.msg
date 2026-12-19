@@ -1,5 +1,5 @@
 {100}{}{Widzisz osobę w zbroi bojowej.}
-{101}{}{Widzisz strażniczkę.}
+{101}{}{Widzisz strażnika.}
 {102}{}{Wygląda tak, jakby stojąc tutaj czekał, aż coś się wydarzy.}
 {103}{}{Dobra, dobra. Ruszać się.}
 {104}{}{Zachowuj się ładnie wobec pana Bustera, żebyśmy nie musieli marnować amunicji.}

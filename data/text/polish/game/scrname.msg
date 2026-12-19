@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mamuśka}
-{156}{}{Mieszkaniec wioski}
+{156}{generic_npc}{Mieszkaniec wioski}
 {157}{}{Polowanie na niewolników}
 {158}{}{Wóz}
 {159}{}{Strefa handlowa}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{świństwo}
 {221}{}{Barkus}
-{222}{}{Mieszkaniec wioski}
+{222}{generic_npc}{Mieszkaniec wioski}
 {223}{}{Stark}
 {224}{}{Strażnik bram miasta}
 {225}{}{Stary Joe}
@@ -482,7 +482,7 @@
 {582}{}{Członek gangu}
 {583}{}{Łowca}
 {584}{}{Łowca}
-{585}{}{Obieżyświat}
+{585}{faction_member}{Strażnik}
 {586}{}{Najemnik}
 {587}{}{Najemnik}
 {588}{}{Najeźdźca}
@@ -760,7 +760,7 @@
 {860}{}{Ghul}
 {861}{}{}
 {862}{}{}
-{863}{}{Poszukiwacz złota}
+{863}{generic_npc}{Poszukiwacz złota}
 {864}{}{Członek Gangu}
 {865}{}{Wódz nomadów}
 {866}{}{Centrolog}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Strażnik}
-{1215}{}{Poszukiwacz złota}
+{1215}{generic_npc}{Poszukiwacz złota}
 {1216}{}{Trep}
 {1217}{}{}
 {1218}{}{Dan}

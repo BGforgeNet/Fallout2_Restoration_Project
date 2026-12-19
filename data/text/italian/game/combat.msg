@@ -506,7 +506,7 @@
 {5008}{}{. Adesso dovra' curare un fastidioso gomito del tennista}
 {5009}{}{. Il braccio e' ormai fuori gioco}
 {5010}{}{. Il colpo gli ha lasciato una grossa abrasione}
-{5011}{}{. Il braccio e' stato ferito gravemente}
+{5011}{}{, rendendo inutilizzabile il braccio sinistro}
 {5012}{}{. Adesso il braccio sinistro e' appeso soltanto per un lembo di pelle}
 {5013}{}{. Adesso quel braccio sembra un moncone insanguinato}
 {5014}{}{. Il colpo gli ha spappolato il braccio destro}
@@ -544,7 +544,7 @@
 {5108}{}{. Adesso dovra' curare un fastidioso gomito del tennista}
 {5109}{}{. Il braccio e' ormai fuori gioco}
 {5110}{}{. Il colpo gli ha lasciato una grossa abrasione}
-{5111}{}{. Il braccio e' stato ferito gravemente}
+{5111}{}{, rendendo inutilizzabile il braccio sinistro}
 {5112}{}{. Il braccio sinistro rimane appeso solo per la pelle}
 {5113}{}{. Adesso quel braccio sembra un moncone insanguinato}
 {5114}{}{. Il colpo gli ha spappolato il braccio destro}

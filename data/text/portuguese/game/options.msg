@@ -49,7 +49,7 @@
 {220}{}{Lots}
 {221}{}{Baixo}
 {222}{}{Alto}
-{223}{}{Alto}
+{223}{}{Mais claro}
 {224}{}{Wide}
 {300}{}{FEITO}
 {301}{}{PAUSAR}

@@ -230,9 +230,9 @@
 {1209}{}{Tus puntos de salud han aumentado un poco por tu reincidente alcoholismo.}
 {1210}{}{Tus puntos de salud han aumentado un poco más por tu reincidente alcoholismo.}
 {1211}{rank_one}{Tus puntos de salud se han reducido un poco por tu reincidente alcoholismo.}
-{1212}{}{Tus puntos de salud se han reducido un poco por tu reincidente alcoholismo.}
-{1213}{}{Tus puntos de salud han aumentado un poco por tu reincidente alcoholismo.}
-{1214}{}{Tus puntos de salud han aumentado un poco más por reincidente alcoholismo.}
+{1212}{}{Tus puntos de salud se han reducido un poco más por tu reincidente alcoholismo.}
+{1213}{}{Tus puntos de salud han aumentado un poco por el uso repetido del Auto-Doctor.}
+{1214}{}{Tus puntos de salud han aumentado un poco más por el uso repetido del Auto-Doctor.}
 {1215}{rank_one}{Tus puntos de salud se han reducido un poco por el uso repetido del Auto-Doctor.}
 {1216}{}{Tus puntos de salud se han reducido un poco más por el uso repetido del Auto-Doctor.}
 {1217}{}{Puedes recoger mierda como el mejor.}

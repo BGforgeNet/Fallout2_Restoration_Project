@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mama}
-{156}{}{Dorfbewohner}
+{156}{generic_npc}{Dorfbewohner}
 {157}{}{Sklavenjagd}
 {158}{}{Sklavenkarren}
 {159}{}{Geschäftsbereich von Den}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Glibber}
 {221}{}{Barkus}
-{222}{}{Dorfbewohner}
+{222}{generic_npc}{Dorfbewohner}
 {223}{}{Stark}
 {224}{}{Vaulttor-Wache}
 {225}{}{Old Joe}
@@ -482,7 +482,7 @@
 {582}{}{Gangster}
 {583}{}{Jäger}
 {584}{}{Jäger}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Söldner}
 {587}{}{Söldner}
 {588}{}{Raider}
@@ -760,7 +760,7 @@
 {860}{}{Ghul}
 {861}{}{}
 {862}{}{}
-{863}{}{Goldsucher}
+{863}{generic_npc}{Goldsucher}
 {864}{}{Gangmitglied}
 {865}{}{Nomadenhäuptling}
 {866}{}{Hubologe}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Wächter}
-{1215}{}{Goldsucher}
+{1215}{generic_npc}{Goldsucher}
 {1216}{}{Schmuggler}
 {1217}{}{}
 {1218}{}{Dan}

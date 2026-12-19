@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {101}{}{Widzisz Granta, strażnika}
 {102}{}{Widzisz strażnika. Jego zbroja i broń są w doskonałym stanie.}
 {103}{}{To jest prywatna posesja, odejdź stąd.}

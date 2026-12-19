@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mamma}
-{156}{}{Villageoise}
+{156}{generic_npc}{Membre du village}
 {157}{}{Fuite d'esclaves}
 {158}{}{Charrette d'esclaves}
 {159}{}{Quartier des affaires}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Substance collante}
 {221}{}{Barkus}
-{222}{}{Villageoise}
+{222}{generic_npc}{Membre du village}
 {223}{}{Stark}
 {224}{}{Garde du Portail de l'Abri}
 {225}{}{Vieux Joe}
@@ -482,7 +482,7 @@
 {582}{}{Truand}
 {583}{}{Chasseur}
 {584}{}{Chasseur}
-{585}{}{Commando}
+{585}{faction_member}{Commando}
 {586}{}{Mercenaire}
 {587}{}{Mercenaire}
 {588}{}{Pillard}
@@ -760,7 +760,7 @@
 {860}{}{Goule}
 {861}{}{}
 {862}{}{}
-{863}{}{Prospectrice}
+{863}{generic_npc}{Prospecteur}
 {864}{}{Membre d'un Gang}
 {865}{}{Chef nomade}
 {866}{}{Hubologiste}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Garde}
-{1215}{}{Prospectrice}
+{1215}{generic_npc}{Prospecteur}
 {1216}{}{Bootleggers}
 {1217}{}{}
 {1218}{}{Dan}

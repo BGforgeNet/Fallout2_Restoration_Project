@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-14:50+0000\n"
 "PO-Revision-Date: 2025-12-20 13:18+0000\n"
 "Last-Translator: Gell Zoli <zoltan.gellerfy@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -5664,11 +5664,11 @@ msgid "Thanks again for your help."
 msgstr "Köszönöm a segítséget."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
 msgstr "Egy őrt látsz."
 
@@ -18583,6 +18583,11 @@ msgstr "Nézd, már odaadtam a páncélodat. Szóval tűnj el innen!"
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Drog?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Egy őrt látsz."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -49559,15 +49564,15 @@ msgstr "Rendben, tegyünk egy újabb próbát a seggeddel!"
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Mit szeretne lokalizálni?"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Stimpakk"
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "Szuper Stimpakk"
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Méreg"
 
@@ -49577,23 +49582,23 @@ msgstr "Méreg"
 msgid "Poison Antidote"
 msgstr "Ellenméreg"
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Elsősegély csomag"
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Orvosi táska"
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr ""
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Mentát"
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Pszicho"
 
@@ -49775,11 +49780,11 @@ msgstr "Még kérdeznék."
 msgid "Mr. Chemmie loves to help! I can create a substance called nitroglycerin, which will control an irregular heartbeat and prevent heart attacks!"
 msgstr ""
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr ""
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr ""
 
@@ -197065,11 +197070,11 @@ msgstr "Nos... ez biztosan érdekelni fogja az Első Polgárt. Tessék, itt van 
 
 #: dialog/vcwalace.msg:205
 msgid "Don't waste any more of my time, Outsider. Leave."
-msgstr "Fenyegetsz, Kívülálló?"
+msgstr "Ne vesztegesd tovább az időmet, Kívülálló. Távozz."
 
 #: dialog/vcwalace.msg:206
 msgid "I suggest you leave now, or I will summon the guards."
-msgstr "Fenyegetsz, Kívülálló?"
+msgstr "Jobb, ha most elmész, különben hívom az őröket."
 
 #: dialog/vcwalace.msg:207
 msgid "NO Uuu LEAVE or me HIT U"
@@ -223443,7 +223448,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Titokzatos idegen"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Cserkész"
 
@@ -224200,7 +224205,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Falusi ember"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Falusi ember"
 
@@ -225075,7 +225080,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Földmérő"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Földmérő"
 
@@ -226713,6 +226718,11 @@ msgstr "Mikro-fúziós cella"
 msgid "A medium sized energy production unit. Self-contained fusion plant."
 msgstr "Közepes méretű, fúziós energiatermelő egység."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Stimpakk"
+
 #: game/pro_item.msg:4001
 msgid "A healing chem. When injected, the chem provides immediate healing of minor wounds."
 msgstr "Gyógyító vegyület. Beadásakor azonnali gyógyulást eredményez kisebb sérülések esetén."
@@ -226757,9 +226767,19 @@ msgstr "Zsák"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Egy teljesen hétköznapi méretű zsák, melyet brahminszőrből szőttek."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Elsősegély csomag"
+
 #: game/pro_item.msg:4701
 msgid "A small kit containing basic medical equipment. Bandages, wraps, antiseptic spray, and more."
 msgstr "Egy kis készlet, mely a legalapvetőbb orvosi eszközöket tartalmazza: kötszer, fásli, fertőtlenítő folyadék, stb."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr ""
 
 #: game/pro_item.msg:4801
 msgid "A chemical solution that bonds with radiation particles and passes them through your system. Takes time to work."
@@ -226800,6 +226820,11 @@ msgstr "Geiger-számláló"
 msgid "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields."
 msgstr "Wattz Electronics gyártmányú \"C-Radz\" Geiger-Müller számláló. Jelzi a radioaktivitást, és annak erősségét."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Mentát"
+
 #: game/pro_item.msg:5301
 #, fuzzy
 #| msgid "A pillbox of mind-altering chems. Increases memory related functions, and speeds other mental processes. Highly habit-forming."
@@ -226811,9 +226836,15 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr ""
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
-msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
-msgstr "\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja."
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, "
+"amely a visszavert fényt a tárgy másik oldalára irányítja."
 
 #: game/pro_item.msg:5500
 msgid "Water Chip"
@@ -227021,6 +227052,11 @@ msgstr "Felderítők kézikönyve"
 msgid "A book on the methods and ideals of Scouting. Very practical information regarding outdoor life."
 msgstr "Egy könyv, mely a felderítés elvi és gyakorlati módszereit ismerteti. Hasznos tudnivalókat nyújt a szabadban való túléléshez."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr ""
+
 #: game/pro_item.msg:8701
 msgid "Highly advanced steroids. While in effect, they increase strength and reflexes. Very addictive."
 msgstr "Fejlett szteroidkészítmény. Amikor hat, megnöveli az erőt és gyorsítja a reflexeket. Könnyen függőséget okoz."
@@ -227048,6 +227084,11 @@ msgstr "Hátizsák"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Hátizsák a fakultatív szíjakkal."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Orvosi táska"
 
 #: game/pro_item.msg:9101
 msgid "This brown bag contains instruments and chems used by doctors in the application of their trade."
@@ -227179,9 +227220,19 @@ msgstr "Csontok"
 msgid "A collection of strange bones."
 msgstr "Egy pár fura csont."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr ""
+
 #: game/pro_item.msg:10901
 msgid "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr "Sugárzás elleni kapszulák. Ajánlott a fertőzött területre való belépés előtt bevenni. Nincs ismert mellékhatása."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Pszicho"
 
 #: game/pro_item.msg:11001
 msgid "An unique delivery system filled with strange and unknown chemicals of probably military origin. It is supposed to increase the combat potential of a soldier."
@@ -227384,6 +227435,11 @@ msgstr "Mesterlövész puska"
 #: game/pro_item.msg:14301
 msgid "A DKS-501 Sniper Rifle. Excellent long range projectile weapon. Originally .308, this one is chambered in the more common .223 caliber. Min ST: 5."
 msgstr "DKS-501 mesterlövész puska. Kiváló, nagy hatótávolságú fegyver. Eredetileg .308-as kaliberű, de ezt a darabot a jóval egyszerűbb .223-as lövedékek kilövésére módosították. Min ER: 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "Szuper Stimpakk"
 
 #: game/pro_item.msg:14401
 #, fuzzy
@@ -227671,6 +227727,15 @@ msgstr "Egy nagy darab, Cordex márkájú, katonai, plasztik robbanószer. Nagyo
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr ""
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, "
+"amely a visszavert fényt a tárgy másik oldalára irányítja."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -228584,6 +228649,11 @@ msgstr "Szívgyógyszer"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "A szívproblémákkal küszködők számára készült gyógyszer."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Méreg"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -238483,6 +238553,11 @@ msgstr ""
 msgid "Mom"
 msgstr "Mama"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Falusi ember"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Rabszolga-vadászat"
@@ -239277,6 +239352,11 @@ msgstr "Karaván őr"
 msgid "Hunter"
 msgstr "Vadász"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Felderítő"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Járőr"
@@ -239756,6 +239836,11 @@ msgstr ""
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr ""
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Földmérő"
 
 #: game/scrname.msg:864
 msgid "Gang Member"

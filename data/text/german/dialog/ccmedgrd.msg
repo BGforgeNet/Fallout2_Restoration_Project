@@ -1,4 +1,4 @@
-{100}{}{Du siehst eine Wache.}
+{100}{female_npc}{Du siehst eine Wache.}
 {101}{}{Du siehst eine Wache in Kampfrüstung.}
 {102}{}{Du siehst jemanden in Kampfrüstung. Auf der Brustplatte befindet sich ein Abzeichen, das
  du nicht kennst.}

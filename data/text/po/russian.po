@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-14:50+0000\n"
 "PO-Revision-Date: 2025-08-23 00:48+0000\n"
 "Last-Translator: anonymous <hive@bgforge.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -6738,11 +6738,11 @@ msgid "Thanks again for your help."
 msgstr "Еще раз спасибо за вашу помощь."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
 msgstr "Вы видите охранника."
 
@@ -22076,6 +22076,11 @@ msgstr "Слушай, солдат, обмундирование ты уже п�
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Дру-уг?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Вы видите охранника."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -57904,15 +57909,15 @@ msgstr "Хорошо, давай попробуем."
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Хорошо! Давайте создадим медикаменты! Что вы хотите создать?!"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Стимулятор"
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "Суперстимулятор"
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Яд"
 
@@ -57920,23 +57925,23 @@ msgstr "Яд"
 msgid "Poison Antidote"
 msgstr "Противоядие"
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Аптечку первой помощи"
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Докторский чемоданчик"
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr "Баффаут"
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Ментат"
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Психо"
 
@@ -58156,11 +58161,11 @@ msgstr ""
 "нитроглицерин, который будет контролировать нарушения сердечного ритма и "
 "предотвращать сердечные приступы!"
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr "Рад-X"
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr "Антирадин"
 
@@ -267202,7 +267207,7 @@ msgstr "Док"
 
 #: game/map.msg:588
 msgid "Vertibird Unloading Pad"
-msgstr "Док"
+msgstr "Площадка разгрузки винтокрылов"
 
 #: game/map.msg:590 game/map.msg:591 game/map.msg:592
 msgid "Entry Hall"
@@ -268348,7 +268353,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Загадочный незнакомец"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Странник"
 
@@ -269444,7 +269449,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Житель деревни"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Житель деревни"
 
@@ -270319,7 +270324,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Старатель"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Старатель"
 
@@ -271987,6 +271992,11 @@ msgstr ""
 "Средняя по величине единица производства энергии. Автономный реактор "
 "ядерного синтеза."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Стимулятор"
+
 #: game/pro_item.msg:4001
 msgid ""
 "A healing chem. When injected, the chem provides immediate healing of minor "
@@ -272039,6 +272049,11 @@ msgstr "Сумка"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Сумка средних размеров. Соткана из волоса браминов."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Аптечка первой помощи"
+
 #: game/pro_item.msg:4701
 msgid ""
 "A small kit containing basic medical equipment. Bandages, wraps, antiseptic "
@@ -272046,6 +272061,11 @@ msgid ""
 msgstr ""
 "Небольшой набор основного медицинского оборудования. Бинты, повязки, "
 "антисептический аэрозоль и многое другое."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr "Антирадин"
 
 #: game/pro_item.msg:4801
 msgid ""
@@ -272100,6 +272120,11 @@ msgstr ""
 "Счетчик Гейгера от компании Ватт Электроникс, модель \"Радомер\". Фиксирует "
 "наличие и мощность радиационных полей."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Ментат"
+
 #: game/pro_item.msg:5301
 msgid ""
 "A pillbox of mind-altering chems. Increases memory related functions, and "
@@ -272114,7 +272139,8 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr "Стелс-бой"
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
 msgid ""
 "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
 "field that transmits the reflected light from one side of an object to the "
@@ -272383,6 +272409,11 @@ msgstr ""
 "Книга о методах и идеалах скаутов. Содержит очень полезную информацию о "
 "жизни за пределами города."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr "Баффаут"
+
 #: game/pro_item.msg:8701
 msgid ""
 "Highly advanced steroids. While in effect, they increase strength and "
@@ -272414,6 +272445,11 @@ msgstr "Рюкзак"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Обыкновенный рюкзак с дополнительными ручками."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Докторский чемоданчик"
 
 #: game/pro_item.msg:9101
 msgid ""
@@ -272572,12 +272608,22 @@ msgstr "Кости"
 msgid "A collection of strange bones."
 msgstr "Несколько странных костей."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr "Рад-X"
+
 #: game/pro_item.msg:10901
 msgid ""
 "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr ""
 "Противорадиационный препарат, который необходимо принять до облучения. "
 "Побочных эффектов не вызывает."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Психо"
 
 #: game/pro_item.msg:11001
 msgid ""
@@ -272832,6 +272878,11 @@ msgstr ""
 "Снайперская винтовка DKS-501. Отличное огнестрельное оружие дальнего "
 "действия. В оригинале оно было калибра 0,308, но конкретно этот экземпляр "
 "использует патроны более распространенного калибра 0,223. Мин. сила: 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "Суперстимулятор"
 
 #: game/pro_item.msg:14401
 msgid ""
@@ -273173,6 +273224,16 @@ msgstr ""
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Стелс-бой"
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"Персональное маскировочное устройство \"Стелс-бой 3001\" от компании РобКо. "
+"Генерирует модулирующее поле, которое передает отраженный свет с одной "
+"стороны объекта на противоположную."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -274362,6 +274423,11 @@ msgstr "Сердечные пилюли"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "Эти пилюли употребляют люди, у которых есть проблемы с сердцем."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Яд"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -285120,6 +285186,11 @@ msgstr "Шейла"
 msgid "Mom"
 msgstr "Мамаша"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Житель деревни"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Рейд за рабами"
@@ -285908,6 +285979,11 @@ msgstr "Охранник каравана"
 msgid "Hunter"
 msgstr "Охотник"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Рейнджер"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Охранник патруля"
@@ -286377,6 +286453,11 @@ msgstr "Джул"
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr "Керит"
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Старатель"
 
 #: game/scrname.msg:864
 msgid "Gang Member"

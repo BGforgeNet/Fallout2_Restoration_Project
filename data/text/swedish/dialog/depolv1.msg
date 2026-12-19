@@ -12,5 +12,5 @@
 {111}{}{Våning 1 förorenad.}
 {112}{}{ minuter och }
 {113}{}{ sekunder på dig att evakuera.}
-{114}{}{ minuter och }
+{114}{}{ minut och }
 {115}{}{ sekund på dig att evakuera.}

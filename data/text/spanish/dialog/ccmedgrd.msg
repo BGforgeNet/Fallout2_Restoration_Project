@@ -1,4 +1,4 @@
-{100}{}{Ves a un guardia.}
+{100}{female_npc}{Ves a un guardia.}
 {101}{}{Ves a una guardia con armadura de combate.}
 {102}{}{Ves a alguien que lleva puesta una armadura de combate. Tiene una insignia en el peto que no te es familiar.}
 {103}{}{Sin novedad.}

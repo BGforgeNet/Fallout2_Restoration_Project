@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-14:50+0000\n"
 "PO-Revision-Date: 2026-10-30 23:38+0000\n"
 "Last-Translator: HawK <hawkeye.falloutgen@gmail.com>\n"
 "Language-Team: French <https://hive.bgforge.net/projects/fallout/rp/fr/>\n"
@@ -6897,11 +6897,11 @@ msgid "Thanks again for your help."
 msgstr "Merci encore pour ton aide."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
 msgstr "Tu vois un garde."
 
@@ -22525,6 +22525,11 @@ msgstr "Ecoute, j't'ai déjà donné ton équipement, alors maintenant sors d'ic
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Hein ?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Tu vois un garde."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -58762,15 +58767,15 @@ msgstr "Oui."
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Quel objet souhaitez-vous réaliser ?"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Stimpak"
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "SuperStimpak"
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Poison"
 
@@ -58778,23 +58783,23 @@ msgstr "Poison"
 msgid "Poison Antidote"
 msgstr "Antidote"
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Trousse de premiers secours"
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Sacoche de médecin"
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr "Buffout"
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Mentats"
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Psycho"
 
@@ -59005,11 +59010,11 @@ msgstr ""
 "Je peux créer une substance appelée nitroglycérine, qui contrôlera les "
 "pulsations irrégulières et préviendra des crises cardiaques."
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr "Rad-X"
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr "Anti-Rad"
 
@@ -259394,12 +259399,12 @@ msgstr " et "
 #: game/combat.msg:200
 msgctxt "male_pc"
 msgid "knocked out"
-msgstr "sonné"
+msgstr "assommé"
 
 #: game/combat.msg:201
 msgctxt "male_pc"
 msgid "knocked down"
-msgstr "assommé"
+msgstr "jeté à terre"
 
 #: game/combat.msg:202
 msgid "crippled your left leg"
@@ -259501,7 +259506,7 @@ msgstr "assommée"
 #: game/combat.msg:251
 msgctxt "female_pc"
 msgid "knocked down"
-msgstr "assommée"
+msgstr "jetée à terre"
 
 #: game/combat.msg:252
 msgctxt "female_pc"
@@ -259605,11 +259610,11 @@ msgstr "as été criblée d'éclats"
 
 #: game/combat.msg:300
 msgid "knocked out"
-msgstr "sonné"
+msgstr "assommé"
 
 #: game/combat.msg:301
 msgid "knocked down"
-msgstr "assommé"
+msgstr "jeté à terre"
 
 #: game/combat.msg:302
 msgid "crippled his left leg"
@@ -259699,7 +259704,7 @@ msgstr "assommée"
 #: game/combat.msg:401
 msgctxt "female_npc"
 msgid "knocked down"
-msgstr "sonnée"
+msgstr "jetée à terre"
 
 #: game/combat.msg:402
 msgid "crippled her left leg"
@@ -272531,7 +272536,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Etranger mystérieux"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Commando"
 
@@ -273366,7 +273371,7 @@ msgstr "Tu possèdes une protection inhérente contre les attaques thermiques."
 msgid "You have extra inherent protection against thermal attacks."
 msgstr ""
 "Tu possèdes une protection inhérente supplémentaire contre les attaques "
-"physiques."
+"thermiques."
 
 #: game/perk.msg:1179
 msgid "You have gained +10% resistance to both poison and radiation."
@@ -273635,7 +273640,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Villageois"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Villageoise"
 
@@ -274510,7 +274515,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Prospecteur"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Prospectrice"
 
@@ -276175,6 +276180,11 @@ msgstr ""
 "Une unité de production d'énergie de taille moyenne. Centrale autonome à "
 "fusion."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Stimpak"
+
 #: game/pro_item.msg:4001
 msgid ""
 "A healing chem. When injected, the chem provides immediate healing of minor "
@@ -276228,6 +276238,11 @@ msgstr "Sac"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Un sac de taille moyenne. Tissé à partir de crins de Brahmine."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Trousse de premiers secours"
+
 #: game/pro_item.msg:4701
 msgid ""
 "A small kit containing basic medical equipment. Bandages, wraps, antiseptic "
@@ -276235,6 +276250,11 @@ msgid ""
 msgstr ""
 "Une petite trousse contenant du matériel médical de base. Bandages, "
 "couvertures, désinfectant etc."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr "Anti-Rad"
 
 #: game/pro_item.msg:4801
 msgid ""
@@ -276289,6 +276309,11 @@ msgstr ""
 "Un compteur Geiger Wattz Electronics, modèle C-Radz. Cet appareil détecte et "
 "indique le taux des radiations."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Mentats"
+
 #: game/pro_item.msg:5301
 msgid ""
 "A pillbox of mind-altering chems. Increases memory related functions, and "
@@ -276303,7 +276328,8 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr "Homme invisible"
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
 msgid ""
 "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
 "field that transmits the reflected light from one side of an object to the "
@@ -276577,6 +276603,11 @@ msgstr ""
 "Un livre sur les méthodes de reconnaissance. Comporte des informations très "
 "pratiques pour la vie au grand air."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr "Buffout"
+
 #: game/pro_item.msg:8701
 msgid ""
 "Highly advanced steroids. While in effect, they increase strength and "
@@ -276610,6 +276641,11 @@ msgstr "Sac à dos"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Un sac à dos ordinaire avec des lanières en option."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Sacoche de médecin"
 
 #: game/pro_item.msg:9101
 msgid ""
@@ -276768,12 +276804,22 @@ msgstr "Os"
 msgid "A collection of strange bones."
 msgstr "Un gisement d'ossements bizarres."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr "Rad-X"
+
 #: game/pro_item.msg:10901
 msgid ""
 "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr ""
 "Produit anti-radiations à absorber avant toute exposition. Aucun effet "
 "secondaire connu. Sans accoutumance."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Psycho"
 
 #: game/pro_item.msg:11001
 msgid ""
@@ -277030,6 +277076,11 @@ msgstr ""
 "Un fusil d'embuscade DKS-501. Une arme excellente pour les tirs à distance. "
 "D'un calibre .308 à l'origine, ce modèle a été ramené au calibre .223, "
 "beaucoup plus courant. FO min. : 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "SuperStimpak"
 
 #: game/pro_item.msg:14401
 msgid ""
@@ -277371,6 +277422,16 @@ msgstr ""
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Homme invisible (Activé)"
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"Appareil de furtivité personnel Homme Invisible 3001 de RobCo. Génère un "
+"champ de modulation transmettant la lumière réfléchie d'un côté à l'autre "
+"d'un objet, ce qui rend son porteur beaucoup plus difficile à voir."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -278572,6 +278633,11 @@ msgstr "Pilules pour le coeur"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "Ces pilules sont destinées aux personnes cardiaques."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Poison"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -289346,6 +289412,11 @@ msgstr "Sheila"
 msgid "Mom"
 msgstr "Mamma"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Membre du village"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Fuite d'esclaves"
@@ -290134,6 +290205,11 @@ msgstr "Garde de caravane"
 msgid "Hunter"
 msgstr "Chasseur"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Commando"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Garde de patrouille"
@@ -290603,6 +290679,11 @@ msgstr "Jul"
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr "Kerith"
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Prospecteur"
 
 #: game/scrname.msg:864
 msgid "Gang Member"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-14:50+0000\n"
 "PO-Revision-Date: 2026-08-22 14:46+0000\n"
 "Last-Translator: alium <info@aloisnespor.info>\n"
 "Language-Team: Czech <https://hive.bgforge.net/projects/fallout/rp/cs/>\n"
@@ -5233,11 +5233,11 @@ msgid "Thanks again for your help."
 msgstr "Ještě jednou díky za pomoc."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
 msgstr "Vidíš stráž."
 
@@ -17630,6 +17630,11 @@ msgstr "Podívej, vojáku, už jsem ti tvoje vybavení dal, takže odsud vypadni
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Droga?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Vidíš stráž."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -47231,15 +47236,15 @@ msgstr "Dobře, zkusím to."
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Výborně! Pojďme vyrábět léky! Co si přeješ vyrobit?"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Stimpak"
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "Super-Stimpak"
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Jed"
 
@@ -47247,23 +47252,23 @@ msgstr "Jed"
 msgid "Poison Antidote"
 msgstr "Protijed"
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Soupravu první pomoci"
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Doktorský kufřík"
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr "Buffout"
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Mentats"
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Psycho"
 
@@ -47411,11 +47416,11 @@ msgstr "Další možnosti."
 msgid "Mr. Chemmie loves to help! I can create a substance called nitroglycerin, which will control an irregular heartbeat and prevent heart attacks!"
 msgstr "Mr. Chemmie rád pomáhá! Můžu vyrobit látku zvanou nitroglycerin, která bude regulovat nepravidelný tep a zabraňovat srdečním záchvatům!"
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr "Rad-X"
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr "RadAway"
 
@@ -214709,7 +214714,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Záhadný cizinec"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Ranger"
 
@@ -215436,7 +215441,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Vesničan"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Vesničanka"
 
@@ -216311,7 +216316,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Prospektor"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Prospektorka"
 
@@ -217859,6 +217864,11 @@ msgstr "Mikro-fúzní článek"
 msgid "A medium sized energy production unit. Self-contained fusion plant."
 msgstr "Středně veliká jednotka na výrobu energie. V podstatě miniaturní fúzní elektrárna."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Stimpak"
+
 #: game/pro_item.msg:4001
 msgid "A healing chem. When injected, the chem provides immediate healing of minor wounds."
 msgstr "Léčící prostředek. Po aplikaci okamžitě vyléčí drobná zranění."
@@ -217903,9 +217913,19 @@ msgstr "Vak"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Pytel průměrné velikosti. Utkán z brahmíní kůže."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Souprava první pomoci"
+
 #: game/pro_item.msg:4701
 msgid "A small kit containing basic medical equipment. Bandages, wraps, antiseptic spray, and more."
 msgstr "Malá souprava obsahující základní lékařské vybavení jako jsou obinadla, náplasti, dezinfekční prostředky apod."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr "RadAway"
 
 #: game/pro_item.msg:4801
 msgid "A chemical solution that bonds with radiation particles and passes them through your system. Takes time to work."
@@ -217944,6 +217964,11 @@ msgstr "Geigerův počítač"
 msgid "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields."
 msgstr "Geiger-Müllerův detektor radioaktivních částic. Model Wattz Electronics C-Radz. Detekuje přítomnost a množství radioaktivních částic."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Mentats"
+
 #: game/pro_item.msg:5301
 msgid "A pillbox of mind-altering chems. Increases memory related functions, and speeds other mental processes. Highly addictive."
 msgstr "Krabička s drogou pozměňujících mozkové procesy. Zlepšuje paměť a urychluje veškeré nervové procesy. Vysoce návykové."
@@ -217953,9 +217978,15 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr "Mizík"
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
-msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
-msgstr "Osobní zneviditelňovací zařízení RobCo Mizík 3001. Generuje modulující pole, které přenáší odražené světlo z jedné strany objektu na druhou. Je zapnutý."
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"Osobní zneviditelňovací zařízení RobCo Mizík 3001. Generuje modulující pole, "
+"které přenáší odražené světlo z jedné strany objektu na druhou."
 
 #: game/pro_item.msg:5500
 msgid "Water Chip"
@@ -218159,6 +218190,11 @@ msgstr "Skautská příručka"
 msgid "A book on the methods and ideals of Scouting. Very practical information regarding outdoor life."
 msgstr "Kniha o metodách a idejích skautingu. Plná praktických informací o životě ve volné přírodě."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr "Buffout"
+
 #: game/pro_item.msg:8701
 msgid "Highly advanced steroids. While in effect, they increase strength and reflexes. Very addictive."
 msgstr "Velmi účinné steroidy. Po dobu působení zvyšují sílu a zrychlují reflexy. Vysoce návykové."
@@ -218186,6 +218222,11 @@ msgstr "Batoh"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Batoh s několika kapsami."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Doktorský kufřík"
 
 #: game/pro_item.msg:9101
 msgid "This brown bag contains instruments and chems used by doctors in the application of their trade."
@@ -218315,9 +218356,19 @@ msgstr "Kosti"
 msgid "A collection of strange bones."
 msgstr "Hromádka podivných kostí."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr "Rad-X"
+
 #: game/pro_item.msg:10901
 msgid "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr "Anti-radiační přípravek určený k aplikaci před ozářením. Bez známých vedlejších účinků."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Psycho"
 
 #: game/pro_item.msg:11001
 msgid "An unique delivery system filled with strange and unknown chemicals of probably military origin. It is supposed to increase the combat potential of a soldier."
@@ -218518,6 +218569,11 @@ msgstr "Odstřelovací puška"
 #: game/pro_item.msg:14301
 msgid "A DKS-501 Sniper Rifle. Excellent long range projectile weapon. Originally .308, this one is chambered in the more common .223 caliber. Min ST: 5."
 msgstr "Odstřelovací puška DKS-501. Projektilová zbraň s vynikajícím dostřelem. Původně ráže .308, nicméně tato byla převrtána na běžnější kalibr .223. Min. SÍ: 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "Super-Stimpak"
 
 #: game/pro_item.msg:14401
 msgid "An advanced healing chem. Very powerful. Superstims will cause a small amount of damage after a period of time due to the powerful nature of the chemicals used."
@@ -218791,6 +218847,15 @@ msgstr "Kostka Cordexu, vojenské značky plastických trhavin. Velmi ničivá a
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Mizík"
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"Osobní zneviditelňovací zařízení RobCo Mizík 3001. Generuje modulující pole, "
+"které přenáší odražené světlo z jedné strany objektu na druhou. Je zapnutý."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -219690,6 +219755,11 @@ msgstr "Pilulky na srdce"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "Tyto pilulky užívají lidé se srdečními problémy."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Jed"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -229010,6 +229080,11 @@ msgstr "Sheila"
 msgid "Mom"
 msgstr "Máma"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Místní"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Hon otroků"
@@ -229798,6 +229873,11 @@ msgstr "Strážce karavany"
 msgid "Hunter"
 msgstr "Lovec"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Ranger"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Člen hlídky"
@@ -230267,6 +230347,11 @@ msgstr "Jul"
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr "Kerith"
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Prospektor"
 
 #: game/scrname.msg:864
 msgid "Gang Member"
@@ -232809,7 +232894,7 @@ msgstr "s tlupou nomádů."
 
 #: game/worldmap.msg:3511
 msgid "Some silver geckos hiding amongst spore plants."
-msgstr "s radškorpiony skrývajícími se mezi masožravými rostlinami."
+msgstr "se stříbrnými geckony skrývajícími se mezi masožravými rostlinami."
 
 #: game/worldmap.msg:3550
 msgid "Toxic waste dump"

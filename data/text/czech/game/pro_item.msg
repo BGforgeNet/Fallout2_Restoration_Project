@@ -76,7 +76,7 @@
 {3801}{}{Hermeticky uzavřený zásobník energie.}
 {3900}{}{Mikro-fúzní článek}
 {3901}{}{Středně veliká jednotka na výrobu energie. V podstatě miniaturní fúzní elektrárna.}
-{4000}{}{Stimpak}
+{4000}{item_name}{Stimpak}
 {4001}{}{Léčící prostředek. Po aplikaci okamžitě vyléčí drobná zranění.}
 {4100}{}{Peníze}
 {4101}{}{Legální platidlo postapokalyptického světa.}
@@ -90,9 +90,9 @@
 {4501}{}{Nůž speciálně vyvážený pro vrhání. Vyroben z titanu a laserově naostřen. Min. SÍ: 3.}
 {4600}{}{Vak}
 {4601}{}{Pytel průměrné velikosti. Utkán z brahmíní kůže.}
-{4700}{}{Soupravu první pomoci}
+{4700}{item_name}{Souprava první pomoci}
 {4701}{}{Malá souprava obsahující základní lékařské vybavení jako jsou obinadla, náplasti, dezinfekční prostředky apod.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{Chemický roztok, který na sebe váže radioaktivní částice a přirozenými vylučovacími cestami je odvádí pryč z těla. Plný účinek vyžaduje nějaký čas.}
 {4900}{}{Protijed}
 {4901}{}{Láhev obsahující podomácku vyrobený protijed. Mléčný roztok s plovoucími kousky radškorpioního masa.}
@@ -102,10 +102,10 @@
 {5101}{}{Vysoce výbušný mix nitroglycerinu s hlinkou. Včetně časovače.}
 {5200}{inactive_item}{Geigerův počítač}
 {5201}{}{Geiger-Müllerův detektor radioaktivních částic. Model Wattz Electronics C-Radz. Detekuje přítomnost a množství radioaktivních částic.}
-{5300}{}{Mentats}
+{5300}{item_name}{Mentats}
 {5301}{}{Krabička s drogou pozměňujících mozkové procesy. Zlepšuje paměť a urychluje veškeré nervové procesy. Vysoce návykové.}
 {5400}{inactive_item}{Mizík}
-{5401}{}{Osobní zneviditelňovací zařízení RobCo Mizík 3001. Generuje modulující pole, které přenáší odražené světlo z jedné strany objektu na druhou. Je zapnutý.}
+{5401}{inactive_item}{Osobní zneviditelňovací zařízení RobCo Mizík 3001. Generuje modulující pole, které přenáší odražené světlo z jedné strany objektu na druhou.}
 {5500}{}{Vodní čip}
 {5501}{}{Vodní čip firmy Vault-Tec. Obvykle bývá zabalen po pěti v jedné krabici.}
 {5600}{}{Psí známky}
@@ -170,7 +170,7 @@
 {8501}{}{Kostka Cordexu, vojenské značky plastických trhavin. Velmi ničivá a přitom vysoce stabilní. Včetně časovače.}
 {8600}{}{Skautská příručka}
 {8601}{}{Kniha o metodách a idejích skautingu. Plná praktických informací o životě ve volné přírodě.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Velmi účinné steroidy. Po dobu působení zvyšují sílu a zrychlují reflexy. Vysoce návykové.}
 {8800}{}{Hodinky}
 {8801}{}{Drahé hodinky. Sice nefungují, ale stále vypadají velmi dobře.}
@@ -178,7 +178,7 @@
 {8901}{}{Elektrický motor o výkonu 40 koňských sil.}
 {9000}{}{Batoh}
 {9001}{}{Batoh s několika kapsami.}
-{9100}{}{Doktorský kufřík}
+{9100}{item_name}{Doktorský kufřík}
 {9101}{}{Tato hnědá brašna obsahuje nástroje a léky, které doktoři používají při výkonu svého povolání.}
 {9200}{}{Radškorpioní ocas}
 {9201}{}{Oddělený ocas z radškorpiona.}
@@ -214,9 +214,9 @@
 {10701}{}{Hromádka podivných kostí.}
 {10800}{}{Kosti}
 {10801}{}{Hromádka podivných kostí.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Anti-radiační přípravek určený k aplikaci před ozářením. Bez známých vedlejších účinků.}
-{11000}{}{Psycho}
+{11000}{item_name}{Psycho}
 {11001}{}{Prostředek s unikátním aplikačním systémem obsahujícím neznámé chemikálie pravděpodobně vojenského původu. Všeobecně se má za to, že jeho použití zvyšuje bojové schopnosti vojáků.}
 {11100}{}{.44 magnum FMJ}
 {11101}{}{Zásobník munice ráže .44 magnum, celoplášťová expanzní střela.}
@@ -284,7 +284,7 @@
 {14201}{}{Odznak ve tvaru symbolu Dětí Katedrály. Na jedné straně si všimneš hrbolů a zoubkování, které ti připomínají klíč.}
 {14300}{}{Odstřelovací puška}
 {14301}{}{Odstřelovací puška DKS-501. Projektilová zbraň s vynikajícím dostřelem. Původně ráže .308, nicméně tato byla převrtána na běžnější kalibr .223. Min. SÍ: 5.}
-{14400}{}{Super-Stimpak}
+{14400}{item_name}{Super-Stimpak}
 {14401}{}{Pokročilý léčící prostředek. Velmi účinný. Vzhledem ke koncentraci použitých chemických přípravků způsobuje po nějaké době drobné škody na organismu.}
 {14500}{}{Knihovna}
 {14501}{}{Dřevěná knihovna.}
@@ -654,7 +654,7 @@
 {33201}{}{Poté, co armáda přezbrojila na novější druhy zbraní, dostal se tento samopal do arzenálu Národní Gardy. Avšak "Vymazávač" je natolik jednoduchá a levná zbraň, že se stále hojně používá. Min. SÍ: 4.}
 {33300}{}{Pilulky na srdce}
 {33301}{}{Tyto pilulky užívají lidé se srdečními problémy.}
-{33400}{}{Jed}
+{33400}{item_name}{Jed}
 {33401}{}{Injekční stříkačka naplněná prudkým jedem.}
 {33500}{}{Mooreův kufřík}
 {33501}{}{Thomas Moore tě požádal o doručení tohoto kufříku z brahmínní kůže rodině Bishopových do New Rena. Je uzamčen bezpečnostním zámkem, který nedokážeš otevřít.}

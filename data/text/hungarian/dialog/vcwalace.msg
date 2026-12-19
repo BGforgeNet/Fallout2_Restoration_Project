@@ -103,8 +103,8 @@
 {202}{}{Nos... ez biztosan érdekelni fogja az Első Polgárt. Tessék, itt van a Napi Belépőd. Csak nappal érvényes, ezért megkérünk, hogy sötétedéskor hagyd el a várost! Tudnod kell azt is, hogy a Polgárok közül bárki, bármikor visszavonhatja. Szóval viselkedj rendesen!}
 {203}{}{Értem. Föltehetek még egy kérdést?}
 {204}{}{Kösz.}
-{205}{}{Fenyegetsz, Kívülálló?}
-{206}{}{Fenyegetsz, Kívülálló?}
+{205}{}{Ne vesztegesd tovább az időmet, Kívülálló. Távozz.}
+{206}{}{Jobb, ha most elmész, különben hívom az őröket.}
 {207}{}{NEM Úúú HAGYJ vagy én MEGÜTNI TE.}
 {208}{}{[Továbbállsz]}
 {209}{}{Nem szokásom, halálosan komolyan beszélek. Most kicsinállak, tintanyaló! Ha szabad javasolnom, kezdjük azzal, hogy kitépem a nyelvedet.}
