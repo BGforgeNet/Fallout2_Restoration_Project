@@ -7,29 +7,29 @@
 {106}{}{Impossible d'utiliser une arme à deux mains avec un bras estropié.}
 {107}{}{Tu n'as pas assez de force pour utiliser correctement cette arme.}
 {108}{}{ et }
-{200}{}{sonnée}
-{201}{}{assommée}
+{200}{male_pc}{sonné}
+{201}{male_pc}{assommé}
 {202}{}{a estropié ta jambe gauche}
 {203}{}{a estropié ta jambe droite}
 {204}{}{a estropié ton bras gauche}
 {205}{}{a estropié ton bras droit}
-{206}{}{aveuglée}
+{206}{male_pc}{aveuglé}
 {207}{}{as été tué}
-{208}{}{touchée}
+{208}{male_pc}{touché}
 {209}{}{critique}
-{210}{}{en feu}
+{210}{male_pc}{en feu}
 {211}{}{ton armure a été transpercée}
 {212}{}{ton arme a explosé}
 {213}{}{ton arme a été détruite}
 {214}{}{ton arme est tombée à terre}
 {215}{}{as laissé passer ton tour}
-{216}{}{t'es touchée}
+{216}{}{t'es touché}
 {217}{}{as perdu le reste de tes munitions}
-{218}{}{a tiré un coup foireux}
-{219}{}{t'es blessée}
-{220}{}{a été touché au hasard}
-{221}{}{a estropié un membre au hasard}
-{222}{}{a été criblée de plombs}
+{218}{male_pc}{as tiré un coup foireux}
+{219}{}{t'es blessé}
+{220}{male_pc}{as été touché au hasard}
+{221}{male_pc}{as estropié un membre au hasard}
+{222}{male_pc}{as été criblé d'éclats}
 {250}{female_pc}{assommée}
 {251}{female_pc}{assommée}
 {252}{female_pc}{as estropié ta jambe gauche}
@@ -40,7 +40,7 @@
 {257}{female_pc}{as été tuée}
 {258}{female_pc}{touchée}
 {259}{}{critique}
-{260}{}{en feu}
+{260}{female_pc}{en feu}
 {261}{female_pc}{ton armure a été transpercée}
 {262}{female_pc}{ton arme a explosé}
 {263}{female_pc}{ton arme a été détruite}
@@ -53,15 +53,15 @@
 {270}{female_pc}{touchée au hasard}
 {271}{female_pc}{as estropié un membre au hasard}
 {272}{female_pc}{as été criblée d'éclats}
-{300}{}{sonnée}
-{301}{}{assommée}
+{300}{}{sonné}
+{301}{}{assommé}
 {302}{}{a estropié sa jambe gauche}
 {303}{}{a estropié sa jambe droite}
 {304}{}{a estropié son bras gauche}
 {305}{}{a estropié son bras droit}
-{306}{}{aveuglée}
+{306}{}{aveuglé}
 {307}{}{a été tué}
-{308}{}{touchée}
+{308}{}{touché}
 {309}{}{critique}
 {310}{}{en feu}
 {311}{}{son armure a été transpercée}
@@ -75,7 +75,7 @@
 {319}{}{s'est blessé}
 {320}{}{a été touché au hasard}
 {321}{}{a estropié un membre au hasard}
-{322}{}{a été criblée de plombs}
+{322}{}{a été criblé d'éclats}
 {400}{female_npc}{assommée}
 {401}{female_npc}{sonnée}
 {402}{}{a estropié sa jambe gauche}
@@ -86,7 +86,7 @@
 {407}{female_npc}{a été tuée}
 {408}{female_npc}{touchée}
 {409}{}{critique}
-{410}{}{en feu}
+{410}{female_npc}{en feu}
 {411}{}{son armure a été transpercée}
 {412}{}{son arme a explosé}
 {413}{}{son arme a été détruite}
@@ -104,8 +104,8 @@
 {511}{}{%s as été touché (coup critique) (%s) pour %d points d'impact}
 {512}{}{%s as été touché (%s) pour %d points d'impact}
 {513}{}{%s as été touché pour %d points d'impact}
-{514}{}{%s a complètement raté}
-{515}{}{%s a raté}
+{514}{male_pc}{%s as complètement raté}
+{515}{male_pc}{%s as raté}
 {520}{}{%s as été touché (coup critique) pour %d points d'impact}
 {521}{}{%s as été touché (coup critique) (%s) pour 1 point d'impact}
 {522}{}{%s as été touché (%s) pour 1 point d'impact}
@@ -115,11 +115,11 @@
 {526}{}{%s as été touché (%s) sans aucun dégât}
 {527}{}{%s as été touché sans aucun dégât}
 {528}{}{%s as été touché (coup critique) mais sans aucun dégât}
-{533}{}{%s a complètement raté sa cible et a pris 1 point d'impact}
-{534}{}{%s a raté sa cible et a pris %d points d'impact}
+{533}{male_pc}{%s as complètement raté ta cible et as pris 1 point d'impact}
+{534}{male_pc}{%s as complètement raté ta cible et as pris %d points d'impact}
 {556}{}{Tu}
 {559}{female_pc}{Oups ! %s as été touchée à la place de %s !}
-{561}{female_pc}{%s a été touchée par un coup critique dans %s pour %d points d'impact}
+{561}{female_pc}{%s as été touchée par un coup critique dans %s pour %d points d'impact}
 {562}{female_pc}{%s as été touchée dans %s pour %d points d'impact}
 {563}{female_pc}{%s as été touchée pour %d points d'impact}
 {564}{female_pc}{%s as complètement raté}
@@ -133,8 +133,8 @@
 {576}{female_pc}{%s as été touchée dans %s sans aucun dégât}
 {577}{female_pc}{%s as été touchée sans aucun dégât}
 {578}{female_pc}{%s as été touchée par un coup critique mais sans aucun dégât}
-{583}{female_pc}{%s as complètement raté ta cible et as subis 1 point d'impact}
-{584}{female_pc}{%s a complètement raté sa cible et a subi %d points d'impact}
+{583}{female_pc}{%s as complètement raté ta cible et as subi 1 point d'impact}
+{584}{female_pc}{%s as complètement raté ta cible et as subi %d points d'impact}
 {608}{}{Oh ! %s a été touché à ta place !}
 {609}{}{Oh ! %s a été touché à la place de %s !}
 {611}{}{%s a été touché (coup critique) (%s) pour %d points d'impact}
@@ -220,8 +220,8 @@
 {1191}{}{patte avant gauche}
 {1192}{}{patte avant droite}
 {1193}{}{le corps}
-{1194}{}{la jambe droite}
-{1195}{}{la jambe gauche}
+{1194}{hind_leg}{la patte arrière droite}
+{1195}{hind_leg}{la patte arrière gauche}
 {1196}{}{les yeux}
 {1197}{}{l'entrejambe}
 {1198}{}{pas de nom}
@@ -256,8 +256,8 @@
 {1241}{}{patte avant gauche}
 {1242}{}{patte avant droite}
 {1243}{}{le corps}
-{1244}{}{la jambe droite}
-{1245}{}{la jambe gauche}
+{1244}{hind_leg}{la patte arrière droite}
+{1245}{hind_leg}{la patte arrière gauche}
 {1246}{}{les yeux}
 {1247}{}{l'entrejambe}
 {1248}{}{pas de nom}
@@ -265,8 +265,8 @@
 {1251}{}{le bras gauche}
 {1252}{}{le bras droit}
 {1253}{}{le corps}
-{1254}{}{la jambe droite}
-{1255}{}{la jambe gauche}
+{1254}{creature_leg}{la patte droite}
+{1255}{creature_leg}{la patte gauche}
 {1256}{}{les yeux}
 {1257}{}{l'entrejambe}
 {1258}{}{pas de nom}
@@ -346,8 +346,8 @@
 {1551}{}{patte avant gauche}
 {1552}{}{patte avant droite}
 {1553}{}{le corps}
-{1554}{}{la jambe droite}
-{1555}{}{la jambe gauche}
+{1554}{hind_leg}{la patte arrière droite}
+{1555}{hind_leg}{la patte arrière gauche}
 {1556}{}{les yeux}
 {1557}{}{l'entrejambe}
 {1558}{}{pas de nom}
@@ -736,7 +736,7 @@
 {6402}{}{, fracassant une partie de ses frondes}
 {6403}{}{, endommageant son arrivée de chlorophylle}
 {6404}{}{, la vidant de son pollen}
-{6405}{}{, le renversant presque}
+{6405}{spore_plant}{, la renversant presque}
 {6406}{}{, endommageant une partie de ses branches}
 {6500}{}{. Tu auras une sacrée migraine demain, si tu vis assez longtemps pour ça}
 {6501}{}{. Ton armure ne te protège pas contre ce coup bien précis}

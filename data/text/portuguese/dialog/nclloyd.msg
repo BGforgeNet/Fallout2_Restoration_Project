@@ -218,7 +218,7 @@
 {1050}{}{Você deixa Lloyd sair.}
 {1051}{}{*resmunga* Poderia ter sido meu dinheiro.}
 {1052}{}{Uh... Obrigado por me deixar viver.}
-{1053}{}{Quando você sai da sepultura, Llyod não está mais aí.}
+{1053}{}{Quando você sai da sepultura, Lloyd não está mais aí.}
 {1054}{}{Esqueça. Este é o meu dinheiro e você não vai receber nada!}
 {5213}{}{ Eu }
 {7213}{}{Quem tu}

@@ -17,7 +17,7 @@
 {115}{}{Ya veo. Adiós.}
 {116}{}{Apenas puedo trabajar lo suficiente como para conseguir el Jet que necesito para sentirme bien. Quizá podamos trabajar en alguna otra cosa en Nuevo Reno. He oído que Ascorti podría estar trabajando en ello.}
 {117}{}{Déjame hacerte otra pregunta.}
-{118}{}{¿Ascorti? ¿Quién es ese?}
+{118}{}{¿Ascorti? ¿Quién es?}
 {119}{}{¿Jet? ¿Qué es el Jet?}
 {120}{}{Ya veo. Adiós.}
 {121}{}{No me siento demasiado bien últimamente, y parece que no soy el único. 
@@ -131,7 +131,7 @@
  me he topado con él.}
 {205}{}{Déjame preguntarte algo más.}
 {206}{}{Oh, está bien. Bueno, continúa con el resto de tu historia.}
-{207}{}{Creo que ya te he escuchado un tiempo más que suficiente. Adiós.}
+{207}{male_addressee}{Creo que ya te he escuchado un tiempo más que suficiente. Adiós.}
 {208}{}{El Jet es una cosita de Nuevo Reno. Apenas tomo lo suficiente para calmar mis nervios maltrechos.}
 {209}{}{Déjame hacerte otra pregunta.}
 {210}{}{Interesante. Gracias y adiós.}

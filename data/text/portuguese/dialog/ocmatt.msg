@@ -9,10 +9,10 @@
 {107}{}{Não, eu vou embora.}
 {108}{}{O que você quer?}
 {109}{}{Quem é você?}
-{110}{}{Seu prisioneiro?}
+{110}{}{Você prisioneiro?}
 {111}{}{Eu vou agora.}
 {112}{}{Quem é você?}
-{113}{}{Você é prisioneira aqui?}
+{113}{}{Você é prisioneiro aqui?}
 {114}{}{Eu vou embora agora.}
 {115}{}{Meu nome é Matt. Importa?}
 {116}{}{Acho que não.}

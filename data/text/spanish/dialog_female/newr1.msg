@@ -46,7 +46,7 @@
 {327}{}{Doblador}
 {328}{}{Tendero}
 {329}{}{Ojos de Serpiente}
-{330}{}{Lobo}
+{330}{nickname}{Lobo}
 {331}{}{Matón}
 {332}{}{Smiley}
 {333}{}{Grueso}
@@ -86,7 +86,7 @@
 {367}{}{Afortunado}
 {368}{}{Santo}
 {369}{}{Números}
-{370}{}{Mantis}
+{370}{nickname}{Mantis}
 {371}{}{Scorpio}
 {372}{}{Gordo}
 {373}{}{Sam}
@@ -105,7 +105,7 @@
 {386}{}{Mickey}
 {387}{}{Vagabundo}
 {388}{}{Giuseppe}
-{389}{}{Matarife}
+{389}{nickname}{Matarife}
 {390}{}{Rojo}
 {391}{}{Rubí}
 {392}{}{X}
@@ -127,13 +127,13 @@
 {414}{}{Duque}
 {415}{}{Machoman}
 {416}{}{Iron Maiden}
-{417}{}{Destripador}
+{417}{nickname}{Destripador}
 {418}{}{Valkiria}
 {419}{}{Gancho}
 {420}{}{Víbora}
 {421}{}{Mala Mujerrr}
 {422}{}{Mandíbula de Piedra}
-{423}{}{Muro de piedra}
+{423}{nickname}{Muro de piedra}
 {424}{}{Motosierra}
 {425}{}{Helen Ruedas}
 {426}{}{Tommy Gunn}
@@ -176,9 +176,9 @@
 {463}{}{Gata Callejera}
 {464}{}{Bad Mojo}
 {465}{made_man_name}{Tanque}
-{466}{}{Grandullón}
+{466}{nickname}{Grandullón}
 {467}{}{Mynx}
-{468}{}{Escorpión}
+{468}{nickname}{Escorpión}
 {469}{}{Brioso}
 {470}{}{Cheetah}
 {471}{}{Veredicto}
@@ -296,7 +296,7 @@
 {702}{}{Mark "Acero" Torrance}
 {703}{}{Xander "Seguro" Holyland}
 {704}{}{Araña}
-{705}{}{Slim}
+{705}{nickname}{Slim}
 {706}{}{Dulce Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

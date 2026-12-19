@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{BG kobieta}
 {201}{}{}
-{300}{}{Mieszkaniec wioski}
+{300}{male_npc}{Mieszkaniec wioski}
 {400}{}{Mieszkaniec wioski}
 {500}{}{Radskorpion}
 {501}{}{Mały, zmutowany radskorpion.}
@@ -27,60 +27,60 @@
 {1601}{}{Mięsożerna roślina.}
 {1700}{}{Piękna niewolnica}
 {1800}{}{Przystojny niewolnik}
-{1900}{}{Zdrowa niewolnica}
-{2000}{}{Zdrowa niewolnica}
-{2100}{}{Silna niewolnica}
-{2200}{}{Silna niewolnica}
-{2300}{}{Waleczna niewolnica}
-{2400}{}{Waleczna niewolnica}
-{2500}{}{Sprytna niewolnica}
-{2600}{}{Sprytna niewolnica}
-{2700}{}{Niewolnica}
-{2800}{}{Niewolnica}
+{1900}{female_npc}{Zdrowa niewolnica}
+{2000}{}{Zdrowy niewolnik}
+{2100}{female_npc}{Silna niewolnica}
+{2200}{}{Silny niewolnik}
+{2300}{female_npc}{Waleczna niewolnica}
+{2400}{}{Waleczny niewolnik}
+{2500}{female_npc}{Sprytna niewolnica}
+{2600}{}{Sprytny niewolnik}
+{2700}{female_npc}{Niewolnica}
+{2800}{}{Niewolnik}
 {2900}{}{Anna}
-{3000}{}{Twardy bandzior}
-{3100}{}{Twardy bandzior}
-{3200}{}{Bandzior walczący wręcz}
-{3300}{}{Bandzior walczący wręcz}
-{3400}{}{Zręczny bandzior}
-{3500}{}{Zręczny bandzior}
-{3600}{}{Bandzior ze spluwą}
-{3700}{}{Bandzior ze spluwą}
-{3800}{}{Bandzior z wielką spluwą}
-{3900}{}{Bandzior z wielką spluwą}
-{4000}{}{Twardy strażnik}
-{4100}{}{Twardy strażnik}
+{3000}{male_npc}{Twardy bandzior}
+{3100}{}{Twarda bandytka}
+{3200}{male_npc}{Bandzior walczący wręcz}
+{3300}{}{Bandytka walcząca wręcz}
+{3400}{male_npc}{Zręczny bandzior}
+{3500}{}{Zręczna bandytka}
+{3600}{male_npc}{Bandzior ze spluwą}
+{3700}{}{Bandytka ze spluwą}
+{3800}{male_npc}{Bandzior z wielką spluwą}
+{3900}{}{Bandytka z wielką spluwą}
+{4000}{male_npc}{Twardy strażnik}
+{4100}{}{Twarda strażniczka}
 {4200}{}{Strażnik walczący wręcz}
-{4300}{}{Strażnik walczący wręcz}
+{4300}{female_npc}{Strażniczka walcząca wręcz}
 {4400}{}{Zręczny strażnik}
-{4500}{}{Zręczny strażnik}
-{4600}{}{Strażnik ze spluwą}
-{4700}{}{Strażnik ze spluwą}
-{4800}{}{Strażnik z wielką spluwą}
-{4900}{}{Strażnik z wielką spluwą}
+{4500}{female_npc}{Zręczna strażniczka}
+{4600}{male_npc}{Strażnik ze spluwą}
+{4700}{}{Strażniczka ze spluwą}
+{4800}{male_npc}{Strażnik z wielką spluwą}
+{4900}{}{Strażniczka z wielką spluwą}
 {5000}{}{Chłopczyk-sierota}
 {5100}{}{Dziewczynka-sierota}
 {5200}{}{Chłopiec}
 {5300}{}{Dziewczynka}
-{5400}{}{Przegrany}
-{5500}{}{Przegrany}
-{5600}{}{Zły handlarz}
-{5700}{}{Zły handlarz}
-{5800}{}{Średni handlarz}
-{5900}{}{Średni handlarz}
-{6000}{}{Mistrz kupiecki}
-{6100}{}{Mistrz kupiecki}
+{5400}{male_npc}{Przegrany}
+{5500}{}{Przegrana}
+{5600}{male_npc}{Zły handlarz}
+{5700}{}{Zła handlarka}
+{5800}{male_npc}{Średni handlarz}
+{5900}{}{Średnia handlarka}
+{6000}{male_npc}{Mistrz kupiecki}
+{6100}{}{Mistrzyni handlu}
 {6200}{}{Vic}
-{6300}{}{Słaby wieśniak}
-{6400}{}{Słaby wieśniak}
-{6500}{}{Średni wieśniak}
-{6600}{}{Średni wieśniak}
-{6700}{}{Silny wieśniak}
-{6800}{}{Silny wieśniak}
+{6300}{male_npc}{Słaby wieśniak}
+{6400}{}{Słaba wieśniaczka}
+{6500}{male_npc}{Średni wieśniak}
+{6600}{}{Średnia wieśniaczka}
+{6700}{male_npc}{Silny wieśniak}
+{6800}{}{Silna wieśniaczka}
 {6900}{}{Słaby strażnik walczący wręcz}
-{7000}{}{Słaby strażnik walczący wręcz}
-{7100}{}{Słaby strażnik ze spluwą}
-{7200}{}{Słaby strażnik ze spluwą}
+{7000}{female_npc}{Słaba strażniczka walcząca wręcz}
+{7100}{male_npc}{Słaby strażnik ze spluwą}
+{7200}{}{Słaba strażniczka ze spluwą}
 {7300}{}{Robot naprawczy}
 {7400}{}{Ulepszony robot naprawczy}
 {7500}{}{Robomózg}
@@ -105,7 +105,7 @@
 {9300}{}{Obywatelka klasy wyższej}
 {9400}{}{Obywatel klasy wyższej}
 {9500}{}{Traper}
-{9600}{}{Traper}
+{9600}{female_npc}{Traperka}
 {9700}{}{Sulik}
 {9800}{}{Maida Buckner}
 {9900}{}{Torr}
@@ -155,8 +155,8 @@
 {13900}{}{Walczący wręcz strażnik RNK}
 {14000}{}{Nadzorca niewolników}
 {14100}{}{Nadzorca niewolników}
-{14200}{}{Mistrz handlu}
-{14300}{}{Mistrz handlu}
+{14200}{male_npc}{Mistrz handlu}
+{14300}{}{Wielka mistrzyni handlu}
 {14400}{}{Tandi}
 {14500}{}{Merc}
 {14600}{}{Ratch}
@@ -181,7 +181,7 @@
 {16500}{}{Laddie}
 {16600}{}{Rondo}
 {16700}{}{Kowboj}
-{16800}{}{Kowboj}
+{16800}{female_npc}{Kowbojka}
 {16900}{}{Kowboj}
 {17000}{}{Bramkarz}
 {17100}{}{Bramkarz}
@@ -198,10 +198,10 @@
 {18200}{}{Łowca nagród (1-6)}
 {18300}{}{Szefowa łowców nagród (7-12)}
 {18400}{}{Łowca nagród (7-12)}
-{18500}{}{Łowca nagród (7-12)}
+{18500}{female_npc}{Łowczyni nagród (7-12)}
 {18600}{}{Szefowa łowców nagród (13-18)}
 {18700}{}{Łowca nagród (13-18)}
-{18800}{}{Łowca nagród (13-18)}
+{18800}{female_npc}{Łowczyni nagród (13-18)}
 {18900}{}{Szef łowców nagród (19-?)}
 {19000}{}{Łowca nagród (19-?)}
 {19100}{}{Bess}
@@ -217,29 +217,29 @@
 {20000}{}{Rzeźnik}
 {20100}{}{Petey}
 {20200}{}{Prymitywny łowca}
-{20300}{}{Prymitywny łowca}
+{20300}{female_npc}{Prymitywna łowczyni}
 {20400}{}{Kanibal}
 {20500}{}{Kanibal}
 {20600}{}{Święty Człowiek}
 {20700}{}{Święta Kobieta}
 {20800}{}{Koczownik - sł.}
 {20900}{}{Koczownik - śr.}
-{21000}{}{Koczownik - sł.}
+{21000}{female_npc}{Koczowniczka - sł.}
 {21100}{}{Koczownik - śr.}
 {21200}{}{Bandyta}
 {21300}{}{Bandyta}
-{21400}{}{Farmer}
+{21400}{male_npc}{Farmer}
 {21500}{}{Farmer}
 {21600}{}{Modliszka}
 {21700}{}{Łowca niewolników}
-{21800}{}{Łowca niewolników}
+{21800}{female_npc}{Łowczyni niewolników}
 {21900}{}{Dzika bramina}
 {22000}{}{Posiadacz ziemski}
-{22100}{}{Posiadacz ziemski}
+{22100}{female_npc}{Posiadaczka ziemska}
 {22200}{}{Członek patrolu Kryptopolis}
-{22300}{}{Członek patrolu Kryptopolis}
+{22300}{female_npc}{Członkini patrolu Kryptopolis}
 {22400}{}{Silny łowca niewolników}
-{22500}{}{Silny łowca niewolników}
+{22500}{female_npc}{Silna łowczyni niewolników}
 {22600}{}{Świry}
 {22700}{}{Ścierwojady}
 {22800}{}{Świry z Blasku}
@@ -247,13 +247,13 @@
 {23000}{}{Rybak}
 {23100}{}{Rybaczka}
 {23200}{}{Dzikus}
-{23300}{}{Dzikus}
+{23300}{female_npc}{Dzikus}
 {23400}{}{Trep}
-{23500}{}{Trep}
-{23600}{}{Poszukiwacz złota}
+{23500}{female_npc}{Trep}
+{23600}{male_npc}{Poszukiwacz złota}
 {23700}{}{Poszukiwacz złota}
 {23800}{}{Najeźdźca}
-{23900}{}{Najeźdźca}
+{23900}{female_npc}{Najeźdźca}
 {24000}{}{Ognisty gekon}
 {24100}{}{Twardy ognisty gekon}
 {24200}{}{Obcy}
@@ -265,11 +265,11 @@
 {24800}{}{Centaur}
 {24900}{}{Wredny centaur}
 {25000}{}{Członek patrolu Enklawy}
-{25100}{}{Członek patrolu Enklawy}
-{25200}{}{Członek gangu}
-{25300}{}{Członek gangu}
+{25100}{female_npc}{Członkini patrolu Enklawy}
+{25200}{male_npc}{Członek gangu}
+{25300}{}{Członkini gangu}
 {25400}{}{Najemnik}
-{25500}{}{Najemnik}
+{25500}{female_npc}{Najemniczka}
 {25600}{}{Pomiot Nocy}
 {25700}{}{Twardy Pomiot Nocy}
 {25800}{}{Twardy ghul}
@@ -278,13 +278,13 @@
 {26100}{}{Strażnik RNK}
 {26200}{}{Strażnik RNK}
 {26300}{}{Maruder}
-{26400}{}{Maruder}
+{26400}{female_npc}{Maruderka}
 {26500}{}{Śliczny Chłopiec Lloyd}
 {26600}{}{Widmowy Szczur}
 {26700}{}{Mężczyzna z Krypty 13}
 {26800}{}{Kobieta z Krypty 13}
 {26900}{}{Strażnik mostu}
-{27000}{}{Tajemniczy Wędrowiec}
+{27000}{male_npc}{Tajemniczy Wędrowiec}
 {27100}{}{Tajemniczy Wędrowiec}
 {27200}{}{Hakeswill}
 {27300}{}{Duży Jesus Mordino}
@@ -293,14 +293,14 @@
 {27600}{}{Smok}
 {27700}{}{Lo Pan}
 {27800}{}{Centrolog}
-{27900}{}{Centrolog}
-{28000}{}{Tajemniczy Wędrowiec}
+{27900}{female_npc}{Centrolog}
+{28000}{male_npc}{Tajemniczy Wędrowiec}
 {28100}{}{Tajemniczy Wędrowiec}
-{28200}{}{Tajemniczy Wędrowiec}
+{28200}{male_npc}{Tajemniczy Wędrowiec}
 {28300}{}{Tajemniczy Wędrowiec}
-{28400}{}{Tajemniczy Wędrowiec}
+{28400}{male_npc}{Tajemniczy Wędrowiec}
 {28500}{}{Tajemniczy Wędrowiec}
-{28600}{}{Tajemniczy Wędrowiec}
+{28600}{male_npc}{Tajemniczy Wędrowiec}
 {28700}{}{Tajemniczy Wędrowiec}
 {28800}{}{Ochroniarz prezydenta}
 {28900}{}{Jajo szponów śmierci}
@@ -313,14 +313,14 @@
 {29600}{}{Badger}
 {29700}{}{Dr Fung}
 {29800}{}{Dziecko}
-{29900}{}{Dziecko}
+{29900}{female_npc}{Dziecko}
 {30000}{}{Sprzedawca broni}
 {30100}{}{Technik laboratoriów Shi}
 {30200}{}{Strażnik Shi}
 {30300}{}{Wieśniak Shi}
-{30400}{}{Wieśniak Shi}
+{30400}{female_npc}{Wieśniaczka Shi}
 {30500}{}{Wieśniak Lo Pana}
-{30600}{}{Wieśniak Lo Pana}
+{30600}{female_npc}{Wieśniaczka Lo Pana}
 {30700}{}{Pracownik portu}
 {30800}{}{Handlarz Shi}
 {30900}{}{Kruul Szczu'ur}
@@ -376,7 +376,7 @@
 {35900}{}{Najemnik}
 {36000}{}{Najemnik}
 {36100}{}{Cień-Który-Chodzi}
-{36200}{}{Punk}
+{36200}{female_npc}{Punk}
 {36300}{}{Punk}
 {36400}{}{Mark}
 {36500}{}{Dave H.}

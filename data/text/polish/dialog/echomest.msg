@@ -1,5 +1,5 @@
 {100}{}{Widzisz szczupłego, spalonego słońcem mężczyznę.}
-{101}{}{Widzisz farmera.}
+{101}{male_npc}{Widzisz farmera.}
 {102}{}{Widzisz spalonego słońcem farmera.}
 {103}{}{Przybywasz w samą porę. Gdyby cię tu nie było... Cóż, całe szczęście, że jednak tu jesteś. Nie mamy wiele, ale chcę ci to dać, jako nagrodę za twoją pomoc. (Podaje ci coś.)}
 {104}{}{Dziękuję.}

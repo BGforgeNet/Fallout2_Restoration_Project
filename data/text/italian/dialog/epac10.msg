@@ -70,7 +70,7 @@
  un sacco di soldi per cavie sane. Avevo bisogno di soldi e... beh, si e' rivelato il peggior errore della mia vita.
  Non posso nemmeno iniziare a raccontarti gli orrori che mi hanno fatto. [Gli occhi gli brillano di lacrime mentre ricorda.
  Sospira profondamente e se le asciuga.] Comunque, grazie a te, amico, sono finalmente libero da quell'incubo.}
-{331}{}{Uh. Beh, sono contento di aver potuto aiutare... credo.}
+{331}{male_pc}{Uh. Beh, sono contento di aver potuto aiutare... credo.}
 {332}{}{In realta', stronzo, il tuo incubo e' appena iniziato, perche' non credo a una sola parola di quello che hai detto.}
 {340}{}{Allora che ne dici, amico? Facciamo squadra? Non solo sembrerai piu' figo stando con me, ma so cavarmela in uno scontro.
  Diavolo, potrei anche andare da solo, ma non ho idea di che razza di follie ci siano la' fuori adesso.
@@ -169,7 +169,7 @@
  Non posso nemmeno iniziare a descriverti gli orrori a cui mi hanno sottoposto. [I suoi occhi si velano di lacrime mentre ripensa. Sospira
  profondamente e si asciuga le lacrime.] Comunque, grazie a te, }
 {541}{}{, sono finalmente libero da quell'incubo.}
-{542}{}{Uh. Beh, sono contento di aver potuto aiutare... credo.}
+{542}{}{Uh. Beh, sono contenta di aver potuto aiutare... credo.}
 {543}{}{In realta', stronzo, il tuo incubo e' appena iniziato, perche' non credo a una sola parola di quello che hai detto.}
 {550}{}{Allora che ne dici, tesoro? Facciamo squadra? Non solo porto in dote il mio aspetto irresistibile, ma so
  cavarmela in uno scontro. Diavolo, potrei anche andare da solo, ma non ho la minima idea di che razza di follia

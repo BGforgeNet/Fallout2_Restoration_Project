@@ -33,8 +33,8 @@
 {281}{}{Eu vejo. Bem, obrigado pelo seu tempo.}
 {290}{}{Não é um problema. Pare de novo. Talvez então você fique com fome.}
 {291}{}{Eu duvido. Tchau.}
-{300}{}{Eu sabia que você voltaria. Eles sempre vem. Então, você quer algum brinde agora?}
-{301}{}{Eu sabia que você voltaria. Eles sempre vem. E agora que estou totalmente funcional novamente, eu posso fazer torradas melhor do que nunca. Então, você quer algum brinde agora?}
+{300}{}{Eu sabia que você voltaria. Eles sempre voltam. Então, quer uma torrada agora?}
+{301}{}{Eu sabia que você voltaria. Eles sempre voltam. E agora que voltei a funcionar direito, posso fazer torradas melhores do que nunca. Então, quer uma torrada agora?}
 {302}{}{Não agora. Eu preciso perguntar uma coisa.}
 {303}{}{Não. Devo estar indo.}
 {310}{}{Claro, o que você gostaria de saber? Espero que seja sobre torradas.}

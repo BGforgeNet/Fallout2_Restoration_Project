@@ -137,7 +137,7 @@
 {311}{}{Zatańczymy?}
 {312}{}{Łowco, prawdziwy seks znajdziesz tylko w Nowym Reno.}
 {313}{}{Jasne, mogę być twoją 'towarzyszką' za kilka żetonów.}
-{314}{}{Pierwszy raz w mieście, słonko?}
+{314}{}{Pierwszy raz w Nowym Reno?}
 {315}{}{Zabawimy się, Łowco?}
 {316}{}{Pobawimy się w Łowcę i Niewolnicę?}
 {317}{}{Niezły sprzęt.}

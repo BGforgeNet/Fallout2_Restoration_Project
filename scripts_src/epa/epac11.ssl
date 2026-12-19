@@ -571,7 +571,7 @@ end
 
 //broken limb
 procedure Node5003 begin
-   floater(30);
+   floater(530);
 end
 
 //blind

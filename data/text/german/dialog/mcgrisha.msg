@@ -138,7 +138,7 @@
 {1160}{}{Pass gut auf meine Nichte auf.}
 {1161}{}{Pass gut auf meinem Neffen auf.}
 {1228}{}{Junge, versuche erst gar nicht mir das zu erklären. Ich will das nicht hören. Ich geh 'n Priester holen, um das hier nach Gesetz ablaufen zu lassen, wenn er fertig ist nimmst du meinen Neffen und verschwindest.}
-{1229}{}{Ich kann nicht leugnen dass mich das nicht anmacht, aber ich muss das tun was Grisham getan hätte. Ihr zwei werdet heiraten und dann gehen.}
+{1229}{}{Ich kann nicht leugnen, dass mich das ein bisschen anmacht, aber ich muss tun, was Grisham gewollt hätte. Ihr zwei müsst heiraten und dann gehen.}
 {1230}{}{Könntest du mir mal erklären, was du mit meiner Nichte machst?}
 {1231}{}{Könntest du mir mal erklären, was du mit meinem Neffen machst?}
 {1232}{}{Lass es mich dir einfach erklären Onkel, es gibt da die Vöglein und die Bienen, du weißt schon }

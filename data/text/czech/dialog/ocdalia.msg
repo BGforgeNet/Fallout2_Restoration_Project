@@ -18,7 +18,7 @@
 {117}{}{Kde ty tu vzít?}
 {118}{}{Proč ty bát o bezpečnost?}
 {119}{}{Dík. Já jít.}
-{120}{}{Jsi tu vězeň?}
+{120}{female_addressee}{Jsi tu vězeňkyně?}
 {121}{}{Můžeš odejít kdykoliv se ti zachce?}
 {122}{}{Co mi můžeš říct o páračích?}
 {123}{}{Jak ses sem dostala?}

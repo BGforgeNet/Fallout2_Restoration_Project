@@ -15,7 +15,7 @@
 {115}{}{Strzelec wyborowy}
 {116}{}{Cichobieg}
 {117}{}{Traper}
-{118}{}{Mistrz kupiecki}
+{118}{perk}{Mistrz kupiecki}
 {119}{}{Erudycja}
 {120}{}{Uzdrowiciel}
 {121}{}{Poszukiwacz skarbów}
@@ -44,7 +44,7 @@
 {144}{}{Pionier}
 {145}{}{Przyjaciel zwierząt}
 {146}{}{Zwiadowca}
-{147}{}{Tajemniczy Wędrowiec}
+{147}{perk}{Tajemniczy Wędrowiec}
 {148}{}{Obieżyświat}
 {149}{}{Szybkie kieszenie}
 {150}{}{Gładka gadka}
@@ -229,11 +229,11 @@
 {1208}{}{Ukończyłeś praktykę medyczną w Kryptopolis.}
 {1209}{}{Dzięki swemu uporczywemu pijaństwu otrzymałeś kilka dodatkowych punktów wytrzymałości.}
 {1210}{}{Dzięki swemu uporczywemu pijaństwu otrzymałeś kolejne punkty wytrzymałości.}
-{1211}{}{Przez swe uporczywe pijaństwo straciłeś kilka punktów wytrzymałości.}
+{1211}{rank_one}{Przez swe uporczywe pijaństwo straciłeś kilka punktów wytrzymałości.}
 {1212}{}{Przez swe uporczywe pijaństwo straciłeś kilka punktów wytrzymałości.}
 {1213}{}{Dzięki zastrzykom z Doktomatu otrzymałeś kilka dodatkowych punktów wytrzymałości.}
 {1214}{}{Dzięki zastrzykom z Doktomatu otrzymałeś kolejne punkty wytrzymałości.}
-{1215}{}{Przedawkowanie zastrzyków z Doktomatu spowodowało ubytek kilku punktów wytrzymałości.}
+{1215}{rank_one}{Przedawkowanie zastrzyków z Doktomatu spowodowało ubytek kilku punktów wytrzymałości.}
 {1216}{}{Przedawkowanie zastrzyków z Doktomatu spowodowało ubytek kilku punktów wytrzymałości.}
 {1217}{}{Jesteś w tym naprawdę dobry...}
 {1218}{}{Wzmocniona siła uderzenia}

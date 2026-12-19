@@ -1,4 +1,4 @@
-{100}{}{Du siehst einen Kneipengast.}
+{100}{female_npc}{Du siehst einen Kneipengast.}
 {101}{}{Du siehst Leanne.}
 {102}{}{Sie ist wunderschön, aber sie scheint mit ihren Gedanken weit weg zu sein.}
 {103}{}{Hör auf!}

@@ -24,7 +24,7 @@
 {123}{}{Vidíš muže s chlazeným nápojem v ruce.}
 {124}{}{Vidíš muže, který si objednává pivo.}
 {125}{}{Tento chlápek toho moc vypil.}
-{126}{}{Vidíš násosku.}
+{126}{male_npc}{Vidíš násosku.}
 {127}{}{Tento chlapík vypadá velice šťastně.}
 {128}{}{Vidíš ženu s chlazeným nápojem v ruce.}
 {129}{}{Vidíš ženu, která si objednává pivo.}

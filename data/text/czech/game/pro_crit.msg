@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{Hrdinka}
 {201}{}{}
-{300}{}{Vesničanka}
+{300}{male_npc}{Vesničan}
 {400}{}{Vesničanka}
 {500}{}{Radškorpion}
 {501}{}{Malý zmutovaný škorpion.}
@@ -27,59 +27,59 @@
 {1601}{}{Masožravá rostlina.}
 {1700}{}{Pěkný otrok}
 {1800}{}{Krásná otrokyně}
-{1900}{}{Zdravá otrokyně}
-{2000}{}{Zdravá otrokyně}
-{2100}{}{Silná otrokyně}
-{2200}{}{Silná otrokyně}
-{2300}{}{Bojovná otrokyně}
-{2400}{}{Bojovná otrokyně}
-{2500}{}{Chytrá otrokyně}
-{2600}{}{Chytrá otrokyně}
-{2700}{}{Otrokyně}
-{2800}{}{Otrokyně}
+{1900}{female_npc}{Zdravá otrokyně}
+{2000}{}{Zdravý otrok}
+{2100}{female_npc}{Silná otrokyně}
+{2200}{}{Silný otrok}
+{2300}{female_npc}{Bojovná otrokyně}
+{2400}{}{Bojovný otrok}
+{2500}{female_npc}{Chytrá otrokyně}
+{2600}{}{Chytrý otrok}
+{2700}{female_npc}{Otrokyně}
+{2800}{}{Otrok}
 {2900}{}{Anna}
-{3000}{}{Houževnatý hrdlořez}
+{3000}{male_npc}{Houževnatý hrdlořez}
 {3100}{}{Houževnatý hrdlořez}
-{3200}{}{Hrdlořez. Specialistka na chladné zbraně}
+{3200}{male_npc}{Hrdlořez. Specialista na chladné zbraně}
 {3300}{}{Hrdlořez. Specialistka na chladné zbraně}
-{3400}{}{Hbitý hrdlořez}
+{3400}{male_npc}{Hbitý hrdlořez}
 {3500}{}{Hbitý hrdlořez}
-{3600}{}{Ozbrojený hrdlořez}
+{3600}{male_npc}{Ozbrojený hrdlořez}
 {3700}{}{Ozbrojený hrdlořez}
-{3800}{}{Hrdlořez. Specialistka na těžké zbraně}
+{3800}{male_npc}{Hrdlořez. Specialista na těžké zbraně}
 {3900}{}{Hrdlořez. Specialistka na těžké zbraně}
-{4000}{}{Houževnatá stráž}
+{4000}{male_npc}{Houževnatá stráž}
 {4100}{}{Houževnatá stráž}
-{4200}{}{Stráž. Specialistka na chladné zbraně}
-{4300}{}{Stráž. Specialistka na chladné zbraně}
+{4200}{}{Stráž. Specialista na chladné zbraně}
+{4300}{female_npc}{Stráž. Specialistka na chladné zbraně}
 {4400}{}{Hbitá stráž}
-{4500}{}{Hbitá stráž}
-{4600}{}{Ozbrojená členka ochranky}
+{4500}{female_npc}{Hbitá stráž}
+{4600}{male_npc}{Ozbrojený člen ochranky}
 {4700}{}{Ozbrojená členka ochranky}
-{4800}{}{Členka ochranky. Specialistka na těžké zbraně}
+{4800}{male_npc}{Člen ochranky. Specialista na těžké zbraně}
 {4900}{}{Členka ochranky. Specialistka na těžké zbraně}
 {5000}{}{Sirotek}
 {5100}{}{Sirotek}
 {5200}{}{Chlapec}
 {5300}{}{Dívka}
-{5400}{}{Ubožačka}
+{5400}{male_npc}{Ubožák}
 {5500}{}{Ubožačka}
-{5600}{}{Mizerný kupec}
-{5700}{}{Mizerný kupec}
-{5800}{}{Průměrný kupec}
-{5900}{}{Průměrný kupec}
-{6000}{}{Mistr kupec}
-{6100}{}{Mistr kupec}
+{5600}{male_npc}{Mizerný kupec}
+{5700}{}{Mizerná obchodnice}
+{5800}{male_npc}{Průměrný kupec}
+{5900}{}{Průměrná obchodnice}
+{6000}{male_npc}{Mistr kupec}
+{6100}{}{Mistryně obchodu}
 {6200}{}{Vic}
-{6300}{}{Hubená farmářka}
+{6300}{male_npc}{Hubený farmář}
 {6400}{}{Hubená farmářka}
-{6500}{}{Tuctová farmářka}
+{6500}{male_npc}{Tuctový farmář}
 {6600}{}{Tuctová farmářka}
-{6700}{}{Silná farmářka}
+{6700}{male_npc}{Silný farmář}
 {6800}{}{Silná farmářka}
-{6900}{}{Slabá stráž. Specialistka na chladné zbraně}
-{7000}{}{Slabá stráž. Specialistka na chladné zbraně}
-{7100}{}{Ozbrojená slabá stráž}
+{6900}{}{Slabá stráž. Specialista na chladné zbraně}
+{7000}{female_npc}{Slabá stráž. Specialistka na chladné zbraně}
+{7100}{male_npc}{Ozbrojená slabá stráž}
 {7200}{}{Ozbrojená slabá stráž}
 {7300}{}{Robot-opravář}
 {7400}{}{Robot-opravář Mark II}
@@ -104,8 +104,8 @@
 {9200}{}{Občan}
 {9300}{}{Občanka vyšší třídy}
 {9400}{}{Občan vyšší třídy}
-{9500}{}{Stopařka}
-{9600}{}{Stopařka}
+{9500}{}{Stopař}
+{9600}{female_npc}{Stopařka}
 {9700}{}{Sulik}
 {9800}{}{Maida Bucknerová}
 {9900}{}{Torr}
@@ -155,8 +155,8 @@
 {13900}{}{Stráž NCR. Specialista na chladné zbraně}
 {14000}{}{Hlídač otroků}
 {14100}{}{Dozorce otroků}
-{14200}{}{Velmistr kupec}
-{14300}{}{Velmistr kupec}
+{14200}{male_npc}{Velmistr kupec}
+{14300}{}{Velmistryně obchodu}
 {14400}{}{Tandi}
 {14500}{}{Merc}
 {14600}{}{Ratch}
@@ -181,7 +181,7 @@
 {16500}{}{Laddie}
 {16600}{}{Rondo}
 {16700}{}{Nádeník}
-{16800}{}{Nádeník}
+{16800}{female_npc}{Nádenice}
 {16900}{}{Nádeník}
 {17000}{}{Vyhazovač}
 {17100}{}{Vyhazovač}
@@ -198,10 +198,10 @@
 {18200}{}{Lovec odměn}
 {18300}{}{Vůdce lovců odměn}
 {18400}{}{Lovec odměn}
-{18500}{}{Lovec odměn}
+{18500}{female_npc}{Lovkyně odměn}
 {18600}{}{Vůdce lovců odměn}
 {18700}{}{Lovec odměn}
-{18800}{}{Lovec odměn}
+{18800}{female_npc}{Lovkyně odměn}
 {18900}{}{Vůdce lovců odměn}
 {19000}{}{Lovec odměn}
 {19100}{}{Bess}
@@ -216,44 +216,44 @@
 {19900}{}{Zeke}
 {20000}{}{Řezník}
 {20100}{}{Petey}
-{20200}{}{Primitivní lovkyně}
-{20300}{}{Primitivní lovkyně}
+{20200}{}{Primitivní lovec}
+{20300}{female_npc}{Primitivní lovkyně}
 {20400}{}{Kanibal}
 {20500}{}{Kanibal}
 {20600}{}{Svatý muž}
 {20700}{}{Svatá žena}
-{20800}{}{Kočovnice}
+{20800}{}{Kočovník}
 {20900}{}{Nomád}
-{21000}{}{Kočovnice}
+{21000}{female_npc}{Kočovnice}
 {21100}{}{Nomád}
 {21200}{}{Bandita}
 {21300}{}{Bandita}
-{21400}{}{Farmářka}
+{21400}{male_npc}{Farmář}
 {21500}{}{Farmářka}
 {21600}{}{Kudlanka}
 {21700}{}{Otrokář}
-{21800}{}{Otrokář}
+{21800}{female_npc}{Otrokářka}
 {21900}{}{Divoká brahmína}
-{22000}{}{Starousedlice}
-{22100}{}{Starousedlice}
-{22200}{}{Členka hlídky z Vault City}
-{22300}{}{Členka hlídky z Vault City}
-{22400}{}{Silná otrokářka}
-{22500}{}{Silná otrokářka}
+{22000}{}{Starousedlík}
+{22100}{female_npc}{Starousedlice}
+{22200}{}{Člen hlídky z Vault City}
+{22300}{female_npc}{Členka hlídky z Vault City}
+{22400}{}{Silný otrokář}
+{22500}{female_npc}{Silná otrokářka}
 {22600}{}{Blázni}
 {22700}{}{Mrchožrouti}
 {22800}{}{Zářící blázni}
 {22900}{}{Zářící mrchožrouti}
 {23000}{}{Rybář}
 {23100}{}{Rybářka}
-{23200}{}{Divoška}
-{23300}{}{Divoška}
-{23400}{}{Překupnice s alkoholem}
-{23500}{}{Překupnice s alkoholem}
-{23600}{}{Prospektorka}
+{23200}{}{Divoch}
+{23300}{female_npc}{Divoška}
+{23400}{}{Překupník s alkoholem}
+{23500}{female_npc}{Překupnice s alkoholem}
+{23600}{male_npc}{Prospektor}
 {23700}{}{Prospektorka}
-{23800}{}{Nájezdnice}
-{23900}{}{Nájezdnice}
+{23800}{}{Nájezdník}
+{23900}{female_npc}{Nájezdnice}
 {24000}{}{Ohnivý geckon}
 {24100}{}{Houževnatý ohnivý geckon}
 {24200}{}{Alien}
@@ -265,11 +265,11 @@
 {24800}{}{Kentaur}
 {24900}{}{Naštvaný kentaur}
 {25000}{}{Hlídka Enklávy}
-{25100}{}{Hlídka Enklávy}
-{25200}{}{Členka vymahačského gangu}
+{25100}{female_npc}{Hlídka Enklávy}
+{25200}{male_npc}{Člen vymahačského gangu}
 {25300}{}{Členka vymahačského gangu}
 {25400}{}{Žoldák}
-{25500}{}{Žoldák}
+{25500}{female_npc}{Žoldnéřka}
 {25600}{}{Nightkin}
 {25700}{}{Odolný nightkin}
 {25800}{}{Houževnatý ghoul}
@@ -278,13 +278,13 @@
 {26100}{}{Ranger z NCR}
 {26200}{}{Ranger z NCR}
 {26300}{}{Zběh}
-{26400}{}{Zběh}
+{26400}{female_npc}{Zběh}
 {26500}{}{Hezoun Lloyd}
 {26600}{}{Vorpal krysa}
 {26700}{}{Obyvatel Vaultu 13}
 {26800}{}{Obyvatelka Vaultu 13}
 {26900}{}{Strážce mostu}
-{27000}{}{Záhadný cizinec}
+{27000}{male_npc}{Záhadný cizinec}
 {27100}{}{Záhadný cizinec}
 {27200}{}{Hakeswill}
 {27300}{}{Velkej Ježíš Mordino}
@@ -292,15 +292,15 @@
 {27500}{}{Matka páračů}
 {27600}{}{Dragon}
 {27700}{}{Lo Pan}
-{27800}{}{Hubologistka}
-{27900}{}{Hubologistka}
-{28000}{}{Záhadný cizinec}
+{27800}{}{Hubologista}
+{27900}{female_npc}{Hubologistka}
+{28000}{male_npc}{Záhadný cizinec}
 {28100}{}{Záhadný cizinec}
-{28200}{}{Záhadný cizinec}
+{28200}{male_npc}{Záhadný cizinec}
 {28300}{}{Záhadný cizinec}
-{28400}{}{Záhadný cizinec}
+{28400}{male_npc}{Záhadný cizinec}
 {28500}{}{Záhadný cizinec}
-{28600}{}{Záhadný cizinec}
+{28600}{male_npc}{Záhadný cizinec}
 {28700}{}{Záhadný cizinec}
 {28800}{}{Ochranka vymahačů}
 {28900}{}{Vejce párače}
@@ -313,14 +313,14 @@
 {29600}{}{Badger}
 {29700}{}{Dr. Fung}
 {29800}{}{Dítě}
-{29900}{}{Dítě}
+{29900}{female_npc}{Dítě}
 {30000}{}{Obchodník se zbraněmi}
 {30100}{}{Laboratorní technik Shi}
 {30200}{}{Stráž Shi}
-{30300}{}{Členka Shi}
-{30400}{}{Členka Shi}
-{30500}{}{Členka klanu Lo Pan}
-{30600}{}{Členka klanu Lo Pan}
+{30300}{}{Člen Shi}
+{30400}{female_npc}{Členka Shi}
+{30500}{}{Člen klanu Lo Pan}
+{30600}{female_npc}{Členka klanu Lo Pan}
 {30700}{}{Přístavní dělník}
 {30800}{}{Obchodník Shi}
 {30900}{}{Král Krysa}
@@ -376,8 +376,8 @@
 {35900}{}{Žoldák}
 {36000}{}{Žoldák}
 {36100}{}{Stín-Který-Kráčí}
-{36200}{}{Punkerka}
-{36300}{}{Punkerka}
+{36200}{female_npc}{Punkerka}
+{36300}{}{Pankáč}
 {36400}{}{Marc}
 {36500}{}{Dave H.}
 {36600}{}{Kapitán A. Ron Meyers}

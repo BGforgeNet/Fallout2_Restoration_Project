@@ -100,11 +100,11 @@
 {5001}{}{Ceci est un objet réservé. NE PAS UTILISER.}
 {5100}{}{Dynamite}
 {5101}{}{Un explosif puissant, composé de nitroglycérine mélangée avec de la substance absorbante à base de kiselguhr. Comprend une minuterie.}
-{5200}{}{Compteur Geiger (Activé)}
+{5200}{inactive_item}{Compteur Geiger}
 {5201}{}{Un compteur Geiger Wattz Electronics, modèle C-Radz. Cet appareil détecte et indique le taux des radiations.}
 {5300}{}{Mentats}
 {5301}{}{Une boîte de pilules stimulantes altérant l'esprit. Augmente les facultés de mémorisation et accélère les autres processus mentaux. Provoque une forte dépendance.}
-{5400}{}{Homme invisible (Activé)}
+{5400}{inactive_item}{Homme invisible}
 {5401}{}{Appareil de furtivité personnel Homme Invisible 3001 de RobCo. Génère un champ de modulation transmettant la lumière réfléchie d'un côté à l'autre d'un objet, ce qui rend son porteur beaucoup plus difficile à voir.}
 {5500}{}{Puce d'eau}
 {5501}{}{Une puce d'eau Vault-Tek. En général, on les trouve conditionnées par boîtes de cinq.}
@@ -114,7 +114,7 @@
 {5701}{}{Un appareil d'enregistrement et d'émission miniaturisé.}
 {5800}{}{Bande}
 {5801}{}{Une bande holodisque de Wattz Electronics. Cette bande semble être en particulièrement mauvais état.}
-{5900}{}{Détecteur de mouvements (Activé)}
+{5900}{inactive_item}{Détecteur de mouvements}
 {5901}{}{Un détecteur de mouvements Wattz Electronics, modèle C-U. Détecte les mouvements des créatures biologiques sur plusieurs mètres à la ronde. En avoir un dans ton inventaire t'aidera aussi à éviter les rencontres en extérieur (+20% à la compétence Vie en plein air pour les rencontres en extérieur uniquement ).}
 {6000}{}{Bibliothèque}
 {6001}{}{Une bibliothèque en bois.}
@@ -154,7 +154,7 @@
 {7701}{}{Un passe électronique Micromanipulator FingerStuff de Wattz Electronics. Pour tous les problèmes de verrous électroniques et de systèmes de sécurité.}
 {7800}{}{Peinture floue}
 {7801}{}{L'image d'un chanteur. A l'évidence, très ancien. L'image comporte un revêtement en feutre toujours en bon état.}
-{7900}{}{Fusée éclairante (Allumée)}
+{7900}{inactive_item}{Fusée éclairante}
 {7901}{}{Une fusée éclairante. Produit de la lumière pour une courte période. Le carton est un peu écorné, mais elle est en bon état. Tordre l'extrémité pour l'activer.}
 {8000}{}{Guide de secourisme}
 {8001}{}{Un guide consacré à la théorie et à l'application pratique du secourisme.}
@@ -228,7 +228,7 @@
 {11401}{}{Un manipulateur cybernétique, qui à la forme exacte d'une main. Endommagé du fait d'un manque d'expertise au démontage.}
 {11500}{}{Super Marteau}
 {11501}{}{Une Super Massue, fabriquée par la Confrérie de l'Acier, utilisant les dernières technologies en matière d'armement. Comprend un mécanisme de stockage d'énergie cinétique pour renforcer les percussions. FO min. : 5.}
-{11600}{}{l'Eventreur}
+{11600}{}{Ripper}
 {11601}{}{Une lame vibrante Ripper(tm). Alimentée par une petite cellule énergétique, les lames entraînées par une chaîne pénètrent et déchiquettent la cible. FO min : 4.}
 {11700}{}{Fleur}
 {11701}{}{Une très jolie fleur.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Un paquet de graines, utilisé pour faire pousser des plantes. Elles sont étiquetées en maïs transgénique immunisé aux maladies et aux infestations d'insectes.}
 {56200}{}{Aérosol désherbant}
 {56201}{}{Une bombe aérosol remplie d'une substance qui tue différents types de plantes.}
-{56300}{}{Dynamite à détonateur activée}
+{56300}{inactive_item}{Dynamite à détonateur}
 {56301}{}{Contrairement aux dynamites normales qui sont utilisées avec un compte à rebours, cette dynamite doit être activée par un détonateur.}
 {56400}{}{Détonateur}
 {56401}{}{Détonateur pour dynamite.}

@@ -24,7 +24,7 @@
 {123}{}{Y a-t-il quelque chose que je puisse faire pour toi, citoyen ?}
 {124}{}{Excuse-moi, en quoi puis-je t'être utile ?}
 {125}{}{Utiiile ? Guili-guili ?}
-{126}{}{Dégage !}
+{126}{}{[S'en aller en traînant les pieds]}
 {127}{}{Quel est cet endroit ?}
 {128}{}{Je peux voir ce que tu as en stock ?}
 {129}{}{Rien pour aujourd'hui, merci.}

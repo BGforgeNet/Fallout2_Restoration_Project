@@ -1,5 +1,5 @@
 {100}{}{Vedi un uomo magro e abbronzato.}
-{101}{}{Vedi un contadino.}
+{101}{male_npc}{Vedi un contadino.}
 {102}{}{Noti che ha la tipica abbronzatura da contadino.}
 {103}{}{Il tuo arrivo e' stato provvidenziale. Se non fosse stato per te... Beh, preferisco non pensarci e ringraziare il cielo che sia andata cosi'. Non abbiamo molto, ma vorremmo accettassi questo, come ringraziamento per averci aiutato. [Ti porge qualcosa.]}
 {104}{}{Grazie.}
@@ -36,5 +36,5 @@
 {135}{}{Tornero'.}
 {136}{}{Prendi mia moglie - ti prego...}
 {200}{}{Vedi una donna magra e abbronzata.}
-{201}{}{Vedi un contadino.}
+{201}{}{Vedi una contadina.}
 {202}{}{Ti accorgi che ha un'abbronzatura da contadina.}

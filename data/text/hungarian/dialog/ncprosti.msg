@@ -137,7 +137,7 @@
 {311}{}{Nem akarsz táncolni?}
 {312}{}{Hajcsár, addig fogalmad nem lesz a szerelemről, amíg a renói szerelmet ki nem próbáltad.}
 {313}{}{Hogyne, néhány dolcsiért én leszek az egyik partnered.}
-{314}{}{Nocsak, új idegen tűnt fel a városban...}
+{314}{}{Idegen a városban... ha a szemem nem csal...}
 {315}{}{Akarsz szárnyalni, hajcsár?}
 {316}{}{Nem akarsz hajcsárosdit játszani?}
 {317}{}{Szép dákó!}

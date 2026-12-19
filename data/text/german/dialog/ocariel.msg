@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{Also gut.}
 {127}{}{Was willst du wissen?}
-{128}{}{Du Gefangener?}
+{128}{female_addressee}{Du Gefangene?}
 {129}{}{Todkrallen gut zu dir?}
 {130}{}{Wollen gehn?}
 {131}{}{Warum traurig?}
 {132}{}{Wie du kommen her?}
 {133}{}{Muss gehn.}
-{134}{}{Bist du ein Gefangener?}
+{134}{female_addressee}{Bist du eine Gefangene?}
 {135}{}{Wirst du von den Deathclaws gut behandelt?}
 {136}{}{Möchtest du die Vault verlassen?}
 {137}{}{Also, warum bist du so traurig, Ariel?}

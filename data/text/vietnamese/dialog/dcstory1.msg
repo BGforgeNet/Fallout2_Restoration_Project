@@ -1,4 +1,4 @@
-{100}{}{You see a bar patron.}
+{100}{female_npc}{You see a bar patron.}
 {101}{}{You see Leanne.}
 {102}{}{She's very beautiful, but seems to be lost in thought.}
 {103}{}{Thôi đi!}

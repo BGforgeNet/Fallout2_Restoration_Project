@@ -57,7 +57,7 @@
 {1009}{}{Gracias, estaba empezando a fastidiarme. ¿Ahora qué, amor?}
 {1010}{}{Suelo despellejar a los brahmines en el matadero, así que soy bastante hábil con el cuchillo. Además, papá me hizo matar un brahmin a golpes con una palanca. Supongo que podría usar una maza si fuera necesario. Uhhh, oh, papá me enseñó una vez a disparar con la pistola, pero me asusté y casi le disparo sin querer.}
 {1020}{}{Necesito más espacio, Davin.}
-{1100}{}{Estoy completamente sana y lista para irnos.}
+{1100}{male_speaker}{Estoy completamente sano y listo para irnos.}
 {1200}{}{No me queda más que algún rasguño.}
 {1300}{}{Bueno, estoy casi curado pero me vendría bien algo más de curación cuando tengamos la oportunidad.}
 {1400}{}{Me he curado todo lo que he podido pero sigo bastante malherida.}

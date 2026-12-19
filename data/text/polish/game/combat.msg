@@ -7,17 +7,17 @@
 {106}{}{Nie możesz używać broni oburęcznej mając okaleczoną rękę.}
 {107}{}{Nie masz wystarczająco dużo siły, by prawidłowo posługiwać się tą bronią.}
 {108}{}{ i }
-{200}{}{traci przytomność}
-{201}{}{upada}
+{200}{male_pc}{traci przytomność}
+{201}{male_pc}{upada}
 {202}{}{ma okaleczoną lewą nogę}
 {203}{}{ma okaleczoną prawą nogę}
 {204}{}{ma okaleczoną lewą rękę}
 {205}{}{ma okaleczoną prawą rękę}
-{206}{}{traci wzrok}
+{206}{male_pc}{traci wzrok}
 {207}{}{ginie}
-{208}{}{obrywa}
+{208}{male_pc}{obrywa}
 {209}{}{krytycznie}
-{210}{}{płonie}
+{210}{male_pc}{płonie}
 {211}{}{dostaje pomimo pancerza}
 {212}{}{broń eksploduje}
 {213}{}{broń ulega zniszczeniu}
@@ -25,11 +25,11 @@
 {215}{}{traci kolejną turę}
 {216}{}{trafia siebie}
 {217}{}{traci resztę amunicji}
-{218}{}{odpala niewypał}
+{218}{male_pc}{odpala niewypał}
 {219}{}{trafia siebie}
-{220}{}{przypadkowo obrywa}
-{221}{}{ma okaleczoną jedną z kończyn}
-{222}{}{obrywa odłamkami}
+{220}{male_pc}{przypadkowo obrywa}
+{221}{male_pc}{ma okaleczoną jedną z kończyn}
+{222}{male_pc}{obrywa odłamkami}
 {250}{female_pc}{traci przytomność}
 {251}{female_pc}{upada}
 {252}{female_pc}{ma okaleczoną lewą nogę}
@@ -40,7 +40,7 @@
 {257}{female_pc}{ginie}
 {258}{female_pc}{obrywa}
 {259}{}{krytycznie}
-{260}{}{płonie}
+{260}{female_pc}{płonie}
 {261}{female_pc}{dostaje pomimo pancerza}
 {262}{female_pc}{broń eksploduje}
 {263}{female_pc}{broń ulega zniszczeniu}
@@ -86,7 +86,7 @@
 {407}{female_npc}{ginie}
 {408}{female_npc}{obrywa}
 {409}{}{krytycznie}
-{410}{}{płonie}
+{410}{female_npc}{płonie}
 {411}{}{dostaje pomimo pancerza}
 {412}{}{broń eksploduje}
 {413}{}{broń ulega zniszczeniu}
@@ -104,8 +104,8 @@
 {511}{}{%s krytycznie obrywa %s, tracąc %d PW}
 {512}{}{%s obrywa %s, tracąc %d PW}
 {513}{}{%s traci %d PW}
-{514}{}{%s haniebnie pudłuje}
-{515}{}{%s nie trafia}
+{514}{male_pc}{%s haniebnie pudłuje}
+{515}{male_pc}{%s nie trafia}
 {520}{}{%s obrywa krytycznie, tracąc %d PW}
 {521}{}{%s krytycznie obrywa %s, tracąc 1 pkt. wytrzymałości}
 {522}{}{%s dostaje %s, tracąc 1 pkt. wytrzymałości}
@@ -115,8 +115,8 @@
 {526}{}{%s dostaje %s, lecz nie odnosi obrażeń}
 {527}{}{%s obrywa, lecz nie odnosi obrażeń}
 {528}{}{%s obrywa krytycznie, lecz nie odnosi obrażeń}
-{533}{}{%s haniebnie pudłuje i traci 1 pkt. wytrzymałości}
-{534}{}{%s haniebnie pudłuje i traci %d PW}
+{533}{male_pc}{%s haniebnie pudłuje i traci 1 pkt. wytrzymałości}
+{534}{male_pc}{%s haniebnie pudłuje i traci %d PW}
 {556}{}{Twoja postać}
 {559}{female_pc}{O rany! Obrywa %s, a nie %s!}
 {561}{female_pc}{%s krytycznie obrywa %s, tracąc %d PW}
@@ -220,8 +220,8 @@
 {1191}{}{w lewą łapę}
 {1192}{}{w prawą łapę}
 {1193}{}{w tułów}
-{1194}{}{w prawą nogę}
-{1195}{}{w lewą nogę}
+{1194}{hind_leg}{w prawą tylną łapę}
+{1195}{hind_leg}{w lewą tylną łapę}
 {1196}{}{w oczy}
 {1197}{}{w pachwinę}
 {1198}{}{w niezidentyfikowaną część ciała}
@@ -256,8 +256,8 @@
 {1241}{}{w lewą łapę}
 {1242}{}{w prawą łapę}
 {1243}{}{w tułów}
-{1244}{}{w prawą nogę}
-{1245}{}{w lewą nogę}
+{1244}{hind_leg}{w prawą tylną łapę}
+{1245}{hind_leg}{w lewą tylną łapę}
 {1246}{}{w oczy}
 {1247}{}{w pachwinę}
 {1248}{}{w niezidentyfikowaną część ciała}
@@ -265,8 +265,8 @@
 {1251}{}{w lewą rękę}
 {1252}{}{w prawą rękę}
 {1253}{}{w tułów}
-{1254}{}{w prawą nogę}
-{1255}{}{w lewą nogę}
+{1254}{creature_leg}{w prawą nogę}
+{1255}{creature_leg}{w lewą nogę}
 {1256}{}{w oczy}
 {1257}{}{w pachwinę}
 {1258}{}{w niezidentyfikowaną część ciała}
@@ -346,8 +346,8 @@
 {1551}{}{w lewą łapę}
 {1552}{}{w prawą łapę}
 {1553}{}{w tułów}
-{1554}{}{w prawą nogę}
-{1555}{}{w lewą nogę}
+{1554}{hind_leg}{w prawą tylną łapę}
+{1555}{hind_leg}{w lewą tylną łapę}
 {1556}{}{w oczy}
 {1557}{}{w pachwinę}
 {1558}{}{w niezidentyfikowaną część ciała}
@@ -736,7 +736,7 @@
 {6402}{}{, i traci kilka gałęzi}
 {6403}{}{. Musiało to nieźle zaboleć}
 {6404}{}{, i wyrzuca w powietrze chmurę zarodników}
-{6405}{}{, i niemal się przewraca}
+{6405}{spore_plant}{, i niemal się przewraca}
 {6406}{}{, i łamie kilka grubych gałęzi}
 {6500}{}{. Czeka cię jutro ból głowy, o ile pożyjesz tak długo}
 {6501}{}{. Pancerz nie zapewnia ci ochrony przed tym dobrze wymierzonym ciosem}

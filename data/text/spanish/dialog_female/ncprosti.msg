@@ -137,7 +137,7 @@
 {311}{}{¿Quieres bailar?}
 {312}{}{Esclavista, nunca habrás amado hasta que no pruebes el amor de Reno.}
 {313}{}{Desde luego, seré una de tus 'compañeros' por unas pocas fichas.}
-{314}{}{Parece que hay nuevos forasteros en la ciudad…}
+{314}{}{Parece que hay una nueva forastera en la ciudad…}
 {315}{}{¿Quieres volar, esclavista?}
 {316}{}{¿Quieres jugar a esclavista y siervo?}
 {317}{}{Buen paquete.}

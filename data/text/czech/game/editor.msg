@@ -17,7 +17,7 @@
 {116}{}{CHAR. BODY}
 {117}{}{DOVEDNOSTI}
 {118}{}{Před začátkem hry musíš využít}
-{119}{}{vlastnosti v rozmezí 1 až 10!}
+{119}{character_points}{všechny charakterové body!}
 {120}{}{Charakterové body}
 {121}{}{Množství bodů, které se dají přidat k některé ze základních vlastností.}
 {122}{}{Další úroveň}
@@ -38,10 +38,10 @@
 {137}{}{:}
 {138}{}{TALENTY}
 {139}{}{CHARAKTEROVÉ RYSY}
-{140}{}{Tvá postava může mít maximálně}
+{140}{tag_skills}{Tvá postava může mít maximálně}
 {141}{}{tři talenty!}
 {142}{}{Před začátkem hry si musíš vybrat}
-{143}{}{vlastnosti v rozmezí 1 až 10!}
+{143}{tag_skills}{všechny tři talenty!}
 {144}{}{Talenty}
 {145}{}{Talenty jsou dovednosti, na které se tvá postava specializuje. U každého talentu získá postava do začátku bonus +20% a zároveň se v něm zdokonaluje dvojnásobně rychle. Musíš vybrat tři.}
 {146}{}{Charakterové rysy}

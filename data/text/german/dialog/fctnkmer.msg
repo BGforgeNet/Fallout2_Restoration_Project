@@ -1,4 +1,4 @@
-{100}{}{Du siehst einen Händler.}
+{100}{female_npc}{Du siehst eine Händlerin.}
 {101}{}{Du siehst Jenna, die Händlerin.}
 {102}{}{Du siehst eine schöne Ladenbesitzerin.}
 {103}{}{Hallo! Ich bin Jenna. Kann ich dir helfen?}

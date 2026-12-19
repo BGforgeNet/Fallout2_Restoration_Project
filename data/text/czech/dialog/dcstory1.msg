@@ -1,4 +1,4 @@
-{100}{}{Vidíš barmanku.}
+{100}{female_npc}{Vidíš návštěvnici baru.}
 {101}{}{Vidíš Leannu.}
 {102}{}{Je velmi krásná, ale vypadá zamyšleně.}
 {103}{}{Přestaň!}

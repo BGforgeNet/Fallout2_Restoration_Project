@@ -68,7 +68,7 @@
 {335}{}{Ha! I think I'll just watch you go, period. Leave before I call the guards.}
 {336}{}{Okej.}
 {337}{}{I'm going...::mumble::...you bald-headed bitch.}
-{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a metamphetamine
+{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
  called Jet.}
 {346}{}{I see. And how is the research coming?}
 {347}{}{I think I have the idea. I'll examine the rest of the testing area myself.}
@@ -108,7 +108,7 @@
 {437}{}{Well, I had to ask. Thanks anyway.}
 {445}{}{Oh, not THAT busy... heh... well, no, pretty busy. I mean, mostly it's routine drug testing, and occasionally we have
  a slave go over the edge...}
-{446}{}{Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?}
+{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
 {447}{}{Wow. That sounds dangerous. You ever get hurt? Do you have many patient fatalities?}
 {448}{}{Drug testing? Really? How are things going?}
 {449}{}{Sounds interesting, but I have to go... uh, I'll be back, though.}

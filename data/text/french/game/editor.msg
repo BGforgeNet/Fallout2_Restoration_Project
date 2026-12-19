@@ -16,8 +16,8 @@
 {115}{}{Niv. suivant :}
 {116}{}{PTS PERSO.}
 {117}{}{COMPETENCES}
-{118}{}{Tu dois utiliser tous tes points de }
-{119}{}{avant de lancer le jeu !}
+{118}{}{Tu dois utiliser tous tes points de personnage }
+{119}{character_points}{avant de lancer le jeu !}
 {120}{}{Points personnage}
 {121}{}{Nombre de points personnage disponibles pouvant être ajoutés à l'une des statistiques de base.}
 {122}{}{Niveau suivant}
@@ -38,10 +38,10 @@
 {137}{}{Base :}
 {138}{}{ATOUTS}
 {139}{}{QUALITES FACULTATIVES (TRAITS)}
-{140}{}{Tu possèdes déjà les deux }
+{140}{tag_skills}{Tu possèdes déjà les trois }
 {141}{}{atouts personnels maximaux !}
-{142}{}{Tu dois sélectionner tous les atouts }
-{143}{}{avant de lancer le jeu !}
+{142}{}{Tu dois sélectionner tous tes atouts personnels }
+{143}{tag_skills}{avant de lancer le jeu !}
 {144}{}{Atouts personnels}
 {145}{}{Les atouts personnels correspondent aux spécialités de ton personnage. Chaque atout personnel donne +20% et augmente deux fois plus vite. Tu dois choisir trois atouts.}
 {146}{}{Qualités facultatives (traits)}

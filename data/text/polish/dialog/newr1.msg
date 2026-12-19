@@ -42,7 +42,7 @@
 {327}{}{Góral}
 {328}{}{Karington}
 {329}{}{Oczy Kobry}
-{330}{}{Wilk}
+{330}{nickname}{Wilk}
 {331}{}{Kosiarz}
 {332}{}{Wesoły}
 {333}{}{Gruby}
@@ -82,7 +82,7 @@
 {367}{}{Szczęściarz}
 {368}{}{Święty}
 {369}{}{Wykidajło}
-{370}{}{Modliszka}
+{370}{nickname}{Modliszka}
 {371}{}{Skorpion}
 {372}{}{Szafa}
 {373}{}{Sam}
@@ -101,7 +101,7 @@
 {386}{}{Mickey}
 {387}{}{Narko}
 {388}{}{Kiler}
-{389}{}{Rzeźnik}
+{389}{nickname}{Rzeźnik}
 {390}{}{Rudy}
 {391}{}{Rubin}
 {392}{}{X}
@@ -123,13 +123,13 @@
 {414}{}{Książę}
 {415}{}{Kozak}
 {416}{}{Żelazna Dziewica}
-{417}{}{Rozpruwacz}
+{417}{nickname}{Rozpruwacz}
 {418}{}{Walkiria}
 {419}{}{Hak}
 {420}{}{Grzechotnik}
 {421}{}{Zła Lala}
 {422}{}{Szczena}
-{423}{}{Ściana}
+{423}{nickname}{Ściana}
 {424}{}{Piła}
 {425}{}{Helen Kółka}
 {426}{}{Tommy Spluwa}
@@ -172,9 +172,9 @@
 {463}{}{Kotka}
 {464}{}{Zły Urok}
 {465}{made_man_name}{Czołg}
-{466}{}{Mięśniak}
+{466}{nickname}{Mięśniak}
 {467}{}{Mynx}
-{468}{}{Skorpion}
+{468}{nickname}{Skorpion}
 {469}{}{Czapa}
 {470}{}{Gepard}
 {471}{}{Wyrok}
@@ -292,7 +292,7 @@
 {702}{}{"Stalowy" Mark Torrance}
 {703}{}{Xander "Pewniacha" Holyland}
 {704}{}{Pająk}
-{705}{}{Chudy}
+{705}{nickname}{Chudy}
 {706}{}{Słodki Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

@@ -7,17 +7,17 @@
 {106}{}{Você não pode usar armas de duas mãos com um braço quebrado.}
 {107}{}{Você não é forte o suficiente para usar esta arma corretamente.}
 {108}{}{ e }
-{200}{}{te deixou fora de combate}
-{201}{}{derrubado}
+{200}{male_pc}{te deixou fora de combate}
+{201}{male_pc}{derrubado}
 {202}{}{perna esquerda quebrada}
 {203}{}{perna direita quebrada}
 {204}{}{braço esquerdo quebrado}
 {205}{}{braço direito quebrado}
-{206}{}{cego}
+{206}{male_pc}{cego}
 {207}{}{você morreu}
-{208}{}{te deixa ferido}
+{208}{male_pc}{te deixa ferido}
 {209}{}{criticamente}
-{210}{}{em chamas}
+{210}{male_pc}{em chamas}
 {211}{}{perfura sua armadura}
 {212}{}{sua arma explodiu}
 {213}{}{sua arma foi destruída}
@@ -25,35 +25,35 @@
 {215}{}{perdeu seu próximo turno}
 {216}{}{acertou em você mesmo}
 {217}{}{perdeu o resto de sua munição}
-{218}{}{tiro fracassado}
+{218}{male_pc}{disparou um projétil defeituoso}
 {219}{}{você se feriu}
-{220}{}{bater aleatoriamente}
-{221}{}{quebrar um membro aleatório}
-{222}{}{você alcança os fragmentos}
-{250}{female_pc}{knocked out}
-{251}{female_pc}{knocked down}
-{252}{female_pc}{crippled your left leg}
-{253}{female_pc}{crippled your right leg}
-{254}{female_pc}{crippled your left arm}
-{255}{female_pc}{crippled your right arm}
-{256}{female_pc}{blinded}
-{257}{female_pc}{were killed}
-{258}{female_pc}{hit}
+{220}{male_pc}{foi atingido ao acaso}
+{221}{male_pc}{fraturou um membro ao acaso}
+{222}{male_pc}{foi atingido por estilhaços}
+{250}{female_pc}{te deixou fora de combate}
+{251}{female_pc}{derrubada}
+{252}{female_pc}{perna esquerda quebrada}
+{253}{female_pc}{perna direita quebrada}
+{254}{female_pc}{braço esquerdo quebrado}
+{255}{female_pc}{braço direito quebrado}
+{256}{female_pc}{cega}
+{257}{female_pc}{você morreu}
+{258}{female_pc}{te deixa ferida}
 {259}{}{criticamente}
-{260}{}{em chamas}
-{261}{female_pc}{had your armor bypassed}
-{262}{female_pc}{your weapon exploded}
-{263}{female_pc}{destroyed your weapon}
-{264}{female_pc}{dropped your weapon}
-{265}{female_pc}{lost your next turn}
-{266}{female_pc}{hit yourself}
-{267}{female_pc}{lost the rest of your ammo}
-{268}{female_pc}{fired a dud shot}
-{269}{female_pc}{hurt yourself}
-{270}{female_pc}{hit randomly}
-{271}{female_pc}{crippled a random limb}
-{272}{female_pc}{peppered with fragments}
-{300}{}{te deixou fora de combate}
+{260}{female_pc}{em chamas}
+{261}{female_pc}{perfura sua armadura}
+{262}{female_pc}{sua arma explodiu}
+{263}{female_pc}{sua arma foi destruída}
+{264}{female_pc}{sua arma caiu}
+{265}{female_pc}{perdeu seu próximo turno}
+{266}{female_pc}{acertou em você mesma}
+{267}{female_pc}{perdeu o resto de sua munição}
+{268}{female_pc}{disparou um projétil defeituoso}
+{269}{female_pc}{você se feriu}
+{270}{female_pc}{foi atingida ao acaso}
+{271}{female_pc}{fraturou um membro ao acaso}
+{272}{female_pc}{foi atingida por estilhaços}
+{300}{}{ficou fora de combate}
 {301}{}{derrubado}
 {302}{}{quebrou sua perna esquerda}
 {303}{}{quebrou sua perna direita}
@@ -61,7 +61,7 @@
 {305}{}{quebrou seu braço direito}
 {306}{}{cego}
 {307}{}{morreu}
-{308}{}{te deixa ferido}
+{308}{}{foi atingido}
 {309}{}{criticamente}
 {310}{}{em chamas}
 {311}{}{perfura sua armadura}
@@ -71,22 +71,22 @@
 {315}{}{perdeu seu próximo turno}
 {316}{}{acertou em você mesmo}
 {317}{}{perdeu o resto de sua munição}
-{318}{}{tiro fracassado}
+{318}{}{disparou um projétil defeituoso}
 {319}{}{você se feriu}
-{320}{}{bater aleatoriamente}
-{321}{}{quebrar um membro aleatório}
-{322}{}{você alcança os fragmentos}
-{400}{female_npc}{knocked out}
-{401}{female_npc}{knocked down}
+{320}{}{foi atingido ao acaso}
+{321}{}{fraturou um membro ao acaso}
+{322}{}{foi atingido por estilhaços}
+{400}{female_npc}{ficou fora de combate}
+{401}{female_npc}{derrubada}
 {402}{}{quebrou sua perna esquerda}
 {403}{}{quebrou sua perna direita}
 {404}{}{quebrou seu braço esquerdo}
 {405}{}{quebrou seu braço direito}
-{406}{female_npc}{blinded}
-{407}{female_npc}{was killed}
-{408}{female_npc}{hit}
+{406}{female_npc}{cega}
+{407}{female_npc}{morreu}
+{408}{female_npc}{foi atingida}
 {409}{}{criticamente}
-{410}{}{em chamas}
+{410}{female_npc}{em chamas}
 {411}{}{perfura sua armadura}
 {412}{}{sua arma explodiu}
 {413}{}{sua arma foi destruída}
@@ -94,18 +94,18 @@
 {415}{}{perdeu seu próximo turno}
 {416}{}{acertou em você mesma}
 {417}{}{perdeu o resto de sua munição}
-{418}{female_npc}{fired a dud shot}
+{418}{female_npc}{disparou um projétil defeituoso}
 {419}{}{você se feriu}
-{420}{female_npc}{hit randomly}
-{421}{female_npc}{crippled a random limb}
-{422}{female_npc}{peppered with fragments}
+{420}{female_npc}{foi atingida ao acaso}
+{421}{female_npc}{fraturou um membro ao acaso}
+{422}{female_npc}{foi atingida por estilhaços}
 {506}{}{Você}
 {509}{}{Oops! %s foi atingido, em vez de %s!}
 {511}{}{%s foi gravemente atingido %s, perdendo %d pontos de vida}
 {512}{}{%s foi atingido %s perdendo %d pontos de vida}
 {513}{}{%s foi atingido perdendo %d pontos de vida}
-{514}{}{%s errou criticamente}
-{515}{}{%s errou}
+{514}{male_pc}{%s errou criticamente}
+{515}{male_pc}{%s errou}
 {520}{}{%s foi gravemente atingido, perdeu %d pontos de vida}
 {521}{}{%s foi gravemente atingido %s perdendo 1 ponto de vida}
 {522}{}{%s foi atingido %s e perdeu 1 ponto de vida}
@@ -115,26 +115,26 @@
 {526}{}{%s foi atingido %s sem danos}
 {527}{}{%s foi atingido sem sofrer nenhum dano}
 {528}{}{%s foi gravemente atingido sem sofrer nenhum dano}
-{533}{}{%s erro critico, perdeu 1 ponto de vida}
-{534}{}{%s erro critico, perdeu %d pontos de vida}
+{533}{male_pc}{%s erro critico, perdeu 1 ponto de vida}
+{534}{male_pc}{%s erro critico, perdeu %d pontos de vida}
 {556}{}{Você}
-{559}{female_pc}{Oops! %s were hit instead of %s!}
-{561}{female_pc}{%s were critically hit in %s for %d hit points}
-{562}{female_pc}{%s were hit in %s for %d hit points}
-{563}{female_pc}{%s were hit for %d hit points}
-{564}{female_pc}{%s critically missed}
-{565}{female_pc}{%s missed}
-{570}{female_pc}{%s were critically hit for %d hit points}
-{571}{female_pc}{%s were critically hit in %s for 1 hit point}
-{572}{female_pc}{%s were hit in %s for 1 hit point}
-{573}{female_pc}{%s were hit for 1 hit point}
-{574}{female_pc}{%s were critically hit for 1 hit point}
-{575}{female_pc}{%s were critically hit in %s for no damage}
-{576}{female_pc}{%s were hit in %s for no damage}
-{577}{female_pc}{%s were hit for no damage}
-{578}{female_pc}{%s were critically hit for no damage}
-{583}{female_pc}{%s critically missed and took 1 hit point}
-{584}{female_pc}{%s critically missed and took %d hit points}
+{559}{female_pc}{Oops! %s foi atingida, em vez de %s!}
+{561}{female_pc}{%s foi gravemente atingida %s, perdendo %d pontos de vida}
+{562}{female_pc}{%s foi atingida %s perdendo %d pontos de vida}
+{563}{female_pc}{%s foi atingida perdendo %d pontos de vida}
+{564}{female_pc}{%s errou criticamente}
+{565}{female_pc}{%s errou}
+{570}{female_pc}{%s foi gravemente atingida, perdeu %d pontos de vida}
+{571}{female_pc}{%s foi gravemente atingida %s perdendo 1 ponto de vida}
+{572}{female_pc}{%s foi atingida %s e perdeu 1 ponto de vida}
+{573}{female_pc}{%s foi atingida e perde 1 ponto de vida}
+{574}{female_pc}{%s foi gravemente atingida e perde 1 ponto de vida}
+{575}{female_pc}{%s foi gravemente atingida %s, sem sofrer nenhum dano}
+{576}{female_pc}{%s foi atingida %s sem danos}
+{577}{female_pc}{%s foi atingida sem sofrer nenhum dano}
+{578}{female_pc}{%s foi gravemente atingida sem sofrer nenhum dano}
+{583}{female_pc}{%s erro critico, perdeu 1 ponto de vida}
+{584}{female_pc}{%s erro critico, perdeu %d pontos de vida}
 {608}{}{Oops! %s foi atingido em vez de você!}
 {609}{}{Oops! %s foi atingido, em vez de %s!}
 {611}{}{%s é gravemente atingido %s, perdendo %d pontos de vida}
@@ -153,24 +153,24 @@
 {628}{}{%s é gravemente atingido, sem sofrer nenhum dano}
 {633}{}{%s erro critico, perdeu 1 ponto de vida}
 {634}{}{%s erro critico, perdeu %d pontos de vida}
-{708}{female_npc}{Oops! %s was hit instead of you!}
-{709}{female_npc}{Oops! %s was hit instead of %s!}
-{711}{female_npc}{%s was critically hit in %s for %d hit points}
-{712}{female_npc}{%s was hit in %s for %d hit points}
-{713}{female_npc}{%s was hit for %d hit points}
-{714}{female_npc}{%s critically missed}
-{715}{female_npc}{%s missed}
-{720}{female_npc}{%s was critically hit for %d hit points}
-{721}{female_npc}{%s was critically hit in %s for 1 hit point}
-{722}{female_npc}{%s was hit in %s for 1 hit point}
-{723}{female_npc}{%s was hit for 1 hit point}
-{724}{female_npc}{%s was critically hit for 1 hit point}
-{725}{female_npc}{%s was critically hit in %s for no damage}
-{726}{female_npc}{%s was hit in %s for no damage}
-{727}{female_npc}{%s was hit for no damage}
-{728}{female_npc}{%s was critically hit for no damage}
-{733}{female_npc}{%s critically missed and took 1 hit point}
-{734}{female_npc}{%s critically missed and took %d hit points}
+{708}{female_npc}{Oops! %s foi atingida em vez de você!}
+{709}{female_npc}{Oops! %s foi atingida, em vez de %s!}
+{711}{female_npc}{%s é gravemente atingida %s, perdendo %d pontos de vida}
+{712}{female_npc}{%s é atingida %s, perdendo %d pontos de vida}
+{713}{female_npc}{%s é atingida, perdendo %d pontos de vida}
+{714}{female_npc}{%s errou criticamente}
+{715}{female_npc}{%s errou}
+{720}{female_npc}{%s é gravemente atingida, perdendo %d pontos de vida}
+{721}{female_npc}{%s é gravemente atingida %s, perdendo 1 ponto de vida}
+{722}{female_npc}{%s é atingida %s, perdendo 1 ponto de vida}
+{723}{female_npc}{%s é atingida, perdendo 1 ponto de vida}
+{724}{female_npc}{%s é gravemente atingida, perdendo 1 ponto de vida}
+{725}{female_npc}{%s é gravemente atingida %s, sem sofrer nenhum dano}
+{726}{female_npc}{%s é atingida %s, sem sofrer nenhum dano}
+{727}{female_npc}{%s é atingida, sem sofrer nenhum dano}
+{728}{female_npc}{%s é gravemente atingida, sem sofrer nenhum dano}
+{733}{female_npc}{%s erro critico, perdeu 1 ponto de vida}
+{734}{female_npc}{%s erro critico, perdeu %d pontos de vida}
 {1110}{}{na cabeça}
 {1111}{}{no braço esquerdo}
 {1112}{}{no braço direito}
@@ -220,8 +220,8 @@
 {1191}{}{na pata esquerda}
 {1192}{}{na pata direita}
 {1193}{}{no corpo}
-{1194}{}{na perna direita}
-{1195}{}{na perna esquerda}
+{1194}{hind_leg}{na pata traseira direita}
+{1195}{hind_leg}{na pata traseira esquerda}
 {1196}{}{nos olhos}
 {1197}{}{na virilha}
 {1198}{}{lugar indefinido}
@@ -256,8 +256,8 @@
 {1241}{}{na pata esquerda}
 {1242}{}{na pata direita}
 {1243}{}{no corpo}
-{1244}{}{na perna direita}
-{1245}{}{na perna esquerda}
+{1244}{hind_leg}{na pata traseira direita}
+{1245}{hind_leg}{na pata traseira esquerda}
 {1246}{}{nos olhos}
 {1247}{}{na virilha}
 {1248}{}{lugar indefinido}
@@ -265,8 +265,8 @@
 {1251}{}{no braço esquerdo}
 {1252}{}{no braço direito}
 {1253}{}{no corpo}
-{1254}{}{na perna direita}
-{1255}{}{na perna esquerda}
+{1254}{creature_leg}{na pata direita}
+{1255}{creature_leg}{na pata esquerda}
 {1256}{}{nos olhos}
 {1257}{}{na virilha}
 {1258}{}{lugar indefinido}
@@ -346,8 +346,8 @@
 {1551}{}{na pata esquerda}
 {1552}{}{na pata direita}
 {1553}{}{no corpo}
-{1554}{}{na perna direita}
-{1555}{}{na perna esquerda}
+{1554}{hind_leg}{na pata traseira direita}
+{1555}{hind_leg}{na pata traseira esquerda}
 {1556}{}{nos olhos}
 {1557}{}{na virilha}
 {1558}{}{lugar indefinido}
@@ -736,7 +736,7 @@
 {6402}{}{, quebrando alguns de seus galhos}
 {6403}{}{. Esse ataque violento tiraria todo o fôlego da planta, se ela tivesse pulmões}
 {6404}{}{, espirrando pólem pra todos os lados}
-{6405}{}{, quase a derrubando}
+{6405}{spore_plant}{, quase a derrubando}
 {6406}{}{, danificando alguns de seus galhos}
 {6500}{}{. Você vai ter uma dor de cabeça forte amanhã, se sobreviver até lá}
 {6501}{}{. Sua armadura não te protege desse ataque certeiro}

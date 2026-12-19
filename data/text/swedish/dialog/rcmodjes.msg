@@ -17,7 +17,7 @@
 {115}{}{Jet is so expensive lately. It's just criminal. Speaking of which... I hear that our cherished
  Mayor Ascorti is working to get us more Jet. Always a champion of the masses, that man is.}
 {116}{}{Låt mig fråga dig något annat.}
-{117}{}{Mayor Asctorti? Who is that exactly?}
+{117}{}{Mayor Ascorti? Who is that exactly?}
 {118}{}{Jet? What's Jet?}
 {119}{}{I see. Goodbye.}
 {120}{}{Seems like everyone's sick. That last batch of Jet had everyone swearing off the stuff. My

@@ -37,7 +37,7 @@
 {241}{}{Tu triches. Toi pas réglo.}
 {242}{}{D'accord, voilà les jetons, moi pas savoir combien ça fait 20 alors voilà un petit tas.}
 {243}{}{Euh, moi flatté mais moi pas avoir envie de me la mettre maintenant... Saluuut}
-{244}{}{Dégage !}
+{244}{}{[S'en aller en traînant les pieds]}
 {245}{}{D'accord, jouons.}
 {246}{}{Hein, se la mettre où ça ?}
 {247}{}{Je suis un habitué. Tiens voilà 20 jetons. C'est parti.}

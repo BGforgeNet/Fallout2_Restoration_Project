@@ -57,7 +57,7 @@
 {1009}{}{Grazie, stava gia' cominciando a prudermi. Allora, cosa c'e', amore?}
 {1010}{}{Giu' al macello ero solito scuoiare i brahmin, quindi sono piuttosto bravo con i coltelli. Inoltre, una volta papa' mi ha fatto uccidere un brahmin a sprangate. Credo di poter usare una mazza, in caso di necessita'. Uhm, ah si', una volta papa' mi ha fatto provare a sparare con una pistola, ma io mi sono spaventato e a momenti sparavo a lui.}
 {1020}{}{Ho bisogno di un po' di spazio, Davin.}
-{1100}{}{Sono completamente guarito e pronto a partire.}
+{1100}{male_speaker}{Sono completamente guarito e pronto a partire.}
 {1200}{}{Non mi rimangono che pochi graffi.}
 {1300}{}{Beh, sono quasi a posto, ma mi farebbe comodo qualche cura in piu' non appena ce ne sara' la possibilita'.}
 {1400}{}{Mi sono curato meglio che potevo, ma sono ancora messo piuttosto male.}

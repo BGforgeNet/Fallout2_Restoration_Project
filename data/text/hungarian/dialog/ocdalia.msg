@@ -18,7 +18,7 @@
 {117}{}{Milyen itt élni?}
 {118}{}{Miért kell biztonság?}
 {119}{}{Kösz. Én menni.}
-{120}{}{Rab vagy?}
+{120}{female_addressee}{Rab vagy?}
 {121}{}{Bármikor elmehetsz innen?}
 {122}{}{Mit tudnál mondani a halálkarmokról?}
 {123}{}{Hogyan kerültél ide?}

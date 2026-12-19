@@ -1,5 +1,5 @@
 {100}{}{Du siehst einen schlanken, sonnengebräunten Mann.}
-{101}{}{Du siehst eine Farmerin.}
+{101}{male_npc}{Du siehst einen Farmer.}
 {102}{}{Du bemerkst, dass er die typische Bräune eines Farmers hat.}
 {103}{}{Du bist genau im richtigen Augenblick angekommen. Wenn du nicht genau dann gekommen wärst...Naja, sind wir mal dankbar, dass du zum richtigen Zeitpunkt gekommen bist. Wir haben nicht viel, aber ich möchte, dass du dies als Belohnung für deine Hilfe annimmst. [Er gibt dir etwas.]}
 {104}{}{Danke.}

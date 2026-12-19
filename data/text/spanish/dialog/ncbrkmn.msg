@@ -13,7 +13,7 @@
 {253}{}{Grrrrrrrrrr!}
 {254}{}{[Shamble lejos]}
 {255}{}{Grrrrrrrrr! Grrr! Guau!}
-{256}{}{(El hombre wimpers y se escabulle de distancia.)}
+{256}{}{(El hombre gimotea y se escabulle.)}
 {257}{}{Jeje. Lindo perrito...}
 {258}{}{Jeje. Me super doogie...}
 {300}{}{¿Guau?}

@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{Eu ouço }
 {254}{}{Meudeusdocéu! }
-{255}{}{Me soque! Me soque! Eu quero dizer aos meus filhos que você me deu um socão no beiço!}
+{255}{male_speaker}{Me soque! Me soque! Eu quero dizer aos meus filhos que você me deu um socão no beiço!}
 {256}{}{Você é o melhor, }
 {257}{}{Mata ele, }
 {258}{}{Você é o melhor, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{Eu tenho um gole do seu suor em uma copo em casa.}
 {352}{}{Meudeusdocéu! }
-{353}{}{Me soque! Me soque! Eu quero dizer aos meus filhos que você me deu um socão no beiço!}
+{353}{male_speaker}{Me soque! Me soque! Eu quero dizer aos meus filhos que você me deu um socão no beiço!}
 {354}{}{Você é o melhor }
 {355}{}{Você é o melhor, }
 {356}{}{Dá um direto, }

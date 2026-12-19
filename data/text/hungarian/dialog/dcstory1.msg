@@ -1,4 +1,4 @@
-{100}{}{Egy bárvendéget látsz.}
+{100}{female_npc}{Egy bárvendéget látsz.}
 {101}{}{Leanne.}
 {102}{}{Nagyon szép, de mintha elbambult volna.}
 {103}{}{Hagyd abba!}

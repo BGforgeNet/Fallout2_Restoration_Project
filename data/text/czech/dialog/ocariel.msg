@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{Tak dobře.}
 {127}{}{Co chceš vědět?}
-{128}{}{Ty vězeň?}
+{128}{female_addressee}{Ty vězeňkyně?}
 {129}{}{Párači s ty zacházet dobře?}
 {130}{}{Chtít odejít?}
 {131}{}{Tak proč ty smutná?}
 {132}{}{Jak ty sem dostala?}
 {133}{}{Muset teď jít.}
-{134}{}{Jsi tu vězeň?}
+{134}{female_addressee}{Jsi tu vězeňkyně?}
 {135}{}{Zachází s tebou párači dobře?}
 {136}{}{Chtěla bys opustit vault?}
 {137}{}{Pověz, Ariel, proč jsi tak smutná?}

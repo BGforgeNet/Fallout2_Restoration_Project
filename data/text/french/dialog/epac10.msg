@@ -41,7 +41,7 @@
 {321}{}{Ben... Si c'est vrai, alors c'est terrible. Mais qu'est-ce qui les a poussés à te choisir, toi ?}
 {322}{}{Wow mec, ça craint cette histoire. M'enfin, c'est du passé tout ça, maintenant. Ces trous du cul de scientifiques sont morts depuis longtemps et ne te triturerons plus désormais. Viens avec moi qu'on se casse d'ici.}
 {330}{}{Hé, c'est là que c'est marrant. En fait, c'est moi qui suis venu les voir. J'ai répondu à une annonce disant qu'ils me payeraient cash en tant que cobaye pour des tests sur la santé. J'avais besoin de blé, eh bien, ça s'est avéré être l'erreur de ma vie. Je préfère ne pas évoquer toutes les horreurs qu'ils m'ont fait. [Ses yeux s'emplissent de larmes à mesure qu'il se remémore. Il soupire profondément et essuie ses larmes.] Bref, merci à toi, fiston, je suis enfin sorti de ce cauchemar.}
-{331}{}{Huh. Ben, je suis contente te t'avoir aidé... Je crois.}
+{331}{male_pc}{Euh. Ben, je suis content de t'avoir aidé... Je crois.}
 {332}{}{En fait, connard, ton cauchemar vient juste de commencer, parce que c'est pas avec tes conneries que tu vas m'amadouer.}
 {340}{}{Alors qu'en dis-tu, mon pote ? On s'associe ? Tu te sentiras non seulement plus cool avec moi à tes côtés, mais en plus j'me débrouille plutôt bien en combat. Merde, je me démerderais bien tout seul, mais j'ai pas la moindre idée de tous les trucs de malades qui se trament dehors à présent. D'après ce que j'sais, le premier arbre sur lequel je pisse pourrait m'arracher la queue.}
 {341}{}{D'accord, tu peux venir, mais je vais garder un oeil sur toi. A la seconde où tu penseras à dépasser les bornes, j'te descends.}
@@ -110,7 +110,7 @@
 {532}{}{Oh mon pauvre garçon, c'est horrible ce qu'ils t'ont fait. M'enfin, c'est du passé tout ça, maintenant. Ces trous du cul de scientifiques sont morts depuis longtemps et ne te triturerons plus désormais. Viens avec moi qu'on se casse d'ici.}
 {540}{}{Hé, c'est là que c'est marrant. En fait, c'est moi qui suis venu les voir. J'ai répondu à une annonce disant qu'ils me payeraient cash en tant que cobaye pour des tests sur la santé. J'avais besoin de blé, eh bien, ça s'est avéré être l'erreur de ma vie. Je préfère ne pas évoquer toutes les horreurs qu'ils m'ont fait. [Ses yeux s'emplissent de larmes à mesure qu'il se remémore. Il soupire profondément et essuie ses larmes.] Bref, merci à toi, }
 {541}{}{, je suis enfin sorti de ce cauchemar.}
-{542}{}{Huh. Ben, je suis contente te t'avoir aidé... Je crois.}
+{542}{}{Euh. Ben, je suis contente de t'avoir aidé... Je crois.}
 {543}{}{En fait, connard, ton cauchemar vient juste de commencer, parce que c'est pas avec tes conneries que tu vas m'amadouer.}
 {550}{}{Alors qu'en dis-tu, bébé ? On s'associe ? Tu te sentiras non seulement plus cool avec moi à tes côtés, mais en plus j'me débrouille plutôt bien en combat. Merde, je me démerderais bien tout seul, mais j'ai pas la moindre idée de tous les trucs de malades qui se trament dehors à présent. D'après ce que j'sais, le premier arbre sur lequel je pisse pourrait m'arracher la queue.}
 {551}{}{D'accord, tu peux venir, mais je vais garder un oeil sur toi. A la seconde où tu penseras à dépasser les bornes, j'te descends. }

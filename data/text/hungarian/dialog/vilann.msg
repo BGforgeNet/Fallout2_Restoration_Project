@@ -45,7 +45,7 @@
 {412}{}{Nem fontos! Üdv!}
 {420}{}{How did it go?}
 {421}{}{How did what go? Oh, the merchant. Actually, I lost interest with him and wandered off.}
-{430}{}{What!? You realize this was our last chance to make arragements with him. We look like fools now standing him up.
+{430}{}{What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.
  You've doomed us.}
 {431}{}{Sorry, mistakes happen. Bye.}
 {432}{}{Not my problem. Bye.}

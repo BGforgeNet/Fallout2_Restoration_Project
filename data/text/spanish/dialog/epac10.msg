@@ -57,7 +57,7 @@ utilizar su poder para salvar a mi pueblo de la destrucción. Cualquier cosa que
 muchos dólares por ser sujeto de prueba sanos. Necesitaba el dinero y, bueno, resulto ser el peor error de mi vida.
 Ni siquiera puedo empezar a contarte los horrores a los que me sometieron. [Sus ojos brillan con lágrimas mientras reflexiona. Él suspira
 Profundamente y se limpia las lágrimas del rostro.] De todos modos, gracias a ti, amigo, finalmente estoy libre de esa pesadilla.}
-{331}{}{Eh. Bien, me alegra poder ayudar... Yo creo.}
+{331}{male_pc}{Eh. Bien, me alegra poder ayudar... Yo creo.}
 {332}{}{En realidad, gilipollas, tu pesadilla acaba de empezar, porque no voy a comprar una palabra de esto.}
 {340}{}{Entonces, ¿qué tal, amigo? ¿Podemos asociarnos? No solo te sentirás más fresco colgándome, sino que puedo manejarme en una pelea. Demonios, estaría bien yendo solo, pero no tengo idea de qué tipo de mierda loca está acechando ahora. Por lo que sé, el primer árbol en el que meo podría abrir su boca y morderme la polla.}
 {341}{}{Bien, puedes viajar conmigo, pero te vigilaré de cerca. En el momento en que pienses en salirte de la línea, te desanimaré.}

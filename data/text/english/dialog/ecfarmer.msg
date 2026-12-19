@@ -1,7 +1,7 @@
 {100}{}{You see a lean, tan looking man.}
 {200}{}{You see a lean, tanned woman.}
 # male
-{101}{}{You see a farmer.}
+{101}{male_npc}{You see a farmer.}
 # female
 {201}{}{You see a farmer.}
 {102}{}{You notice he has a farmer's tan.}

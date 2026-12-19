@@ -35,7 +35,7 @@
 {241}{}{Maldito calor, ¿verdad,}
 {242}{}{Saludos, }
 {245}{}{¡Es de la Familia }
-{250}{}{¡Es de la Familia }
+{250}{female_pc}{¡Es de la Familia }
 {255}{}{¡Es de la Familia }
 {260}{}{¡Lárgate, antes de que te llenemos de agujeros!}
 {261}{}{¡Lárgate! Tú y tu Familia no sois bien recibidos aquí!}

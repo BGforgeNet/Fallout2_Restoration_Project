@@ -96,7 +96,7 @@ Du bist auf die allein gestellt, "Kumpel". Aber keine Sorge, ich bin sciher, du 
  heraus. Ich kann dir nicht mal annähernd die grauenvollen Dinge beschreiben, denen sie mich aussetzten. [Er ist den
  Tränen nahe, während er sich zurückerinnert. Er seufzt tief und wischt sich die Tränen aus dem Gesicht.] Wie auch immer,
  dank dir Kumpel, endlich bin ich von diesem Alptraum befreit.}
-{331}{}{Ähm. Gut. Schön dass ich dir helfen konnte... denke ich.}
+{331}{male_pc}{Ähm. Gut. Schön dass ich dir helfen konnte... denke ich.}
 {332}{}{Also wenn man es genau nimmt, haben deine Alpträume gerade erst begonnen, Arschloch. Ich glaub dir nämlich
  kein einziges Wort davon.}
 {340}{}{Wie steht's, Freund? Können wir uns zusammenschließen? Du wirst dir nicht nur cooler vorkommen, wenn du

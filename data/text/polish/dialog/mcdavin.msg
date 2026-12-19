@@ -58,7 +58,7 @@
 {1009}{}{Dzięki. I tak zaczynało robić się nudno. Co teraz, kochanie?}
 {1010}{}{W rzeźni zwykłem zdejmować skóry bramin, więc dobrze sobie radzę z nożem. Kiedyś tata kazał mi pobić braminę na śmierć za pomocą łomu. Chyba mógłbym używać też pałki. Ach, no tak, tata zabrał mnie kiedyś, żeby postrzelać z pistoletu, ale się przestraszyłem i o mało go nie zastrzeliłem.}
 {1020}{}{Davin, potrzebuję trochę więcej przestrzeni.}
-{1100}{}{Jestem już uleczona i gotowa do drogi.}
+{1100}{male_speaker}{Jestem zupełnie zdrowy i gotowy do drogi.}
 {1200}{}{Zostały tylko jakieś drobne zadrapania.}
 {1300}{}{No cóż, jestem prawie zdrowy, ale przydałoby mi się trochę więcej leczenia, kiedy będzie na to szansa.}
 {1400}{}{Zrobiłam co mogłam, ale wciąż ledwie zipię.}

@@ -1,4 +1,4 @@
-{100}{}{Ves a una comerciante.}
+{100}{}{Ves a un comerciante.}
 {102}{}{Ves a un comerciante que está tratando de arreglar la bomba de agua.}
 {103}{}{¡Simplemente no puedo conseguir que esta cosa funcione!}
 {104}{}{Esto parece ser muy difícil de arreglar.}

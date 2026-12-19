@@ -7,17 +7,17 @@
 {106}{}{You cannot use two-handed weapons with a crippled arm.}
 {107}{}{You are not strong enough to use this weapon properly.}
 {108}{}{ and }
-{200}{}{knocked out}
-{201}{}{knocked down}
+{200}{male_pc}{knocked out}
+{201}{male_pc}{knocked down}
 {202}{}{crippled your left leg}
 {203}{}{crippled your right leg}
 {204}{}{crippled your left arm}
 {205}{}{crippled your right arm}
-{206}{}{blinded}
+{206}{male_pc}{blinded}
 {207}{}{were killed}
-{208}{}{hit}
+{208}{male_pc}{hit}
 {209}{}{critical}
-{210}{}{on fire}
+{210}{male_pc}{on fire}
 {211}{}{had your armor bypassed}
 {212}{}{your weapon exploded}
 {213}{}{destroyed your weapon}
@@ -25,11 +25,11 @@
 {215}{}{lost your next turn}
 {216}{}{hit yourself}
 {217}{}{lost the rest of your ammo}
-{218}{}{fired a dud shot}
+{218}{male_pc}{fired a dud shot}
 {219}{}{hurt yourself}
-{220}{}{hit randomly}
-{221}{}{crippled a random limb}
-{222}{}{peppered with fragments}
+{220}{male_pc}{hit randomly}
+{221}{male_pc}{crippled a random limb}
+{222}{male_pc}{peppered with fragments}
 {250}{female_pc}{knocked out}
 {251}{female_pc}{knocked down}
 {252}{female_pc}{crippled your left leg}
@@ -40,7 +40,7 @@
 {257}{female_pc}{were killed}
 {258}{female_pc}{hit}
 {259}{}{critical}
-{260}{}{on fire}
+{260}{female_pc}{on fire}
 {261}{female_pc}{had your armor bypassed}
 {262}{female_pc}{your weapon exploded}
 {263}{female_pc}{destroyed your weapon}
@@ -86,7 +86,7 @@
 {407}{female_npc}{was killed}
 {408}{female_npc}{hit}
 {409}{}{critical}
-{410}{}{on fire}
+{410}{female_npc}{on fire}
 {411}{}{had her armor bypassed}
 {412}{}{her weapon exploded}
 {413}{}{destroyed her weapon}
@@ -104,8 +104,8 @@
 {511}{}{%s were critically hit in %s for %d hit points}
 {512}{}{%s were hit in %s for %d hit points}
 {513}{}{%s were hit for %d hit points}
-{514}{}{%s critically missed}
-{515}{}{%s missed}
+{514}{male_pc}{%s critically missed}
+{515}{male_pc}{%s missed}
 {520}{}{%s were critically hit for %d hit points}
 {521}{}{%s were critically hit in %s for 1 hit point}
 {522}{}{%s were hit in %s for 1 hit point}
@@ -115,8 +115,8 @@
 {526}{}{%s were hit in %s for no damage}
 {527}{}{%s were hit for no damage}
 {528}{}{%s were critically hit for no damage}
-{533}{}{%s critically missed and took 1 hit point}
-{534}{}{%s critically missed and took %d hit points}
+{533}{male_pc}{%s critically missed and took 1 hit point}
+{534}{male_pc}{%s critically missed and took %d hit points}
 {556}{}{You}
 {559}{female_pc}{Oops! %s were hit instead of %s!}
 {561}{female_pc}{%s were critically hit in %s for %d hit points}
@@ -220,8 +220,8 @@
 {1191}{}{the left paw}
 {1192}{}{the right paw}
 {1193}{}{the body}
-{1194}{}{the right leg}
-{1195}{}{the left leg}
+{1194}{hind_leg}{the right leg}
+{1195}{hind_leg}{the left leg}
 {1196}{}{the eyes}
 {1197}{}{the groin}
 {1198}{}{uncalled}
@@ -256,8 +256,8 @@
 {1241}{}{the left paw}
 {1242}{}{the right paw}
 {1243}{}{the body}
-{1244}{}{the right leg}
-{1245}{}{the left leg}
+{1244}{hind_leg}{the right leg}
+{1245}{hind_leg}{the left leg}
 {1246}{}{the eyes}
 {1247}{}{the groin}
 {1248}{}{uncalled}
@@ -265,8 +265,8 @@
 {1251}{}{the left arm}
 {1252}{}{the right arm}
 {1253}{}{the body}
-{1254}{}{the right leg}
-{1255}{}{the left leg}
+{1254}{creature_leg}{the right leg}
+{1255}{creature_leg}{the left leg}
 {1256}{}{the eyes}
 {1257}{}{the groin}
 {1258}{}{uncalled}
@@ -346,8 +346,8 @@
 {1551}{}{the left paw}
 {1552}{}{the right paw}
 {1553}{}{the body}
-{1554}{}{the right leg}
-{1555}{}{the left leg}
+{1554}{hind_leg}{the right leg}
+{1555}{hind_leg}{the left leg}
 {1556}{}{the eyes}
 {1557}{}{the groin}
 {1558}{}{uncalled}
@@ -736,7 +736,7 @@
 {6402}{}{, breaking some of its fronds}
 {6403}{}{, damaging its chlorophyll intake}
 {6404}{}{, knocking the pollen out of it}
-{6405}{}{, almost tipping it over}
+{6405}{spore_plant}{, almost tipping it over}
 {6406}{}{, damaging some of its branches}
 {6500}{}{. You'll have a headache tomorrow, if you live that long}
 {6501}{}{. Your armor provides no protection from this well-aimed blow}

@@ -34,7 +34,7 @@
 {213}{}{Toi sentir BOOON !}
 {214}{}{Toi sentir comme maman.}
 {215}{}{Assez parlé. Au lit.}
-{216}{}{::Sourire Ã©dentÃ©::}
+{216}{}{::Sourire édenté::}
 {217}{}{::Se gratte::}
 {218}{}{::Flexions::}
 {219}{}{::Grognement::}

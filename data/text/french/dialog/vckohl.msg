@@ -14,12 +14,12 @@
 {113}{}{Le silence EST une vertu.}
 {114}{}{Oh... Bonjour ! Y a-t-il quelque chose que je peux faire pour toi ?}
 {115}{}{Frazz-urb-luuw !}
-{116}{}{Dégage !}
+{116}{}{[S'en aller en traînant les pieds]}
 {117}{}{Quel est cet endroit ?}
 {118}{}{Rien. Excuse-moi de te déranger.}
 {119}{}{Heu... Pardon ?}
 {120}{}{Rat de bibliothèque.}
-{121}{}{Dégage !}
+{121}{}{[S'en aller en traînant les pieds]}
 {122}{}{Oh mon dieu, tu dois faire partie des domestiques. Tu devrais VRAIMENT retourner tout de suite chez le maître Barkus ou il va se mettre en colère !}
 {123}{}{D'accoooord !}
 {124}{}{Ici, tu es au Centre d'informations de la Cité de l'Abri. C'est ce que tu cherchais ?}

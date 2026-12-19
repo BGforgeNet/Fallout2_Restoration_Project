@@ -100,11 +100,11 @@
 {5001}{}{Dies ist ein Reserveobjekt. NICHT VERWENDEN.}
 {5100}{}{Dynamit}
 {5101}{}{Hochempfindlicher Sprengstoff aus Nitroglyzerin, vermischt mit Kieselguhr als Absorptionsmittel. Mit Timer.}
-{5200}{}{Geigerzähler}
+{5200}{inactive_item}{Geigerzähler}
 {5201}{}{Geigerzähler Wattz Electronics C-Radz. Ermittelt Existenz und Stärke von Strahlungsfeldern.}
 {5300}{}{Mentats}
 {5301}{}{Pillenschachtel mit be- wusstseinsverändernden Präparaten. Verbessert gedächtnisrelevante Funktionen und beschleunigt andere mentale Vorgänge. Wirkt stark suchterzeugend.}
-{5400}{}{Stealth Boy}
+{5400}{inactive_item}{Stealth Boy}
 {5401}{}{Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, das reflektiertes Licht von einer Seite auf die andere überträgt.}
 {5500}{}{Steuerchip}
 {5501}{}{Steuerchip von Vault-Tec. Steuerchips werden normalerweise in 5er-Kisten verpackt.}
@@ -114,7 +114,7 @@
 {5701}{}{Miniaturmikrophon und -übertragungsgerät.}
 {5800}{}{Band}
 {5801}{}{Holo-Disk-Band der Marke Wattz Electronics. Dieses Band scheint in sehr schlechtem Zustand zu sein.}
-{5900}{}{Bewegungssensor}
+{5900}{inactive_item}{Bewegungssensor}
 {5901}{}{Bewegungssensor von Wattz Electronics, Modell C-U. Stellt Bewegungen biologischer Materie mit Hilfe eines getunten Radarempfängers über eine Entfernung von mehreren Metern fest. Wenn du einen in deinem Inventar hast, kannst du auch Begegnungen im Freien vermeiden (+20% auf Naturbursche).}
 {6000}{}{Regal}
 {6001}{}{Ein Holzregal}
@@ -154,7 +154,7 @@
 {7701}{}{Elektronischer Dietrich von Wattz Electronics, Modell Mikromanipulator FingerStuff. Zum Überwinden elektronischer Schlösser und Sicherheitseinrichtungen.}
 {7800}{}{Gemälde}
 {7801}{}{Auf diesem wohl sehr alten Gemälde ist recht undeutlich ein Sänger zu erkennen. Das Gemälde hat eine Filzbeschichtung, die noch in gutem Zustand ist.}
-{7900}{}{Leuchtrakete}
+{7900}{inactive_item}{Handfackel}
 {7901}{}{Eine Handfackel. Erzeugt für kurze Zeit Licht. Das Papier ist etwas verwittert, ansonsten ist sie in gutem Zustand. Zur Aktivierung an der Spitze drehen.}
 {8000}{}{Erste-Hilfe-Buch}
 {8001}{}{Lehrbuch über Theorie und Praxis der Ersten Hilfe.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Päckchen mit Saatgut. Wird verwendet um Pflanzen anzubauen. Diese hier sind genetisch modifiziert worden um sie gegen Krankheiten als auch Schädlingsbefall zu immunisieren.}
 {56200}{}{Pflanzenspray}
 {56201}{}{Ein Spray gefüllt mit einer Substanz, dass verschiedene Pflanzenarten tötet.}
-{56300}{}{Scharfes Dynamit}
+{56300}{inactive_item}{Dynamit mit Fernzünder}
 {56301}{}{Anders als normales Dynamit mit Timer, wird dieses hier mit einem Fernzünder ausgelößt.}
 {56400}{}{Fernzünder}
 {56401}{}{Ein Fernzünder für Dynamit.}

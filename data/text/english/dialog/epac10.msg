@@ -87,7 +87,7 @@
  bucks for healthy test subjects. I needed the money, and, well, it turned out to be the worst mistake of my life.
  I can't even begin to tell you the horrors they subjected me to. [His eyes shimmer with tears as he reflects. He sighs
  deeply and wipes the tears away.] Anyway, thanks to you, bud, I'm finally free of that nightmare.}
-{331}{}{Huh. Well, I'm glad I could help... I think.}
+{331}{male_pc}{Huh. Well, I'm glad I could help... I think.}
 {332}{}{Actually, asshole, your nightmare's just begun, because I'm not buying a word of this.}
 
 {340}{}{So how 'bout it, pal? Can we partner up? Not only will you get to feel cooler by hanging out me, but I can handle
@@ -248,7 +248,7 @@
  They injected me with the memories of a maniac in order to see how it would affect the personality of a decent, law abiding fella like me. At least, that's the best I could figure it.}
 {581}{}{I see. So, how *did* it affect you?}
 {582}{}{I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.
- I answered your questions, now how 'bout you you fill me on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
+ I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
 
 
 #evil male intro

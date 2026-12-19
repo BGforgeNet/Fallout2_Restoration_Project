@@ -28,7 +28,7 @@
 {233}{}{[La suivre]}
 {234}{}{Nous aller endroit sympa ?}
 {235}{}{Toi partir. Moi rester.}
-{236}{}{Dégage !}
+{236}{}{[S'en aller en traînant les pieds]}
 {240}{}{[Elle a un léger sourire.] Oui. Un endroit *très* sympa. Suis-moi.}
 {245}{}{[Elle fronce les sourcils et rougit de colère.] Va-t'en, ou je te fais abattre.}
 {246}{}{M'excuse... M'en vais}

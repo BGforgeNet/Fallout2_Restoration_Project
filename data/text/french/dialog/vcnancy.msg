@@ -38,15 +38,15 @@
 {137}{}{Heu... humm. Ecoute-moi encore, attentivement : TOI - ALLER - CHEZ - MARTIN.}
 {138}{}{CHEF MARTIN.}
 {139}{}{J'ai... aïe... <Snifff> ... MAL !}
-{140}{}{Dégage !}
+{140}{}{[S'en aller en traînant les pieds]}
 {141}{}{OUI, MARTIN. VA - NIVEAU - INFERIEUR.}
 {142}{}{OUI, MAR-TIN. VA A NIVEAU INFERIEUR.}
 {143}{}{J'ai... aïe... <Snifff> ... MAL !}
-{144}{}{Dégage !}
+{144}{}{[S'en aller en traînant les pieds]}
 {145}{}{VA - NIVEAU - INFERIEUR. NIVEAU - TROIS. MAINTENANT.}
 {146}{}{MOI ALLER NIVEAU INFERIEUR TROIS MAINTENANT}
 {147}{}{J'ai... aïe... <Snifff> ... MAL !}
-{148}{}{Dégage !}
+{148}{}{[S'en aller en traînant les pieds]}
 {149}{}{Nos domestiques souffrent peut-être d'une sorte de syndrome de déficience mentale...}
 {150}{}{Oh ! Eh bien, bienvenue à la Cité de l'Abri, Capitaine.}
 {151}{}{Eh bien, bienvenue à la Cité de l'Abri, compatriote citoyen.}

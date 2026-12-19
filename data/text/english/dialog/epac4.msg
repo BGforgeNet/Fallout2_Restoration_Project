@@ -2,7 +2,7 @@
 # Number of nodes: 13
 
 {100}{}{You see a Hologram.}
-{101}{}{You see the The Director of Security.}
+{101}{}{You see the Director of Security.}
 {102}{}{Hologram 10001. He oversees the EPA's security.}
 
 # Node  0  [Node001]

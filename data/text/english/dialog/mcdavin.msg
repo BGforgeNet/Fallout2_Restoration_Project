@@ -65,7 +65,7 @@
 
 {1000}{}{Yes, my sweet.}
 {1001}{}{What can I do for you, lover boy?}
-{1100}{}{I'm completely healed and ready to go.}
+{1100}{male_speaker}{I'm completely healed and ready to go.}
 {1200}{}{Hardly more than a scratch left on me now.}
 {1300}{}{Well, I'm mostly healed but I could use more healing when we get a chance.}
 {1400}{}{I healed myself as much as I could but I'm still pretty badly hurt.}

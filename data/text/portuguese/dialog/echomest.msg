@@ -1,5 +1,5 @@
 {100}{}{Você vê um homem magro e bronzeado.}
-{101}{}{Você vê um agricultor.}
+{101}{male_npc}{Você vê um agricultor.}
 {102}{}{Você percebe que ele tem um bronzeado de fazendeiro.}
 {103}{}{Você chegou apenas no tempo. Se você não tivesse chegado aqui quando você fez ... Bem, vamos apenas
   ser gratos que você veio quando você fez. Nós não temos muito, mas eu gostaria que você aceitasse isso como um

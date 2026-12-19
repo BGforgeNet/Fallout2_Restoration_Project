@@ -9,7 +9,7 @@
 {108}{}{Oui, citoyen ?}
 {109}{}{Oui, qu'est-ce que c'est ? Je suis en retard dans mes affectations.}
 {110}{}{Heu... Moi chèrche abbrii !}
-{111}{}{Dégage !}
+{111}{}{[S'en aller en traînant les pieds]}
 {112}{}{Quel est ce bâtiment ?}
 {113}{}{Je recherche l'Abri.}
 {114}{}{Je recherche un domestique en particulier... Joshua, je crois. Est-il là ?}

@@ -15,7 +15,7 @@
 {115}{}{Ostrostřelec}
 {116}{}{Tichošlápek}
 {117}{}{Mistr v přežití}
-{118}{}{Mistr kupec}
+{118}{perk}{Mistr kupec}
 {119}{}{Vzdělanec}
 {120}{}{Léčitel}
 {121}{}{Zlatokop}
@@ -44,7 +44,7 @@
 {144}{}{Průvodce}
 {145}{}{Přítel zvířat}
 {146}{}{Pozorovatel}
-{147}{}{Záhadný cizinec}
+{147}{perk}{Záhadný cizinec}
 {148}{}{Ranger}
 {149}{}{Puntičkář}
 {150}{}{Bavič}
@@ -229,11 +229,11 @@
 {1208}{}{Absolvoval jsi lékařský výcvik ve Vault City.}
 {1209}{}{Častou a pravidelnou konzumací kvalitního alkoholu se ti zvýšilo množství tvých Hit bodů.}
 {1210}{}{Častou a pravidelnou konzumací kvalitního alkoholu se ti ještě o trochu zvýšilo množství tvých Hit bodů.}
-{1211}{}{Opakovanou opilostí se ti ještě o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!}
+{1211}{rank_one}{Opakovanou opilostí se ti o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!}
 {1212}{}{Opakovanou opilostí se ti ještě o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!}
 {1213}{}{Opakovaným používáním AutoDoku se ti zvýšilo celkové množství tvých Hit bodů.}
 {1214}{}{Opakovaným používáním AutoDoku se ti ještě o trochu zvýšilo celkové množství tvých Hit bodů.}
-{1215}{}{Opakovaným používáním AutoDoku se ti ještě o trochu snížilo celkové množství tvých Hit bodů.}
+{1215}{rank_one}{Opakovaným používáním AutoDoku se ti o trochu snížilo celkové množství tvých Hit bodů.}
 {1216}{}{Opakovaným používáním AutoDoku se ti ještě o trochu snížilo celkové množství tvých Hit bodů.}
 {1217}{}{Přijde-li na kydání hnoje, můžeš se směle postavit po bok těm nejlepším kydačům.}
 {1218}{}{Zbraň nepřítele omráčí. All critical hits cause knockout in addition to their regular effects. Characters with 9 ST have a 1% chance of causing knockout on a regular hit. Characters with 10 ST have a 2% chance of causing knockout on a regular hit. Not used by any weapons in the unmodded game.}

@@ -42,7 +42,7 @@ perłowej symetrii wydają ci się dziwne.] Doktorek, moim przyjacielem? [Uniós
 {321}{}{Cóż... jeżeli to prawda, to okropne co z tobą robili. Ale dlaczego wybrali właśnie ciebie do tego eksperymentu?}
 {322}{}{Człowieku to chore co z tobą zrobili. W każdym razie, masz już to za sobą, to już przeszłość. Ci szaleni naukowcy już dawno nie żyją i nie będą mogli kontynuować swoich eksperymentów. Chodź ze mną wynosimy się stąd.}
 {330}{}{Eh, widzisz i tu robi się zabawnie. *Ja* sam do *nich* przyszedłem. Odpowiedziałem na ich ogłoszenie, obiecali wysokie wynagrodzenie dla zdrowych ochotników. Potrzebowałem kasy i cóż, okazało się to moim największym życiowym błędem. Nie mogę ci nawet opowiedzieć jaki horror mi wszczepili. [Jego oczy się zeszkliły od łez na samo wspomnienie. Wziął głęboki oddech i otarł łzy z oczu.] W każdym razie dzięki, kolego, uwolniłeś mnie od tego koszmaru.}
-{331}{}{Co. Cóż, Cieszę się, że mogłem pomóc... Tak myślę.}
+{331}{male_pc}{Cóż, cieszę się, że mogłem pomóc... Tak myślę.}
 {332}{}{Właściwie, dupku, twój koszmar właśnie się zaczął, bo nie wieże w ani jedno twoje słowo.}
 {340}{}{Więc jak będzie, koleś? Spóła? Nie tylko poczujesz się bardziej odjazdowy będąc w moim towarzystwie, ale też radzę sobie w walce. Cholera, poradzę sobie nawet solo, ale nie mam pojęcia co się tam na mnie teraz czai. Wszystko co wiem to, że pierwsze drzewo pod jakim będę się chciał odszczać może się otworzyć i odgryźć mi fujarę.}
 {341}{}{Dobra, możesz ze mną podróżować, ale będę cię miał na oku. Tylko pomyślisz o przekroczeniu granicy to cię zdejmę.}
@@ -117,7 +117,7 @@ perłowej symetrii wydają ci się dziwne.] Doktorek, moim przyjacielem? [Uniós
 {532}{}{Oł, biedne maleństwo. W każdym razie, masz już to za sobą, to już przeszłość. Ci szaleni naukowcy już dawno nie żyją i nie będą mogli cię więcej krzywdzić. Chodź ze mną, wynosimy się stąd.}
 {540}{}{Eh, widzisz i tu robi się zabawnie. *Ja* sam do *nich* przyszedłem. Odpowiedziałem na ich ogłoszenie, obiecali wysokie wynagrodzenie dla zdrowych ochotników. Potrzebowałem kasy i cóż, okazało się to moim największym życiowym błędem. Nie mogę ci nawet opowiedzieć jaki horror mi wszczepili. [Jego oczy się zeszkliły od łez na samo wspomnienie. Wziął głęboki oddech i otarł łzy z oczu.] W każdym razie dzięki tobie, }
 {541}{}{, jestem wreszcie wolny od tego koszmaru.}
-{542}{}{Co. Cóż, Cieszę się, że mogłem pomóc... Tak myślę.}
+{542}{}{Cóż, cieszę się, że mogłam pomóc... Tak myślę.}
 {543}{}{Właściwie, dupku, twój koszmar właśnie się zaczął, bo nie wieże w ani jedno twoje słowo.}
 {550}{}{Więc, jak będzie, mała? Spóła? Nie tylko dobrze wyglądam, ale też radzę sobie w walce. Cholera, poradzę sobie nawet solo, ale nie mam pojęcia co się tam na mnie teraz czai. Wszystko co wiem to, że pierwsze drzewo pod jakim będę się chciał odszczać może się otworzyć i odgryźć mi fujarę.}
 {551}{}{Dobra, możesz ze mną podróżować, ale będę cię miała na oku. Tylko pomyślisz o przekroczeniu granicy to cię zdejmę. }

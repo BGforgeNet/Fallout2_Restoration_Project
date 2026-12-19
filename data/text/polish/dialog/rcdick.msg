@@ -16,7 +16,7 @@
 {115}{}{Rozumiem. Do widzenia.}
 {116}{}{Ledwo co jestem w stanie zapracować na Jet, którego potrzebuję, by sobie polatać. Może uda się coś wykombinować w Nowym Reno, rozumiesz, jakieś połączenie bezpośrednie. Podobno Ascorti chce coś takiego wykombinować.}
 {117}{}{Pozwól, że zapytam o coś innego.}
-{118}{}{Asctorti? Kto to?}
+{118}{}{Ascorti? Kto to jest?}
 {119}{}{Jet? Co to jest Jet?}
 {120}{}{Rozumiem. Do widzenia.}
 {121}{}{Ostatnio nie czuję się zbyt dobrze i wygląda na to, że nie jestem sam. Próbowałem polatać trochę więcej na Jecie, ale to nie pomaga. Nawet poczułem się chyba jeszcze gorzej. Zdaje mi się, że jestem w dołku jak żółwie jaja. Podobnie zachowuje się reszta górników.}
@@ -105,7 +105,7 @@
 {204}{}{Ascorti jest merem Redding. Ale nie wiem dokładnie, gdzie jest teraz. Nie widziałam go już od pewnego czasu.}
 {205}{}{Mogę cię zapytać o coś jeszcze?}
 {206}{}{Aha... Okej. Muszę więc wysłuchać reszty twojego opowiadania.}
-{207}{}{Chyba już wystarczająco długo cię słucham. Do widzenia.}
+{207}{male_addressee}{Chyba już wystarczająco długo cię słucham. Do widzenia.}
 {208}{}{Jet to taki cosik z Nowego Reno. Biorę tego tylko tyle, by *upiększyć* sobie życie.}
 {209}{}{Pozwól, że zapytam o coś innego.}
 {210}{}{Interesujące. Dzięki i do widzenia.}

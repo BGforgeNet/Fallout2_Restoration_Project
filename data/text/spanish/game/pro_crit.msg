@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{Heroína}
 {201}{}{}
-{300}{}{Aldeano}
+{300}{male_npc}{Aldeano}
 {400}{}{Aldeano}
 {500}{}{Escorpión rad}
 {501}{}{Un pequeño escorpión mutante.}
@@ -27,59 +27,59 @@
 {1601}{}{Una planta carnívora}
 {1700}{}{Esclavo atractivo}
 {1800}{}{Esclava atractiva}
-{1900}{}{Esclava sana}
-{2000}{}{Esclava sana}
-{2100}{}{Esclava fuerte}
-{2200}{}{Esclava fuerte}
-{2300}{}{Esclava de combate}
-{2400}{}{Esclava de combate}
-{2500}{}{Esclava inteligente}
-{2600}{}{Esclava inteligente}
-{2700}{}{Esclava genérica}
-{2800}{}{Esclava genérica}
+{1900}{female_npc}{Esclava sana}
+{2000}{}{Esclavo sano}
+{2100}{female_npc}{Esclava fuerte}
+{2200}{}{Esclavo fuerte}
+{2300}{female_npc}{Esclava de combate}
+{2400}{}{Esclavo de combate}
+{2500}{female_npc}{Esclava inteligente}
+{2600}{}{Esclavo inteligente}
+{2700}{female_npc}{Esclava genérica}
+{2800}{}{Esclavo genérico}
 {2900}{}{Ana}
-{3000}{}{Matón dura}
-{3100}{}{Matón dura}
-{3200}{}{Matón meleé}
-{3300}{}{Matón meleé}
-{3400}{}{Matón ágil}
-{3500}{}{Matón ágil}
-{3600}{}{Matón armada}
-{3700}{}{Matón armada}
-{3800}{}{Matón muy armada}
-{3900}{}{Matón muy armada}
-{4000}{}{Guardia dura}
+{3000}{male_npc}{Matón duro}
+{3100}{}{Matona dura}
+{3200}{male_npc}{Matón cuerpo a cuerpo}
+{3300}{}{Matona cuerpo a cuerpo}
+{3400}{male_npc}{Matón ágil}
+{3500}{}{Matona ágil}
+{3600}{male_npc}{Matón armado}
+{3700}{}{Matona armada}
+{3800}{male_npc}{Matón muy armado}
+{3900}{}{Matona muy armada}
+{4000}{male_npc}{Guardia duro}
 {4100}{}{Guardia dura}
 {4200}{}{Guardia meleé}
-{4300}{}{Guardia meleé}
+{4300}{female_npc}{Guardia meleé}
 {4400}{}{Guardia ágil}
-{4500}{}{Guardia ágil}
-{4600}{}{Guardia armada}
+{4500}{female_npc}{Guardia ágil}
+{4600}{male_npc}{Guardia armado}
 {4700}{}{Guardia armada}
-{4800}{}{Guardia muy armada}
+{4800}{male_npc}{Guardia muy armado}
 {4900}{}{Guardia muy armada}
 {5000}{}{Huérfano}
 {5100}{}{Huérfana}
 {5200}{}{Niño}
 {5300}{}{Niña}
-{5400}{}{Perdedor}
-{5500}{}{Perdedor}
-{5600}{}{Mala mercader}
+{5400}{male_npc}{Perdedor}
+{5500}{}{Perdedora}
+{5600}{male_npc}{Mal mercader}
 {5700}{}{Mala mercader}
-{5800}{}{Mercader}
+{5800}{male_npc}{Mercader}
 {5900}{}{Mercader}
-{6000}{}{Gran mercader}
+{6000}{male_npc}{Gran mercader}
 {6100}{}{Gran mercader}
 {6200}{}{Vic}
-{6300}{}{Campesina débil}
+{6300}{male_npc}{Campesino débil}
 {6400}{}{Campesina débil}
-{6500}{}{Campesina}
+{6500}{male_npc}{Campesino}
 {6600}{}{Campesina}
-{6700}{}{Campesina fuerte}
+{6700}{male_npc}{Campesino fuerte}
 {6800}{}{Campesina fuerte}
-{6900}{}{Guardia meleé mal armada}
-{7000}{}{Guardia meleé mal armada}
-{7100}{}{Guardia mal armada}
+{6900}{}{Guardia cuerpo a cuerpo mal armado}
+{7000}{female_npc}{Guardia cuerpo a cuerpo mal armada}
+{7100}{male_npc}{Guardia mal armado}
 {7200}{}{Guardia mal armada}
 {7300}{}{Robot de reparaciones}
 {7400}{}{Robot de reparaciones Mark II}
@@ -105,7 +105,7 @@
 {9300}{}{Ciudadano de clase alta}
 {9400}{}{Ciudadana de clase alta}
 {9500}{}{Trampero}
-{9600}{}{Trampero}
+{9600}{female_npc}{Trampera}
 {9700}{}{Sulik}
 {9800}{}{Maida Buckner}
 {9900}{}{Torr}
@@ -155,7 +155,7 @@
 {13900}{}{Guardia Meleé de la RNC}
 {14000}{}{Guardia Esclavista}
 {14100}{}{Supervisor Esclavista}
-{14200}{}{Gran Maestra Mercader}
+{14200}{male_npc}{Gran Maestro Mercader}
 {14300}{}{Gran Maestra Mercader}
 {14400}{}{Tandi}
 {14500}{}{Merc}
@@ -181,7 +181,7 @@
 {16500}{}{Laddie}
 {16600}{}{Rondo}
 {16700}{}{Peón}
-{16800}{}{Peón}
+{16800}{female_npc}{Peona}
 {16900}{}{Peón}
 {17000}{}{Portera}
 {17100}{}{Portera}
@@ -198,10 +198,10 @@
 {18200}{}{Cazarrecompensas (1-6)}
 {18300}{}{Cazarrecompensas jefe (7-12)}
 {18400}{}{Cazarrecompensas (7-12)}
-{18500}{}{Cazarrecompensas (7-12)}
+{18500}{female_npc}{Cazarrecompensas (7-12)}
 {18600}{}{Cazarrecompensas jefe (13-18)}
 {18700}{}{Cazarrecompensas (13-18)}
-{18800}{}{Cazarrecompensas (13-18)}
+{18800}{female_npc}{Cazarrecompensas (13-18)}
 {18900}{}{Cazarrecompensas jefe (19-?)}
 {19000}{}{Cazarrecompensas (19-?)}
 {19100}{}{Bess}
@@ -217,29 +217,29 @@
 {20000}{}{Matarife}
 {20100}{}{Petey}
 {20200}{}{Cazador primitivo}
-{20300}{}{Cazador primitivo}
+{20300}{female_npc}{Cazadora primitiva}
 {20400}{}{Caníbal}
 {20500}{}{Caníbal}
 {20600}{}{Santo}
 {20700}{}{Santa}
 {20800}{}{Nómada - Baj}
 {20900}{}{Nómada - Med}
-{21000}{}{Nómada - Baj}
+{21000}{female_npc}{Nómada - Baj}
 {21100}{}{Nómada - Med}
 {21200}{}{Bandido}
 {21300}{}{Bandido}
-{21400}{}{Granjero}
+{21400}{male_npc}{Granjero}
 {21500}{}{Granjero}
 {21600}{}{Mantis}
 {21700}{}{Esclavista}
-{21800}{}{Esclavista}
+{21800}{female_npc}{Esclavista}
 {21900}{}{Brahmin salvaje}
 {22000}{}{Hacendado}
-{22100}{}{Hacendado}
-{22200}{}{Patrullera de Ciudad Refugio}
-{22300}{}{Patrullera de Ciudad Refugio}
-{22400}{}{Negrera fuerte}
-{22500}{}{Negrera fuerte}
+{22100}{female_npc}{Hacendada}
+{22200}{}{Patrullero de Ciudad Refugio}
+{22300}{female_npc}{Patrullera de Ciudad Refugio}
+{22400}{}{Negrero fuerte}
+{22500}{female_npc}{Negrera fuerte}
 {22600}{}{Loco}
 {22700}{}{Carroñero}
 {22800}{}{Loco del Ardor}
@@ -247,13 +247,13 @@
 {23000}{}{Pescador}
 {23100}{}{Pescadora}
 {23200}{}{Salvaje}
-{23300}{}{Salvaje}
+{23300}{female_npc}{Salvaje}
 {23400}{}{Contrabandista}
-{23500}{}{Contrabandista}
-{23600}{}{Explorador}
+{23500}{female_npc}{Contrabandista}
+{23600}{male_npc}{Explorador}
 {23700}{}{Explorador}
 {23800}{}{Saqueador}
-{23900}{}{Saqueador}
+{23900}{female_npc}{Saqueadora}
 {24000}{}{Gecko de fuego}
 {24100}{}{Gecko de fuego duro}
 {24200}{}{Alien}
@@ -264,12 +264,12 @@
 {24700}{}{Nómada sucio}
 {24800}{}{Centauro}
 {24900}{}{Centauro malvado}
-{25000}{}{Patrullera del Enclave}
-{25100}{}{Patrullera del Enclave}
-{25200}{}{Gángster de la prensa}
-{25300}{}{Gángster de la prensa}
+{25000}{}{Patrullero del Enclave}
+{25100}{female_npc}{Patrullera del Enclave}
+{25200}{male_npc}{Reclutador}
+{25300}{}{Reclutadora}
 {25400}{}{Mercenario}
-{25500}{}{Mercenario}
+{25500}{female_npc}{Mercenaria}
 {25600}{}{Nocturnos}
 {25700}{}{Nocturno duro}
 {25800}{}{Necrófago duro}
@@ -278,13 +278,13 @@
 {26100}{}{Ranger de la RNC}
 {26200}{}{Ranger de la RNC}
 {26300}{}{Merodeador}
-{26400}{}{Merodeador}
+{26400}{female_npc}{Merodeadora}
 {26500}{}{Lloyd el Guapo}
 {26600}{}{Rata Vorpal}
 {26700}{}{Hombre del Refugio 13}
 {26800}{}{Mujer del Refugio 13}
 {26900}{}{Guardián del puente}
-{27000}{}{Extraño Misterioso}
+{27000}{male_npc}{Extraño Misterioso}
 {27100}{}{Extraño Misterioso}
 {27200}{}{Hakeswill}
 {27300}{}{El Gran Jesus Mordino}
@@ -293,14 +293,14 @@
 {27600}{}{El Dragón}
 {27700}{}{Lo Pan}
 {27800}{}{Hubólogo}
-{27900}{}{Hubólogo}
-{28000}{}{Extraño Misterioso}
+{27900}{female_npc}{Hubóloga}
+{28000}{male_npc}{Extraño Misterioso}
 {28100}{}{Extraño Misterioso}
-{28200}{}{Extraño Misterioso}
+{28200}{male_npc}{Extraño Misterioso}
 {28300}{}{Extraño Misterioso}
-{28400}{}{Extraño Misterioso}
+{28400}{male_npc}{Extraño Misterioso}
 {28500}{}{Extraño Misterioso}
-{28600}{}{Extraño Misterioso}
+{28600}{male_npc}{Extraño Misterioso}
 {28700}{}{Extraño Misterioso}
 {28800}{}{Guardaespaldas del Presidente}
 {28900}{}{Huevo de sanguinario}
@@ -313,14 +313,14 @@
 {29600}{}{Badger}
 {29700}{}{Doctor Fung}
 {29800}{}{Chico}
-{29900}{}{Chico}
+{29900}{female_npc}{Chica}
 {30000}{}{Comerciante de armas}
 {30100}{}{Técnico Shi de laboratorio}
 {30200}{}{Guardia de Shi}
-{30300}{}{Campesina Shi}
-{30400}{}{Campesina Shi}
-{30500}{}{Campesina de Lo Pan}
-{30600}{}{Campesina de Lo Pan}
+{30300}{}{Campesino Shi}
+{30400}{female_npc}{Campesina Shi}
+{30500}{}{Campesino de Lo Pan}
+{30600}{female_npc}{Campesina de Lo Pan}
 {30700}{}{Trabajador del puerto}
 {30800}{}{Mercader Shi}
 {30900}{}{Keeng Ra'at}
@@ -376,7 +376,7 @@
 {35900}{}{Mercenario}
 {36000}{}{Mercenario}
 {36100}{}{Sombra-que-Camina}
-{36200}{}{Vagabundo}
+{36200}{female_npc}{Vagabundo}
 {36300}{}{Vagabundo}
 {36400}{}{Marc}
 {36500}{}{Dave H.}

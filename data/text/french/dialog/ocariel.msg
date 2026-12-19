@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{Très bien.}
 {127}{}{Que veux-tu savoir ?}
-{128}{}{Toi prisonnier ?}
+{128}{female_addressee}{Toi prisonnière ?}
 {129}{}{Grif'morts gentils avec toi ?}
 {130}{}{Vouloir partir ?}
 {131}{}{Alors pourquoi toi triste ?}
 {132}{}{Comment toi venir ici ?}
 {133}{}{Moi devoir partir.}
-{134}{}{Es-tu retenu prisonnier ici ?}
+{134}{female_addressee}{Es-tu retenue prisonnière ici ?}
 {135}{}{Les Griffemorts te traitent-ils bien ?}
 {136}{}{Aimerais-tu quitter l'abri ?}
 {137}{}{Mais alors, Ariel, pourquoi es-tu si triste ?}

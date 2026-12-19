@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{Dobrze.}
 {127}{}{Co chcesz wiedzieć?}
-{128}{}{Ty uwięzieniec?}
+{128}{female_addressee}{Ty więźniarka?}
 {129}{}{Sz'mierci dobre dla ty?}
 {130}{}{Chce wyjść?}
 {131}{}{Czemu ty smutna?}
 {132}{}{Jak ty tu przyjść?}
 {133}{}{Musi już iść.}
-{134}{}{Jesteś więźniem?}
+{134}{female_addressee}{Jesteś tu więźniarką?}
 {135}{}{Czy szpony śmierci dobrze cię traktują?}
 {136}{}{Czy chcesz opuścić to miejsce?}
 {137}{}{Powiedz mi Ariel - czemu jesteś smutna?}

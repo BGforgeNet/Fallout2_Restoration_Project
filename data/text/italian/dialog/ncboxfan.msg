@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{Ho sentito dire che }
 {254}{}{Ommioddio! }
-{255}{}{Dammi un pugno! Dammi un pugno! Voglio dire ai miei figli che mi hai dato un pugno!}
+{255}{male_speaker}{Dammi un pugno! Dammi un pugno! Voglio dire ai miei figli che mi hai dato un pugno!}
 {256}{}{Sei il migliore, }
 {257}{}{Ammazzalo, }
 {258}{}{Sei il migliore, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{A casa ho un vasetto con dentro un po' del tuo sudore.}
 {352}{}{Ommioddio! }
-{353}{}{Dammi un pugno! Dammi un pugno! Voglio dire ai miei figli che mi hai dato un pugno!}
+{353}{male_speaker}{Dammi un pugno! Dammi un pugno! Voglio dire ai miei figli che mi hai dato un pugno!}
 {354}{}{Sei il migliore }
 {355}{}{Sei il migliore, }
 {356}{}{Fagli sputare sangue, }

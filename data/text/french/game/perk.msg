@@ -15,7 +15,7 @@
 {115}{}{Tireur d'élite}
 {116}{}{Course silencieuse}
 {117}{}{Survivant}
-{118}{}{Marchande endurcie}
+{118}{perk}{Maître marchand}
 {119}{}{Erudit}
 {120}{}{Guérisseur}
 {121}{}{Découvreur de trésor}
@@ -44,7 +44,7 @@
 {144}{}{Pionnier}
 {145}{}{Ami des animaux}
 {146}{}{Eclaireur}
-{147}{}{Etrangère mystérieuse}
+{147}{perk}{Etranger mystérieux}
 {148}{}{Commando}
 {149}{}{Poches}
 {150}{}{Beau parleur}
@@ -102,7 +102,7 @@
 {202}{}{Pyromane}
 {203}{}{Récupération rapide}
 {204}{}{Vendeur}
-{205}{}{Mur de pierre}
+{205}{}{Muraille}
 {206}{}{Voleur}
 {207}{}{Manipulation des armes}
 {208}{}{Entraînement de la Cité}
@@ -229,11 +229,11 @@
 {1208}{}{Tu as reçu une formation médicale à la Cité de l'Abri.}
 {1209}{}{Tes points d'impact sont quelque peu accrus par ton ivrognerie.}
 {1210}{}{Tes points d'impact sont accrus encore un peu plus par ton ivrognerie.}
-{1211}{}{Tes points d'impact sont réduits encore un peu plus par ton ivrognerie.}
+{1211}{rank_one}{Tes points d'impact sont quelque peu réduits par ton ivrognerie.}
 {1212}{}{Tes points d'impact sont réduits encore un peu plus par ton ivrognerie.}
 {1213}{}{Tes points d'impact sont quelque peu accrus par l'usage répété de l'autodoc.}
 {1214}{}{Tes points d'impact sont accrus encore un peu plus par l'usage répété de l'autodoc.}
-{1215}{}{Tes points d'impact sont réduits encore un peu plus par l'usage répété de l'autodoc.}
+{1215}{rank_one}{Tes points d'impact sont quelque peu réduits par l'usage répété de l'autodoc.}
 {1216}{}{Tes points d'impact sont réduits encore un peu plus par l'usage répété de l'autodoc.}
 {1217}{}{Tu sais sortir des bouses comme les meilleurs.}
 {1218}{}{Chances de K.O accrues avec l'utilisation d'une arme.}

@@ -39,7 +39,7 @@ bộ bách khoa toàn thư hoàn chỉnh cùng các thông tin cứu sinh khác,
 có địa chỉ rõ ràng nên không có ích mấy.}
 {130}{}{Thêm thông tin.}
 {131}{}{[Bạn không có gì để thêm]. Trở về.}
-{132}{}{Thêm thông tin về Cây trồng.}
+{132}{}{Nhập thông tin về thực vật học.}
 {133}{}{Thêm thông tin [Rác].}
 {140}{}{Đọc tệp Giúp đỡ/Thông tin.}
 {141}{}{Chúc mừng bạn đã cài thành công Winblows 75! Đây là phiên bản Winblows hiện đại nhất đến thời điểm hiện tại. Với xác suất treo máy

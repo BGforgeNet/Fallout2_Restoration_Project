@@ -1,4 +1,4 @@
-{100}{}{Vidíš členku Khanů.}
+{100}{}{Vidíš člena Khanů.}
 {101}{}{Vidíš Phila, strážce gangu Khanů.}
 {102}{}{Vidíš drsně vypadajícího mladíka v kovové zbroji. Je těžce ozbrojen.}
 {103}{}{Měl bych tě hned odprásknout, ale jsem docela zvědavej, co mi řekneš.}

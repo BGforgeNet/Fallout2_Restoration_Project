@@ -100,11 +100,11 @@
 {5001}{}{Zarezerwowane. NIE UŻYWAĆ.}
 {5100}{}{dynamit}
 {5101}{}{Silny materiał wybuchowy składający się z nitrogliceryny zmieszanej w proporcji 3:1 z substancją chłonną - ziemią okrzemkową. Dołączono do niego zapalnik czasowy.}
-{5200}{}{licznik Geigera}
+{5200}{inactive_item}{licznik Geigera}
 {5201}{}{Licznik Geigera produkcji Wattz Electronics, model WID-Rad. Wykrywa obecność i siłę promieniowania.}
 {5300}{}{Mentaty.}
 {5301}{}{Tabletki modyfikujące funkcjonowanie mózgu. Poprawiają pracę pamięci i przyspieszają inne procesy umysłowe. Silnie uzależniające.}
-{5400}{}{urządzenie maskujące}
+{5400}{inactive_item}{urządzenie maskujące}
 {5401}{}{SkradoBoy 3001 - osobiste urządzenie maskujące produkcji firmy RobCo. Wytwarza pole modulujące, które zakrzywia promienie światła wokół osoby użytkownika.}
 {5500}{}{hydroprocesor}
 {5501}{}{Układ elektroniczny sterujący systemem uzdatniania wody produkcji KrypTech. Zwykle pakowane po pięć sztuk w zestawie.}
@@ -114,7 +114,7 @@
 {5701}{}{Miniaturowy mikrofon i urządzenie nadawcze.}
 {5800}{}{holotaśma}
 {5801}{}{Taśma holograficzna produkcji Wattz Electronics. Ten egzemplarz jest w bardzo złym stanie.}
-{5900}{}{detektor ruchu}
+{5900}{inactive_item}{detektor ruchu}
 {5901}{}{Detektor ruchu produkcji Wattz Electronics, model WID-C. Za pomocą specjalnie dostrojonego radaru wykrywa ruch istot żywych z odległości wielu metrów (+20% do Sztuki przetrwania).}
 {6000}{}{regał na książki}
 {6001}{}{Drewniana biblioteczka.}
@@ -154,7 +154,7 @@
 {7701}{}{Ręczny Mikromanipulator produkcji Wattz Electronics - wytrych przeznaczony do pokonywania elektronicznych zamków i zabezpieczeń.}
 {7800}{}{rozmazany obraz}
 {7801}{}{Wizerunek piosenkarza, najwyraźniej bardzo stary. Z tyłu ma filcową podściółkę, która jest nadal w dobrym stanie.}
-{7900}{}{flara}
+{7900}{inactive_item}{flara}
 {7901}{}{Standardowa flara. Przez krótki okres czasu po uaktywnieniu (poprzez odkręcenie czubka) wytwarza światło. Papier jest nieco starty, lecz poza tym jest ona w dobrym stanie.}
 {8000}{}{podręcznik pierwszej pomocy}
 {8001}{}{Podręcznik objaśniający teorię i praktykę udzielania pierwszej pomocy.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Paczka nasion, do zasiania roślin. Opisane jako genetycznie modyfikowana kukurydza odporna na choroby i insekty.}
 {56200}{}{środek roślinobójczy}
 {56201}{}{Puszka sprayu pełna substancji roślinobójczej. I to ma być Agencja Ochrony Środowiska?}
-{56300}{}{zdalnie aktywowany dynamit}
+{56300}{inactive_item}{zdalnie aktywowany dynamit}
 {56301}{}{W przeciwieństwie normalnego dynamitu odpalanego przez zegar, ten dynamit może być wysadzony zdalnie.}
 {56400}{}{zdalne sterowanie}
 {56401}{}{Sterownie do dynamitu.}

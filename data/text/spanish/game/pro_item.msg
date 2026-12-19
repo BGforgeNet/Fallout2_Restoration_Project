@@ -100,11 +100,11 @@
 {5001}{}{Esto es un objeto reservado. NO USAR.}
 {5100}{}{Dinamita}
 {5101}{}{Un explosivo de alta potencia, elaborado al mezclar la nitroglicerina con una sustancia absorbente llamada kiselguhr. Incluye un temporizador.}
-{5200}{}{Contador Geiger}
+{5200}{inactive_item}{Contador Geiger}
 {5201}{}{Un modelo C-Radz de contador Geiger, de Wattz Electronics. Detecta la presencia y la intensidad de los campos radiactivos.}
 {5300}{}{Mentats}
 {5301}{}{Una caja de píldoras que alteran la mente. Incrementa las funciones relacionadas con la memoria, y la velocidad de otros procesos mentales. Altamente adictiva.}
-{5400}{}{Sigilante}
+{5400}{inactive_item}{Sigilante}
 {5401}{}{Un dispositivo personal de sigilo Stealth Boy 3001, de RobCo. Genera un campo modulado que transmite la luz reflejada de la cara de un objeto sobre otra.}
 {5500}{}{Chip De Agua}
 {5501}{}{Un chip de agua de Vault-Tec. Normalmente se empaquetan en grupos de cinco por caja.}
@@ -114,7 +114,7 @@
 {5701}{}{Un pequeño micrófono y dispositivo de trasmisión.}
 {5800}{}{Holodisco}
 {5801}{}{Una holodisco de Wattz Electronics. Este disco en particular parece estar en muy malas condiciones.}
-{5900}{}{Sensor de movimiento}
+{5900}{inactive_item}{Sensor de movimiento}
 {5901}{}{Un sensor de movimiento modelo C-U de Wattz Electronics. Detecta el movimiento de la materia biológica a varios metros de distancia usando un radar sintonizado. Tener uno en tu inventario también te ayudará a evitar encuentros al aire libre (+20% a la habilidad Supervivencia).}
 {6000}{}{Estantería}
 {6001}{}{Una estantería de madera.}
@@ -154,7 +154,7 @@
 {7701}{}{Una ganzúa electrónica Micromanipulator FingerStuff de Wattz Electronics. Para librarse de cerraduras electrónicas y aparatos de seguridad.}
 {7800}{}{Cuadro borroso}
 {7801}{}{Una imagen de un cantante. Obviamente, muy antigua. La imagen tiene un tacto áspero y se mantiene en buenas condiciones.}
-{7900}{}{Bengala}
+{7900}{inactive_item}{Bengala}
 {7901}{}{Una bengala. Crea luz durante un corto periodo de tiempo. El papel está un poco usado, pero por lo demás está en buenas condiciones. Gira la parte superior para activarla.}
 {8000}{}{Libro de primeros auxilios}
 {8001}{}{Un libro de estudio sobre los conceptos y la práctica de los primeros auxilios.}
@@ -1089,7 +1089,7 @@ Es la cosa más hermosa que he tenido. Nunca me separare de el"}
 {56101}{}{Los paquetes de semillas, utilizado para el crecimiento de las plantas. Estos son etiquetados como maíz modificado genéticamente semillas inmune a la enfermedad y la infestación de insectos.}
 {56200}{}{Pulverización De La Planta}
 {56201}{}{Un spray lleno de una sustancia que mata los diferentes tipos de plantas.}
-{56300}{}{Gatillo activado dinamita}
+{56300}{inactive_item}{Dinamita con detonador}
 {56301}{}{A diferencia de la normal de la dinamita, la cual establece un temporizador, este dinamita es activado por un disparo.}
 {56400}{}{Interruptor de gatillo}
 {56401}{}{Gatillo de dinamita.}
@@ -1099,7 +1099,7 @@ Es la cosa más hermosa que he tenido. Nunca me separare de el"}
 {56601}{}{Paquete de experimentales de semillas. Resultado de la germinación es desconocido.}
 {56700}{}{Un taladro}
 {56701}{}{Eléctrico, taladro eléctrico.}
-{56800}{}{Gatillo activado dinamita}
+{56800}{}{Dinamita con detonador activado}
 {56801}{}{A diferencia de la normal de la dinamita, la cual establece un temporizador, este dinamita es activado por un disparo. Este está armado y listo para ser activado.}
 {56900}{}{Pop Rocks}
 {56901}{}{Una bolsa sin abrir de un sabroso gaseosas dulces de azúcar, la lactosa (más azúcar), jarabe de maíz (incluso más de azúcar), y el sabor. Se rumorea que cuando se mezcla con bebidas como Nuka-Cola estomago iba a explotar.}

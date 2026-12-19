@@ -123,7 +123,7 @@
 {222}{}{Még szép.}
 {223}{}{1 Second, Don't remove Skeev's float}
 {224}{}{Méééé? Szééééééé!}
-{225}{}{2 Second}
+{225}{}{1 másodperc}
 {226}{}{Tessék, itt van. Őt meg beküldöm a Menedékbe, talán arra még jó, hogy kitakarítsa a raktárat.}
 {227}{}{Héé!! Hát te meg hogy szöktél meg?}
 {228}{}{Héé!! Hogy szöktél meg? Jobb lesz ha most visszamegyünk, mielőtt Barkus bácsi ideges lesz. Na, gyere szépen!}

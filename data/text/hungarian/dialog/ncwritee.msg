@@ -35,7 +35,7 @@
 {241}{}{Fene meleg van, mi, }
 {242}{}{Na, mi a helyzet, }
 {245}{}{Itt egy }
-{250}{}{Itt egy }
+{250}{female_pc}{Itt egy }
 {255}{}{Itt egy }
 {260}{}{Tűnés innen, mielőtt kilyuggatjuk az irhádat!}
 {261}{}{Húzz el innen! Neked meg a családodnak nem ajánlott ide jönni!}

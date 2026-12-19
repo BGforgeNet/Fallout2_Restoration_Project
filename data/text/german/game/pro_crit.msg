@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{Heldin}
 {201}{}{}
-{300}{}{Dorfbewohner}
+{300}{male_npc}{Dorfbewohner}
 {400}{}{Dorfbewohner}
 {500}{}{Radskorpion}
 {501}{}{Ein kleiner mutierter Skorpion}
@@ -27,59 +27,59 @@
 {1601}{}{Eine fleischfressende Pflanze}
 {1700}{}{Süße Sklavin}
 {1800}{}{Gutaussehender Sklave}
-{1900}{}{Gesunder Sklave}
+{1900}{female_npc}{Gesunde Sklavin}
 {2000}{}{Gesunder Sklave}
-{2100}{}{Starker Sklave}
+{2100}{female_npc}{Starke Sklavin}
 {2200}{}{Starker Sklave}
-{2300}{}{Kampfsklave}
+{2300}{female_npc}{Kampfsklavin}
 {2400}{}{Kampfsklave}
-{2500}{}{Kluger Sklave}
+{2500}{female_npc}{Kluge Sklavin}
 {2600}{}{Kluger Sklave}
-{2700}{}{Normaler Sklave}
+{2700}{female_npc}{Normale Sklavin}
 {2800}{}{Normaler Sklave}
 {2900}{}{Anna}
-{3000}{}{Zäher Schläger}
-{3100}{}{Zäher Schläger}
-{3200}{}{Nahkampf bewaffneter Schläger}
-{3300}{}{Nahkampf bewaffneter Schläger}
-{3400}{}{Leicht bewaffneter Schläger}
-{3500}{}{Leicht bewaffneter Schläger}
-{3600}{}{Bewaffneter Schläger}
-{3700}{}{Bewaffneter Schläger}
-{3800}{}{Schwer bewaffneter Schläger}
-{3900}{}{Schwer bewaffneter Schläger}
-{4000}{}{Zähe Wache}
+{3000}{male_npc}{Zäher Schläger}
+{3100}{}{Zähe Schlägerin}
+{3200}{male_npc}{Nahkampf bewaffneter Schläger}
+{3300}{}{Schlägerin mit Nahkampfwaffe}
+{3400}{male_npc}{Leicht bewaffneter Schläger}
+{3500}{}{Leicht bewaffnete Schlägerin}
+{3600}{male_npc}{Bewaffneter Schläger}
+{3700}{}{Bewaffnete Schlägerin}
+{3800}{male_npc}{Schwer bewaffneter Schläger}
+{3900}{}{Schwer bewaffnete Schlägerin}
+{4000}{male_npc}{Zähe Wache}
 {4100}{}{Zähe Wache}
 {4200}{}{Nahkampf bewaffnete Wache}
-{4300}{}{Nahkampf bewaffnete Wache}
+{4300}{female_npc}{Nahkampf bewaffnete Wache}
 {4400}{}{Leicht bewaffnete Wache}
-{4500}{}{Leicht bewaffnete Wache}
-{4600}{}{Bewaffnete Wache}
+{4500}{female_npc}{Leicht bewaffnete Wache}
+{4600}{male_npc}{Bewaffnete Wache}
 {4700}{}{Bewaffnete Wache}
-{4800}{}{Schwer bewaffnete Wache}
+{4800}{male_npc}{Schwer bewaffnete Wache}
 {4900}{}{Schwer bewaffnete Wache}
 {5000}{}{Waise (Männlich)}
 {5100}{}{Waise (Weiblich)}
 {5200}{}{Kind (Männlich)}
 {5300}{}{Kind (Weiblich)}
-{5400}{}{Niete}
+{5400}{male_npc}{Niete}
 {5500}{}{Niete}
-{5600}{}{Schlechter Händler}
-{5700}{}{Schlechter Händler}
-{5800}{}{Durchschnittlicher Händler}
-{5900}{}{Durchschnittlicher Händler}
-{6000}{}{Meistertauscher}
-{6100}{}{Meistertauscher}
+{5600}{male_npc}{Schlechter Händler}
+{5700}{}{Schlechte Händlerin}
+{5800}{male_npc}{Durchschnittlicher Händler}
+{5900}{}{Durchschnittliche Händlerin}
+{6000}{male_npc}{Meistertauscher}
+{6100}{}{Meistertauscherin}
 {6200}{}{Vic}
-{6300}{}{Schwacher Bauer}
-{6400}{}{Schwacher Bauer}
-{6500}{}{Durchschnittlicher Bauer}
-{6600}{}{Durchschnittlicher Bauer}
-{6700}{}{Starker Bauer}
-{6800}{}{Starker Bauer}
+{6300}{male_npc}{Schwacher Bauer}
+{6400}{}{Schwache Bäuerin}
+{6500}{male_npc}{Durchschnittlicher Bauer}
+{6600}{}{Durchschnittliche Bäuerin}
+{6700}{male_npc}{Starker Bauer}
+{6800}{}{Starke Bäuerin}
 {6900}{}{Schwache Nahkampf bewaffnete Wache}
-{7000}{}{Schwache Nahkampf bewaffnete Wache}
-{7100}{}{Schwache bewaffnete Wache}
+{7000}{female_npc}{Schwache Nahkampf bewaffnete Wache}
+{7100}{male_npc}{Schwache bewaffnete Wache}
 {7200}{}{Schwache bewaffnete Wache}
 {7300}{}{Reparaturroboter}
 {7400}{}{Reparaturroboter Mark II}
@@ -105,7 +105,7 @@
 {9300}{}{Großbürgerin}
 {9400}{}{Großbürger}
 {9500}{}{Fallensteller}
-{9600}{}{Fallensteller}
+{9600}{female_npc}{Fallenstellerin}
 {9700}{}{Sulik}
 {9800}{}{Maida Buckner}
 {9900}{}{Torr}
@@ -155,8 +155,8 @@
 {13900}{}{NCR Nahkampf bewaffnete Wache}
 {14000}{}{Sklavenwache}
 {14100}{}{Sklavenaufseher}
-{14200}{}{Der Große Meistertauscher}
-{14300}{}{Der Große Meistertauscher}
+{14200}{male_npc}{Der Große Meistertauscher}
+{14300}{}{Die Große Meistertauscherin}
 {14400}{}{Tandi}
 {14500}{}{Söldner}
 {14600}{}{Ratch}
@@ -181,7 +181,7 @@
 {16500}{}{Laddie}
 {16600}{}{Rondo}
 {16700}{}{Ranchhelfer}
-{16800}{}{Ranchhelfer}
+{16800}{female_npc}{Ranchhelferin}
 {16900}{}{Ranchhelfer}
 {17000}{}{Rausschmeißer}
 {17100}{}{Rausschmeißer}
@@ -198,10 +198,10 @@
 {18200}{}{Kopfgeldjäger (1-6)}
 {18300}{}{Anführer der Kopfgeldjäger (7-12)}
 {18400}{}{Kopfgeldjäger (7-12)}
-{18500}{}{Kopfgeldjäger (7-12)}
+{18500}{female_npc}{Kopfgeldjägerin (7-12)}
 {18600}{}{Anführer der Kopfgeldjäger (13-18)}
 {18700}{}{Kopfgeldjäger (13-18)}
-{18800}{}{Kopfgeldjäger (13-18)}
+{18800}{female_npc}{Kopfgeldjägerin (13-18)}
 {18900}{}{Anführer der Kopfgeldjäger (19-?)}
 {19000}{}{Kopfgeldjäger (19-?)}
 {19100}{}{Bess}
@@ -217,29 +217,29 @@
 {20000}{}{Schlächter}
 {20100}{}{Petey}
 {20200}{}{Primitiver Jäger}
-{20300}{}{Primitiver Jäger}
+{20300}{female_npc}{Primitive Jägerin}
 {20400}{}{Kannibale}
 {20500}{}{Kannibale}
 {20600}{}{Heiliger}
 {20700}{}{Heilige}
 {20800}{}{Nomade - Nieder}
 {20900}{}{Nomade - Mittel}
-{21000}{}{Nomade - Nieder}
+{21000}{female_npc}{Nomadin - Nieder}
 {21100}{}{Nomade - Mittel}
 {21200}{}{Bandit}
 {21300}{}{Bandit}
-{21400}{}{Farmer}
+{21400}{male_npc}{Farmer}
 {21500}{}{Farmer}
 {21600}{}{Gottesanbeterin}
 {21700}{}{Sklavenhändler}
-{21800}{}{Sklavenhändler}
+{21800}{female_npc}{Sklavenhändlerin}
 {21900}{}{Wildes Brahmin}
 {22000}{}{Hausbesitzer}
-{22100}{}{Hausbesitzer}
+{22100}{female_npc}{Hausbesitzerin}
 {22200}{}{Vault City-Patrouille}
-{22300}{}{Vault City-Patrouille}
+{22300}{female_npc}{Vault City-Patrouille}
 {22400}{}{Starker Sklavenhalter}
-{22500}{}{Starker Sklavenhalter}
+{22500}{female_npc}{Starke Sklavenhalterin}
 {22600}{}{Verrückte}
 {22700}{}{Leichenfledderer}
 {22800}{}{Verrückte aus dem Glow}
@@ -247,13 +247,13 @@
 {23000}{}{Fischer}
 {23100}{}{Fischerin}
 {23200}{}{Verirrter}
-{23300}{}{Verirrter}
+{23300}{female_npc}{Verirrte}
 {23400}{}{Schmuggler}
-{23500}{}{Schmuggler}
-{23600}{}{Goldsucher}
+{23500}{female_npc}{Schmugglerin}
+{23600}{male_npc}{Goldsucher}
 {23700}{}{Goldsucher}
 {23800}{}{Raider}
-{23900}{}{Raider}
+{23900}{female_npc}{Raider}
 {24000}{}{Feuergecko}
 {24100}{}{Zäher Feuergecko}
 {24200}{}{Alien}
@@ -265,11 +265,11 @@
 {24800}{}{Zentaur}
 {24900}{}{Fieser Zentaur}
 {25000}{}{Enklaven-Patrouille}
-{25100}{}{Enklaven-Patrouille}
-{25200}{}{Presspatrouille}
+{25100}{female_npc}{Enklaven-Patrouille}
+{25200}{male_npc}{Presspatrouille}
 {25300}{}{Presspatrouille}
 {25400}{}{Söldner}
-{25500}{}{Söldner}
+{25500}{female_npc}{Söldnerin}
 {25600}{}{Nightkin}
 {25700}{}{Zäher Nightkin}
 {25800}{}{Zäher Ghul}
@@ -278,13 +278,13 @@
 {26100}{}{NCR-Ranger}
 {26200}{}{NCR-Ranger}
 {26300}{}{Plünderer}
-{26400}{}{Plünderer}
+{26400}{female_npc}{Plünderin}
 {26500}{}{Schönling Lloyd}
 {26600}{}{Vorpal-Ratte}
 {26700}{}{Mann aus Vault 13}
 {26800}{}{Frau aus Vault 13}
 {26900}{}{Brückenwache}
-{27000}{}{Mysteriöser Fremder}
+{27000}{male_npc}{Mysteriöser Fremder}
 {27100}{}{Mysteriöser Fremder}
 {27200}{}{Hakeswill}
 {27300}{}{Big Jesus Mordino}
@@ -293,14 +293,14 @@
 {27600}{}{Der Drache}
 {27700}{}{Lo Pan}
 {27800}{}{Hubologe}
-{27900}{}{Hubologe}
-{28000}{}{Mysteriöser Fremder}
+{27900}{female_npc}{Hubologin}
+{28000}{male_npc}{Mysteriöser Fremder}
 {28100}{}{Mysteriöser Fremder}
-{28200}{}{Mysteriöser Fremder}
+{28200}{male_npc}{Mysteriöser Fremder}
 {28300}{}{Mysteriöser Fremder}
-{28400}{}{Mysteriöser Fremder}
+{28400}{male_npc}{Mysteriöser Fremder}
 {28500}{}{Mysteriöser Fremder}
-{28600}{}{Mysteriöser Fremder}
+{28600}{male_npc}{Mysteriöser Fremder}
 {28700}{}{Mysteriöser Fremder}
 {28800}{}{Leibwächter d. Präs.}
 {28900}{}{Deathclaw-Ei}
@@ -313,14 +313,14 @@
 {29600}{}{Dachs}
 {29700}{}{Dr. Fung}
 {29800}{}{Kind}
-{29900}{}{Kind}
+{29900}{female_npc}{Kind}
 {30000}{}{Waffenhändler}
 {30100}{}{Shi-Laborassistent}
 {30200}{}{Shi-Wache}
 {30300}{}{Shi-Bauer}
-{30400}{}{Shi-Bauer}
+{30400}{female_npc}{Shi-Bäuerin}
 {30500}{}{Anhänger von Lo Pan}
-{30600}{}{Anhänger von Lo Pan}
+{30600}{female_npc}{Anhängerin von Lo Pan}
 {30700}{}{Dockarbeiter}
 {30800}{}{Shi-Kaufmann}
 {30900}{}{Köönig Ra'atte}
@@ -376,7 +376,7 @@
 {35900}{}{Söldner}
 {36000}{}{Söldner}
 {36100}{}{Laufender Schatten}
-{36200}{}{Penner}
+{36200}{female_npc}{Penner}
 {36300}{}{Penner}
 {36400}{}{Marc}
 {36500}{}{Dave H.}

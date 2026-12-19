@@ -15,7 +15,7 @@
 {115}{}{Tiratore Scelto}
 {116}{}{Corsa Silenziosa}
 {117}{}{Sopravvivenzista}
-{118}{}{Maestro Mercante}
+{118}{perk}{Maestro Mercante}
 {119}{}{Istruito}
 {120}{}{Guaritore}
 {121}{}{Cacciatore di Tesori}
@@ -44,7 +44,7 @@
 {144}{}{Cercapiste}
 {145}{}{Amico degli Animali}
 {146}{}{Ricognitore}
-{147}{}{Straniero Misterioso}
+{147}{perk}{Straniero Misterioso}
 {148}{}{Ranger}
 {149}{}{Tasche Rapide}
 {150}{}{Fine Dicitore}
@@ -229,11 +229,11 @@
 {1208}{}{Hai ricevuto l'addestramento medico di Vault City.}
 {1209}{}{I tuoi punti vita sono aumentati un po' a causa delle continue ubriacature.}
 {1210}{}{I tuoi punti vita sono aumentati un po' di piu' a causa delle continue ubriacature.}
-{1211}{}{I tuoi punti vita sono diminuiti leggermente a causa delle continue ubriacature.}
+{1211}{rank_one}{I tuoi punti vita sono diminuiti leggermente a causa delle continue ubriacature.}
 {1212}{}{I tuoi punti vita sono diminuiti leggermente a causa delle continue ubriacature.}
 {1213}{}{I tuoi punti vita sono aumentati un po' a causa del continuo uso dell'autodoc.}
 {1214}{}{I tuoi punti vita sono aumentati un po' di piu' a causa del continuo uso dell'autodoc.}
-{1215}{}{I tuoi punti vita sono diminuiti leggermente a causa del continuo uso dell'autodoc.}
+{1215}{rank_one}{I tuoi punti vita sono diminuiti leggermente a causa del continuo uso dell'autodoc.}
 {1216}{}{I tuoi punti vita sono diminuiti leggermente a causa del continuo uso dell'autodoc.}
 {1217}{}{La tua abilita' nello spalare merda e' leggendaria.}
 {1218}{}{Colpo da KO potenziato}

@@ -10,7 +10,7 @@
 {158}{}{Tu vois une prostituée. Ses vêtements déchirés enserrent son corps de manière provocante.}
 {175}{}{Oh mon dieu... C'est lui.}
 {176}{}{Tu es le plus grand tombeur au monde.}
-{177}{}{Vas-y, ma fille !}
+{177}{}{::Tombe en pâmoison::}
 {178}{}{Ouais, }
 {179}{}{::Applaudissements::}
 {180}{}{::Acclamations::}
@@ -137,7 +137,7 @@
 {311}{}{Tu danses ?}
 {312}{}{Esclavagiste, tu sais pas c'que c'est qu'l'amour tant qu't'as pas eu l'amour à Reno.}
 {313}{}{Evidemment, je peux faire partie de tes compagnons pour quelques jetons.}
-{314}{}{Il y a un nouvel étranger en ville, on dirait...}
+{314}{}{Un nouvel étranger en ville, on dirait...}
 {315}{}{Tu veux planer, esclavagiste ?}
 {316}{}{Tu veux jouer au maître et à l'esclave ?}
 {317}{}{Bel engin.}
@@ -189,7 +189,7 @@
 {363}{}{Je suis l'Epice Enivrante.}
 {364}{}{Je suis l'Epice faite Maison.}
 {365}{}{Je suis la Vieille Epice.}
-{366}{}{Je suis l'Epice Chaleureuse.}
+{366}{}{Je suis la Vieille Épice.}
 {367}{}{Je suis le Pain d'é... Euh, l'Epice Chaleureuse.}
 {368}{}{Je suis l'Epice Salace.}
 {369}{}{Les mecs dans la poussière, c'est ça que je veux.}
@@ -339,7 +339,7 @@
 {513}{}{J'aime bien le look de ton gecko.}
 {514}{}{C'est un gecko dans ta poche ?}
 {515}{}{Tu as besoin d'un guide en ville, mon lapin ?}
-{516}{}{J'aimerais qu'ils sortent de l'huile pour le corps avec l'odeur du Jet...}
+{516}{}{Pourquoi tant de hâte ?}
 {517}{}{Mon enfant, laisse-moi faire de toi un homme.}
 {518}{}{Parfois, la façon dont les femmes sont vues dans cette ville me choque.}
 {519}{}{Tu veux jouer aux Griffemorts pendant la saison des accouplements ?}
@@ -380,7 +380,7 @@
 {554}{}{Je suis l'Epice Enivrante.}
 {555}{}{Je suis l'Epice faite Maison.}
 {556}{}{Je suis la Vieille Epice.}
-{557}{}{Je suis l'Epice Chaleureuse.}
+{557}{}{Je suis la Vieille Épice.}
 {558}{}{Je suis le Pain d'é... Euh, l'Epice Chaleureuse.}
 {559}{}{Je suis l'Epice Salace.}
 {560}{}{Les mecs dans la poussière, c'est ça que je veux.}
@@ -511,12 +511,12 @@
 {685}{}{J'aime bien le look de ton gecko.}
 {686}{}{C'est un gecko dans ta poche ?}
 {687}{}{Tu as besoin d'un guide en ville, mon lapin ?}
-{688}{}{J'aimerais qu'ils sortent de l'huile pour le corps avec l'odeur du Jet...}
+{688}{}{Pourquoi tant de hâte ?}
 {689}{}{Mon enfant, laisse-moi faire de toi un homme.}
 {690}{}{<Mmmmm-mmmmm>}
 {691}{}{Tu veux jouer aux Griffemorts pendant la saison des accouplements ?}
 {692}{}{Tu vas déclencher mon compteur Geiger si tu continues comme ça.}
-{693}{}{Si tu veux que je reste réveillée après, c'est plus cher.}
+{693}{}{Si je dois te parler après, c'est plus cher.}
 {694}{}{Je peux faire quelque chose pour toi, étranger ?}
 {695}{}{Tu sais pas c'que c'est qu'l'amour tant qu't'as pas eu l'amour à Reno.}
 {696}{}{J'ai finalement installé cette tête de lit en mousse.}
@@ -543,7 +543,7 @@
 {717}{}{Je suis l'Epice Enivrante.}
 {718}{}{Je suis l'Epice faite Maison.}
 {719}{}{Je suis la Vieille Epice.}
-{720}{}{Je suis l'Epice Chaleureuse.}
+{720}{}{Je suis la Vieille Épice.}
 {721}{}{Je suis le Pain d'é... Euh, l'Epice Chaleureuse.}
 {722}{}{Je suis l'Epice Salace.}
 {723}{}{Les mecs dans la poussière, c'est ça que je veux.}
@@ -777,7 +777,7 @@
 {951}{}{Je suis l'Epice Enivrante.}
 {952}{}{Je suis l'Epice faite Maison.}
 {953}{}{Je suis la Vieille Epice.}
-{954}{}{Je suis l'Epice Chaleureuse.}
+{954}{}{Je suis la Vieille Épice.}
 {955}{}{Je suis le Pain d'é... Euh, l'Epice Chaleureuse.}
 {956}{}{Je suis l'Epice Salace.}
 {957}{}{J'ai une amie si tu veux faire un trio.}
@@ -909,7 +909,7 @@
 {1083}{}{J'aime bien le look de ton gecko.}
 {1084}{}{C'est un gecko dans ta poche ?}
 {1085}{}{Tu as besoin d'un guide en ville, mon lapin ?}
-{1086}{}{J'aimerais qu'ils sortent de l'huile pour le corps avec l'odeur du Jet...}
+{1086}{}{Pourquoi tant de hâte ?}
 {1087}{}{T'as le fric, j'ai le temps.}
 {1088}{}{Mon enfant, laisse-moi faire de toi un homme.}
 {1089}{}{Oh, bonjour, M. Tyler. Tu veux... descendre ?}
@@ -951,7 +951,7 @@
 {1125}{}{Je te donnerai de quoi jouer.}
 {1126}{}{Je suis l'Epice Enivrante.}
 {1127}{}{Je suis l'Epice faite Maison.}
-{1128}{}{Je suis l'Epice Chaleureuse.}
+{1128}{}{Je suis la Vieille Épice.}
 {1129}{}{Je suis la Vieille Epice.}
 {1130}{}{Je suis le Pain d'é... Euh, l'Epice Chaleureuse.}
 {1131}{}{Je suis l'Epice Salace.}
@@ -1082,7 +1082,7 @@
 {1256}{}{J'aime bien le look de ton gecko.}
 {1257}{}{C'est un gecko dans ta poche ?}
 {1258}{}{Tu as besoin d'un guide en ville, mon lapin ?}
-{1259}{}{J'aimerais qu'ils sortent de l'huile pour le corps avec l'odeur du Jet...}
+{1259}{}{Pourquoi tant de hâte ?}
 {1260}{}{T'as le fric, j'ai le temps.}
 {1261}{}{Mon enfant, laisse-moi faire de toi un homme.}
 {1262}{}{Oh, bonjour, M. Tyler. Tu veux... descendre ?}
@@ -1125,7 +1125,7 @@
 {1299}{}{Je suis l'Epice Enivrante.}
 {1300}{}{Je suis l'Epice faite Maison.}
 {1301}{}{Je suis la Vieille Epice.}
-{1302}{}{Je suis l'Epice Chaleureuse.}
+{1302}{}{Je suis la Vieille Épice.}
 {1303}{}{Je suis le Pain d'é... Euh, l'Epice Chaleureuse.}
 {1304}{}{Je suis l'Epice Salace.}
 {1305}{}{J'ai une amie si tu veux faire un trio.}
@@ -1188,7 +1188,7 @@
 {1362}{}{J'ai du m'habiller comme WILMA l'autre jour, bordel de merde.}
 {1363}{}{J'étais avec Myron, la nuit dernière. Pendant 5 secondes environ.}
 {1364}{}{Tu cherches à te péter les sutures ?}
-{1365}{}{J'aimerais qu'ils sortent de l'huile pour le corps avec l'odeur du Jet...}
+{1365}{}{Pourquoi tant de hâte ?}
 {1366}{}{Tu veux aider une vierge à perdre sa virginité ?}
 {1367}{}{Mon cul est en train de tomber, Myron le remonte.}
 {1368}{}{Cette saloperie de syndicat de la Modération est encore venu...}

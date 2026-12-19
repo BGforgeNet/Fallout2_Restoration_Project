@@ -15,7 +15,7 @@
 {115}{}{Atirador}
 {116}{}{Corrida silenciosa}
 {117}{}{Sobrevivente}
-{118}{}{Mestre Comerciante}
+{118}{perk}{Mestre Comerciante}
 {119}{}{Educado}
 {120}{}{Curador}
 {121}{}{Buscador de Fortuna}
@@ -44,7 +44,7 @@
 {144}{}{Desbravador}
 {145}{}{Amigo dos animais}
 {146}{}{Rastreador}
-{147}{}{Estranho Misterioso}
+{147}{perk}{Estranho Misterioso}
 {148}{}{Ranger}
 {149}{}{Bolsos rapidos}
 {150}{}{Charlatao}
@@ -229,11 +229,11 @@
 {1208}{}{Voce recebeu o treinamento medico de Vault City.}
 {1209}{}{Seus pontos de vida foram aumentados um pouco pela embriaguez repetida.}
 {1210}{}{Seus pontos de vida foram aumentados um pouco mais pela embriaguez repetida.}
-{1211}{}{Seus pontos de vida foram ligeiramente reduzidos pela embriaguez repetida.}
+{1211}{rank_one}{Seus pontos de vida foram ligeiramente reduzidos pela embriaguez repetida.}
 {1212}{}{Seus pontos de vida foram ligeiramente reduzidos pela embriaguez repetida.}
 {1213}{}{Seus pontos de vida foram melhorados um pouco pelo uso repetido do Auto-Doc.}
 {1214}{}{Seus pontos de vida foram melhorados um pouco mais pelo uso repetido do Auto-Doc.}
-{1215}{}{Seus pontos de vida foram ligeiramente reduzidos pelo uso repetido do Auto-Doc.}
+{1215}{rank_one}{Seus pontos de vida foram ligeiramente reduzidos pelo uso repetido do Auto-Doc.}
 {1216}{}{Seus pontos de vida foram ligeiramente reduzidos pelo uso repetido do Auto-Doc.}
 {1217}{}{Voce pode recolher merda como o melhor.}
 {1218}{}{Melhora em nocaute com arma}

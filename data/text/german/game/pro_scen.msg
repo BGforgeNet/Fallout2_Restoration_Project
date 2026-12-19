@@ -1249,7 +1249,7 @@
 {65500}{}{Rohr}
 {65600}{}{Stromaggregat}
 {65601}{}{Ein Wattz ElectroBox Generator. Standart-Stromaggregat vor dem Krieg.}
-{65700}{}{Panzer}
+{65700}{}{Tank}
 {65701}{}{Eine großer Wassertank. Sieht gut erhalten aus, was wahrscheinlich positiv ist.}
 {65800}{}{Notrufsäule}
 {65801}{}{Eine Notrufsäule aus Großbritannien, ca. 1960.}
@@ -2036,10 +2036,10 @@
 {117000}{}{Tür}
 {117100}{}{vor sich hin rostende Rohre}
 {117101}{}{Ein paar alte rostende Rohre.}
-{117200}{}{Panzer}
-{117300}{}{Tanke}
-{117400}{}{Tanke}
-{117500}{}{Tanke}
+{117200}{}{Tank}
+{117300}{}{Tanks}
+{117400}{}{Tanks}
+{117500}{}{Tanks}
 {117600}{}{Lüftungsgitter}
 {117700}{}{Lüftungsgitter}
 {117800}{}{Schild der Kneipe "Die Harfe"}
@@ -2055,7 +2055,7 @@
 {118800}{}{Dampf}
 {118900}{}{Maschine}
 {118901}{}{Ausrüstungsteil für das Atomkraftwerk.}
-{119000}{}{Panzer}
+{119000}{}{Tank}
 {119100}{}{Feuer}
 {119200}{}{Wasser}
 {119300}{}{Schild "Trapperstadt"}

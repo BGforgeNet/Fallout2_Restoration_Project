@@ -57,7 +57,7 @@
 {1009}{}{Danke, wurde sowieso allmählich zuviel. Also was jetzt, Schätzchen?}
 {1010}{}{Ich hab früher die Brahmin im Schlachthaus gehäutet, deswegen bin ich ganz fix mit dem Messer. Außerdem musste ich für Dad mal ein Brahmin mit der Brechstange totschlagen. Ich könnte mit einem Knüppel schon umgehen, wenn's sein muss. Ähhh, ach ja, Dad hat mich auch einmal mit einer Pistole schießen lassen, aber da hab ich mich so sehr erschrocken, dass ich ihn fast erschossen hätte.}
 {1020}{}{Ich brauch ein bisschen Platz, Davin.}
-{1100}{}{Ich bin völlig geheilt und aufbruchbereit.}
+{1100}{male_speaker}{Ich bin völlig geheilt und aufbruchbereit.}
 {1200}{}{Ich hab kaum noch einen Kratzer.}
 {1300}{}{Ich bin so gut wie geheilt, aber ich könnte noch 'n bisschen Heilung brauchen, wenn wir dazu kommen.}
 {1400}{}{Ich hab mich so gut wie möglich selber geheilt, aber ich bin noch in ziemlich schlechter Verfassung.}

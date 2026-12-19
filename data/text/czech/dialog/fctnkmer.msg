@@ -1,4 +1,4 @@
-{100}{}{Vidíš kupce.}
+{100}{female_npc}{Vidíš obchodnici.}
 {101}{}{Vidíš Jennu, obchodníka.}
 {102}{}{Vidíš hezkou majitelku obchodu.}
 {103}{}{Ahoj! Jsem Jenna. Můžu ti nějak pomoct?}

@@ -17,7 +17,7 @@
 {116}{}{FIGURENPUNKTE}
 {117}{}{FÄHIGKEITEN}
 {118}{}{Du musst alle Figurenpunkte verwenden,}
-{119}{}{um mit dem Spiel zu beginnen!}
+{119}{character_points}{um mit dem Spiel zu beginnen!}
 {120}{}{Figurenpunkte}
 {121}{}{Anzahl verfügbarer Figurenpunkte, die zu einem Grundwert hinzugefügt werden können.}
 {122}{}{Näch. Level}
@@ -38,10 +38,10 @@
 {137}{}{Basis:}
 {138}{}{SPEZIALKENNTN.}
 {139}{}{ZUSATZMERKMALE}
-{140}{}{Du besitzt schon die Höchstzahl von}
+{140}{tag_skills}{Du besitzt schon die Höchstzahl von}
 {141}{}{drei Spezialkenntnissen!}
 {142}{}{Spezialkenntnisse müssen ausgewählt}
-{143}{}{um mit dem Spiel zu beginnen!}
+{143}{tag_skills}{sein, um mit dem Spiel zu beginnen!}
 {144}{}{Spezialkenntnisse}
 {145}{}{Spezialkenntnisse sind Fähigkeiten, auf die sich deine Figur spezialisiert.    Jede Spezialkenntnis bringt +20 % und verbessert sich doppelt so schnell. Du darfst drei Spezialkenntnisse aussuchen.}
 {146}{}{Zusatzmerkmale}
@@ -74,7 +74,7 @@
 {301}{}{Aktionspunkte}
 {302}{editor}{Rüstung}
 {303}{}{Schaden ohne Bewaffnung}
-{304}{editor}{Melee Damage}
+{304}{editor}{Nahkampf-Sch.}
 {305}{}{Verletz.-Res.}
 {306}{}{Giftresistenz}
 {307}{}{Strahlungsres.}

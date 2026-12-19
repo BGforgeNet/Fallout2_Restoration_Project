@@ -168,7 +168,7 @@
 {1050}{}{Du lässt Lloyd gehen.}
 {1051}{}{*grummel* Könnte meine Kohle sein.}
 {1052}{}{Äh... Danke, dass ich noch lebe.}
-{1053}{}{Wenn du aus deinem Grab wiederauferstehst wird Loyd nirgends zu sehen sein.}
+{1053}{}{Wenn du aus deinem Grab wiederauferstehst, wird Lloyd nirgends zu sehen sein.}
 {1054}{}{Am Arsch. Das hier ist meine Kohle und sie bleibt es auch!}
 {5213}{}{ Ich }
 {7213}{}{Wer du}

@@ -24,12 +24,12 @@
 {123}{}{Vedi un uomo con una bevanda fresca in mano.}
 {124}{}{Vedi un uomo che ordina una birra.}
 {125}{}{Questo tipo ha gia' bevuto troppo.}
-{126}{}{Vedi un ubriacone.}
+{126}{male_npc}{Vedi un ubriacone.}
 {127}{}{Questo gentiluomo sembra molto felice.}
 {128}{}{Vedi una donna con una bibita fresca in mano.}
 {129}{}{Vedi una donna che sta ordinando una birra.}
 {130}{}{Questa tipa ha gia' bevuto troppo.}
-{131}{}{Vedi un ubriacone.}
+{131}{}{Vedi un'ubriacona.}
 {132}{}{Questa donna sembra ubriaca.}
 {133}{}{Salve, straniero.}
 {134}{}{Ciao.}

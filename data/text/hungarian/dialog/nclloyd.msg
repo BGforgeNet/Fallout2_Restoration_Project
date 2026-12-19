@@ -168,7 +168,7 @@
 {1050}{}{Hagyod, hogy Lloyd elmenjen.}
 {1051}{}{*grumble* Coulda been my money.}
 {1052}{}{Uh... Thanks for letting me live.}
-{1053}{}{When you reemerge from the grave Llyod is nowhere to be seen.}
+{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
 {1054}{}{Forget you. This is my money and you aint getting any of it!}
 {5213}{}{ Én }
 {7213}{}{Ki vagyol?}

@@ -17,7 +17,7 @@
 {116}{}{PTS. PERSONAGEM}
 {117}{}{PERÍCIAS}
 {118}{}{Você deve usar todos os pontos}
-{119}{}{antes de iniciar o jogo!}
+{119}{character_points}{antes de iniciar o jogo!}
 {120}{}{Pontos de personagem}
 {121}{}{Quantidade de pontos que podem ser adicionados a uma das estatísticas básicas.}
 {122}{}{Próximo Nível}
@@ -38,10 +38,10 @@
 {137}{}{Base:}
 {138}{}{HABILIDADES MARCADAS}
 {139}{}{CARACTERÍSTICAS}
-{140}{}{Você já tem o máximo de}
+{140}{tag_skills}{Você já tem o máximo de}
 {141}{}{três habilidades destacadas!}
 {142}{}{Você deve selecionar todas as habilidades marcadas}
-{143}{}{antes de iniciar o jogo!}
+{143}{tag_skills}{antes de iniciar o jogo!}
 {144}{}{Pontos de perícias}
 {145}{}{Pontos de perícias são habilidades especiais para seu personagem. Para cada ponto você ganha 20%. Você deve escolher três habilidades em destaque.}
 {146}{}{CARACTERÍSTICAS}

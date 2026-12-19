@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{I hear }
 {254}{}{Ohmigod! }
-{255}{}{Punch me! Punch me! I want to tell my kids you punched me!}
+{255}{male_speaker}{Punch me! Punch me! I want to tell my kids you punched me!}
 {256}{}{You're the best, }
 {257}{}{Kill him, }
 {258}{}{You're the best, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{I have some of your sweat in a jar at home.}
 {352}{}{Ohmigod! }
-{353}{}{Punch me! Punch me! I want to tell my kids you punched me!}
+{353}{male_speaker}{Punch me! Punch me! I want to tell my kids you punched me!}
 {354}{}{You're the best }
 {355}{}{You're the best, }
 {356}{}{Go get 'em, }

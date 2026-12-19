@@ -24,12 +24,12 @@
 {123}{}{Widzisz mężczyznę z zimnym drinkiem w dłoni.}
 {124}{}{Widzisz mężczyznę zamawiającego piwo.}
 {125}{}{Ten facet chyba za dużo wypił.}
-{126}{}{Widzisz pijaka.}
+{126}{male_npc}{Widzisz pijaka.}
 {127}{}{Ten człowiek wygląda na szczęśliwego.}
 {128}{}{Widzisz kobietę z zimnym drinkiem w dłoni.}
 {129}{}{Widzisz kobietę zamawiającą piwo.}
 {130}{}{Ta kobieta chyba za dużo wypiła.}
-{131}{}{Widzisz pijaka.}
+{131}{}{Widzisz pijaczkę.}
 {132}{}{Ta kobieta wygląda na zatrutą.}
 {133}{}{Cześć, przybyszu.}
 {134}{}{Cześć wszystkim.}

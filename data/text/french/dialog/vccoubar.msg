@@ -16,24 +16,24 @@
 {115}{}{Vous avez donc pas d'autres endroits où aller ?}
 {116}{}{Bienvenue ! On a tous entendu parler de tes exploits contre l'Enclave. Je peux te servir quelque chose ?}
 {117}{}{Awnt-awnt.}
-{118}{}{Dégage !}
+{118}{}{[S'en aller en traînant les pieds]}
 {119}{}{Qu'est-ce que t'as en pression ?}
 {120}{}{Je cherchais des renseignements.}
 {121}{}{Rien pour aujourd'hui, merci.}
 {122}{}{Hé-hé, « awnt-awnt » à toi aussi. Fais attention quand tu seras dans le désert.}
 {123}{}{Oonnt-oooont !}
-{124}{}{Dégage !}
+{124}{}{[S'en aller en traînant les pieds]}
 {125}{}{Que puis-je pour vous, capitaine ?}
 {126}{}{Que puis-je faire pour toi, citoyen ?}
 {127}{}{Oui, puis-je vous être utile ?}
 {128}{}{Awnt-awnt.}
-{129}{}{Dégage !}
+{129}{}{[S'en aller en traînant les pieds]}
 {130}{}{Qu'est-ce que t'as en pression ?}
 {131}{}{Je cherchais des renseignements.}
 {132}{}{Rien pour aujourd'hui, merci.}
 {133}{}{Oui, « awnt-awnt » à toi aussi. Attends un peu que j'appelle les gardes pour qu'ils te « awnt-awnt » jusqu'au portail.}
 {134}{}{Ournt ! Ournt-ournt.}
-{135}{}{Dégage !}
+{135}{}{[S'en aller en traînant les pieds]}
 {136}{}{« A la pression » ? Bizarre.}
 {137}{}{On a de l'eau minérale, de l'eau distillée, de l'eau gazeuse. Et aussi plusieurs alcools de synthèse.}
 {138}{}{Hum.... Qu'avez-vous comme alcools de synthèse ?}

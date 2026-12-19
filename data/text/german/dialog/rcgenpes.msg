@@ -24,12 +24,12 @@
 {123}{}{Du siehst einen Mann, der ein kaltes Getränk hält.}
 {124}{}{Du siehst einen Mann, der ein Bier bestellt.}
 {125}{}{Dieser Typ hat schon zu viel getrunken.}
-{126}{}{Du siehst einen Schluckspecht.}
+{126}{male_npc}{Du siehst einen Schluckspecht.}
 {127}{}{Dieser Herr sieht sehr glücklich aus.}
 {128}{}{Du siehst eine Frau mit einem kühlen Getränk in der Hand.}
 {129}{}{Du siehst eine Frau, die ein Bier bestellt.}
 {130}{}{Dieses Mädel hat schon zu viel getrunken.}
-{131}{}{Du siehst einen Schluckspecht.}
+{131}{}{Du siehst eine Trinkerin.}
 {132}{}{Diese Frau sieht betrunken aus.}
 {133}{}{Hallo, Fremdling.}
 {134}{}{Hey da.}

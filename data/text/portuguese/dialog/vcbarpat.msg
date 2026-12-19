@@ -1,5 +1,5 @@
 {100}{}{Você vê um viajante empoeirado para o futuro.}
-{101}{}{Você vê o dono do bar.}
+{101}{}{Você vê um cliente do bar.}
 {102}{}{Você vê um viajante empoeirado para o futuro.}
 {103}{}{Ei Todo mundo! É a única que chutou a bunda do Enclave!}
 {104}{}{Parabéns, herói!}

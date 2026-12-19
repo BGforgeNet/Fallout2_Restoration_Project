@@ -49,6 +49,15 @@
 
 All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unofficial_Patch/blob/master/docs/changelog.md#version-35).
 
+### Component updates
+
+- sfall 4.5.2
+- Cassidy Head v2.1
+- Party Orders v1.18
+- Hero Appearance v2.11
+- High Resolution Patch supplementary files (f2_res v0.7)
+- Russian audio v1.2
+
 ### Locations
 
 - Abbey

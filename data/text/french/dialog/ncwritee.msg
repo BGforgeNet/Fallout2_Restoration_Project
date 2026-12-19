@@ -35,7 +35,7 @@
 {241}{}{Il fait chaud, n'est-ce pas, }
 {242}{}{Salut !}
 {245}{}{C'est l'un des }
-{250}{}{C'est l'un des }
+{250}{female_pc}{C'est l'une des }
 {255}{}{C'est l'un des }
 {260}{}{Dégage d'ici, 'vant qu'on te fasse des trous !}
 {261}{}{Dégage d'ici ! Toi et ta famille z'êtes pas les bienvenus ici !}

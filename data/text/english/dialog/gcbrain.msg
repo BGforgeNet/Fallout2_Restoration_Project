@@ -109,7 +109,7 @@
  our comrades here in Gecko know of your mission.}
 {282}{}{That's great, but who in Vault City would even think of reading such a thing?}
 {283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
- see if he can dredge some useful information out of his rotting skull. He may know of a means of optimzing the power plant.
+ see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
  I'll let our comrades here in Gecko know of your mission.}
 {284}{}{That sounds like a good idea. Goodbye.}
 

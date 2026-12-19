@@ -17,7 +17,7 @@
 {214}{}{Toi pas maman... Maman ? Maaamaaan... ?! Maman. Moi aller chercher maman.}
 {215}{}{Qui es-tu ?}
 {216}{}{J'ai remarqué que tu fredonnais une chanson et je voulais m'arrêter te parler un instant. Belle journée que nous avons là, n'est-ce pas ?}
-{217}{}{Je regrette. Je t'ai confondu avec quelqu'un d'autre.}
+{217}{female_addressee}{Je regrette. Je t'ai confondue avec quelqu'un d'autre.}
 {220}{}{[Elle a l'air médusée, puis elle te dévisage.]}
 {222}{}{[Elle fouille dans ses vêtements pendant un moment et en sort des objets qu'elle fourre dans ta main.] Voilà. Prends-les.}
 {223}{}{Meeerci.}

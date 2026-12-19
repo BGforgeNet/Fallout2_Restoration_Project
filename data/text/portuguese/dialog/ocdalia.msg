@@ -19,7 +19,7 @@
 {117}{}{Como você está aqui?}
 {118}{}{Por que se preocupa em ter certeza?}
 {119}{}{Obrigado. Eu vou.}
-{120}{}{Você é prisioneira aqui?}
+{120}{female_addressee}{Você é prisioneira aqui?}
 {121}{}{Você pode sair quando quiser?}
 {122}{}{O que você pode me contar sobre os deathclaws?}
 {123}{}{Como você veio parar aqui?}

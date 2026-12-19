@@ -1,5 +1,5 @@
 {100}{}{Widzisz pochyloną, opalona kobietę.}
-{101}{}{Widzisz farmera.}
+{101}{}{Widzisz farmerkę.}
 {102}{}{Widzisz spaloną słońcem żonę farmera.}
 {200}{}{To mój dom.}
 {201}{}{Cholerni bandyci.}

@@ -35,7 +35,7 @@
 {241}{}{To je ale hic, co,}
 {242}{}{Zdárec, }
 {245}{}{To je člen rodiny }
-{250}{}{To je člen rodiny }
+{250}{female_pc}{To je jedna z rodiny }
 {255}{}{To je člen rodiny }
 {260}{}{Vypadni odsud, než z tebe uděláme cedník!}
 {261}{}{Vypadni odsud! Ty a ta tvoje rodina tu nejste vítáni!}

@@ -46,7 +46,7 @@
 {292}{}{We already did one mutant picture - mutant ate all the actresses. And I mean that in the conventional sense.}
 {300}{}{Keee-rist! Get that ghoul stinkard outta here before the smell latches on.}
 {301}{}{We ain't interested in ghoul pictures. Get him outta here.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here before I pass out.}
+{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
 {310}{}{Well, the lighting is all off...}
 {311}{}{Like anyone is gonna CARE if the boom is in the shot!}
 {312}{}{Can we concentrate on the booty, please?}

@@ -1,4 +1,4 @@
-{100}{}{Widzisz osiedleńca.}
+{100}{female_npc}{Widzisz osiedleńczynię.}
 {101}{}{Widzisz Robertę.}
 {102}{}{Widzisz kobietę w średnim wieku, odzianą w podniszczone ubranie.}
 {103}{}{Ojej. Przykro mi, ale nie mam ci nic do powiedzenia. Idź sobie, proszę.}
