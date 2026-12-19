@@ -233790,7 +233790,7 @@ msgstr "! Bom trabalho! Bravo!"
 msgid "Oh, I will for sure! I wish there were more people who did, too."
 msgstr ""
 "Ah, eu vou com certeza! Eu gostaria que houvesse mais pessoas como você "
-"neste mundo.\n"
+"neste mundo."
 
 #: dialog/vckohl.msg:195
 msgid ""
@@ -233800,7 +233800,7 @@ msgid ""
 msgstr ""
 "Eu certamente compartilho do sentimento! Já faz um tempo que não vejo alguém "
 "que esteja minimamente interessado. Eu conhecia um comerciante que "
-"compartilhava a mesma paixão...\n"
+"compartilhava a mesma paixão..."
 
 #: dialog/vckohl.msg:196
 msgid "Really? Used to?"
@@ -233845,7 +233845,7 @@ msgid ""
 msgstr ""
 "Ele disse que era um local que chamavam de Abbey, um pouco ao norte daqui. "
 "Ele até me mostrou exatamente onde, bem... aqui. Eu adoraria ver, mas a "
-"vista do pátio é o suficiente para me causar pânico.\n"
+"vista do pátio é o suficiente para me causar pânico."
 
 #: dialog/vckohl.msg:203
 msgid ""
@@ -233853,7 +233853,7 @@ msgid ""
 "city. It is illegal, you know."
 msgstr ""
 "Bem, suponho que ele possa ter tentado vender álcool dentro da cidade. É "
-"ilegal, sabe.\n"
+"ilegal, sabe."
 
 #: dialog/vckohl.msg:204
 msgid ""
@@ -233865,7 +233865,7 @@ msgstr ""
 
 #: dialog/vckohl.msg:205
 msgid "Ah, pushed his luck. Where did he say he was from?"
-msgstr "Ah, forçou a barra. De onde ele disse que era?\n"
+msgstr "Ah, forçou a barra. De onde ele disse que era?"
 
 #: dialog/vclynett.msg:100
 msgid ""

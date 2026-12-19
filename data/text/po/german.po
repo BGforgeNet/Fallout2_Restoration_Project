@@ -36325,7 +36325,7 @@ msgstr "Sag es bitte nicht Obi-Wan-Killap, aber ich glaube, er könnte den Verst
 
 #: dialog/eastereg.msg:414
 msgid "I helped squash several nasty bugs. You can thank me later."
-msgstr "Ich half mehrere eklige Käfer zu zerquetschen. Danke mir später.\n"
+msgstr "Ich half mehrere eklige Käfer zu zerquetschen. Danke mir später."
 
 #: dialog/eastereg.msg:500
 msgid "You see Jotisz the Hutt."

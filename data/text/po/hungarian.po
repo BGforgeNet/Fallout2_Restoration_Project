@@ -2165,11 +2165,11 @@ msgstr "Felirat a bögrén: „Ha nem tört el, ne javítsd meg.”"
 
 #: cuts/tanker.sve:295
 msgid "PORT INNER"
-msgstr "PORT BELSÖ\n"
+msgstr "PORT BELSÖ"
 
 #: cuts/tanker.sve:335
 msgid "FULL AHEAD"
-msgstr "TELJESEN ELÖRE\n"
+msgstr "TELJESEN ELÖRE"
 
 #: cuts/tanker.sve:1975
 msgid "POSEIDON OIL IFF TRANSPONDER RECOGNIZED"
@@ -2177,7 +2177,7 @@ msgstr ""
 
 #: cuts/tanker.sve:2020
 msgid "DOCKING COMPLETE."
-msgstr "DOKKOLÁS BEFEJEZVE.\n"
+msgstr "DOKKOLÁS BEFEJEZVE."
 
 #: cuts/tanker.sve:2035
 #, fuzzy

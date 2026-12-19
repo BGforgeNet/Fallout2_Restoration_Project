@@ -41,15 +41,20 @@
 {146}{}{Quitter le programme de diagnostics.}
 {147}{}{[Suite]}
 {300}{}{ - IDENTITE confirmée}
-{301}{}{Dernier accès enregistré il y a : }
+{301}{}{
+Dernier accès enregistré il y a : }
 {303}{}{Caporal Dixon}
 {304}{}{Général Clifton}
 {305}{}{5 décembre 2120}
 {306}{}{ jours.}
-{307}{}{Systèmes de sécurité Skynet                                             Attention ! Intrus détecté Niveau }
-{308}{}{Systèmes de sécurité Skynet                                     Attention ! Intrus détecté Niveaux : }
-{309}{}{                               }
-{310}{}{                                             }
+{307}{}{
+Systèmes de sécurité Skynet                                             Attention ! Intrus détecté Niveau }
+{308}{}{
+Systèmes de sécurité Skynet                                     Attention ! Intrus détecté Niveaux : }
+{309}{}{
+                               }
+{310}{}{
+                                             }
 {311}{}{
                        · · · · · · · · · · · · · · · · · · · · · · ·
                        }
