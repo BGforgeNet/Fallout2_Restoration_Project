@@ -41,7 +41,7 @@
 
 {130}{}{Add information.}
 {131}{}{[You have nothing to add.] Back.}
-{132}{}{Input Botony information.}
+{132}{}{Input Botany information.}
 {133}{}{Input [Blah] information.}
 {140}{}{Read Help/About file.}
 {141}{}{Congratulations on successfully installing Winblows 2075! This version is the most advanced Winblows version to date.

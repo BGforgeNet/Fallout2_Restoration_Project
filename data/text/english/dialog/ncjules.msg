@@ -353,7 +353,7 @@
 
 # 49.  TELL ME ABOUT BISHOP (48)
 {925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
- business with him. (Smiles evily.) And keep yer business away from his wife. AND his daughter.}
+ business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
 {926}{}{Uh, business?}
 {927}{}{No danger of that.}
 
