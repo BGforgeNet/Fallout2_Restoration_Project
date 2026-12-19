@@ -83,8 +83,7 @@
 {397}{}{Come posso aiutarla?}
 {398}{}{Io cosa ne ricavo?}
 {399}{}{Non credo di poterti aiutare, Lloyd. Credo sia meglio dimenticare il nostro incontro. Addio.}
-{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
+{405}{}{Hmmmm... sembri essere abbastanza ben equipaggiata per poter fare la guardia del corpo. Scortami fuori dalla citta'. Accompagnami a sud fino alla piana del Golgotha e ti daro' dei soldi in cambio del tuo aiuto.}
 {407}{}{D'accordo. Andiamo. (Seguilo.)}
 {415}{}{(Impallidisce, poi si ricompone.) Un gruzzolo sufficiente a farli arrabbiare. La maggior parte l'ho spesa per corrompere i tirapiedi di Salvatore abbastanza a lungo da permettermi di nascondermi qui sotto. Ho paura di farmi vedere in citta'...}
 {416}{}{(Sembra sorpreso, poi si ricompone.) Un gruzzolo sufficiente a farli arrabbiare. La maggior parte l'ho spesa per corrompere i tirapiedi di Salvatore abbastanza a lungo da permettermi di nascondermi qui sotto. Ho paura di farmi vedere in citta'...}

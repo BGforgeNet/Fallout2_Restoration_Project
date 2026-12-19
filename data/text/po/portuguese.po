@@ -58047,7 +58047,8 @@ msgstr "Eu duvido. Tchau."
 #: dialog/epac3.msg:300
 msgid "I knew you'd be back. They always are. So, do you want any toast now?"
 msgstr ""
-"Eu sabia que você voltaria. Eles sempre voltam. Então, quer uma torrada agora?"
+"Eu sabia que você voltaria. Eles sempre voltam. Então, quer uma torrada "
+"agora?"
 
 #: dialog/epac3.msg:301
 msgid ""
@@ -90993,8 +90994,8 @@ msgid ""
 "Uplink with central PoseidoNet initiated. Enter Primary Security Access Code "
 "Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgstr ""
-"Conexão com a central da PoseidoNet iniciada. Digite a sequência do código de "
-"acesso de segurança primária: 70Y644, 008Z21, 9X7299, A46123."
+"Conexão com a central da PoseidoNet iniciada. Digite a sequência do código "
+"de acesso de segurança primária: 70Y644, 008Z21, 9X7299, A46123."
 
 #: dialog/gsterm.msg:221 dialog/gsterm.msg:311 dialog/gsterm.msg:321
 msgid "70Y644"
