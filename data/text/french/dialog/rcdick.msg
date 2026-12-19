@@ -16,7 +16,7 @@
 {115}{}{Je vois. Au revoir.}
 {116}{}{J'arrive à peine à travailler assez pour me payer le Jet qu'il me faut. On pourrait p't'être mettre au point quelque chose avec New Reno, une sorte de contact direct. J'ai entendu dire qu'Ascorti travaillait là-dessus.}
 {117}{}{Je voudrais te demander autre chose.}
-{118}{}{Asctorti ? Qui c'est ça ?}
+{118}{}{Ascorti ? Qui c'est ?}
 {119}{}{C'est quoi le Jet ?}
 {120}{}{Je vois. Au revoir.}
 {121}{}{Je m'sens pas si bien ces derniers temps et je suis pas le seul. J'ai essayé de planer plus au Jet mais ça fait rien. J'ai même l'impression que c'est encore pire qu'avant. Je me sens au fond du trou comme la plupart des mineurs.}
@@ -105,7 +105,7 @@
 {204}{}{Ascorti c'est le maire de Redding. Mais je ne sais pas où il est. Ca fait un bail que je ne l'ai pas vu.}
 {205}{}{J'ai encore une question.}
 {206}{}{Ok, d'accord. On continue avec ton histoire, alors.}
-{207}{}{Je t'ai écoutée assez longtemps. Au revoir.}
+{207}{male_addressee}{Je t'ai écouté assez longtemps. Au revoir.}
 {208}{}{Le Jet c'est juste un petit truc de New Reno. J'en prends juste assez pour arrondir les angles.}
 {209}{}{Je voudrais te demander autre chose.}
 {210}{}{Intéressant. Merci et au revoir.}

@@ -137,7 +137,7 @@
 {311}{}{Vuoi ballare?}
 {312}{}{Schiavista, non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {313}{}{Certo, saro' una delle tue 'compagne', per qualche soldo.}
-{314}{}{Un nuovo straniero in citta', cosi' sembra...}
+{314}{}{Pare ci sia un nuovo straniero in citta'...}
 {315}{}{Vuoi volare, schiavista?}
 {316}{}{Vuoi giocare a schiava e schiavista?}
 {317}{}{Bel cetriolo...}
@@ -516,7 +516,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Facciamo finta di essere una coppia di Deathclaw nella stagione degli amori, vuoi?}
 {692}{}{Quell'uomo fa ticchettare il mio contatore Geiger.}
-{693}{}{Se dopo vuoi che parli con te, dovrai pagare un extra.}
+{693}{}{Se dopo vuoi che ti parli, devi pagarmi un extra.}
 {694}{}{Posso aiutarti in qualche modo, straniero?}
 {695}{}{Non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {696}{}{Finalmente ho imbottito la testiera del letto.}

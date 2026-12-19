@@ -69,7 +69,7 @@
 # 12. FLOAT/CLICK [COMPANION: LENNY] (WTG)
 {300}{}{Keee-rist! Get that ghoul stinkard outta here before the smell latches on.}
 {301}{}{We ain't interested in ghoul pictures. Get him outta here.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here before I pass out.}
+{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
 
 # 13. FLOAT DIALOGUES (WTG)
 {310}{}{Well, the lighting is all off...}

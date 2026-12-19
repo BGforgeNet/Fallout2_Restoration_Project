@@ -15,7 +15,7 @@
 {115}{}{Tirador}
 {116}{}{Carrera silenciosa}
 {117}{}{Supervivencialista}
-{118}{}{Gran mercader}
+{118}{perk}{Gran mercader}
 {119}{}{Educado}
 {120}{}{Sanador}
 {121}{}{Buscador de fortuna}
@@ -44,7 +44,7 @@
 {144}{}{Pionero}
 {145}{}{Animal amigo}
 {146}{}{Rastreador}
-{147}{}{Extraño Misterioso}
+{147}{perk}{Extraño Misterioso}
 {148}{}{Ranger}
 {149}{}{Bolsillos rápidos}
 {150}{}{Charlatán}
@@ -229,12 +229,12 @@
 {1208}{}{Has recibido el entrenamiento médico de Ciudad Refugio.}
 {1209}{}{Tus puntos de salud han aumentado un poco por tu reincidente alcoholismo.}
 {1210}{}{Tus puntos de salud han aumentado un poco más por tu reincidente alcoholismo.}
-{1211}{}{Tus puntos de salud se han reducido un poco por tu reincidente alcoholismo.}
+{1211}{rank_one}{Tus puntos de salud se han reducido un poco por tu reincidente alcoholismo.}
 {1212}{}{Tus puntos de salud se han reducido un poco por tu reincidente alcoholismo.}
 {1213}{}{Tus puntos de salud han aumentado un poco por tu reincidente alcoholismo.}
 {1214}{}{Tus puntos de salud han aumentado un poco más por reincidente alcoholismo.}
-{1215}{}{Tus puntos de salud se han reducido un poco más por tu reincidente alcoholismo.}
-{1216}{}{Tus puntos de salud se han reducido un poco más por tu reincidente alcoholismo.}
+{1215}{rank_one}{Tus puntos de salud se han reducido un poco por el uso repetido del Auto-Doctor.}
+{1216}{}{Tus puntos de salud se han reducido un poco más por el uso repetido del Auto-Doctor.}
 {1217}{}{Puedes recoger mierda como el mejor.}
 {1218}{}{Derribo Mejorado con Arma}
 {1219}{}{Lo bueno es que todo el mundo a tu alrededor tiene más fallos críticos en combate, ¡lo malo es que tú también!}

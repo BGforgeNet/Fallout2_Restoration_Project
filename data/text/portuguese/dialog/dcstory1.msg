@@ -1,4 +1,4 @@
-{100}{}{Você vê o dono do bar.}
+{100}{female_npc}{Você vê uma cliente do bar.}
 {101}{}{Você vê Leanne.}
 {102}{}{Ela é muito bonita, mas parece estar perdida no pensamento.}
 {103}{}{Pare com isso!}

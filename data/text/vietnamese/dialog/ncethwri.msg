@@ -18,7 +18,7 @@
 {215}{}{Ông là ai?}
 {216}{}{I noticed you humming to yourself and thought I would stop and speak to you a moment, ma'am. Beautiful weather we're
  having, isn't it?}
-{217}{}{Sorry. I thought you were someone else.}
+{217}{female_addressee}{Sorry. I thought you were someone else.}
 {220}{}{(Looks puzzled, then looks you over.) }
 {222}{}{(She fishes in her robes for a moment, pulls forth some items and presses them into your hands.) Here you go, dear.
  Take these.}

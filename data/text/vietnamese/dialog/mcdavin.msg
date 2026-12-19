@@ -67,7 +67,7 @@
  a club if I need to. Uhhh, oh yeah, dad took me to shoot a pistol once, but I got
  scared and almost shot him by accident.}
 {1020}{}{I need a little space, Davin.}
-{1100}{}{I'm completely healed and ready to go.}
+{1100}{male_speaker}{I'm completely healed and ready to go.}
 {1200}{}{Hardly more than a scratch left on me now.}
 {1300}{}{Well, I'm mostly healed but I could use more healing when we get a chance.}
 {1400}{}{I healed myself as much as I could but I'm still pretty badly hurt.}

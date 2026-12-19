@@ -39,7 +39,7 @@ O anúncio retrata um cara de desenhos animados sorridente em um terno de Vault 
   o que não ajuda muito.}
 {130}{}{Adicionar informações.}
 {131}{}{[Você não tem nada para adicionar.] Para trás.}
-{132}{}{Entrada Botony informações.}
+{132}{}{Inserir informações sobre botânica.}
 {133}{}{Insira informações [Blah].}
 {140}{}{Leia o arquivo de Ajuda / Sobre.}
 {141}{}{Parabéns pela instalação do Winblows 2075 com sucesso! Esta versão é a versão mais avançada do Winblows até à data.

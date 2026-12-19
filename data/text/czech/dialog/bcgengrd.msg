@@ -1,5 +1,5 @@
-{100}{}{Vidíš členku Khanů.}
-{101}{}{Vidíš členku Khanů.}
+{100}{}{Vidíš člena Khanů.}
+{101}{}{Vidíš člena Khanů.}
 {102}{}{Vidíš drsně vypadající osobu ve zbroji ozbrojenou až po zuby a s drsným pohledem. Tohle bude určitě Khan.}
 {103}{}{No do pr... tebe neznám. Kdo sakra jseš?}
 {104}{}{Tady máš můj občanský průkaz!}

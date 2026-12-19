@@ -58,7 +58,7 @@
 {1009}{}{Köszi, amúgy is bajom volt vele. Akkor tehát mi legyen, kedvesem?}
 {1010}{}{Egyszer magam nyúztam meg egy brahmint a mészárszéken, szóval elég jól áll a kés a kezemben. Más alkalommal apám feszítővassal agyonveretett velem egy másik brahmint. Szerintem akár egy bunkót se esne nehezemre használnom. Egyébként egyszer apa már adott pisztolyt is a kezembe, de betojtam és véletlenül majdnem lelőttem vele.}
 {1020}{}{Kicsit lemaradhatnál, Davin.}
-{1100}{}{Teljesen felgyógyultam, és mehetnékem van.}
+{1100}{male_speaker}{Teljesen felgyógyultam, és mehetnékem van.}
 {1200}{}{Alig maradt már sérülés rajtam.}
 {1300}{}{Nos, hellyel-közel meggyógyultam, de ha van rá lehetőség, elkelne még egy kis lábadozás.}
 {1400}{}{Amennyire tudtam, próbáltam magam ellátni, de még mindig rossz bőrben vagyok.}

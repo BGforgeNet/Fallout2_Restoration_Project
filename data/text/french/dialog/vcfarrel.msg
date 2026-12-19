@@ -21,7 +21,7 @@
 {123}{}{Puis-je t'aider, citoyen ?}
 {124}{}{Oui, qu'est-ce que c'est ?}
 {125}{}{Chpeux vous j'aideeeeer ?}
-{126}{}{Dégage !}
+{126}{}{[S'en aller en traînant les pieds]}
 {127}{}{Quel est cet endroit ?}
 {128}{}{Je peux voir ce que tu as en stock ?}
 {129}{}{Rien pour aujourd'hui, merci.}

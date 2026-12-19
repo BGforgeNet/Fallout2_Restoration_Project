@@ -42,7 +42,7 @@
 {327}{}{Hajlító}
 {328}{}{Fűszeres}
 {329}{}{Kígyószem}
-{330}{}{Farkas}
+{330}{nickname}{Farkas}
 {331}{}{Baltás}
 {332}{}{Vigyori}
 {333}{}{Dagi}
@@ -82,7 +82,7 @@
 {367}{}{Szerencsés}
 {368}{}{Szent}
 {369}{}{Pontozásos}
-{370}{}{Imádkozó-sáska}
+{370}{nickname}{Imádkozó-sáska}
 {371}{}{Skorpió}
 {372}{}{Dagi}
 {373}{}{Samu}
@@ -101,7 +101,7 @@
 {386}{}{Mickey}
 {387}{}{Dekkolós}
 {388}{}{Giuseppe}
-{389}{}{Mészáros}
+{389}{nickname}{Mészáros}
 {390}{}{Vöröske}
 {391}{}{Rubin}
 {392}{}{X}
@@ -123,13 +123,13 @@
 {414}{}{Fejedelem}
 {415}{}{Macsó}
 {416}{}{Vas Szűz}
-{417}{}{Hasfelmetsző}
+{417}{nickname}{Hasfelmetsző}
 {418}{}{Valkűr}
 {419}{}{Horgos}
 {420}{}{Sidewinder}
 {421}{}{Rrrrossz lány}
 {422}{}{Kőszájú}
-{423}{}{Kőfal}
+{423}{nickname}{Kőfal}
 {424}{}{Láncfűrész}
 {425}{}{Helen Wheels}
 {426}{}{Nagyágyú Tommy}
@@ -172,9 +172,9 @@
 {463}{}{Alley Cat}
 {464}{}{Rossz Mojó}
 {465}{made_man_name}{Tank}
-{466}{}{Zúzó}
+{466}{nickname}{Zúzó}
 {467}{}{Mynx}
-{468}{}{Skorpió}
+{468}{nickname}{Skorpió}
 {469}{}{Püfölős}
 {470}{}{Gepárd}
 {471}{}{Ítélet}
@@ -292,7 +292,7 @@
 {702}{}{Acélos Mark Torrance}
 {703}{}{Xander "Tuti" Holyland}
 {704}{}{Pókember}
-{705}{}{Vézna}
+{705}{nickname}{Vézna}
 {706}{}{Cuki Jones}
 {707}{}{Il. Roche}
 {708}{}{Tito}

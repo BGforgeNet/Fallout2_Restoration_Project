@@ -170,8 +170,7 @@
 {1161}{}{Cuide bem do meu sobrinho.}
 {1228}{}{Cara, nem tente explicar isso, não quero ouvir. Vou chamar o pastor, vamos fazer isso legalmente,
  e você vai levar meu sobrinho com você quando sair daqui.}
-{1229}{}{Não posso dizer que não me sinto meio desanimado com isso, mas tenho que fazer o que
- Grisham gostaria que eu fizesse. Vocês dois vão vir comigo e vão se casar.}
+{1229}{}{Não posso dizer que isso não me excita um pouco, mas tenho que fazer o que Grisham gostaria que eu fizesse. Vocês dois vão ter que se casar e ir embora.}
 {1230}{}{Se importaria em explicar o que está fazendo com minha sobrinha?}
 {1231}{}{Se importaria em explicar o que está fazendo com meu sobrinho?}
 {1232}{}{Vou tentar explicar gentilmente, tio Biff. Existe umas flores e abelhas, você sabe, elas deixam sua sementinha }

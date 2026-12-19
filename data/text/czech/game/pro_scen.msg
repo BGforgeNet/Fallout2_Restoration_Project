@@ -1249,7 +1249,7 @@
 {65500}{}{Potrubí}
 {65600}{}{Generátor}
 {65601}{}{Generátor Wattz ElectroBox. Standardně používaný jako záložní generátor v předválečném období.}
-{65700}{}{Tank}
+{65700}{}{Nádrž}
 {65701}{}{Velká nádrž na vodu. Vypadá docela udržovaně, což je dobře.}
 {65800}{}{Policejní budka}
 {65801}{}{Policejní budka z Velké Británie z období cca okolo roku 1960.}
@@ -2036,10 +2036,10 @@
 {117000}{}{Dveře}
 {117100}{}{Rezavé potrubí}
 {117101}{}{Spleť starých rezavých trubek.}
-{117200}{}{Tank}
-{117300}{}{Dík.}
-{117400}{}{Dík.}
-{117500}{}{Dík.}
+{117200}{}{Nádrž}
+{117300}{}{Nádrže}
+{117400}{}{Nádrže}
+{117500}{}{Nádrže}
 {117600}{}{Větrací otvor}
 {117700}{}{Větrací otvor}
 {117800}{}{Cedule "Harpyje"}
@@ -2055,7 +2055,7 @@
 {118800}{}{Pára}
 {118900}{}{Stroj}
 {118901}{}{Nějaké nezajímavé zařízení elektrárny.}
-{119000}{}{Tank}
+{119000}{}{Nádrž}
 {119100}{}{Oheň}
 {119200}{}{Voda}
 {119300}{}{Cedule "Lovecká čtvrť"}

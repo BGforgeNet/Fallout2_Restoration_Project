@@ -21,12 +21,12 @@
 {120}{}{Je ne sais pas comment tu as pu devenir Capitaine, pour moi tu n'es qu'un mutant. Si seulement on me croyait...}
 {121}{}{Je m'excuse... Puis-je faire quelque chose pour toi ?}
 {122}{}{Hé toa.}
-{123}{}{Dégage !}
+{123}{}{[S'en aller en traînant les pieds]}
 {124}{}{Qui es-tu ?}
 {125}{}{Je jette juste un oeil, merci.}
 {126}{}{ENCORE un domestique qui s'est égaré ?!! Je vais mettre Barkus au rapport s'il continue à les laisser vagabonder... Bon, tu vas te casser ? Allez, ouste !!}
 {127}{}{CASSER toi ? D'ac-cord.}
-{128}{}{Dégage !}
+{128}{}{[S'en aller en traînant les pieds]}
 {129}{}{<Tsss> Ces domestiques semblent devenir chaque jour plus stupides.}
 {130}{}{Je suis le Proconsul Grégory. Est-ce bien le bureau que tu cherchais ?}
 {131}{}{« Proconsul ? » Qu'est-ce donc qu'un « Proconsul » ?}

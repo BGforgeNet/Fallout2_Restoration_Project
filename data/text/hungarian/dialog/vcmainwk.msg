@@ -3,10 +3,10 @@
 {102}{}{Val, illetve Valerie. Ahogy tetszik.}
 {103}{}{Egy barna hajú nőt látsz munkaruhában és fémpáncélban. Gépésznek tűnik.}
 {104}{}{Hmmm... szia... apa.}
-{105}{}{2 Second}
+{105}{}{1 másodperc}
 {106}{}{Valerie... jó újra látni.}
 {107}{}{Hmmm...  szia, apa. Örülök, hogy találkoztunk. Tényleg.}
-{108}{}{2 Second}
+{108}{}{1 másodperc}
 {109}{}{Szia... Valerie. Én is örülök.}
 {110}{}{Jobb lesz, ha eltűnteted azt a mutánst, mielőtt még meglátja valaki.}
 {111}{}{Jobb lesz, ha eltűnteted azt a ghoult, mielőtt még meglátja valaki.}
@@ -165,13 +165,13 @@
 {264}{}{Valerie, édesem... te vagy az?}
 {265}{}{2 másodperc}
 {266}{}{Hol a bús francban voltál?! Még mindig a pusztában csavarogsz és a törzsbéliekre tukmálod a sok szemetet?}
-{267}{}{5 Seconds}
+{267}{}{4 másodperc}
 {268}{}{Aha... hehehe... ne is törődj vele, Főnök, nem tudja mit beszél. Val, édesem, tudod jött néhány rabszolga-hajcsár és...}
-{269}{}{5 Seconds}
+{269}{}{4 másodperc}
 {270}{}{A francba, apa, még mindig mindenkit "Főnöknek" hívsz, akivel csak találkozol?! Ezt mindig is utáltam benned.}
-{271}{}{5 Seconds}
+{271}{}{4 másodperc}
 {272}{}{Valerie, drágám, kérlek... hadd magyarázzam meg. Az úgy volt, hogy...}
-{273}{}{4 Seconds, then Fade Out}
+{273}{}{2 másodperc, majd elsötétülés}
 {274}{}{...és így jutottunk ki Rejtekből.}
 {275}{}{2 másodperc}
 {276}{}{Ezt a szar dumát!}
@@ -191,7 +191,7 @@
 {290}{}{Micsoda?!}
 {291}{}{2 másodperc}
 {292}{}{Igazából sugárfertőzésben halt meg. Ivott a fertőzött vízből.}
-{293}{}{5 Seconds}
+{293}{}{4 másodperc}
 {294}{}{Mi... miről beszélsz?!}
 {295}{}{2 másodperc}
 {296}{}{Nem a te hibád. Túl nagy dózist kapott, Dr. Troy már nem tudta megmenteni. Úgy világított, mint egy neoncső.}
@@ -209,7 +209,7 @@
 {308}{}{Egyébként igazad van. Időnként tényleg egy hülye kurva volt.}
 {309}{}{3 másodperc}
 {310}{}{Ja... de ahogy elnézem, egyedül is jól boldogulsz. Tőlem örökölted a tehetségedet a szereléshez.}
-{311}{}{5 Seconds}
+{311}{}{4 másodperc}
 {312}{}{Apa... a cipőfűződet sem tudod egyedül bekötni, nemhogy gépeket javítani!}
 {313}{}{3 másodperc}
 {314}{}{Mi van?! Egy francokat nem!}

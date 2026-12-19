@@ -516,7 +516,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Quer fazer de conta que somos deathclaws em época de acasalamento?}
 {692}{}{Aquele homem faz até o meu Geiger counter apitar.}
-{693}{}{Se eu tiver que conversar com você depois do serviço, vai custar mais caro.}
+{693}{}{Se eu tiver que conversar com você depois, vai custar mais.}
 {694}{}{Posso ajudar?}
 {695}{}{Você nunca fez amor se não provou o amor de Reno.}
 {696}{}{Finalmente instalei aquela cabeceira acolchoada.}

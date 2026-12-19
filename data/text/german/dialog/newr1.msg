@@ -42,7 +42,7 @@
 {327}{}{Beuger}
 {328}{}{Kaufmann}
 {329}{}{Schlangenauge}
-{330}{}{Wolf}
+{330}{nickname}{Wolf}
 {331}{}{Hackebeilchen}
 {332}{}{Smiley}
 {333}{}{Fetti}
@@ -82,7 +82,7 @@
 {367}{}{Lucky}
 {368}{}{Heiliger}
 {369}{}{Zahlen}
-{370}{}{Gottesanbeterin}
+{370}{nickname}{Gottesanbeterin}
 {371}{}{Skorpion}
 {372}{}{Der Fette}
 {373}{}{Sam}
@@ -101,7 +101,7 @@
 {386}{}{Micky}
 {387}{}{Drifter}
 {388}{}{Killer}
-{389}{}{Schlächter}
+{389}{nickname}{Schlächter}
 {390}{}{Red}
 {391}{}{Ruby}
 {392}{}{X}
@@ -123,13 +123,13 @@
 {414}{}{Herzog}
 {415}{}{Machoman}
 {416}{}{Eiserne Jungfrau}
-{417}{}{Ripper}
+{417}{nickname}{Ripper}
 {418}{}{Walküre}
 {419}{}{Hook}
 {420}{}{Klapperschlange}
 {421}{}{Bad Grrrl}
 {422}{}{Eisenkiefer}
-{423}{}{Felswand}
+{423}{nickname}{Felswand}
 {424}{}{Kettensäge}
 {425}{}{Helen Wheels}
 {426}{}{Tommy Gunn}
@@ -171,10 +171,10 @@
 {462}{}{Butch Coolidge}
 {463}{}{Streuner}
 {464}{}{Bad Mojo}
-{465}{made_man_name}{Tank}
-{466}{}{Schläger}
+{465}{made_man_name}{Panzer}
+{466}{nickname}{Schläger}
 {467}{}{Mynx}
-{468}{}{Skorpion}
+{468}{nickname}{Skorpion}
 {469}{}{Punchy}
 {470}{}{Cheetah}
 {471}{}{Urteil}
@@ -292,7 +292,7 @@
 {702}{}{"Stahl" Mark Torrance}
 {703}{}{Xander "Sichere Sache" Holyland}
 {704}{}{Spinne}
-{705}{}{Slim}
+{705}{nickname}{Slim}
 {706}{}{Sweet Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

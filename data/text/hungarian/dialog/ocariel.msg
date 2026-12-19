@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{Értem.}
 {127}{}{Mit akarsz tudni?}
-{128}{}{Te lenni rab?}
+{128}{female_addressee}{Te lenni rab?}
 {129}{}{A karmok jól bánnak veled?}
 {130}{}{Akarsz menni?}
 {131}{}{Akkor miért szomorú?}
 {132}{}{Hogy kerülsz ide?}
 {133}{}{Menni kell.}
-{134}{}{Rab vagy?}
+{134}{female_addressee}{Rab vagy?}
 {135}{}{A halálkarmok jól bánnak veled?}
 {136}{}{Szeretnéd elhagyni a menedéket?}
 {137}{}{Akkor mondd el, Ariel, miért vagy szomorú?}

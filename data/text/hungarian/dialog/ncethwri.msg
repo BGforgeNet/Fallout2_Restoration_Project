@@ -17,7 +17,7 @@
 {214}{}{Te nem mami... Mami? Mamiiii...?! Mami! Menek keres Mami.}
 {215}{}{Ki vagy?}
 {216}{}{Láttam, ahogy magában dúdolgat, és úgy gondoltam beszélgethetnénk egy kicsit, asszonyom. Szép időnk van, nem igaz?}
-{217}{}{Bocs. Összetévesztettelek valakivel.}
+{217}{female_addressee}{Bocs. Összetévesztettelek valakivel.}
 {220}{}{(Kicsit meglepődik, aztán végigmér.) }
 {222}{}{(Kotorászik a zsebeiben, aztán előhúz valamit és a kezedbe nyomja.) Tessék, kedvesem. Fogadja el.}
 {223}{}{Kösssz}

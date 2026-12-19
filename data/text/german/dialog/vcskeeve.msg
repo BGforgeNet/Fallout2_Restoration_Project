@@ -150,7 +150,7 @@
 {222}{}{Na ja, am Ende zählt, was hinten rauskommt. NATÜRLICH will ich meinen Finderlohn haben.}
 {223}{}{1 Second, Don't remove Skeev's float}
 {224}{}{Loohn? Schooon!}
-{225}{}{Sekunde}
+{225}{}{1 Sekunde}
 {226}{}{Also gut. Ab damit zur Vault. Kann vielleicht die Lagerräume in Ordnung bringen.
  Vielleicht.}
 {227}{}{Halt! Wie bist du da rausgekommen?}

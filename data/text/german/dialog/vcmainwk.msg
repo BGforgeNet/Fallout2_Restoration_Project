@@ -5,10 +5,10 @@
 {103}{}{Du siehst eine braunhaarige Frau, die braunes Drillichzeug und einen Metallpanzer trägt.
  Sie sieht aus als wäre sie Mechanikerin.}
 {104}{}{Oh, hallo "Papi".}
-{105}{}{Sekunde}
+{105}{}{1 Sekunde}
 {106}{}{Valerie. Schön, dass wir uns wiedersehen.}
 {107}{}{Oh, äh, hallo "Papi". Schön, dich zu sehen. Echt.}
-{108}{}{Sekunde}
+{108}{}{1 Sekunde}
 {109}{}{Hallo, Valerie. Ich freue mich auch.}
 {110}{}{Besser, du bringst den Mutanten hier weg, bevor ihn die Wachen sehen.}
 {111}{}{Besser, du bringst den Ghul hier weg, bevor ihn die Wachen sehen.}

@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{Podobno }
 {254}{}{Obożebożeboże! }
-{255}{}{Walnij mnie! No walnij! Sąsiedzi nie uwierzą!}
+{255}{male_speaker}{Walnij mnie! No walnij! Sąsiedzi nie uwierzą!}
 {256}{}{Nie ma lepszych od ciebie, }
 {257}{}{Zabij go, }
 {258}{}{Nie ma lepszych od ciebie, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{Mam w domu słoik z twoim potem. Na pamiątkę!}
 {352}{}{Obożebożeboże! }
-{353}{}{Walnij mnie! No walnij! Sąsiedzi nie uwierzą!}
+{353}{male_speaker}{Walnij mnie! No walnij! Sąsiedzi nie uwierzą!}
 {354}{}{Nie masz sobie równych }
 {355}{}{Nie ma lepszych od ciebie, }
 {356}{}{Załatw ich, }

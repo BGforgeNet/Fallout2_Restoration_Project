@@ -259,7 +259,7 @@
 {3376}{}{un groupe de chasseurs.}
 {3377}{}{un groupe de nomades.}
 {3378}{}{les restes d'une baleine.}
-{3379}{}{une pierre tombale géante.}
+{3379}{}{une tête géante en pierre.}
 {3380}{}{une navette écrasée.}
 {3381}{}{un portail énigmatique.}
 {3382}{}{les Chevaliers de la Table Ronde.}
@@ -315,7 +315,7 @@
 {3470}{}{un groupe de saints repoussant une expédition guerrière.}
 {3471}{}{une bande de nomades.}
 {3472}{}{les restes d'une baleine.}
-{3473}{}{une pierre tombale géante.}
+{3473}{}{une tête géante en pierre.}
 {3474}{}{une navette écrasée.}
 {3475}{}{un portail énigmatique.}
 {3476}{}{les Chevaliers de la Table Ronde.}
@@ -350,7 +350,7 @@
 {3553}{}{des geckos dorés et une famille de radscorpions.}
 {3554}{}{des bandits.}
 {3555}{}{un groupe de sans-abri.}
-{3556}{}{une horde de geckos.}
+{3556}{}{une horde de geckos dorés.}
 {3557}{}{quelques chasseurs de primes.}
 {3558}{}{quelques chasseurs de primes.}
 {3559}{}{quelques chasseurs de primes.}
@@ -378,7 +378,7 @@
 {3581}{}{des fermiers.}
 {3582}{}{un groupe de trappeurs.}
 {3583}{}{les restes d'une baleine.}
-{3584}{}{une pierre tombale géante.}
+{3584}{}{une tête géante en pierre.}
 {3585}{}{une navette écrasée.}
 {3586}{}{un portail énigmatique.}
 {3587}{}{les Chevaliers de la Table Ronde.}
@@ -387,7 +387,7 @@
 {3600}{}{des geckos dorés et une famille de radscorpions.}
 {3601}{}{des bandits.}
 {3602}{}{un groupe de sans-abri.}
-{3603}{}{une horde de geckos.}
+{3603}{}{une horde de geckos dorés.}
 {3604}{}{quelques chasseurs de primes.}
 {3605}{}{quelques chasseurs de primes.}
 {3606}{}{quelques chasseurs de primes.}
@@ -442,11 +442,11 @@
 {3672}{}{des radscorpions affrontant des geckos dorés.}
 {3673}{}{des radscorpions attaquant des rataupes et des rats-cochons.}
 {3674}{}{des trappeurs et des marchands repoussant des bandits.}
-{3675}{}{des geckos.}
+{3675}{}{des geckos dorés.}
 {3676}{}{des trappeurs affrontant des rataupes et des rats-cochons.}
 {3677}{}{des marchands repoussant des rataupes et des rats-cochons.}
 {3678}{}{les restes d'une baleine.}
-{3679}{}{une pierre tombale géante.}
+{3679}{}{une tête géante en pierre.}
 {3680}{}{une navette écrasée.}
 {3681}{}{un portail énigmatique.}
 {3682}{}{les Chevaliers de la Table Ronde.}
@@ -480,7 +480,7 @@
 {3724}{}{des geckos dorés se battant contre des radscorpions.}
 {3725}{}{un marchand et des gardes.}
 {3726}{}{les restes d'une baleine.}
-{3727}{}{une pierre tombale géante.}
+{3727}{}{une tête géante en pierre.}
 {3728}{}{une navette écrasée.}
 {3729}{}{un portail énigmatique.}
 {3730}{}{les Chevaliers de la Table Ronde.}
@@ -537,7 +537,7 @@
 {3823}{}{des radscorpions assaillant une rave-party.}
 {3824}{}{une rave-party.}
 {3825}{}{les restes d'une baleine.}
-{3826}{}{une pierre tombale géante.}
+{3826}{}{une tête géante en pierre.}
 {3827}{}{une navette écrasée.}
 {3828}{}{un portail énigmatique.}
 {3829}{}{les Chevaliers de la Table Ronde.}
@@ -665,13 +665,13 @@
 {4073}{}{une caravane tombant dans une embuscade de bandits.}
 {4074}{}{une caravane.}
 {4075}{}{les restes d'une baleine.}
-{4076}{}{une pierre tombale géante.}
+{4076}{}{une tête géante en pierre.}
 {4077}{}{une navette écrasée.}
 {4078}{}{un portail énigmatique.}
 {4079}{}{les Chevaliers de la Table Ronde.}
 {4080}{}{un homme en Fer-blanc.}
 {4081}{}{les villageois mal lavés chassant un spammeur.}
-{4100}{}{des geckos.}
+{4100}{}{des geckos dorés.}
 {4101}{}{une horde de mantes.}
 {4102}{}{des radscorpions.}
 {4103}{}{des Brahmines sauvages.}
@@ -696,7 +696,7 @@
 {4150}{}{décharge de déchets toxiques}
 {4151}{}{un chien solitaire.}
 {4152}{}{un troupeau de Brahmines.}
-{4153}{}{des geckos.}
+{4153}{}{des geckos dorés.}
 {4154}{}{quelques chasseurs de primes.}
 {4155}{}{quelques chasseurs de primes.}
 {4156}{}{quelques chasseurs de primes.}
@@ -716,7 +716,7 @@
 {4170}{}{des radscorpions massacrant des Brahmines sauvages.}
 {4171}{}{un marchand et des gardes.}
 {4172}{}{les restes d'une baleine.}
-{4173}{}{une pierre tombale géante.}
+{4173}{}{une tête géante en pierre.}
 {4174}{}{une navette écrasée.}
 {4175}{}{un portail énigmatique.}
 {4176}{}{les Chevaliers de la Table Ronde.}
@@ -747,7 +747,7 @@
 {4221}{}{des rats-cochons affrontant des chiens sauvages.}
 {4222}{}{un ermite.}
 {4223}{}{les restes d'une baleine.}
-{4224}{}{une pierre tombale géante.}
+{4224}{}{une tête géante en pierre.}
 {4225}{}{une navette écrasée.}
 {4226}{}{un portail énigmatique.}
 {4227}{}{les Chevaliers de la Table Ronde.}
@@ -777,7 +777,7 @@
 {4271}{}{les Chevaliers de la Table Ronde affrontant un rat.}
 {4300}{}{une bande d'esclavagistes et des chiens sauvages.}
 {4301}{}{une bande de marchands d'esclaves.}
-{4302}{}{des geckos.}
+{4302}{}{des geckos dorés.}
 {4303}{}{une horde de chiens sauvages.}
 {4304}{}{quelques chasseurs de primes.}
 {4305}{}{quelques chasseurs de primes.}
@@ -810,7 +810,7 @@
 {4361}{}{quelques chasseurs de primes.}
 {4362}{}{une bande de voyous menée par un des frères Morton.}
 {4363}{}{une bande de marchands d'esclaves.}
-{4364}{}{des geckos.}
+{4364}{}{des geckos dorés.}
 {4365}{}{une horde de chiens sauvages.}
 {4366}{}{une patrouille et des chiens maîtrisant des esclavagistes.}
 {4367}{}{des esclavagistes repoussant des geckos dorés.}
@@ -819,7 +819,7 @@
 {4370}{}{une patrouille repoussant des chiens sauvages.}
 {4371}{}{une patrouille.}
 {4372}{}{les restes d'une baleine.}
-{4373}{}{une pierre tombale géante.}
+{4373}{}{une tête géante en pierre.}
 {4374}{}{une navette écrasée.}
 {4375}{}{un portail énigmatique.}
 {4376}{}{les Chevaliers de la Table Ronde.}
@@ -875,7 +875,7 @@
 {4473}{}{des geckos affrontant des Foldingues.}
 {4474}{}{des rats mutants infestant des Goules pilleurs de poubelles.}
 {4475}{}{les restes d'une baleine.}
-{4476}{}{une pierre tombale géante.}
+{4476}{}{une tête géante en pierre.}
 {4477}{}{une navette écrasée.}
 {4478}{}{un portail énigmatique.}
 {4479}{}{les Chevaliers de la Table Ronde.}
@@ -927,7 +927,7 @@
 {4574}{}{des radscorpions attaquant un ermite.}
 {4575}{}{un ermite.}
 {4576}{}{les restes d'une baleine.}
-{4577}{}{une pierre tombale géante.}
+{4577}{}{une tête géante en pierre.}
 {4578}{}{une navette écrasée.}
 {4579}{}{un portail énigmatique.}
 {4580}{}{les Chevaliers de la Table Ronde.}
@@ -983,7 +983,7 @@
 {4672}{}{une caravane de la Cité de l'Abri.}
 {4673}{}{une caravane de la Fosse.}
 {4674}{}{les restes d'une baleine.}
-{4675}{}{une pierre tombale géante.}
+{4675}{}{une tête géante en pierre.}
 {4676}{}{une navette écrasée.}
 {4677}{}{un portail énigmatique.}
 {4678}{}{les Chevaliers de la Table Ronde.}
@@ -1027,7 +1027,7 @@
 {4762}{}{une bande de voyous menée par un des frères Morton.}
 {4763}{}{des fraudeurs}
 {4764}{}{des loups.}
-{4765}{}{des geckos.}
+{4765}{}{des geckos dorés.}
 {4766}{}{des prospecteurs se battant contre des fraudeurs.}
 {4767}{}{des trappeurs se battant contre des geckos.}
 {4768}{}{des contrebandiers se battant contre des loups.}
@@ -1037,7 +1037,7 @@
 {4772}{}{des trappeurs.}
 {4773}{}{des prospecteurs.}
 {4774}{}{les restes d'une baleine.}
-{4775}{}{une pierre tombale géante.}
+{4775}{}{une tête géante en pierre.}
 {4776}{}{une navette écrasée.}
 {4777}{}{un portail énigmatique.}
 {4778}{}{les Chevaliers de la Table Ronde.}
@@ -1046,7 +1046,7 @@
 {4800}{}{des geckos et des loups.}
 {4801}{}{des fraudeurs}
 {4802}{}{des loups.}
-{4803}{}{des geckos.}
+{4803}{}{des geckos dorés.}
 {4804}{}{quelques chasseurs de primes.}
 {4805}{}{quelques chasseurs de primes.}
 {4806}{}{quelques chasseurs de primes.}
@@ -1069,7 +1069,7 @@
 {4850}{}{une horde de loups et des rataupes.}
 {4851}{}{des radscorpions et des loups.}
 {4852}{}{des rataupes et des radscorpions}
-{4853}{}{une horde de geckos.}
+{4853}{}{une horde de geckos dorés.}
 {4854}{}{quelques chasseurs de primes.}
 {4855}{}{quelques chasseurs de primes.}
 {4856}{}{quelques chasseurs de primes.}
@@ -1132,7 +1132,7 @@
 {4970}{}{une caravane.}
 {4971}{}{une caravane.}
 {4972}{}{les restes d'une baleine.}
-{4973}{}{une pierre tombale géante.}
+{4973}{}{une tête géante en pierre.}
 {4974}{}{une navette écrasée.}
 {4975}{}{un portail énigmatique.}
 {4976}{}{les Chevaliers de la Table Ronde.}
@@ -1176,7 +1176,7 @@
 {5066}{}{une horde de radscorpions.}
 {5067}{}{une horde de loups affrontant des pillards.}
 {5068}{}{les restes d'une baleine.}
-{5069}{}{une pierre tombale géante.}
+{5069}{}{une tête géante en pierre.}
 {5070}{}{une navette écrasée.}
 {5071}{}{un portail énigmatique.}
 {5072}{}{les Chevaliers de la Table Ronde.}
@@ -1197,7 +1197,7 @@
 {5111}{}{quelques chasseurs de primes.}
 {5112}{}{une bande de voyous menée par un des frères Morton.}
 {5113}{}{les restes d'une baleine.}
-{5114}{}{une pierre tombale géante.}
+{5114}{}{une tête géante en pierre.}
 {5115}{}{une navette écrasée.}
 {5116}{}{un portail énigmatique.}
 {5117}{}{les Chevaliers de la Table Ronde.}
@@ -1248,7 +1248,7 @@
 {5269}{}{une horde de Centaures.}
 {5270}{}{une nuée de Flotteurs.}
 {5271}{}{les restes d'une baleine.}
-{5272}{}{une pierre tombale géante.}
+{5272}{}{une tête géante en pierre.}
 {5273}{}{une navette écrasée.}
 {5274}{}{un portail énigmatique.}
 {5275}{}{les Chevaliers de la Table Ronde.}
@@ -1312,7 +1312,7 @@
 {5413}{}{une horde de geckos de feu.}
 {5414}{}{une grande horde de geckos dorés.}
 {5415}{}{les restes d'une baleine.}
-{5416}{}{une pierre tombale géante.}
+{5416}{}{une tête géante en pierre.}
 {5417}{}{une navette écrasée.}
 {5418}{}{un portail énigmatique.}
 {5419}{}{les Chevaliers de la Table Ronde.}
@@ -1371,7 +1371,7 @@
 {5570}{}{une caravane.}
 {5571}{}{une caravane.}
 {5572}{}{les restes d'une baleine.}
-{5573}{}{une pierre tombale géante.}
+{5573}{}{une tête géante en pierre.}
 {5574}{}{une navette écrasée.}
 {5575}{}{un portail énigmatique.}
 {5576}{}{les Chevaliers de la Table Ronde.}
@@ -1418,7 +1418,7 @@
 {5667}{}{des truands.}
 {5668}{}{un voyageur.}
 {5669}{}{les restes d'une baleine.}
-{5670}{}{une pierre tombale géante.}
+{5670}{}{une tête géante en pierre.}
 {5671}{}{une navette écrasée.}
 {5672}{}{un portail énigmatique.}
 {5673}{}{les Chevaliers de la Table Ronde.}
@@ -1480,7 +1480,7 @@
 {5818}{}{une patrouille de l'Unité affrontant des loups.}
 {5819}{}{une patrouille de l'Unité.}
 {5820}{}{les restes d'une baleine.}
-{5821}{}{une pierre tombale géante.}
+{5821}{}{une tête géante en pierre.}
 {5822}{}{une navette écrasée.}
 {5823}{}{un portail énigmatique.}
 {5824}{}{les Chevaliers de la Table Ronde.}
@@ -1585,7 +1585,7 @@
 {6068}{}{des Hubologistes repoussant des racoleurs}
 {6069}{}{des Hubologistes.}
 {6070}{}{les restes d'une baleine.}
-{6071}{}{une pierre tombale géante.}
+{6071}{}{une tête géante en pierre.}
 {6072}{}{une navette écrasée.}
 {6073}{}{un portail énigmatique.}
 {6074}{}{les Chevaliers de la Table Ronde.}
@@ -1617,7 +1617,7 @@
 {6120}{}{une caravane.}
 {6121}{}{une caravane.}
 {6122}{}{les restes d'une baleine.}
-{6123}{}{une pierre tombale géante.}
+{6123}{}{une tête géante en pierre.}
 {6124}{}{une navette écrasée.}
 {6125}{}{un portail énigmatique.}
 {6126}{}{les Chevaliers de la Table Ronde.}
@@ -1662,7 +1662,7 @@
 {6214}{}{une horde de Griffemorts.}
 {6215}{}{une horde de mantes.}
 {6216}{}{les restes d'une baleine.}
-{6217}{}{une pierre tombale géante.}
+{6217}{}{une tête géante en pierre.}
 {6218}{}{une navette écrasée.}
 {6219}{}{un portail énigmatique.}
 {6220}{}{les Chevaliers de la Table Ronde.}
@@ -1703,7 +1703,7 @@
 {6316}{}{une caravane.}
 {6317}{}{une caravane.}
 {6318}{}{les restes d'une baleine.}
-{6319}{}{une pierre tombale géante.}
+{6319}{}{une tête géante en pierre.}
 {6320}{}{une navette écrasée.}
 {6321}{}{un portail énigmatique.}
 {6322}{}{les Chevaliers de la Table Ronde.}
@@ -1757,7 +1757,7 @@
 {6463}{}{une horde de mantes.}
 {6464}{}{une famille de radscorpions.}
 {6465}{}{les restes d'une baleine.}
-{6466}{}{une pierre tombale géante.}
+{6466}{}{une tête géante en pierre.}
 {6467}{}{une navette écrasée.}
 {6468}{}{un portail énigmatique.}
 {6469}{}{les Chevaliers de la Table Ronde.}
@@ -1789,7 +1789,7 @@
 {6522}{}{une caravane.}
 {6523}{}{un voyageur.}
 {6524}{}{les restes d'une baleine.}
-{6525}{}{une pierre tombale géante.}
+{6525}{}{une tête géante en pierre.}
 {6526}{}{une navette écrasée.}
 {6527}{}{un portail énigmatique.}
 {6528}{}{les Chevaliers de la Table Ronde.}
@@ -1862,7 +1862,7 @@
 {6668}{}{un détachement de commandos RNC.}
 {6669}{}{des fermiers.}
 {6670}{}{les restes d'une baleine.}
-{6671}{}{une pierre tombale géante.}
+{6671}{}{une tête géante en pierre.}
 {6672}{}{une navette écrasée.}
 {6673}{}{un portail énigmatique.}
 {6674}{}{les Chevaliers de la Table Ronde.}
@@ -1904,7 +1904,7 @@
 {6765}{}{une horde de rataupes}
 {6766}{}{une horde de radscorpions.}
 {6767}{}{les restes d'une baleine.}
-{6768}{}{une pierre tombale géante.}
+{6768}{}{une tête géante en pierre.}
 {6769}{}{une navette écrasée.}
 {6770}{}{un portail énigmatique.}
 {6771}{}{les Chevaliers de la Table Ronde.}

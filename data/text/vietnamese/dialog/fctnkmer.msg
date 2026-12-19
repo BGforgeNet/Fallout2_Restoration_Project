@@ -1,4 +1,4 @@
-{100}{}{Bạn thấy một thương gia.}
+{100}{female_npc}{Bạn thấy một thương gia.}
 {101}{}{You see Jenna, the merchant.}
 {102}{}{You see a pretty shop owner.}
 {103}{}{Hi! I'm Jenna. May I help you?}

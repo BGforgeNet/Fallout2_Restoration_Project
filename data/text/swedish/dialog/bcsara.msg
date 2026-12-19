@@ -1,4 +1,4 @@
-{100}{}{Du ser en ockupant.}
+{100}{female_npc}{Du ser en ockupant.}
 {101}{}{Du ser Sara, en husockupant.}
 {102}{}{Du ser en medelålders kvinna som bär slitna kläder.}
 {103}{}{Var snäll och stör mig inte, jag är väldigt upptagen just nu.}

@@ -17,7 +17,7 @@
 {116}{}{PKT. POSTACI}
 {117}{}{UMIEJĘTNOŚCI}
 {118}{}{Przed rozpoczęciem gry musisz}
-{119}{}{wykorzystać wszystkie punkty postaci!}
+{119}{character_points}{wykorzystać wszystkie punkty postaci!}
 {120}{}{Punkty postaci}
 {121}{}{Liczba niewykorzystanych punktów, o które należy zwiększyć twoje współczynniki podstawowe.}
 {122}{}{Następny poziom}
@@ -38,10 +38,10 @@
 {137}{}{Baza:}
 {138}{}{UMIEJ. GŁ.}
 {139}{}{CECHY}
-{140}{}{Wybrano już maksymalną ilość}
+{140}{tag_skills}{Wybrano już maksymalną ilość}
 {141}{}{trzech umiejętności specjalnych!}
 {142}{}{Musisz wybrać wszystkie umiejętności specjalne}
-{143}{}{wykorzystać wszystkie punkty postaci!}
+{143}{tag_skills}{przed rozpoczęciem gry!}
 {144}{}{Umiejętności główne}
 {145}{}{Twoja specjalność. Umiejętność wybrana jako główna, zyskuje +20%, a następnie rośnie w tempie dwukrotnie szybszym niż pozostałe. Wybierasz dokładnie 3 umiejętności główne.}
 {146}{}{Cechy}
@@ -56,7 +56,7 @@
 {155}{}{NOWA UM. GŁÓWNA}
 {156}{}{CECHY}
 {157}{}{Wszystkie statystyki musza mieścić się w zakresie}
-{158}{}{wykorzystać wszystkie punkty postaci!}
+{158}{}{od 1 do 10 przed rozpoczęciem gry!}
 {160}{}{Uwaga: Nie zmieniono imienia gracza.}
 {161}{}{Czy mimo to chcesz go użyć?}
 {175}{}{Nast. Poz.:}
@@ -74,7 +74,7 @@
 {301}{}{Punkty akcji}
 {302}{editor}{Klasa pancerza}
 {303}{}{Obrażenia bez broni}
-{304}{editor}{Melee Damage}
+{304}{editor}{Obr. wal. wręcz}
 {305}{}{Odp. na obr.}
 {306}{}{Odp. na truc.}
 {307}{}{Odp. na prom.}

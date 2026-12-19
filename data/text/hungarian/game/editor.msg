@@ -17,7 +17,7 @@
 {116}{}{KAR.PONTOK}
 {117}{}{KÉPZETTSÉGEK}
 {118}{}{Mielőtt elkezdenéd a játékot,}
-{119}{}{az összes karakter pontot használd fel!}
+{119}{character_points}{az összes karakter pontot használd fel!}
 {120}{}{Karakterpontok}
 {121}{}{Szabad karakterpontok, amiket az elsődleges képességek növelésére használhatsz.}
 {122}{}{Következő szint}
@@ -38,10 +38,10 @@
 {137}{}{Alap:}
 {138}{}{SPEC KÉPZ.}
 {139}{}{VÁLASZTHATÓ JELLEMVONÁSOK}
-{140}{}{Már megvan a maximum}
+{140}{tag_skills}{Már megvan a maximum}
 {141}{}{három spec képzettséged!}
 {142}{}{Mielőtt elkezdenéd a játékot,}
-{143}{}{az összes karakter pontot használd fel!}
+{143}{tag_skills}{válassz három spec. képzettséget!}
 {144}{}{Speciális képzettségek}
 {145}{}{A speciális képzettségekhez +20%-ot kapsz, és kétszer gyorsabban fejlődnek. Hármat kell választanod!}
 {146}{}{Választható jellemvonások}
@@ -56,7 +56,7 @@
 {155}{}{Válassz egy új spec képzettséget}
 {156}{}{Jellemvonás}
 {157}{}{Minden tulajdonságnak 1 és 10 között kell lennie,}
-{158}{}{az összes karakter pontot használd fel!}
+{158}{}{mielőtt elkezded a játékot!}
 {160}{}{Nem adtál nevet a karakterednek.}
 {161}{}{Így is őt választod?}
 {175}{}{Köv. szint:}

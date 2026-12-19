@@ -21,7 +21,7 @@
 {115}{}{Sharpshooter}
 {116}{}{Silent Running}
 {117}{}{Survivalist}
-{118}{}{Master Trader}
+{118}{perk}{Master Trader}
 {119}{}{Educated}
 {120}{}{Healer}
 {121}{}{Fortune Finder}
@@ -50,7 +50,7 @@
 {144}{}{Pathfinder}
 {145}{}{Animal Friend}
 {146}{}{Scout}
-{147}{}{Mysterious Stranger}
+{147}{perk}{Mysterious Stranger}
 {148}{}{Ranger}
 {149}{}{Quick Pockets}
 {150}{}{Smooth Talker}
@@ -239,11 +239,11 @@
 {1208}{}{You have received the Vault City medical training.}  # Vault City Training
 {1209}{}{Your hit points have been enhanced a little by repeated drunkeness.}  # Alcohol Enhanced hit points
 {1210}{}{Your hit points have been enhanced a little more by repeated drunkeness.}  # Alcohol Enhanced hit points II
-{1211}{}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points
+{1211}{rank_one}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points
 {1212}{}{Your hit points have been lowered slightly by repeated drunkeness.}  # Alcohol Lowered hit points II
 {1213}{}{Your hit points have been enhanced a little by repeated use of the Auto-Doc.}  # Auto-Doc Enhanced hit points !!! Seraph's Fix: changed 1209 to 1213
 {1214}{}{Your hit points have been enhanced a little more by repeated use of the Auto-Doc.}  # Auto-Doc Enhanced hit points II !!! Seraph's Fix: changed 1210 to 1214
-{1215}{}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}  # Auto-Doc Lowered hit points !!! Seraph's Fix: changed 1211 to 1215
+{1215}{rank_one}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}  # Auto-Doc Lowered hit points !!! Seraph's Fix: changed 1211 to 1215
 {1216}{}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}  # Auto-Doc Lowered hit points II !!! Seraph's Fix: changed 1212 to 1216
 {1217}{}{You can sling bull with the best of them.}
 {1218}{}{Weapon Enhanced Knockout}

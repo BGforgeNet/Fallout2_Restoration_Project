@@ -138,7 +138,7 @@
 {1160}{}{Cuida bien de mi sobrina.}
 {1161}{}{Cuida bien de mi sobrino.}
 {1228}{}{Chico, no intentes explicar esto. No quiero oírlo. Voy a llamar al predicador, vamos a hacer todo esto legalmente, y te llevarás a mi sobrino contigo cuando te vayas de aquí.}
-{1229}{}{No puedo decir que no este un poco consternado por esto, pero debo hacer lo que Grisham hubiera querido que hiciera. Vosotros dos vais a venir conmigo y vamos a casaros.}
+{1229}{}{No puedo decir que esto no me ponga un poco, pero tengo que hacer lo que Grisham habría querido. Os vais a tener que casar y marcharos.}
 {1230}{}{¿Te importaría explicar qué estabas haciendo con mi sobrina?}
 {1231}{}{¿Te importaría explicar qué estabas haciendo con mi sobrino?}
 {1232}{}{Déjeme explicárselo con suavidad, tío Biff. Están las flores y las abejas, sabe, y entonces éstas dejan su semillita }

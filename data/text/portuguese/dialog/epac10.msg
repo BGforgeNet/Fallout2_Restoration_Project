@@ -71,7 +71,7 @@
   dólares para assuntos de teste saudáveis. Eu precisava do dinheiro, e, bem, acabou por ser o pior erro da minha vida.
   Não posso nem começar a contar-lhe os horrores que me submeteram. [Seus olhos brilham com lágrimas enquanto reflete. Ele suspira
   profundamente e limpa as lágrimas.] De qualquer forma, graças a você, broto, finalmente estou livre desse pesadelo.}
-{331}{}{Hã. Bem, estou feliz por poder ajudar ... acho.}
+{331}{male_pc}{Hã. Bem, estou feliz por poder ajudar ... acho.}
 {332}{}{Na verdade, imbecil, seu pesadelo apenas começou, porque eu não estou comprando uma palavra sobre isso.}
 {340}{}{Então, quanto a isso, amigo? Podemos ter parceria? Não só você vai se sentir mais frio saindo de mim, mas eu posso lidar
   eu mesmo em uma luta. Inferno, eu ficaria bem com a carreira solo, mas não tenho ideia de que tipo de merda louca está espreitando
@@ -194,8 +194,8 @@
 {580}{}{Tudo bem, você realmente precisa saber? Bem. Basicamente, esses malditos médicos fodidos estavam fazendo algum tipo de testes sobre a "natureza do mal humano" ou alguma porcaria.
   Eles me injetaram as memórias de um maníaco para ver como isso afetaria a personalidade de um cara digno e respeitador da lei como eu. Pelo menos, é o melhor que eu poderia imaginar.}
 {581}{}{Entendo. Então, *como* afetou você?}
-{582}{}{Eu não sei, isso me deu alguns pesadelos, está bem? Olhe querida, passei por muitas coisas e não estou com vontade de fazer um maldito interrogatório agora.
-  Respondi às suas perguntas, agora, e você está me preenchendo sobre o que diabos aconteceu desde que me colocaram no gelo. Quero dizer, este lugar foi para merda, e parece que você saiu de algum tipo de relato de aventura de ficção científica.}
+{582}{}{Sei lá, isso me deu uns pesadelos, tá? Olha, querida, já passei por muita coisa e não tô a fim de um interrogatório de merda agora.
+ Respondi às suas perguntas. Agora, que tal me contar o que diabos aconteceu desde que me congelaram? Quero dizer, esse lugar foi pro saco, e você parece ter saído de uma aventura de ficção científica.}
 {600}{}{[À medida que você se aproxima da câmara criogênica, você vê um homem nu atraente esparramado no chão. Ele desenha os joelhos
   e os abraça contra o peito. Ele se senta lá por vários momentos, olhando fixamente à frente, enquanto seu corpo tremula e seu
   danças de dentes. Gradualmente, ele parece se acalmar.]}

@@ -116,8 +116,8 @@
 {430}{}{Gagné ! Tu as triplé ta mise !}
 {431}{}{Gagné ! Tu as triplé ta mise ! La chance est au rendez-vous ce soir ! Bien joué, m'dame !}
 {432}{}{Gagné ! Vous avez triplé votre mise ! La chance est avec vous ce soir ! Bien joué m'dame !}
-{440}{}{Ca c'est une bonne journée.}
-{441}{}{Ca c'est une bonne soirée.}
+{440}{}{Ça suffit pour aujourd'hui.}
+{441}{}{Ça suffit pour ce soir.}
 {450}{}{Je regrette, cette table est fermée. Quelqu'un a falsifié les dés.}
 {451}{}{Je regrette monsieur, cette table est fermée. Quelqu'un a falsifié les dés.}
 {452}{}{Je regrette m'dame, cette table est fermée. Quelqu'un a falsifié les dés.}

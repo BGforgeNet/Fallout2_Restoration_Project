@@ -151,7 +151,7 @@
 
 # 20. HOW CAN I HELP? (19)
 {405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Gologtha plain to the south, and I can pay you some chips for your trouble.}
+ to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
 {407}{}{Done. Let's go. (Follow him.)}
 
 # 21. SUCCESS AT THEIR GAMBLING TABLES . . . ? (19, 20)
@@ -313,7 +313,7 @@
 {1050}{}{You let Lloyd leave.}
 {1051}{}{*grumble* Coulda been my money.}
 {1052}{}{Uh... Thanks for letting me live.}
-{1053}{}{When you reemerge from the grave Llyod is nowhere to be seen.}
+{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
 {1054}{}{Forget you. This is my money and you aint getting any of it!}
 
 # END LINES

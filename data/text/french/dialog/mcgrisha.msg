@@ -138,7 +138,7 @@
 {1160}{}{Prenez bien soin de ma nièce.}
 {1161}{}{Prenez bien soin de mon neveu.}
 {1228}{}{Bon sang, n'essayez même pas de vous expliquer. Je ne veux rien entendre. Je vais aller chercher le prêtre pour que tout soit fait dans les règles. Vous partirez en emmenant mon neveu avec vous.}
-{1229}{}{Je ne peux pas dire que je ne sois pas bouleversé par ça, mais je dois faire ce que Grisham aurait souhaité. Vous deux, il va falloir vous marier et partir.}
+{1229}{}{Je ne peux pas dire que ça ne m'excite pas un peu, mais je dois faire ce que Grisham aurait souhaité. Vous deux, il va falloir vous marier et partir.}
 {1230}{}{Ca vous ferait rien de m'expliquer ce que vous faites avec ma nièce ?}
 {1231}{}{Ca vous ferait rien de m'expliquer ce que vous faites avec mon neveu ?}
 {1232}{}{Je vais vous expliquer ça gentiment, oncle Biff. Vous voyez, il y a les oiseaux et les abeilles... }

@@ -31,12 +31,12 @@
 {130}{}{Pas de mutant dans la Cité de l'Abri. Mettez-moi ce... truc à la porte ! Vite !}
 {131}{}{Stop ! Personne ne peut entrer dans cette zone sans autorisation spéciale.}
 {132}{}{Dodo-ri-za-sion zpézial ?}
-{133}{}{Dégage !}
+{133}{}{[S'en aller en traînant les pieds]}
 {134}{}{Autorisation spéciale ?}
 {135}{}{Alors, tant pis.}
 {136}{}{On dirait qu'on a encore une victime d'accouplement avec un étranger... Hé, dégage avant que ça cogne, compris ?!}
 {137}{}{MOI PAS PARTIR !}
-{138}{}{Dégage !}
+{138}{}{[S'en aller en traînant les pieds]}
 {139}{}{Oui, *autorisation spéciale*.}
 {140}{}{Si tu veux entrer dans la Cité de l'Abri, il faut que tu parles à Wallace, le Chef des Douanes. Il peut te délivrer un passe pour un jour.}
 {141}{}{Et je le trouve où, Wallace ?}

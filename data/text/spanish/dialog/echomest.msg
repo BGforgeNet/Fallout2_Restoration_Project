@@ -1,5 +1,5 @@
 {100}{}{Ves a un hombre delgado y bronceado.}
-{101}{}{Ves a un granjero.}
+{101}{male_npc}{Ves a un granjero.}
 {102}{}{Te das cuenta de que tiene un moreno de granjero.}
 {103}{}{Has llegado justo a tiempo. Si no hubieras llegado cuando lo hiciste... bueno, simplemente demos gracias por tenerte aquí. No tenemos mucho, pero me gustaría que aceptaras ésto como un obsequio por habernos ayudado [te entrega algo].}
 {104}{}{Gracias.}

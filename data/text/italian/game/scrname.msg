@@ -987,7 +987,7 @@
 {1087}{}{Dr. Wong}
 {1088}{}{Tavolo}
 {1089}{}{Porta}
-{1090}{}{Punk}
+{1090}{female_npc}{Punk}
 {1091}{}{Punk}
 {1092}{}{Ryan}
 {1093}{}{Scatola}

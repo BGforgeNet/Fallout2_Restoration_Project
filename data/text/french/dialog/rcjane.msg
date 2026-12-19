@@ -150,7 +150,7 @@
 {318}{}{Ben}
 {320}{}{Stumpy}
 {321}{}{Broyeur}
-{322}{}{l'Eventreur}
+{322}{nickname}{l'Eventreur}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

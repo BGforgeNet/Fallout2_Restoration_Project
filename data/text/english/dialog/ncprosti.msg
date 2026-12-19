@@ -156,7 +156,7 @@
 {311}{}{Wanna dance?}
 {312}{}{Slaver, you ain't never had love 'til you had Reno love.}
 {313}{}{Sure, I'll be one of your 'companions' for a few chips.}
-{314}{}{New stranger in towm, looks like...}
+{314}{}{New stranger in town, looks like...}
 {315}{}{Wanna fly, slaver?}
 {316}{}{Wanna play slaver and servant?}
 {317}{}{Nice dill.}
@@ -343,7 +343,7 @@
 {492}{}{Looking for a date?}
 {493}{}{Heard there was some trouble on Commercial Row...}
 {494}{}{Looking for some company?}
-{495}{}{Only sports going on in Reno nowdays in tonsil hockey...}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{Wanna dance?}
 {497}{}{Forget the slot machines. My payoff's MUCH better.}
 {498}{}{I can't believe how many strippers were at Feargus' bachelor party.}
@@ -517,7 +517,7 @@
 {664}{}{Looking for a date?}
 {665}{}{Heard there was some trouble on Commercial Row...}
 {666}{}{Looking for some company?}
-{667}{}{Only sports going on in Reno nowdays in tonsil hockey...}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{Wanna dance?}
 {669}{}{Forget the slot machines. My payoff's MUCH better.}
 {670}{}{I can't believe how many strippers were at Feargus' bachelor party.}
@@ -543,7 +543,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Wanna pretend we're deathclaws in mating season?}
 {692}{}{That man makes my Geiger counter tick.}
-{693}{}{If I have to talk to you aftewards, that's extra.}
+{693}{}{If I have to talk to you afterwards, that's extra.}
 {694}{}{Anything I can help you with, stranger?}
 {695}{}{You ain't never had love 'til you had Reno love.}
 {696}{}{I finally installed that padded headboard.}
@@ -759,7 +759,7 @@
 {892}{}{Look, no free samples.}
 {893}{}{Heard there was some trouble on Commercial Row...}
 {894}{}{Looking for some company?}
-{895}{}{Only sports going on in Reno nowdays in tonsil hockey...}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{Wanna dance, slaver?}
 {897}{}{Slaver, you ain't never had love 'til you had Reno love.}
 {898}{}{I can't believe how many strippers were at Feargus' bachelor party.}
@@ -934,7 +934,7 @@
 {1065}{}{Look, no free samples.}
 {1066}{}{Heard there was some trouble on Commercial Row...}
 {1067}{}{Looking for some company?}
-{1068}{}{Only sports going on in Reno nowdays in tonsil hockey...}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{Wanna dance?}
 {1070}{}{You ain't never had love 'til you had Reno love.}
 {1071}{}{My job? I turn boys into MEN.}
@@ -1109,7 +1109,7 @@
 {1238}{}{Look, I don't give free samples.}
 {1239}{}{Heard there's been trouble on Commercial Row...}
 {1240}{}{Looking for some company?}
-{1241}{}{Only sports going on in Reno nowdays in tonsil hockey...}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{Wanna dance?}
 {1243}{}{You ain't never had love 'til you had Reno love.}
 {1244}{}{My job? I turn boys into MEN.}

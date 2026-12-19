@@ -24,7 +24,7 @@
 {123}{}{Tu vois un homme qui tient une boisson fraîche à la main.}
 {124}{}{Tu vois un homme qui commande une bière.}
 {125}{}{Ce type a déjà trop bu.}
-{126}{}{Tu vois une ivrogne.}
+{126}{male_npc}{Tu vois un ivrogne.}
 {127}{}{Ce monsieur a l'air très heureux.}
 {128}{}{Tu vois une femme qui tient une boisson fraîche à la main.}
 {129}{}{Tu vois une femme qui commande une bière.}

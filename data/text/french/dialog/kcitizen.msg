@@ -1,4 +1,4 @@
-{100}{}{Tu vois une citoyenne de Klamath.}
+{100}{male_npc}{Tu vois un citoyen de Klamath.}
 {101}{}{Tu vois une citoyenne de Klamath.}
 {150}{}{Pourquoi ne retournes-tu pas dans ta tribu ?}
 {151}{}{Je te donnerai de très jolies perles si tu me laisses tranquille.}

@@ -1,5 +1,5 @@
 {100}{}{Tu vois un homme mince au teint hâlé.}
-{101}{}{Tu vois une fermière.}
+{101}{male_npc}{Tu vois un fermier.}
 {102}{}{Tu remarques qu'il a le teint hâlé d'un fermier.}
 {103}{}{Tu arrives juste à temps. Avant, ça aurait été... Disons que, heureusement, tu arrives au bon moment. Nous n'avons pas grand-chose mais j'aimerais que tu acceptes ceci en récompense pour nous avoir aidés. [Il te tend quelque chose.]}
 {104}{}{Merci.}

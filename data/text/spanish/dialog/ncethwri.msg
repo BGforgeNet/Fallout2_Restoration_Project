@@ -18,7 +18,7 @@
 {215}{}{¿Quién eres?}
 {216}{}{He observado que hablaba consigo misma y he pensando en pararme a hablar un momento con usted, señora. Estamos teniendo un buen
  tiempo, ¿verdad?}
-{217}{}{Lo siento. Creí que eras otra persona.}
+{217}{female_addressee}{Lo siento. Creí que eras otra persona.}
 {220}{}{(Se queda perpleja mientras te observa). }
 {222}{}{(Busca en su ropa un momento, saca algunos objetos y te los pone en las manos). Aquí tienes, cariño.
  Toma esto.}

@@ -26,12 +26,12 @@
 {121}{}{Tudo bem. Tchau.}
 {122}{}{Tudo bem. Obrigado de qualquer forma.}
 {123}{}{O que você gostaria de saber?}
-{124}{}{Seu prisioneiro?}
+{124}{}{Você prisioneiro?}
 {125}{}{Você sai daqui quando quer?}
 {126}{}{O que sabe dos deathclaws?}
 {127}{}{Como você está aqui?}
 {128}{}{Eu vou agora.}
-{129}{}{Você é prisioneira aqui?}
+{129}{}{Você é prisioneiro aqui?}
 {130}{}{Você pode sair daqui se você deseja?}
 {131}{}{O que você pode me contar sobre os deathclaws?}
 {132}{}{Como você chegou a estar aqui, em primeiro lugar?}

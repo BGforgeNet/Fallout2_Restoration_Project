@@ -32,7 +32,7 @@
 {131}{}{Puis-je t'aider, citoyen ?}
 {132}{}{Que veux-tu ?}
 {133}{}{Ouais !}
-{134}{}{Dégage !}
+{134}{}{[S'en aller en traînant les pieds]}
 {135}{}{Qui es-tu ?}
 {136}{}{Rien, je ne voulais pas déranger.}
 {137}{}{Viens avec moi, mon garçon. MAINTENANT !}
@@ -260,7 +260,7 @@
 {359}{}{Oui, citoyen. Que voulais-tu savoir ?}
 {360}{}{Comme quoi ?}
 {361}{}{Hep-Hep Schlep-Bep.}
-{362}{}{Dégage !}
+{362}{}{[S'en aller en traînant les pieds]}
 {363}{}{T'as un problème, sergent ?}
 {364}{}{C'est toi qui a flanqué en l'air le bar de Cassidy ?}
 {365}{}{As-tu entendu parler d'un domestique du nom de Joshua ?}

@@ -65,7 +65,7 @@
 {335}{}{Ha ! Je crois que je vais te laisser filer. Pars avant que j'appelle les gardes.}
 {336}{}{Très bien.}
 {337}{}{Je m'en vais... [Marmonne.] ... tête d'oeuf.}
-{345}{}{Hum. D'accord. Laisse-moi te briefer sur notre activité ici : nous testons les effets et la force d'une méta amphétamine qui s'appelle le Jet.}
+{345}{}{Hum. D'accord. Laisse-moi te briefer sur notre activité ici : nous testons les effets et la force d'une méthamphétamine qui s'appelle le Jet.}
 {346}{}{Je vois. Et où en sont les recherches ?}
 {347}{}{Je crois que j'ai une idée. Je vais faire le reste des tests moi-même.}
 {355}{}{Pas très bien. Notre programme est très juste et nous devrons bientôt purifier le procédé de fabrication du Jet.}
@@ -96,7 +96,7 @@
 {436}{}{Alors si tu veux, je passe te chercher après le boulot. Je te force pas... On ira dîner, c'est tout, et on fera un brin de causette. On dirait que tu as besoin de penser à autre chose que le boulot. Il a l'air d'y avoir beaucoup de travail pour toi.}
 {437}{}{Bon, j'ai essayé. Merci quand même.}
 {445}{}{Oh, je suis pas terriblement occupée, mais assez. Les expériences, c'est la routine, et de temps en temps, un esclave pète les plombs.}
-{446}{}{Ca ne te pose pas de problème éthique d'injecter sciemment des méta amphétamines expérimentales sur des humains réduits à l'esclavage ?}
+{446}{}{Ca ne te pose pas de problème éthique d'injecter sciemment des méthamphétamines expérimentales sur des humains réduits à l'esclavage ?}
 {447}{}{Ca a l'air dangereux. Ca t'arrive de te faire mal ? Le taux de mortalité est-il important ?}
 {448}{}{Des expériences de stupéfiants ? Comment ça se passe ?}
 {449}{}{Ca m'a l'air intéressant, mais je dois partir... Heu, je reviendrai.}

@@ -100,11 +100,11 @@
 {5001}{}{This is a reserved item. DO NOT USE.}
 {5100}{}{Dynamit}
 {5101}{}{Vysoce výbušný mix nitroglycerinu s hlinkou. Včetně časovače.}
-{5200}{}{Geigerův počítač}
+{5200}{inactive_item}{Geigerův počítač}
 {5201}{}{Geiger-Müllerův detektor radioaktivních částic. Model Wattz Electronics C-Radz. Detekuje přítomnost a množství radioaktivních částic.}
 {5300}{}{Mentats}
 {5301}{}{Krabička s drogou pozměňujících mozkové procesy. Zlepšuje paměť a urychluje veškeré nervové procesy. Vysoce návykové.}
-{5400}{}{Mizík}
+{5400}{inactive_item}{Mizík}
 {5401}{}{Osobní zneviditelňovací zařízení RobCo Mizík 3001. Generuje modulující pole, které přenáší odražené světlo z jedné strany objektu na druhou. Je zapnutý.}
 {5500}{}{Vodní čip}
 {5501}{}{Vodní čip firmy Vault-Tec. Obvykle bývá zabalen po pěti v jedné krabici.}
@@ -114,7 +114,7 @@
 {5701}{}{Miniaturní mikrofon a vysílač.}
 {5800}{}{Holopáska}
 {5801}{}{Páska Wattz Electronics Holodisc. Je v opravdu špatném stavu.}
-{5900}{}{Detektor pohybu}
+{5900}{inactive_item}{Detektor pohybu}
 {5901}{}{Detektor pohybu model Wattz Electronics C-U. Detekuje jakýkoliv pohyb biologického původu v okruhu několika metrů. Máš-li jej ve svém inventáři, vyhneš se častěji náhodným setkáním (+20% ke schopnosti Přežití v pustině).}
 {6000}{}{Knihovna}
 {6001}{}{Dřevěná knihovna.}
@@ -154,7 +154,7 @@
 {7701}{}{Wattz Electronics mikromanipulační elektronický paklíč. Pro odblokování elektronických zámků a bezpečnostních systémů.}
 {7800}{}{Rozmazaný obraz}
 {7801}{}{Očividně velmi starý obraz nějakého zpěváka. Rám je stále v dobrém stavu.}
-{7900}{}{Světlice}
+{7900}{inactive_item}{Světlice}
 {7901}{}{Světlice. Na krátkou dobu vytvoří intenzivní světlo. Papír je trochu opotřebovaný, ale jinak je v dobrém stavu. Aktivuje se pootočením horní části.}
 {8000}{}{Příručka první pomoci}
 {8001}{}{Skripta popisující zásady první pomoci včetně praktických ukázek.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Balíčky semen. Na štítku stojí, že jde o geneticky upravená kukuřičná semena imunní proti nákazám a napadení hmyzem.}
 {56200}{}{Sprej proti rostlinám}
 {56201}{}{Sprej naplněný látkou, která zabíjí různé druhy rostlin.}
-{56300}{}{Dálkově řízený dynamit}
+{56300}{inactive_item}{Dálkově řízený dynamit}
 {56301}{}{Na rozdíl od dynamitů s časovačem lze tento odpálit na dálku.}
 {56400}{}{Detonátor}
 {56401}{}{Odpalovací zařízení dynamitu.}

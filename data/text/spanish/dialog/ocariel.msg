@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{De acuerdo.}
 {127}{}{¿Qué quieres saber?}
-{128}{}{¿Tú prisionero?}
+{128}{female_addressee}{¿Tú prisionera?}
 {129}{}{¿Garras tratan bien?}
 {130}{}{¿Quieres irte?}
 {131}{}{¿Y por qué triste?}
 {132}{}{¿Cómo llegaste aquí?}
 {133}{}{Tengo que ir ahora yo.}
-{134}{}{¿Eres prisionero aquí?}
+{134}{female_addressee}{¿Eres prisionera aquí?}
 {135}{}{¿Los sanguinarios te tratan bien?}
 {136}{}{¿Te gustaría abandonar el Refugio?}
 {137}{}{Entonces dime, Ariel: ¿Por qué estás tan triste?}

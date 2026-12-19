@@ -208,7 +208,7 @@ Advertencia! Ascendente a CIN el centro de Pekín servidor no esté disponible. 
 {346}{}{::volver::}
 {350}{}{De: Bioquímica De Guerra De La División De
  Brote de la epidemia en la Unión Soviética amenaza norte de protectorados de la república popular china. BioChem
- WD asesora de cuarentena andisolation en peligro de extinción territorios. Potencial lugar de la reubicación de los insurgentes, terroristas
+ WD recomienda poner en cuarentena y aislar los territorios amenazados. Potencial lugar de la reubicación de los insurgentes, terroristas
  y a los indeseables y área de aprovechamiento de nuevas cepas de armas biológicas. Plan presentado a las Partes para su aprobación.}
 {351}{}{::volver::}
 {360}{}{De: Alaska Frente A Comandante, El General De Urdimbre

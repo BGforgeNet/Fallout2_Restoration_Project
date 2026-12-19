@@ -7,17 +7,17 @@
 {106}{}{Non puoi usare armi a due mani con un braccio ferito.}
 {107}{}{Non sei abbastanza forte da poter usare bene quest'arma.}
 {108}{}{ e }
-{200}{}{svenuto}
-{201}{}{abbattuto}
+{200}{male_pc}{svenuto}
+{201}{male_pc}{abbattuto}
 {202}{}{la tua gamba sx e' ferita}
 {203}{}{la tua gamba dx e' ferita}
 {204}{}{il tuo braccio sx e' ferito}
 {205}{}{il tuo braccio dx e' ferito}
-{206}{}{accecato}
+{206}{male_pc}{accecato}
 {207}{}{sei stato ucciso}
-{208}{}{colpito}
+{208}{male_pc}{colpito}
 {209}{}{critica}
-{210}{}{incendiato}
+{210}{male_pc}{incendiato}
 {211}{}{hai visto perforare la tua armatura}
 {212}{}{la tua arma e' esplosa}
 {213}{}{hai distrutto la tua arma}
@@ -25,11 +25,11 @@
 {215}{}{hai perso il prossimo turno}
 {216}{}{ti sei colpito}
 {217}{}{hai perso il resto delle munizioni}
-{218}{}{ha fatto cilecca}
+{218}{male_pc}{hai fatto cilecca}
 {219}{}{ti sei fatto male da solo}
-{220}{}{ha colpito alla cieca}
-{221}{}{ha ferito un arto a caso}
-{222}{}{e' stato colpito dai frammenti}
+{220}{male_pc}{hai colpito alla cieca}
+{221}{male_pc}{hai ferito un arto a caso}
+{222}{male_pc}{sei stato colpito dai frammenti}
 {250}{female_pc}{svenuta}
 {251}{female_pc}{abbattuta}
 {252}{female_pc}{la tua gamba sx e' ferita}
@@ -40,7 +40,7 @@
 {257}{female_pc}{sei stata uccisa}
 {258}{female_pc}{colpita}
 {259}{}{critica}
-{260}{}{incendiato}
+{260}{female_pc}{incendiata}
 {261}{female_pc}{hai visto perforare la tua armatura}
 {262}{female_pc}{la tua arma e' esplosa}
 {263}{female_pc}{hai distrutto la tua arma}
@@ -86,7 +86,7 @@
 {407}{female_npc}{e' stata uccisa}
 {408}{female_npc}{colpita}
 {409}{}{critica}
-{410}{}{incendiato}
+{410}{female_npc}{incendiata}
 {411}{}{ha visto perforata la sua armatura}
 {412}{}{la sua arma e' esplosa}
 {413}{}{ha distrutto la sua arma}
@@ -104,8 +104,8 @@
 {511}{}{%s hai subito un colpo critico %s per %d punti vita}
 {512}{}{%s sei stato colpito %s per %d punti vita}
 {513}{}{%s sei stato colpito per %d punti vita}
-{514}{}{%s ha mancato miseramente il bersaglio}
-{515}{}{%s ha mancato il bersaglio}
+{514}{male_pc}{%s hai mancato miseramente il bersaglio}
+{515}{male_pc}{%s hai mancato il bersaglio}
 {520}{}{%s hai subito un colpo critico per %d punti vita}
 {521}{}{%s hai subito un colpo critico %s per 1 punto vita}
 {522}{}{%s sei stato colpito %s per 1 punto vita}
@@ -115,8 +115,8 @@
 {526}{}{%s sei stato colpito %s senza danni}
 {527}{}{%s sei stato colpito senza danni}
 {528}{}{%s hai subito un colpo critico senza danni}
-{533}{}{%s ha mancato miseramente il bersaglio e si e' causato un danno di 1 punto vita}
-{534}{}{%s ha mancato miseramente il bersaglio e si e' causato un danno di %d punti vita}
+{533}{male_pc}{%s hai mancato miseramente il bersaglio e ti sei causato un danno di 1 punto vita}
+{534}{male_pc}{%s hai mancato miseramente il bersaglio e ti sei causato un danno di %d punti vita}
 {556}{}{Tu}
 {559}{female_pc}{Oops! %s sei stata colpita al posto di %s!}
 {561}{female_pc}{%s hai subito un colpo critico %s per %d punti vita}
@@ -220,8 +220,8 @@
 {1191}{}{alla zampa ant. sx}
 {1192}{}{alla zampa ant. dx}
 {1193}{}{al corpo}
-{1194}{}{alla gamba dx}
-{1195}{}{alla gamba sx}
+{1194}{hind_leg}{alla zampa post. dx}
+{1195}{hind_leg}{alla zampa post. sx}
 {1196}{}{agli occhi}
 {1197}{}{all'inguine}
 {1198}{}{non mirato}
@@ -256,8 +256,8 @@
 {1241}{}{alla zampa ant. sx}
 {1242}{}{alla zampa ant. dx}
 {1243}{}{al corpo}
-{1244}{}{alla gamba dx}
-{1245}{}{alla gamba sx}
+{1244}{hind_leg}{alla zampa post. dx}
+{1245}{hind_leg}{alla zampa post. sx}
 {1246}{}{agli occhi}
 {1247}{}{all'inguine}
 {1248}{}{non mirato}
@@ -265,8 +265,8 @@
 {1251}{}{al braccio sx}
 {1252}{}{al braccio dx}
 {1253}{}{al corpo}
-{1254}{}{alla gamba dx}
-{1255}{}{alla gamba sx}
+{1254}{creature_leg}{alla gamba dx}
+{1255}{creature_leg}{alla gamba sx}
 {1256}{}{agli occhi}
 {1257}{}{all'inguine}
 {1258}{}{non mirato}
@@ -346,8 +346,8 @@
 {1551}{}{alla zampa ant. sx}
 {1552}{}{alla zampa ant. dx}
 {1553}{}{al corpo}
-{1554}{}{alla gamba dx}
-{1555}{}{alla gamba sx}
+{1554}{hind_leg}{alla zampa post. dx}
+{1555}{hind_leg}{alla zampa post. sx}
 {1556}{}{agli occhi}
 {1557}{}{all'inguine}
 {1558}{}{non mirato}
@@ -736,7 +736,7 @@
 {6402}{}{. La violenza del colpo le taglia un po' di fronde}
 {6403}{}{. Il colpo danneggia il dotto clorofilliano}
 {6404}{}{. Il contraccolpo fa volare via il polline}
-{6405}{}{, quasi ribaltandola}
+{6405}{spore_plant}{, quasi ribaltandola}
 {6406}{}{. Il colpo danneggia alcuni dei suoi rami}
 {6500}{}{. Avrai un bel mal di testa domani, se vivrai abbastanza a lungo}
 {6501}{}{. La tua armatura non fornisce protezione contro questo colpo ben mirato}

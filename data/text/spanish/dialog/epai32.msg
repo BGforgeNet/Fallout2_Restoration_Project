@@ -34,7 +34,7 @@
  hecho en la planta como forma de vida conocida como una de esporas de plantas y algunos animales-como las criaturas conocidas como los Centauros, los Volantes, y Radscorpions.}
 {241}{}{Leer acerca de los planta de experimentos.}
 {242}{}{Leer acerca de las Esporas de las Plantas.}
-{243}{}{Leer acerca de Centuars y los Flotadores.}
+{243}{}{Leer sobre los Centauros y los Flotadores.}
 {244}{}{Leer acerca de Radscorpions.}
 {250}{}{Varios experimentos se han realizado a crecer la nueva vida de la planta. Varios de estos intentos han tenido éxito
  y ahora puede ser visto crecer en un estado saludable en el arboretum. Los tanques de almacenamiento en la actualidad indican que las muestras de semillas están todavía disponibles para realizar más pruebas.}

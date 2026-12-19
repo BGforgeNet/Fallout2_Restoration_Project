@@ -17,7 +17,7 @@
 {116}{}{PUNTI PERSONAGGIO}
 {117}{}{ABILITA'}
 {118}{}{Devi usare tutti i punti personaggio}
-{119}{}{prima di iniziare il gioco!}
+{119}{character_points}{prima di iniziare il gioco!}
 {120}{}{Punti personaggio}
 {121}{}{Ammontare di punti personaggio gratuiti che possono essere aggiunti a una delle tue caratteristiche di base.}
 {122}{}{Prossimo Livello}
@@ -38,10 +38,10 @@
 {137}{}{Base:}
 {138}{}{"SCELTE"}
 {139}{}{TRATTI OPZIONALI}
-{140}{}{Hai gia' un massimo di}
+{140}{tag_skills}{Hai gia' un massimo di}
 {141}{}{tre "Scelte"!}
 {142}{}{Devi selezionare tutte le "Scelte"}
-{143}{}{prima di iniziare il gioco!}
+{143}{tag_skills}{prima di iniziare il gioco!}
 {144}{}{"Scelte"}
 {145}{}{Le "Scelte" sono abilita' nelle quali il tuo personaggio si specializza. Ogni abilita' "Scelta" prende un bonus +20% e aumenta al doppio della velocita'. Devi selezionare tre "Scelte".}
 {146}{}{Tratti Opzionali}

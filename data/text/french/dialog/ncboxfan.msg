@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{J'ai entendu dire que }
 {254}{}{Homondieu ! }
-{255}{}{Frappe-moi ! Frappe-moi ! Je veux pouvoir dire à mes enfants que tu m'as frappée !}
+{255}{male_speaker}{Frappe-moi ! Frappe-moi ! Je veux pouvoir dire à mes enfants que tu m'as frappé !}
 {256}{}{Tu es le meilleur, }
 {257}{}{Tue le, }
 {258}{}{Tu es le meilleur, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{J'ai un peu de ta sueur dans un bocal à la maison.}
 {352}{}{Homondieu ! }
-{353}{}{Frappe-moi ! Frappe-moi ! Je veux pouvoir dire à mes enfants que tu m'as frappée !}
+{353}{male_speaker}{Frappe-moi ! Frappe-moi ! Je veux pouvoir dire à mes enfants que tu m'as frappé !}
 {354}{}{Tu es le meilleur }
 {355}{}{Tu es le meilleur, }
 {356}{}{Chopes-les, }

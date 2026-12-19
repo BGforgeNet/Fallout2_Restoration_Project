@@ -78,7 +78,7 @@
 {177}{}{It's late and we're closed. Come back in the morning.}
 {200}{}{Good work. One more thing though. You're a slaver, right? How 'bout you lend a hand and wipe out those safe houses for me. I could
  pay you for the job - say $1000.}
-{201}{}{Good work. One more thing though. You look like a mean sonuvabith. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
+{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
 {202}{}{Được thôi.}
 {203}{}{Not interested.}
 {204}{}{Excellent. Here, let me mark these coordinates on your map thingy. Report back when you're done.}

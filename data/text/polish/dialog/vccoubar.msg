@@ -1,6 +1,6 @@
-{100}{}{Widzisz kelnera.}
+{100}{}{Widzisz barmana.}
 {101}{}{Widzisz wysokiego mężczyznę w eleganckim ubraniu. Patrzy przed siebie i zdaje się nie zwracać najmniejszej uwagi na klientów baru.}
-{102}{}{Widzisz kelnera.}
+{102}{}{Widzisz barmana.}
 {103}{}{Widzisz człowieka o kamiennej twarzy. Nawet jeśli cię zauważył, to nie daje tego po sobie poznać.}
 {104}{}{Napijesz się czegoś, bohaterze?}
 {105}{}{Witaj, bohaterze. Proszę, usiądź sobie przy barze.}

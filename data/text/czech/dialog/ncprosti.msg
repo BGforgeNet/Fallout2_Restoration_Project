@@ -137,7 +137,7 @@
 {311}{}{Chceš si zaskotačit?}
 {312}{}{Dokud se nepomiluješ v New Renu, nevíš, co je to láska, otrokáři.}
 {313}{}{Ale jistěže budu tvoje "společnice"... za pár babek.}
-{314}{}{Zdá se, že do města přišel cizinec...}
+{314}{}{Zdá se, že máme ve městě dalšího cizince...}
 {315}{}{Chceš si zalítat, otrokáři?}
 {316}{}{Chceš si zahrát na otrokáře a otrokyni?}
 {317}{}{Pěknej klacek.}

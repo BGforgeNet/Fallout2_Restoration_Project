@@ -17,7 +17,7 @@
 {214}{}{Ty ne máma... mami? Mamiii...?! Mami! Já jít hledat máma.}
 {215}{}{Kdo jsi?}
 {216}{}{Koukám, že si tu tak broukáte, madam, tak si říkám, že se zastavím na kus řeči. Dneska máme ale překrásné počasí, že?}
-{217}{}{Promiň. Hledám někoho jiného.}
+{217}{female_addressee}{Promiň. Hledám někoho jiného.}
 {220}{}{(Vypadá zmateně a poté si tě měří od hlavy k patě.) }
 {222}{}{(Zaloví ve svých šatech, vytáhne nějaké věci a vtiskne ti je do dlaně.) Tady máte. Vezměte si to.}
 {223}{}{Dík.}

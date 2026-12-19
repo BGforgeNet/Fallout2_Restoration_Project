@@ -360,7 +360,7 @@
 {1359}{}{Tiens, prends-ça !}
 {1360}{}{Tous ces os qui craquent... J'adore !}
 {1361}{}{J't'aurai, même si je dois ramper !}
-{1362}{}{Tu m'as cassé un bras mais je vais te tordre le cou !}
+{1362}{}{Tu m'as cassé une jambe, mais je vais te tordre le cou !}
 {1363}{}{Hé, j'sens plus ma jambe !}
 {1364}{}{C'est pas le fait de boiter qui va m'arrêter.}
 {1365}{}{Tu m'as déchiré la jambe, charogne !}
@@ -370,7 +370,7 @@
 {1369}{}{Tu parles d'un bolide.}
 {1370}{}{Tous ces os qui craquent... J'adore !}
 {1371}{}{Il me reste encore une jambe.}
-{1372}{}{Tu m'as cassé un bras mais je vais te tordre le cou !}
+{1372}{}{Tu m'as cassé une jambe, mais je vais te tordre le cou !}
 {1373}{}{La danse, ça n'a jamais été mon fort de toute façon.}
 {1374}{}{Bon, je ne serai jamais une pop-star.}
 {1375}{}{Ca va te coûter tes *deux* jambes !}

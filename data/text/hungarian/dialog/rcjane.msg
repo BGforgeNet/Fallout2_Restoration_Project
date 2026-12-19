@@ -150,7 +150,7 @@
 {318}{}{Ben}
 {320}{}{Féllábú}
 {321}{}{Aprító}
-{322}{}{Hasfelmetsző}
+{322}{nickname}{Hasfelmetsző}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

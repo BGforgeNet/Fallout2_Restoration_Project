@@ -84,7 +84,7 @@
 {1009}{}{Okay, tesorino, ma dobbiamo proprio fermarci all'armatura?}
 {1010}{}{Le armi affilate come i coltelli mi eccitano, ma posso usare anche mitragliette, in caso d'emergenza. Solo non aspettarti che riesca a colpire qualcosa.}
 {1020}{}{Dobbiamo discutere della distanza tra noi due.}
-{1100}{}{Sono completamente guarito e pronto a partire.}
+{1100}{}{Sono completamente guarita e pronta a partire.}
 {1200}{}{Non mi rimangono che pochi graffi.}
 {1300}{}{Beh, sono quasi a posto -- ma delle cure aggiuntive non mi farebbero male.}
 {1400}{}{Mi sono curato meglio che potevo, ma sono ancora messo piuttosto male.}

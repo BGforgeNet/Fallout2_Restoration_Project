@@ -113,26 +113,26 @@
 {331}{}{Désolé, m'dame. Tu auras plus de chances la prochaine fois.}
 {332}{}{Désolé. Tu auras plus de chances la prochaine fois.}
 {333}{}{Tu as $[C]. Tu continues à jouer ?}
-{334}{}{Ca c'est une bonne journée.}
-{335}{}{Ca c'est une bonne soirée.}
+{334}{}{Ça suffit pour aujourd'hui.}
+{335}{}{Ça suffit pour ce soir.}
 {340}{}{Gagné ! Bien joué, m'sieur !}
 {341}{}{Gagné ! Bien joué, m'dame !}
 {342}{}{Gagné !}
 {343}{}{Tu as $[C]. Tu continues à jouer ?}
-{344}{}{Ca c'est une bonne journée.}
-{345}{}{Ca c'est une bonne soirée.}
+{344}{}{Ça suffit pour aujourd'hui.}
+{345}{}{Ça suffit pour ce soir.}
 {350}{}{Gagné ! Tu as doublé ta mise ! Bien joué, m'sieur !}
 {351}{}{Gagné ! Tu as doublé ta mise ! Bien joué, m'dame !}
 {352}{}{Gagné ! Tu as doublé ta mise !}
 {353}{}{Tu as $[C]. Tu continues à jouer ?}
-{354}{}{Ca c'est une bonne journée.}
-{355}{}{Ca c'est une bonne soirée.}
+{354}{}{Ça suffit pour aujourd'hui.}
+{355}{}{Ça suffit pour ce soir.}
 {360}{}{Gagné ! Tu as triplé ta mise ! La chance est au rendez-vous ce soir ! Bien joué, m'dame !}
 {361}{}{Gagné ! Vous avez triplé votre mise ! La chance est avec vous ce soir ! Bien joué m'dame !}
 {362}{}{Gagné ! Tu as triplé ta mise !}
 {363}{}{Tu as $[C]. Tu continues à jouer ?}
-{364}{}{Ca c'est une bonne journée.}
-{365}{}{Ca c'est une bonne soirée.}
+{364}{}{Ça suffit pour aujourd'hui.}
+{365}{}{Ça suffit pour ce soir.}
 {370}{}{Que veux-tu maintenant ? Tu es là pour me faire perdre mon temps, ou vas-tu miser quelque chose ?}
 {371}{}{Je serais celle que tu VEUX que je sois, mon coeur. Maintenant, tu places ta mise ?}
 {372}{}{Je serais celle que tu VEUX que je sois, ma belle. Maintenant, tu places ta mise ?}

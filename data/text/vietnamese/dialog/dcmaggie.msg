@@ -46,7 +46,7 @@
 {193}{}{Gotta go.}
 {194}{}{Here's the drink. Anything else?}
 {195}{}{Question?}
-{196}{}{Yeha, how about you and I...}
+{196}{}{Yeah, how about you and I...}
 {197}{}{Không hề.}
 {198}{}{Hey, you don't enough cash for this drink. You're poorer than even these sops!}
 {199}{}{Sorry.}

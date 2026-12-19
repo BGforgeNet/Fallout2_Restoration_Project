@@ -41,7 +41,7 @@
 {321}{}{No... jestli je to pravda, tak je to hrozné. Ale proč si vybrali jako testovací subjekt zrovna tebe?}
 {322}{}{Tak to fakt nasere. Ale stejně je to už minulost. Ti debilní vědci jsou už dávno po smrti, takže si s tebou už nebudou moct hrát. Pojď se mnou a vypadneme odsud.}
 {330}{}{Hehe, v tom je právě ten vtip. Ve skutečnosti jsem *já* přišel za *nimi*. Odpověděl jsem na vyvěšenou reklamu, na který bylo napsaný, že zaplatěj pěknej balík za zdravý testovací jedince. Potřeboval jsem prachy a, no, ukázalo se, že to byla největší chyba mýho života. Ani nevím, jak popsat všechna ta muka, co mi prováděli. (V očích se mu objeví slzy. Zhluboka si povzdechne a utře si je.) Ale díky tobě, kámo, jsem se tý noční můry konečně zbavil.}
-{331}{}{No, jsem ráda, že jsem pomohla... snad.}
+{331}{male_pc}{No, jsem rád, že jsem pomohl... snad.}
 {332}{}{Tvoje noční můry teprve začnou, kreténe, protože tohle ti nežeru.}
 {340}{}{Tak jak, kámo? Budou z nás parťáci? Nejenže si se mnou budeš připadat víc v pohodě, ale ještě se umím docela i prát. Kurňa, poradil bych si sám, ale nemám ani tušení, co za sráče na mě venku číhá. Klidně by se mohlo stát, že se půjdu vychcat k prvnímu stromu, ten otevře tlamu a ukousne mi ptáka.}
 {341}{}{Tak dobře, můžeš jít se mnou, ale budu si na tebe dávat pozor. Jestli tě jenom napadne nějaká blbost, tak tě sejmu.}

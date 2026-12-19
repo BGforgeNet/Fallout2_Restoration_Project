@@ -67,7 +67,7 @@
  para lutar (clube) se eu precisar. Papai me pegou para atirar uma vez, mas eu fiquei
  assustado e quase atirei nele por acidente.}
 {1020}{}{Eu preciso relaxar um pouco, Davin.}
-{1100}{}{Estou completamente curado e pronto para ir.}
+{1100}{male_speaker}{Estou completamente curado e pronto para ir.}
 {1200}{}{Arduamente, mais do que um arranhão deixado em mim.}
 {1300}{}{Bem, estou mais do que curado, mas eu posso usar mais cura quando tivermos uma chance.}
 {1400}{}{Eu curei a mim mesmo como pude, mas ainda estou um pouco ferido.}

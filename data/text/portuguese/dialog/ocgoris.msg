@@ -28,7 +28,7 @@
 {121}{}{Além disso, eu não poderia recusar um amigo de Gruthar.}
 {122}{}{O que você gostaria de saber?}
 {123}{}{O que faz aqui?}
-{124}{}{Você é prisioneira aqui?}
+{124}{}{Você é prisioneiro aqui?}
 {125}{}{A Quanto tempo você esta aqui?}
 {126}{}{O que você pode me dizer sobre os deathclaws que estão por aqui?}
 {127}{}{Você sabe o que aconteceu com as pessoas que moravam aqui na Vault?}

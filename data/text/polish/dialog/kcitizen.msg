@@ -1,5 +1,5 @@
-{100}{}{Widzisz jednego z mieszkańców Klamath.}
-{101}{}{Widzisz jednego z mieszkańców Klamath.}
+{100}{male_npc}{Widzisz jednego z mieszkańców Klamath.}
+{101}{}{Widzisz jedną z mieszkanek Klamath.}
 {150}{}{Dlaczego nie wrócisz do swego plemienia?}
 {151}{}{Dam ci kilka pięknych paciorków, jeśli zostawisz mnie w spokoju.}
 {152}{}{Miły dzikus, dobry dzikus, nie krzywdź mnie!}

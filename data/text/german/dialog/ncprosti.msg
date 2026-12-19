@@ -137,7 +137,7 @@
 {311}{}{Möchtest du tanzen?}
 {312}{}{Sklavenhändler, du hattest noch nie richtig Sex, wenn du noch keinen Reno Sex hattest.}
 {313}{}{Natürlich leiste ich dir Gesellschaft, für ein paar Chips natürlich.}
-{314}{}{Ein neuer in der Stadt, sieht wie ein...}
+{314}{}{Ein neuer Fremder in der Stadt, sieht aus wie...}
 {315}{}{Willst du fliegen Sklavenhändler?}
 {316}{}{Willst du Meister und Sklave spielen?}
 {317}{}{Nette Gurke.}
@@ -516,7 +516,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Willst du die Paarungszeit der Deathclaws nachspielen?}
 {692}{}{Dieser Mann lässt meinen Geigerzähler durchbrennen.}
-{693}{}{Wenn ich nachher noch mit dir reden soll kostet das extra..}
+{693}{}{Wenn ich hinterher mit dir reden soll, kostet's extra.}
 {694}{}{Kann ich dir irgendwie helfen Fremder?}
 {695}{}{Du weißt nicht was Liebe ist, bis du die Liebe in Reno kennenlernst.}
 {696}{}{Ich habe endlich das gepolsterte Kopfteil installiert.}

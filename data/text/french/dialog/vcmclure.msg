@@ -14,7 +14,7 @@
 {113}{}{Bonjour, citoyen. Puis-je t'être utile ??}
 {114}{}{Oui ? Tu voulais autre chose ?}
 {115}{}{Peur Nouël ?}
-{116}{}{Dégage !}
+{116}{}{[S'en aller en traînant les pieds]}
 {117}{}{Puis-je te poser quelques questions ?}
 {118}{}{Qui es-tu ?}
 {119}{}{Je me balade, merci. Bonne journée.}

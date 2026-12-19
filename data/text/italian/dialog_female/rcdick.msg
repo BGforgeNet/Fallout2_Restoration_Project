@@ -106,7 +106,7 @@
 {204}{}{Ascorti e' il sindaco di Redding. Ma non so dove sia finito. E' da un po' che non lo vedo in giro.}
 {205}{}{Lascia che ti chieda qualcos'altro.}
 {206}{}{Oh, okay. Beh, continua pure la tua storia, allora.}
-{207}{}{Credo di averti ascoltato abbastanza. Ci vediamo.}
+{207}{male_addressee}{Credo di averti ascoltato abbastanza. Ci vediamo.}
 {208}{}{Il Jet e' solo una cosettina che ci arriva da New Reno. Ne prendo solo un po'. Cosi', tanto per rilassarmi.}
 {209}{}{Lascia che ti chieda qualcos'altro.}
 {210}{}{Interessante. Grazie e arrivederci.}

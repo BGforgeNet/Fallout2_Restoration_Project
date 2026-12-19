@@ -18,7 +18,7 @@
 {117}{}{Comment toi arriver ici ?}
 {118}{}{Pourquoi toi soucier sécurité ?}
 {119}{}{Merci. Moi partir.}
-{120}{}{Es-tu retenu prisonnier ici ?}
+{120}{female_addressee}{Es-tu retenue prisonnière ici ?}
 {121}{}{Peux-tu t'en aller quand tu le veux ?}
 {122}{}{Que peux-tu me dire sur les Griffemorts ?}
 {123}{}{Comment as-tu atterri ici ?}

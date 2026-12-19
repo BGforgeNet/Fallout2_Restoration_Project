@@ -53,7 +53,7 @@
 {327}{}{Bender}
 {328}{}{Grocer}
 {329}{}{Snake Eyes}
-{330}{}{Wolf}
+{330}{nickname}{Wolf}
 {331}{}{Hatchetman}
 {332}{}{Smiley}
 {333}{}{Fats}
@@ -93,7 +93,7 @@
 {367}{}{Lucky}
 {368}{}{Saint}
 {369}{}{Numbers}
-{370}{}{Mantis}
+{370}{nickname}{Mantis}
 {371}{}{Scorpio}
 {372}{}{Fat Man}
 {373}{}{Sam}
@@ -112,7 +112,7 @@
 {386}{}{Mickey}
 {387}{}{Drifter}
 {388}{}{Giuseppe}
-{389}{}{Butcher}
+{389}{nickname}{Butcher}
 {390}{}{Red}
 {391}{}{Ruby}
 {392}{}{X}
@@ -137,13 +137,13 @@
 {414}{}{Duke}
 {415}{}{Machoman}
 {416}{}{Iron Maiden}
-{417}{}{Ripper}
+{417}{nickname}{Ripper}
 {418}{}{Valkyrie}
 {419}{}{Hook}
 {420}{}{Sidewinder}
 {421}{}{Bad Grrrl}
 {422}{}{Rockjaw}
-{423}{}{Stonewall}
+{423}{nickname}{Stonewall}
 {424}{}{Chainsaw}
 {425}{}{Helen Wheels}
 {426}{}{Tommy Gunn}
@@ -186,9 +186,9 @@
 {463}{}{Alley Cat}
 {464}{}{Bad Mojo}
 {465}{made_man_name}{Tank}
-{466}{}{Bruiser}
+{466}{nickname}{Bruiser}
 {467}{}{Mynx}
-{468}{}{Scorpion}
+{468}{nickname}{Scorpion}
 {469}{}{Punchy}
 {470}{}{Cheetah}
 {471}{}{Verdict}
@@ -314,7 +314,7 @@
 {702}{}{"Steel" Mark Torrance}
 {703}{}{Xander "the Sure Thing" Holyland}
 {704}{}{Spider}
-{705}{}{Slim}
+{705}{nickname}{Slim}
 {706}{}{Sweet Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

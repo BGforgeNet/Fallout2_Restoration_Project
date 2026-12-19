@@ -18,7 +18,7 @@
 #  The following lines are for describing the NPC when      #
 #  glanced and and examined.                                #
 #############################################################
-{100}{}{You see one of Klamath's citizens.}
+{100}{male_npc}{You see one of Klamath's citizens.}
 {101}{}{You see one of Klamath's citizens.}
 
 #############################################################

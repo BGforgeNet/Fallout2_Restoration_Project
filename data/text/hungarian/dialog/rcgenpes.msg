@@ -24,12 +24,12 @@
 {123}{}{Itt egy férfi, kezében hűs itallal.}
 {124}{}{Ez a férfi éppen sört rendel.}
 {125}{}{Ez a fickó már túl sokat ivott.}
-{126}{}{Egy részeges fickót látsz.}
+{126}{male_npc}{Egy részeges fickót látsz.}
 {127}{}{Ez az úriember nagyon boldognak tűnik.}
 {128}{}{Itt egy nő, kezében hűs itallal.}
 {129}{}{Ez a nő éppen sört rendel.}
 {130}{}{Ez a csaj már túl sokat ivott.}
-{131}{}{Egy részeges fickót látsz.}
+{131}{}{Egy részeg nőt látsz.}
 {132}{}{Ez a nő eléggé kapatosnak tűnik.}
 {133}{}{Helló, idegen!}
 {134}{}{Szia.}

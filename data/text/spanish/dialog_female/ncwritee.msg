@@ -35,7 +35,7 @@
 {241}{}{Maldito calor, ¿verdad,}
 {242}{}{Saludos, }
 {245}{}{¡Es una de los hombres de }
-{250}{}{¡Es una de los hombres de }
+{250}{female_pc}{¡Es una de los hombres de }
 {255}{}{¡Es una de los hombres de }
 {260}{}{¡Lárgate, antes de que te llenemos de agujeros!}
 {261}{}{¡Lárgate! Tú y tu Familia no sois bien recibidos aquí!}

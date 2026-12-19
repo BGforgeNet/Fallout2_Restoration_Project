@@ -33,8 +33,8 @@
 {281}{}{I see. Well, thanks for your time.}
 {290}{}{Not a problem. Do stop by again. Maybe then you'll be hungry.}
 {291}{}{I doubt it. Bye.}
-{300}{}{I knew you you'd be back. They always are. So, do you want any toast now?}
-{301}{}{I knew you you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
+{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
+{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
 {302}{}{Not right now. I need to ask you something.}
 {303}{}{Nope. I must be going.}
 {310}{}{Sure, what would you like to know? I hope it's about toast.}

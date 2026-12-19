@@ -1,6 +1,6 @@
 {100}{}{Bạn thấy một con bò brahmin nuôi bình thường.}
 {101}{}{The reason for brahmin having two heads is due to
- early exposure of radation to what used to be called a
+ early exposure of radiation to what used to be called a
  cow.}
 {102}{}{Bạn không thấy con bò brahmin có gì bất thường.}
 {103}{}{Bò brahmin không giỏi nói chuyện lắm.}

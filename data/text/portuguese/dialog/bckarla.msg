@@ -1,4 +1,4 @@
-{100}{}{Você vê um incursor dos Khan.}
+{100}{female_npc}{Você vê uma incursora dos Khan.}
 {101}{}{Você vê Karla, uma Khan.}
 {102}{}{Você vê uma mulher de aparência dura em armadura de metal. Ela seria linda, se não fosse pelas cicatrizes
   que desalinham o rosto dela.}

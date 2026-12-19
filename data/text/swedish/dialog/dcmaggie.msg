@@ -46,7 +46,7 @@
 {193}{}{Måste dra.}
 {194}{}{Här är drinken. Något annat?}
 {195}{}{Fråga?}
-{196}{}{Yeha, how about you and I...}
+{196}{}{Yeah, how about you and I...}
 {197}{}{Näpp.}
 {198}{}{Hey, you don't enough cash for this drink. You're poorer than even these sops!}
 {199}{}{Förlåt.}

@@ -1,7 +1,7 @@
 {100}{}{Vidíš místního štamgasta, který si tě zvědavě prohlíží.}
 {101}{}{Vidíš místního štamgasta pojídajícího nějaké jídlo.}
 {102}{}{Vidíš místního štamgasta popíjejícího džbánek piva.}
-{103}{}{Vidíš barmanku.}
+{103}{}{Vidíš návštěvníka baru.}
 {104}{}{Vidíš špinavého místního štamgasta. Nejspíš je to lovec kožešin.}
 {105}{}{Vidíš drsně vypadajícího muže. Pravděpodobně je to lovec kožešin.}
 {106}{}{Vidíš staršího muže. Nejspíš to bude lovec kožešin nebo farmář.}

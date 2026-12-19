@@ -20,7 +20,7 @@
 {117}{}{Wie du kommen her?}
 {118}{}{Warum du sorgen über Sicherheit?}
 {119}{}{Danke. Ich gehn.}
-{120}{}{Bist du ein Gefangener?}
+{120}{female_addressee}{Bist du eine Gefangene?}
 {121}{}{Kannst du jederzeit gehn?}
 {122}{}{Was kannst du mir über die Deathclaws sagen?}
 {123}{}{Wie bist du hierher gekommen?}

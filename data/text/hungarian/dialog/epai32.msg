@@ -31,10 +31,10 @@
 {231}{}{Download information to a holodisk.}
 {232}{}{Vissza.}
 {240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
- done on the a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
+ done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
 {241}{}{Read about plant experiments.}
 {242}{}{Read about Spore Plants.}
-{243}{}{Read about Centuars and Floaters.}
+{243}{}{Olvasás a kentaurokról és a lebegőkről.}
 {244}{}{Read about Radscorpions.}
 {250}{}{Various experiments have been conducted to grow new plant life. Several of these attempts have been successful
  and can now be seen growing in a healthy state in the arboretum. Storage tanks currently indicate seed samples are still available for further testing.}

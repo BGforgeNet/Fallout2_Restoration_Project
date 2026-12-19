@@ -18,7 +18,7 @@
 {117}{}{Jak ci tu?}
 {118}{}{Czemu zmartwiać o bezpieczeństwo?}
 {119}{}{Dzięki. Moja iść.}
-{120}{}{Jesteś więźniem?}
+{120}{female_addressee}{Jesteś tu więźniarką?}
 {121}{}{Czy możesz odejść, kiedy tylko zechcesz?}
 {122}{}{Możesz mi opowiedzieć o szponach śmierci?}
 {123}{}{Jak się tu znalazłaś?}

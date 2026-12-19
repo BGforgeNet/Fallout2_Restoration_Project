@@ -13,7 +13,7 @@
 {253}{}{Grrrrrrrrrr!}
 {254}{}{[Shamble away]}
 {255}{}{Grrrrrrrrr! Grrr! Woof!}
-{256}{}{(The man wimpers and scurries away.)}
+{256}{}{(The man whimpers and scurries away.)}
 {257}{}{Hehe. Nice doggie...}
 {258}{}{Hehe. Me super doogie...}
 {300}{}{Vaú?}

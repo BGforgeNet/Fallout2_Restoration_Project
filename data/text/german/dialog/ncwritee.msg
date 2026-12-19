@@ -35,7 +35,7 @@
 {241}{}{Verdammt heiß, oder nicht,}
 {242}{}{Hallöchen, }
 {245}{}{Es ist einer der }
-{250}{}{Es ist einer der }
+{250}{female_pc}{Es ist eine von der }
 {255}{}{Es ist einer der }
 {260}{}{Verschwinde von hier, oder wir füllen dich mit Blei!}
 {261}{}{Hau ab! Du und deine Familie sind hier nicht willkommen!}

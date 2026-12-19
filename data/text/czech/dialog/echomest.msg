@@ -1,5 +1,5 @@
 {100}{}{Vidíš štíhlého, opáleného muže.}
-{101}{}{Vidíš farmářku.}
+{101}{male_npc}{Vidíš farmáře.}
 {102}{}{Všimneš si, že je opálený jako farmář.}
 {103}{}{Přišel jsi v pravou chvíli. Kdyby nebylo tebe... no, řekněme, že jsme vděční za to, že jsi přišel včas. Moc toho nemáme, ale přijmi toto prosím jako odměnu za tvou pomoc. (Něco ti podá.)}
 {104}{}{Díky.}

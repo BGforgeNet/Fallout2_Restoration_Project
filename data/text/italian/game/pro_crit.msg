@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{Eroina}
 {201}{}{}
-{300}{}{Abitante del Villaggio}
+{300}{male_npc}{Abitante del Villaggio}
 {400}{}{Abitante del Villaggio}
 {500}{}{Radscorpione}
 {501}{}{Un piccolo scorpione mutante.}
@@ -27,59 +27,59 @@
 {1601}{}{Una pianta carnivora.}
 {1700}{}{Schiava carina}
 {1800}{}{Schiavo affascinante}
-{1900}{}{Schiavo in salute}
+{1900}{female_npc}{Schiava in salute}
 {2000}{}{Schiavo in salute}
-{2100}{}{Schiavo forte}
+{2100}{female_npc}{Schiava forte}
 {2200}{}{Schiavo forte}
-{2300}{}{Schiavo da combattimento}
+{2300}{female_npc}{Schiava da combattimento}
 {2400}{}{Schiavo da combattimento}
-{2500}{}{Schiavo intelligente}
+{2500}{female_npc}{Schiava intelligente}
 {2600}{}{Schiavo intelligente}
-{2700}{}{Schiavo generico}
+{2700}{female_npc}{Schiava generica}
 {2800}{}{Schiavo generico}
 {2900}{}{Anna}
-{3000}{}{Criminale robusto}
-{3100}{}{Criminale robusto}
-{3200}{}{Criminale da mischia}
+{3000}{male_npc}{Criminale robusto}
+{3100}{}{Criminale robusta}
+{3200}{male_npc}{Criminale da mischia}
 {3300}{}{Criminale da mischia}
-{3400}{}{Criminale agile}
+{3400}{male_npc}{Criminale agile}
 {3500}{}{Criminale agile}
-{3600}{}{Criminale con pistola}
+{3600}{male_npc}{Criminale con pistola}
 {3700}{}{Criminale con pistola}
-{3800}{}{Criminale con grossa pistola}
+{3800}{male_npc}{Criminale con grossa pistola}
 {3900}{}{Criminale con grossa pistola}
-{4000}{}{Guardia robusta}
+{4000}{male_npc}{Guardia robusta}
 {4100}{}{Guardia robusta}
 {4200}{}{Guardia da mischia}
-{4300}{}{Guardia da mischia}
+{4300}{female_npc}{Guardia da mischia}
 {4400}{}{Guardia agile}
-{4500}{}{Guardia agile}
-{4600}{}{Guardia con pistola}
+{4500}{female_npc}{Guardia agile}
+{4600}{male_npc}{Guardia con pistola}
 {4700}{}{Guardia con pistola}
-{4800}{}{Guardia con grossa pistola}
+{4800}{male_npc}{Guardia con grossa pistola}
 {4900}{}{Guardia con grossa pistola}
 {5000}{}{Orfano}
 {5100}{}{Orfana}
 {5200}{}{Bambino}
 {5300}{}{Bambina}
-{5400}{}{Perdente}
+{5400}{male_npc}{Perdente}
 {5500}{}{Perdente}
-{5600}{}{Mercante Scarso}
-{5700}{}{Mercante Scarso}
-{5800}{}{Mercante nella Media}
+{5600}{male_npc}{Mercante Scarso}
+{5700}{}{Mercante Scarsa}
+{5800}{male_npc}{Mercante nella Media}
 {5900}{}{Mercante nella Media}
-{6000}{}{Maestro Mercante}
-{6100}{}{Maestro Mercante}
+{6000}{male_npc}{Maestro Mercante}
+{6100}{}{Maestra Mercante}
 {6200}{}{Vic}
-{6300}{}{Contadino Debole}
-{6400}{}{Contadino Debole}
-{6500}{}{Contadino nella Media}
-{6600}{}{Contadino nella Media}
-{6700}{}{Contadino Forte}
-{6800}{}{Contadino Forte}
+{6300}{male_npc}{Contadino Debole}
+{6400}{}{Contadina Debole}
+{6500}{male_npc}{Contadino nella Media}
+{6600}{}{Contadina nella Media}
+{6700}{male_npc}{Contadino Forte}
+{6800}{}{Contadina Forte}
 {6900}{}{Debole Guardia da Mischia}
-{7000}{}{Debole Guardia da Mischia}
-{7100}{}{Debole Guardia con Pistola}
+{7000}{female_npc}{Debole Guardia da Mischia}
+{7100}{male_npc}{Debole Guardia con Pistola}
 {7200}{}{Debole Guardia con Pistola}
 {7300}{}{Robot per le Riparazioni}
 {7400}{}{Robot per le Riparazioni vers. II}
@@ -105,7 +105,7 @@
 {9300}{}{Cittadina di Classe}
 {9400}{}{Cittadino di Classe}
 {9500}{}{Trapper}
-{9600}{}{Trapper}
+{9600}{female_npc}{Trapper}
 {9700}{}{Sulik}
 {9800}{}{Maida Buckner}
 {9900}{}{Torr}
@@ -155,8 +155,8 @@
 {13900}{}{Guardia da Mischia di NCR}
 {14000}{}{Guardia degli Schiavisti}
 {14100}{}{Caposquadra degli Schiavisti}
-{14200}{}{Gran Maestro Mercante}
-{14300}{}{Gran Maestro Mercante}
+{14200}{male_npc}{Gran Maestro Mercante}
+{14300}{}{Gran Maestra Mercante}
 {14400}{}{Tandi}
 {14500}{}{Mercenario}
 {14600}{}{Ratch}
@@ -181,7 +181,7 @@
 {16500}{}{Laddie}
 {16600}{}{Rondo}
 {16700}{}{Bracciante del Ranch}
-{16800}{}{Bracciante del Ranch}
+{16800}{female_npc}{Bracciante del Ranch}
 {16900}{}{Bracciante del Ranch}
 {17000}{}{Buttafuori}
 {17100}{}{Buttafuori}
@@ -198,10 +198,10 @@
 {18200}{}{Cacciatore di taglie (1-6)}
 {18300}{}{Capo dei Cacciat. di taglie (7-12)}
 {18400}{}{Cacciatore di taglie (7-12)}
-{18500}{}{Cacciatore di taglie (7-12)}
+{18500}{female_npc}{Cacciatrice di taglie (7-12)}
 {18600}{}{Capo dei Cacciat. di taglie (13-18)}
 {18700}{}{Cacciatore di taglie (13-18)}
-{18800}{}{Cacciatore di taglie (13-18)}
+{18800}{female_npc}{Cacciatrice di taglie (13-18)}
 {18900}{}{Capo dei Cacciat. di taglie (19-?)}
 {19000}{}{Cacciatore di taglie (19-?)}
 {19100}{}{Bess}
@@ -217,29 +217,29 @@
 {20000}{}{Macellaio}
 {20100}{}{Petey}
 {20200}{}{Cacciatore Primitivo}
-{20300}{}{Cacciatore Primitivo}
+{20300}{female_npc}{Cacciatrice Primitiva}
 {20400}{}{Cannibale}
 {20500}{}{Cannibale}
 {20600}{}{Uomo di Chiesa}
 {20700}{}{Donna di Chiesa}
 {20800}{}{Nomade- Bas}
 {20900}{}{Nomade- Med}
-{21000}{}{Nomade- Bas}
+{21000}{female_npc}{Nomade- Bas}
 {21100}{}{Nomade- Med}
 {21200}{}{Bandito}
 {21300}{}{Bandito}
-{21400}{}{Contadino}
+{21400}{male_npc}{Contadino}
 {21500}{}{Contadino}
 {21600}{}{Mantide}
 {21700}{}{Schiavista}
-{21800}{}{Schiavista}
+{21800}{female_npc}{Schiavista}
 {21900}{}{Brahmin Selvatico}
 {22000}{}{Colono}
-{22100}{}{Colono}
+{22100}{female_npc}{Colona}
 {22200}{}{Guardia di Pattuglia di Vault City}
-{22300}{}{Guardia di Pattuglia di Vault City}
+{22300}{female_npc}{Guardia di Pattuglia di Vault City}
 {22400}{}{Schiavista Forte}
-{22500}{}{Schiavista Forte}
+{22500}{female_npc}{Schiavista Forte}
 {22600}{}{Pazzo}
 {22700}{}{Sciacallo}
 {22800}{}{Fosforescente Pazzo}
@@ -247,13 +247,13 @@
 {23000}{}{Pescatore}
 {23100}{}{Pescatrice}
 {23200}{}{Selvaggio}
-{23300}{}{Selvaggio}
+{23300}{female_npc}{Selvaggia}
 {23400}{}{Contrabbandiere}
-{23500}{}{Contrabbandiere}
-{23600}{}{Cercatore}
+{23500}{female_npc}{Contrabbandiera}
+{23600}{male_npc}{Cercatore}
 {23700}{}{Cercatore}
 {23800}{}{Predone}
-{23900}{}{Predone}
+{23900}{female_npc}{Predone}
 {24000}{}{Gecko di Fuoco}
 {24100}{}{Tenace Gecko di Fuoco}
 {24200}{}{Alieno}
@@ -265,11 +265,11 @@
 {24800}{}{Centauro}
 {24900}{}{Centauro Maligno}
 {25000}{}{Guardia di Pattuglia dell'Enclave}
-{25100}{}{Guardia di Pattuglia dell'Enclave}
-{25200}{}{Membro della Squadra di Arruolamento}
+{25100}{female_npc}{Guardia di Pattuglia dell'Enclave}
+{25200}{male_npc}{Membro della Squadra di Arruolamento}
 {25300}{}{Membro della Squadra di Arruolamento}
 {25400}{}{Mercenario}
-{25500}{}{Mercenario}
+{25500}{female_npc}{Mercenaria}
 {25600}{}{Nightkin}
 {25700}{}{Nightkin Tenace}
 {25800}{}{Ghoul Tenace}
@@ -278,13 +278,13 @@
 {26100}{}{Ranger di NCR}
 {26200}{}{Ranger di NCR}
 {26300}{}{Razziatore}
-{26400}{}{Razziatore}
+{26400}{female_npc}{Razziatrice}
 {26500}{}{"Pretty Boy" Lloyd}
 {26600}{}{Ratto Vorpal}
 {26700}{}{Uomo del Vault 13}
 {26800}{}{Donna del Vault 13}
 {26900}{}{Guardiano del Ponte}
-{27000}{}{Straniero Misterioso}
+{27000}{male_npc}{Straniero Misterioso}
 {27100}{}{Straniero Misterioso}
 {27200}{}{Hakeswill}
 {27300}{}{Big Jesus Mordino}
@@ -293,14 +293,14 @@
 {27600}{}{Dragon}
 {27700}{}{Lo Pan}
 {27800}{}{Hubologista}
-{27900}{}{Hubologista}
-{28000}{}{Straniero Misterioso}
+{27900}{female_npc}{Hubologista}
+{28000}{male_npc}{Straniero Misterioso}
 {28100}{}{Straniero Misterioso}
-{28200}{}{Straniero Misterioso}
+{28200}{male_npc}{Straniero Misterioso}
 {28300}{}{Straniero Misterioso}
-{28400}{}{Straniero Misterioso}
+{28400}{male_npc}{Straniero Misterioso}
 {28500}{}{Straniero Misterioso}
-{28600}{}{Straniero Misterioso}
+{28600}{male_npc}{Straniero Misterioso}
 {28700}{}{Straniero Misterioso}
 {28800}{}{Gorilla del Pres}
 {28900}{}{Uovo di Deathclaw}
@@ -313,14 +313,14 @@
 {29600}{}{Tasso}
 {29700}{}{Dr. Fung}
 {29800}{}{Bambino}
-{29900}{}{Bambino}
+{29900}{female_npc}{Bambina}
 {30000}{}{Mercante d'armi}
 {30100}{}{Tecnico del Lab. Shi}
 {30200}{}{Guardia Shi}
 {30300}{}{Contadino Shi}
-{30400}{}{Contadino Shi}
+{30400}{female_npc}{Contadina Shi}
 {30500}{}{Contadino di Lo Pan}
-{30600}{}{Contadino di Lo Pan}
+{30600}{female_npc}{Contadina di Lo Pan}
 {30700}{}{Lavoratore del Porto}
 {30800}{}{Mercante Shi}
 {30900}{}{Reeh Rat'to}
@@ -376,7 +376,7 @@
 {35900}{}{Mercenario}
 {36000}{}{Mercenario}
 {36100}{}{Ombra-che-cammina}
-{36200}{}{Punk}
+{36200}{female_npc}{Punk}
 {36300}{}{Punk}
 {36400}{}{Marc}
 {36500}{}{Dave H.}

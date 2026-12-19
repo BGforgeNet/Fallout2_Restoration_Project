@@ -10,7 +10,7 @@
 {109}{}{This spectrometer is fucked up.}
 {110}{}{Where's the maintenance crew when you need them?}
 {111}{}{I just calibrated the IR-spectrometer.}
-{112}{}{How did the recrystalization go?}
+{112}{}{How did the recrystallization go?}
 {113}{}{The synthesis is complete, doctor.}
 {114}{}{Excellent work.}
 {115}{}{The Project is going according to plan.}

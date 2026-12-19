@@ -16,9 +16,9 @@
 {251}{}{. }
 {252}{}{Joue tes derniers $}
 {253}{}{.}
-{254}{}{Ca c'est une bonne journée.}
+{254}{}{Ça suffit pour aujourd'hui.}
 {255}{}{Tu es à sec. Tu dois arrêter pour cette nuit. [Tu pars.]}
-{256}{}{Ca c'est une bonne soirée.}
+{256}{}{Ça suffit pour ce soir.}
 {257}{}{Tu es à sec. Tu dois arrêter pour aujourd'hui.}
 {258}{}{Ca suffit ! JE M'EN VAIS !}
 {259}{}{Ca suffit ! JE M'EN VAIS !}

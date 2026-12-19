@@ -18,7 +18,7 @@
 {117}{}{Come tu arrivato qui?}
 {118}{}{Perche' tu cercare posto sicuro?}
 {119}{}{Grazie. Me va.}
-{120}{}{Sei un prigioniero?}
+{120}{female_addressee}{Sei una prigioniera?}
 {121}{}{Sei libera di andartene quando vuoi?}
 {122}{}{Cosa puoi dirmi a proposito dei Deathclaw?}
 {123}{}{Come sei giunta in questo posto?}

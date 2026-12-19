@@ -350,7 +350,7 @@
 {3553}{}{Einem Rudel Goldgeckos und einer Familie von Radskorpionen.}
 {3554}{}{Einigen Banditen.}
 {3555}{}{Einer Gruppe Obdachloser.}
-{3556}{}{Einem Rudel Geckos.}
+{3556}{}{Einem Rudel Goldgeckos.}
 {3557}{}{Ein paar Kopfgeldjägern.}
 {3558}{}{Ein paar Kopfgeldjägern.}
 {3559}{}{Ein paar Kopfgeldjägern.}
@@ -387,7 +387,7 @@
 {3600}{}{Einem Rudel Goldgeckos und einer Familie von Radskorpionen.}
 {3601}{}{Einigen Banditen.}
 {3602}{}{Einer Gruppe Obdachloser.}
-{3603}{}{Einem Rudel Geckos.}
+{3603}{}{Einem Rudel Goldgeckos.}
 {3604}{}{Ein paar Kopfgeldjägern.}
 {3605}{}{Ein paar Kopfgeldjägern.}
 {3606}{}{Ein paar Kopfgeldjägern.}
@@ -442,7 +442,7 @@
 {3672}{}{Einigen Skorpionen im Kampf gegen Goldgeckos.}
 {3673}{}{Einigen Skorpionen, die Maulwurfs- und Schweineratten angreifen.}
 {3674}{}{Einigen Fallenstellern und einer Händlergruppe, die sich gegen Banditen wehren.}
-{3675}{}{Einigen Geckos.}
+{3675}{}{Einigen Goldgeckos.}
 {3676}{}{Einigen Fallenstellern im Kampf gegen Maulwurfs- und Schweineratten.}
 {3677}{}{Einer Händlergruppe, die Maulwurfs- und Schweineratten abwehrt.}
 {3678}{}{Den Überresten eines Wals.}
@@ -671,7 +671,7 @@
 {4079}{}{Den Rittern der Tafelrunde.}
 {4080}{}{Dem Blechmann.}
 {4081}{}{Ungewaschenen Dorfbewohnern auf der Jagd nach einem Spammer.}
-{4100}{}{Einigen Geckos.}
+{4100}{}{Einigen Goldgeckos.}
 {4101}{}{Einem Schwarm Gottesanbeterinnen.}
 {4102}{}{Einigen Radskorpionen.}
 {4103}{}{Einigen wilden Brahmin.}
@@ -696,7 +696,7 @@
 {4150}{}{Einer Giftmülldeponie.}
 {4151}{}{Einem einsamen überlebenden Hund.}
 {4152}{}{Einer Herde Brahmin.}
-{4153}{}{Einigen Geckos.}
+{4153}{}{Einigen Goldgeckos.}
 {4154}{}{Ein paar Kopfgeldjägern.}
 {4155}{}{Ein paar Kopfgeldjägern.}
 {4156}{}{Ein paar Kopfgeldjägern.}
@@ -777,7 +777,7 @@
 {4271}{}{Den Rittern der Tafelrunde im Kampf gegen eine Ratte.}
 {4300}{}{Einer Gruppe Sklavenhändler mit Hunden.}
 {4301}{}{Einer Gruppe Sklavenhändler.}
-{4302}{}{Einigen Geckos.}
+{4302}{}{Einigen Goldgeckos.}
 {4303}{}{Einem Rudel Wildhunde.}
 {4304}{}{Ein paar Kopfgeldjägern.}
 {4305}{}{Ein paar Kopfgeldjägern.}
@@ -810,7 +810,7 @@
 {4361}{}{Ein paar Kopfgeldjägern.}
 {4362}{}{Einer Bande von Raufbolden - angeführt von einem der Morton-Brüder.}
 {4363}{}{Einer Gruppe Sklavenhändler.}
-{4364}{}{Einigen Geckos.}
+{4364}{}{Einigen Goldgeckos.}
 {4365}{}{Einem Rudel Wildhunde.}
 {4366}{}{Einer Patrouille mit Hunden, die Sklaven knechten.}
 {4367}{}{Einer Gruppe Sklavenhändler, die sich gegen Goldgeckos wehren.}
@@ -1027,7 +1027,7 @@
 {4762}{}{Einer Bande von Raufbolden - angeführt von einem der Morton-Brüder.}
 {4763}{}{Einigen Grubenspringer.}
 {4764}{}{Einigen Wölfen.}
-{4765}{}{Einigen Geckos.}
+{4765}{}{Einigen Goldgeckos.}
 {4766}{}{Einigen Goldsuchern im Kampf gegen Grubenspringer.}
 {4767}{}{Einigen Fallenstellern im Kampf gegen Geckos.}
 {4768}{}{Einigen Schmugglern im Kampf gegen Wölfe.}
@@ -1046,7 +1046,7 @@
 {4800}{}{Einigen Geckos und Wölfen.}
 {4801}{}{Einigen Grubenspringer.}
 {4802}{}{Einigen Wölfen.}
-{4803}{}{Einigen Geckos.}
+{4803}{}{Einigen Goldgeckos.}
 {4804}{}{Ein paar Kopfgeldjägern.}
 {4805}{}{Ein paar Kopfgeldjägern.}
 {4806}{}{Ein paar Kopfgeldjägern.}
@@ -1069,7 +1069,7 @@
 {4850}{}{Einem Rudel Wölfe und einigen Maulwurfsratten.}
 {4851}{}{Einigen Radskorpionen und Wölfen.}
 {4852}{}{Einigen mutierten Maulwurfsratten und einigen Radskorpionen.}
-{4853}{}{Einem Rudel Geckos.}
+{4853}{}{Einem Rudel Goldgeckos.}
 {4854}{}{Ein paar Kopfgeldjägern.}
 {4855}{}{Ein paar Kopfgeldjägern.}
 {4856}{}{Ein paar Kopfgeldjägern.}

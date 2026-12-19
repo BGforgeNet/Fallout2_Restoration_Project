@@ -45,8 +45,8 @@
 {412}{}{No importa. Adiós.}
 {420}{}{¿Cómo te fue?}
 {421}{}{¿Cómo lo ve? Oh, el comerciante. De hecho, he perdido el interés en él y se alejó.}
-{430}{}{Qué!? Te das cuenta de que esta era nuestra última oportunidad para hacer los preparativos de tu con él. Parecemos tontos, ahora de pie con él.
- Has condenado nosotros.}
+{430}{}{¡¿Qué?! ¿Te das cuenta de que era nuestra última oportunidad de llegar a un acuerdo con él? Ahora parecemos idiotas por haberlo dejado plantado.
+ Nos has condenado.}
 {431}{}{Lo siento, los errores ocurren. Bye.}
 {432}{}{No es mi problema. Bye.}
 {433}{}{Usted no necesita preocuparse acerca de cualquier maldito comerciantes. Porque he pensado en matar a todo el que muchos de ustedes.}

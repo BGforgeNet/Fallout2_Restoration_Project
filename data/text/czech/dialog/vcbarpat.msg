@@ -1,5 +1,5 @@
 {100}{}{Vidíš zaprášeného cestovatele.}
-{101}{}{Vidíš barmanku.}
+{101}{}{Vidíš návštěvníka baru.}
 {102}{}{Vidíš zaprášeného cestovatele.}
 {103}{}{Hele, podívejte! To je ten, co nakopal Enklávě prdel!}
 {104}{}{Gratulujeme, hrdino!}

@@ -1,4 +1,4 @@
-{100}{}{Bạn thấy một kẻ cướp Khan.}
+{100}{female_npc}{Bạn thấy một kẻ cướp Khan.}
 {101}{}{Bạn thấy Karla, một Khan.}
 {102}{}{Bạn thấy một phụ nữ khó nhằn trong bộ giáp thép. Cô ta có thể sẽ đẹp đấy, nếu không phải vì
 vết sẹo chạy dài trên mặt.}

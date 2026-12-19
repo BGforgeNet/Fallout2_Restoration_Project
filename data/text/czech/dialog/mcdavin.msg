@@ -57,7 +57,7 @@
 {1009}{}{Díky, stejně to začalo bejt na prd. A co teď, lásko??}
 {1010}{}{Na jatkách jsem stahoval kůži z brahmín, takže to s noži docela umím. Táta mě taky jednou nechal umlátit brahmínu páčidlem, takže když bude potřeba, můžu použít kyj. Ehh, jo a jednou mě táta nechal vystřelit z pistole, ale docela mě to vyděsilo a málem jsem ho omylem zastřelil.}
 {1020}{}{Potřebuju trochu víc místa, Davine.}
-{1100}{}{Už jsem úplně vyléčená a připravená vyrazit.}
+{1100}{male_speaker}{Už jsem úplně vyléčený a připravený vyrazit.}
 {1200}{}{Už mám jen pár škrábanců.}
 {1300}{}{No, jsem téměř zdravý, ale budu potřebovat další léky, až bude příležitost.}
 {1400}{}{Vyléčila jsem se, jak jen to šlo, ale pořád jsem dost zraněná.}

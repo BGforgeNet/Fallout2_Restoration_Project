@@ -108,7 +108,7 @@
 {398}{}{What's in it for me?}
 {399}{}{I don't think I can help you, Lloyd. I think we better just forget we met. Goodbye.}
 {405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Gologtha plain to the south, and I can pay you some chips for your trouble.}
+ to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
 {407}{}{Done. Let's go. (Follow him.)}
 {415}{}{(Pales, then regains composure.) Enough to get them mad. Most was spent in bribes keeping the Salvatore
  thugs off of my back long enough to slip down here and hide. I've been afraid to show myself in town...}
@@ -222,7 +222,7 @@
 {1050}{}{You let Lloyd leave.}
 {1051}{}{*grumble* Coulda been my money.}
 {1052}{}{Uh... Thanks for letting me live.}
-{1053}{}{When you reemerge from the grave Llyod is nowhere to be seen.}
+{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
 {1054}{}{Forget you. This is my money and you aint getting any of it!}
 {5213}{}{ Me }
 {7213}{}{Who U}

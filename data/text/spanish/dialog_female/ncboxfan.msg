@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{He oído que }
 {254}{}{¡Oh, Dios mío! }
-{255}{}{¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!}
+{255}{male_speaker}{¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!}
 {256}{}{¡Eres la mejor, }
 {257}{}{¡Mátale, }
 {258}{}{¡Eres la mejor, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{Guardo un poco de tu sudor en una jarra, en mi casa.}
 {352}{}{¡Oh, Dios mío! }
-{353}{}{¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!}
+{353}{male_speaker}{¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!}
 {354}{}{¡Eres la mejor, }
 {355}{}{¡Eres la mejor, }
 {356}{}{¡Dale lo suyo, }

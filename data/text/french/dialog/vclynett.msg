@@ -49,7 +49,7 @@
 {148}{}{Hrnnnn ?}
 {149}{}{Nooom-bre.}
 {150}{}{Très drôle !}
-{151}{}{Dégage !}
+{151}{}{[S'en aller en traînant les pieds]}
 {152}{lyn010}{Je me demande bien comment tu as pu trouver suffisamment d'énergie cérébrale pour pénétrer dans la cité, mais je vais veiller à ce que tu ne traînes plus par ici... Gardes ! Escortez l'imbécile hors des murs !}
 {153}{}{NON !}
 {154}{}{ aller avec gens métalliques.}

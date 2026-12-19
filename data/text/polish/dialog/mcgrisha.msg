@@ -138,7 +138,7 @@
 {1160}{}{Dobrze się opiekuj moją bratanicą.}
 {1161}{}{Dobrze się opiekuj moim bratankiem.}
 {1228}{}{Chłopcze, nawet nie próbuj tego wyjaśnić. Nie chcę tego słyszeć. Idę po kaznodzieję, załatwimy to zgodnie z prawem, a potem wyjedziesz i zabierzesz ze sobą mojego bratanka.}
-{1229}{}{Nie mogę powiedzieć, że nie jestem tym wkurzony, ale muszę zrobić to co zrobiłby Grisham. Musicie się hajtnąć i wyjechać.}
+{1229}{}{Nie powiem, żeby mnie to trochę nie kręciło, ale muszę zrobić to, czego chciałby Grisham. Musicie się hajtnąć i wyjechać.}
 {1230}{}{Możesz mi wyjaśnić, co robisz z moją bratanicą?}
 {1231}{}{Możesz mi wyjaśnić, co robisz z moim bratankiem?}
 {1232}{}{Pozwól wyjaśnić mi to delikatnie, wuju Biffie. Są ptaszki i pszczółki i widzisz one }

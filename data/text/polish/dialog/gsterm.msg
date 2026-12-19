@@ -60,7 +60,7 @@
 {211}{}{Wróć.}
 {212}{}{Pobierz.}
 {213}{}{Wyloguj.}
-{220}{}{Nawiązywanie połączenia z PosiedoNet. Wprowadź główny kod zabezpieczający: 70Y644, 008Z21, 9X7299, A46123.}
+{220}{}{Nawiązywanie połączenia z PoseidoNet. Wprowadź główny kod zabezpieczający: 70Y644, 008Z21, 9X7299, A46123.}
 {221}{}{70Y644}
 {222}{}{008Z21}
 {223}{}{9X7299}
