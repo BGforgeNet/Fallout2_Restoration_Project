@@ -172,8 +172,8 @@
 {733}{female_npc}{%s a complètement raté sa cible et a pris 1 point d'impact}
 {734}{female_npc}{%s a raté sa cible et a pris %d points d'impact}
 {1110}{}{la tête}
-{1111}{}{le bras gauche}
-{1112}{}{le bras droit}
+{1111}{human_hit_location}{le bras gauche}
+{1112}{human_hit_location}{le bras droit}
 {1113}{}{le torse}
 {1114}{}{la jambe droite}
 {1115}{}{la jambe gauche}

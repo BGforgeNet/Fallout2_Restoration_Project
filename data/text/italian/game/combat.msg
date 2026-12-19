@@ -172,8 +172,8 @@
 {733}{female_npc}{%s ha mancato miseramente il bersaglio e si e' causata un danno di 1 punto vita}
 {734}{female_npc}{%s ha mancato miseramente il bersaglio e si e' causata un danno di %d punti vita}
 {1110}{}{alla testa}
-{1111}{}{al braccio sx}
-{1112}{}{al braccio dx}
+{1111}{human_hit_location}{al braccio sx}
+{1112}{human_hit_location}{al braccio dx}
 {1113}{}{al torso}
 {1114}{}{alla gamba dx}
 {1115}{}{alla gamba sx}

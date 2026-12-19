@@ -172,8 +172,8 @@
 {733}{female_npc}{%s kriticky minula a ztratila 1 bod zdraví}
 {734}{female_npc}{%s kriticky minula a ztratila %d bodů zdraví}
 {1110}{}{do hlavy}
-{1111}{}{do levý ruky}
-{1112}{}{do pravý ruky}
+{1111}{human_hit_location}{do levý ruky}
+{1112}{human_hit_location}{do pravý ruky}
 {1113}{}{do hrudníku}
 {1114}{}{do pravý nohy}
 {1115}{}{do levý nohy}
