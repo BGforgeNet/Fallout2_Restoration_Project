@@ -30,11 +30,11 @@
   O resto da informação parece ser vários quadros, gráficos e imagens de secções transversais de plantas.}
 {231}{}{Transferir informações para um holodisk.}
 {232}{}{Voltar.}
-{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
- done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
+{240}{}{Esta facilidade foi o local de vários experimentos em várias formas de vida animal e vegetal. Testes extensivos foram
+  feito em uma forma de vida semelhante a uma planta conhecida como uma planta de esporos e algumas criaturas semelhantes a animais conhecidas como Centauros, Flutuadores e Radscorpions.}
 {241}{}{Leia sobre experiências de plantas.}
 {242}{}{Leia sobre Plantas de Esporos.}
-{243}{}{Read about Centaurs and Floaters.}
+{243}{}{Leia sobre Centauros e Flutuadores.}
 {244}{}{Leia sobre Radscorpions.}
 {250}{}{Vários experimentos foram realizados para desenvolver novas plantas. Várias dessas tentativas foram bem-sucedidas
   e agora pode ser visto crescendo em um estado saudável no arboreto. Atualmente, os tanques de armazenamento indicam que as amostras de sementes ainda estão disponíveis para novos testes.}

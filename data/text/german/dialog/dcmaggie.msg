@@ -46,7 +46,7 @@
 {193}{}{Muss gehen.}
 {194}{}{Hier der Drink. Sonst noch was?}
 {195}{}{Frage?}
-{196}{}{Yeah, how about you and I...}
+{196}{}{Ja, wie wär's, wenn du und ich...}
 {197}{}{Nö.}
 {198}{}{He, du kannst dir diesen Drink nicht leisten. Du bist ja ärmer noch als diese Penner!}
 {199}{}{Entschuldigung.}

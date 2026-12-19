@@ -1,4 +1,4 @@
-{100}{}{Unauthorized Access Requested. Locking door.}
+{100}{}{Unerlaubte Zugriffsanforderungen. Tür verschlossen.}
 {101}{}{Zugang gewährt. Tür aufgeschlossen.}
 {102}{}{Die Tür ist längst aufgeschlossen.}
 {103}{}{Du siehst eine Tür zum Sicherheitstrakt.}

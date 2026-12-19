@@ -136,8 +136,8 @@ perłowej symetrii wydają ci się dziwne.] Doktorek, moim przyjacielem? [Uniós
 {580}{}{W porządku, ale naprawdę musisz to wiedzieć? Dobra. Właściwie to ci popieprzeni, szaleni naukowcy prowadzili badania nad "naturą ludzkiego zła", albo tego typu gównem.
  Wszczepili mi wspomnienia jakiegoś maniaka bo chcieli sprawdzić jaki to będzie miało wpływ na osobowość przyzwoitego, praworządnego gościa, takiego jak ja. A w każdym razie, tyle udało mi się ustalić.}
 {581}{}{No dobra rozumiem. Więc, *jaki* to miało wpływ na ciebie?}
-{582}{}{I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.
- I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
+{582}{}{Nie wiem, mam jakieś koszmary, dobra? Słuchaj słodziutka, wiele przeszedłem i nie jestem teraz w nastroju na... pieprzone przesłuchanie, dobra?
+ Odpowiedziałem na twoje pytania, a teraz może mi wreszcie powiesz co się tu do cholery stało, odkąd wsadzili mnie do lodu. Mam na myśli, no wiesz, to miejsce zeszło na psy, a ty wyglądasz jakbyś wyszła z jakiejś przygodowej opowieści SF.}
 {600}{}{[Kiedy podchodzisz do komory kriogenicznej, zauważasz ciotowato wyglądającego faceta skulonego na podłodze. Podciąga kolana i przyciska je do klatki. Siedzi tam przez kilka chwil, patrząc pusto przed siebie drżąc z zimna i szczekając zębami. Wygląda, że stopniowo się uspokaja.]}
 {601}{}{Yyy, cześć...}
 {610}{}{[Odwraca głowę w twoim kierunku i podnosi się na nogi. Obserwuje cię dokładnie, potem rzuca spojrzenie na otoczenie niczym przerażone zwierze. Kiedy jego spojrzenie wraca na ciebie, uspokaja się, jego wspomnienia powoli do niego wracają. Szybko zmienia się jego postawa, jest teraz spokojny i pewny siebie, mimo swojej nagości.] Nie poznaje cię, koleś. Nie masz nic przeciwko żebym się ubrał?}

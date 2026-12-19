@@ -223,8 +223,7 @@
 {910}{}{Ha! John Bishop? Co tu gadać: Bishop jest cwany, twardy i szuka sposobu, żeby zgarnąć WSZYSTKO dla siebie.}
 {911}{}{Ach tak, będzie musiał ze mną o to powalczyć. Gdzie jest terytorium tego pajaca?}
 {912}{}{Gdzie leży jego terytorium?}
-{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
- business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
+{925}{}{Siedzi w Klubie Rekin na 2-giej Ulicy. Otaczają go ochroniarze, więc nie składaj mu wizyty, póki nie będziesz mieć do niego jakiejś WAŻNEJ sprawy. (Uśmiecha się złowieszczo) I trzymaj łapy z dala od jego żony. ORAZ jego córki.}
 {926}{}{Uch, łapy?}
 {927}{}{To nie będzie trudne.}
 {935}{}{Dobrze wiesz bracie, o co mi chodzi. Po prostu trzymaj się z dala od nich, chyba że podoba ci się pomysł znalezienia się na liście Bishopa.}

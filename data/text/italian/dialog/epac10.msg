@@ -192,8 +192,8 @@
 {580}{}{Va bene, devi proprio saperlo? D'accordo. In pratica, quei fottuti medici pazzi stavano facendo una specie di test sulla "natura del male umano" o qualche stronzata del genere.
  Mi hanno iniettato i ricordi di un maniaco per vedere come avrebbe influenzato la personalita' di un bravo cittadino rispettoso della legge come me. Almeno, e' la spiegazione migliore che sono riuscito a darmi.}
 {581}{}{Capisco. Quindi, come *ti* ha influenzato?}
-{582}{}{I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.
- I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
+{582}{}{Non lo so, mi ha dato qualche incubo, va bene? Senti, tesoro, ne ho passate tante e non sono dell'umore per un fottuto interrogatorio adesso.
+ Ho risposto alle tue domande, ora che ne dici di spiegarmi che diavolo e' successo da quando mi hanno messo sul ghiaccio. Voglio dire, questo posto e' andato a puttane, e tu sembri uscita da una specie di racconto d'avventura fantascientifico.}
 {600}{}{[Mentre ti avvicini alla camera criogenica, vedi un uomo nudo e attraente disteso sul pavimento. Porta le ginocchia
  al petto e le stringe con le braccia. Rimane li' per diversi istanti, fissando il vuoto mentre il suo corpo trema e i
  denti battono. Gradualmente, sembra calmarsi.]}

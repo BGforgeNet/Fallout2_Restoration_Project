@@ -23,11 +23,10 @@
  Zbytek informací vypadá jako různé tabulky, grafy a obrázky různých částí rostlin.}
 {231}{}{Stáhnout informace na holodisk.}
 {232}{}{Zpět.}
-{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
- done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
+{240}{}{Toto zařízení bylo místem pro různé pokusy na rozmanitých živočišných a rostlinných formách. Probíhalo zde intenzivní testování na rostlinných formách známých jako masožravá rostlina a některých živočišných tvorech známých jako kentauři, floateři a radškorpioni.}
 {241}{}{Číst o rostlinných experimentech.}
 {242}{}{Číst o masožravých rostlinách.}
-{243}{}{Read about Centaurs and Floaters.}
+{243}{}{Číst o kentaurech a floaterech.}
 {244}{}{Číst o radškorpionech.}
 {250}{}{Byly provedeny různé experimenty za účelem vzniku nové formy rostlinného života. Některé z těchto pokusů byly úspěšné a jejich zdravý vývoj se dá pozorovat v dendrologické zahradě. Skladovací nádrže v současnosti hlásí, že jsou vzorky semen stále dostupné pro další testování.}
 {251}{}{Masožravá rostlina je zmutovaná forma některé z mucholapkovitých rostlin. Testy ukázaly, že je rostlina docela agresivní a používá dvě formy útoku. Jedním z nich je trn, který plive na svého nepřítele. Další formou útoku je kousnutí tlamou plnou trnů. Je doporučeno zacházet a pracovat s těmito formami života s velikou opatrností.}

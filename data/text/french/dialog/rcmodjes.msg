@@ -15,7 +15,7 @@
 {114}{}{Je vois. Au revoir.}
 {115}{}{Le Jet est devenu si cher. C'est criminel. Au fait... J'ai entendu dire que notre bien aimé M.Ascorti le Maire songe à nous en procurer davantage. Toujours le héros des masses, cet homme-là !}
 {116}{}{Je voudrais te demander autre chose.}
-{117}{}{Mayor Ascorti? Who is that exactly?}
+{117}{}{Ascorti le Maire ? Qui est-il exactement ?}
 {118}{}{C'est quoi le Jet ?}
 {119}{}{Je vois. Au revoir.}
 {120}{}{Apparemment tout le monde serait malade. Avec ce dernier arrivage de Jet, tout le monde a juré de décrocher. A mon avis, ils y reviendront vite.}

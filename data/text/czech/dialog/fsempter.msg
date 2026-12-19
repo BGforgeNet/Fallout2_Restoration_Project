@@ -206,10 +206,10 @@ Upozornění! Spojení s centrálním serverem Čínské výzvědné sítě v Pe
  satelitního komunikačního komplexu Eastern Dragon. Prezident Xin nařídil vojenský zásah proti obyvatelům. Následkem
  výrazných ztrát na straně povstalců je obnovena Čínská kontrola nad provincií a zbytek zbývajících povstalců je přesídlen.}
 {346}{}{::zpět::}
-{350}{}{From: Biochemical Warfare Division
-                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
- WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
- and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
+{350}{}{Od: Divize biochemických zbraní
+                          Vypuknutí epidemie v Sovětském svazu ohrožuje severní protektoráty Čínské Lidové Republiky. BioChem
+ WD doporučuje karanténu a izolaci ohrožených teritorií. To se týká oblastí pro přesídlení povstalců, teroristů
+ a nežádoucích jedinců a oblastí pro testování nových kmenů biologických zbraní. Plán byl předložen Straně ke schválení.}
 {351}{}{::zpět::}
 {360}{}{Od: Velitel aljašské fronty, generál Jingwei
                 Kmen #23-110 byl nasazen proti americkým jednotkám. Demoralizoval je a oslabil jejich operativní sílu.

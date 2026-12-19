@@ -17,7 +17,7 @@
 {500}{}{Nagrobek głosi: "Tu leży najgłupszy skurwysyn, jaki kiedykolwiek postawił nogę w Nowym Reno."}
 {550}{}{Z tego grobu wydostaje się przerażający odór.}
 {600}{}{Hej!}
-{601}{}{I ken hear someone movin' round out there!}
+{601}{}{Słyszę, że tam się ktoś rusza!}
 {602}{}{Nie właź na ten grób! On się zapada!}
 {603}{}{Szybko, DAJCIE ŁOPATĘ!}
 {604}{}{Czyżby ktoś mnie w końcu odgrzebał? Muszę się napić!}

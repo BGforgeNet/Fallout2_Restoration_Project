@@ -68,9 +68,7 @@
 {280}{}{Szerintem nem fognak ellenkezni, ha bebizonyítod, milyen sok hasznuk származik belőle. Készítettünk egy gazdálkodási jelentést, amely igazolja, hogy Gekkó atomerőművének optimalizálása révén Menedékváros csak jól járhat. Küldetésed részleteit rögvest tudatom Gekkóbeli követőimmel.}
 {281}{}{Adnak neked egy hidroelektromos magnetoszféra szabályzót, ha képes vagy bebizonyítani nekik, milyen jól járnak. Előkészítettem egy gazdálkodási jelentést, amely részletesen ecseteli, hogy Gekkó atomerőművének megjavítása milyen elsőrangú hatással lesz Menedékvárosra. Gekkóbeli követőim mind tudni fognak küldetésedről.}
 {282}{}{Ez remek, de ki az a személy Menedékvárosban, aki egyáltalán kezébe venné ezt a dokumentumot?}
-{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
- see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
- I'll let our comrades here in Gecko know of your mission.}
+{283}{}{Az erőműben van egy vén trotli, egy büdösbogár, úgy hívják Festus. Beszélj vele, hátha megerőlteti azt a tök fejét és kiráncigál belőle néhány használható információt. Lehet, hogy tudja az erőmű optimalizálásának részleteit. Gekkóbeli társaim mind tudni fognak küldetésedről.}
 {284}{}{Ez használható ötletnek tűnik. Később találkozunk.}
 {290}{}{Úgy vélem McClure az egyetlen menedékvárosi tanácstag, akinek elég esze van, hogy előítéletek nélkül dönthessen. Ő biztosan segít majd megszerezni, amire szükséged van.}
 {291}{}{Nincs az az isten, hogy én a te futárod legyek!}

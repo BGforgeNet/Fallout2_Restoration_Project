@@ -25,8 +25,8 @@
 {281}{}{Aha. No, díky za tvůj čas.}
 {290}{}{Za málo. A zase se někdy stav. Třeba ti časem vyhládne.}
 {291}{}{Pochybuju. Nashle.}
-{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
-{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
+{300}{}{Já věděl, že se vrátíš. Každý se nakonec vrátí. Nedáš si toust?}
+{301}{}{Já věděl, že se vrátíš. Každý se nakonec vrátí. A teď když jsem opravený, udělám ještě lepší toust než předtím. Nedáš si?}
 {302}{}{Teď ne, ale mám na tebe otázku.}
 {303}{}{Ne. Už musím jít.}
 {310}{}{Sem s ní. Doufám, že je pečivovitá.}

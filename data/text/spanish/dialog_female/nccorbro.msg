@@ -46,7 +46,7 @@
 {292}{}{Ya hicimos una película con mutantes: el mutante se comió a todas las actrices. Y lo digo en el sentido convencional del verbo.}
 {300}{}{¡Criiisto! Saca de aquí a ese apestoso necrófago antes de que el olor lo impregne todo.}
 {301}{}{No nos interesan las películas con necrófagos. Sácalo de aquí.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
+{302}{}{*Bufff* ¡Ese necrófago apesta lo que no está escrito! Pon un reciclador de aire por aquí antes de que me desmaye.}
 {310}{}{Bien, luces fuera…}
 {311}{}{Que no me entere de que nadie se OCUPA de que la chica está cuando llegue la descarga!}
 {312}{}{¿Podemos concentrarnos en la toma, por favor?}

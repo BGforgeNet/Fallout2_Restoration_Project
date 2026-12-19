@@ -46,7 +46,7 @@
 {292}{}{Abbiamo gia' girato un film con un mutante - il mutante si e' divorato tutte le attrici. E quando dico "divorato", lo intendo per davvero.}
 {300}{}{K-risto! Porta via quel puzzone d'un ghoul prima che il tanfo si diffonda.}
 {301}{}{Non ci interessano film con ghoul come protagonisti. Portalo fuori di qui.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
+{302}{}{*Phewww* La puzza di quel ghoul e' infernale! Portate qui un deodorante per ambienti prima che svenga.}
 {310}{}{Beh, l'illuminazione e' tutta sbagliata...}
 {311}{}{Ma a chi volete che INTERESSI se in quella scena si vede la giraffa?!}
 {312}{}{Potremmo concentrarci sul culo, per cortesia?}

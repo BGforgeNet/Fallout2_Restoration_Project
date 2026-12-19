@@ -318,7 +318,7 @@
 {492}{}{Vuoi un appuntamento?}
 {493}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {494}{}{Cerchi compagnia?}
-{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{495}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
 {496}{}{Vuoi ballare?}
 {497}{}{Dimentica le slot machine. Il mio jackpot e' MOLTO piu' alto.}
 {498}{}{Non riesco a credere quante spogliarelliste c'erano all'addio al celibato di Feargus.}
@@ -490,7 +490,7 @@
 {664}{}{Vuoi un appuntamento?}
 {665}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {666}{}{Cerchi compagnia?}
-{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{667}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
 {668}{}{Vuoi ballare?}
 {669}{}{Dimentica le slot machine. Il mio jackpot e' MOLTO piu' alto.}
 {670}{}{Non riesco a credere quante spogliarelliste c'erano all'addio al celibato di Feargus.}
@@ -718,7 +718,7 @@
 {892}{}{No, niente assaggi gratuiti.}
 {893}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {894}{}{Cerchi compagnia?}
-{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{895}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
 {896}{}{Vuoi ballare, schiavista?}
 {897}{}{Schiavista, non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {898}{}{Non riesco a credere quante spogliarelliste c'erano all'addio al celibato di Feargus.}
@@ -891,7 +891,7 @@
 {1065}{}{No, niente assaggi gratuiti.}
 {1066}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {1067}{}{Cerchi compagnia?}
-{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1068}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
 {1069}{}{Vuoi ballare?}
 {1070}{}{Non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {1071}{}{Il mio lavoro? Trasformare i ragazzi in UOMINI.}
@@ -1064,7 +1064,7 @@
 {1238}{}{No, niente prove gratuite.}
 {1239}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {1240}{}{Cerchi compagnia?}
-{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1241}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
 {1242}{}{Vuoi ballare?}
 {1243}{}{Non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {1244}{}{Il mio lavoro? Trasformare i ragazzi in UOMINI.}

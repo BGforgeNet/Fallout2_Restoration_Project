@@ -12,7 +12,7 @@
 {253}{}{Grrrrrrrrrr !}
 {254}{}{[Se traîne plus loin.]}
 {255}{}{Grrrrrrrrr ! Grrr ! Ouaf !}
-{256}{}{(The man whimpers and scurries away.)}
+{256}{}{[L'homme gémit et se sauve.]}
 {257}{}{Hé hé. Bon toutou...}
 {258}{}{Hé hé. Moi super toutou...}
 {300}{}{Ouaf ?}

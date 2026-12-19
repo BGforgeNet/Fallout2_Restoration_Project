@@ -46,7 +46,7 @@
 {193}{}{Už musím jít.}
 {194}{}{Tady je ten drink. Ještě něco?}
 {195}{}{Otázku?}
-{196}{}{Yeah, how about you and I...}
+{196}{}{Jo, co takhle ty a já...}
 {197}{}{Ne.}
 {198}{}{Hele, na ten drink nemáš dost peněz. Jsi chudší než místní notorici!}
 {199}{}{Omlouvám se.}

@@ -28,11 +28,12 @@
  Die restlichen Informationen präsentieren sich als diverse Tabellen, Grafiken und Abbildungen von Mischpflanzen.}
 {231}{}{Informationen auf einer Holo-Disk speichern.}
 {232}{}{Zurück.}
-{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
- done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
+{240}{}{Diese Anlage war Schauplatz für verschiedene Experimente an tierischen und pflanzlichen Lebensformen. 
+ Ausführliche Tests wurden an einer pflanzenähnlichen Lebensform mit der Bezeichnung Sporenpflanze als auch Tierähnliche
+ Kreaturen mit den Bezeichnungen Zentaur, Floater und Radskorpion, vollzogen.}
 {241}{}{Mehr über die Pflanzenexperimente lesen.}
 {242}{}{Mehr über Sporenpflanzen lesen.}
-{243}{}{Read about Centaurs and Floaters.}
+{243}{}{Mehr über Zentaur und Floater lesen.}
 {244}{}{Mehr über Radskorpione lesen.}
 {250}{}{Es wurden mehrere Experimente durchgeführt um neues pflanzliches Leben zu kultivieren. Viele dieser Versuche waren erfolgreich und
  können gesund und üppig wachsend im Arboretum begutachtet werden. Saatgutproben für weitere Versuche sind auch noch immer in den Silos vorhanden.}

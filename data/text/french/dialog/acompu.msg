@@ -27,7 +27,7 @@
 {126}{}{Tu continues à parcourir les fichiers, mais la seule mention que tu trouves à propos de l'Abri 13, indique simplement qu'il se situe en Californie, ce qui ne t'aide pas beaucoup.}
 {130}{}{[Ajouter des informations]}
 {131}{}{[Tu n'as rien à ajouter.] [Retour]}
-{132}{}{Input Botany information.}
+{132}{}{[Ajouter des informations sur la Botanique]}
 {133}{}{[Ajouter des informations sur [Blah]]}
 {140}{}{[Lire le fichier "Aide/A propos de"]}
 {141}{}{Félicitations : vous avez installé Winblows 2075 avec succès. Cette version est à ce jour la plus perfectionnée de la série des Winblows. Avec l'assurance d'une probabilité de crash de seulement un par million d'appels de fonction, nos techniciens sont convaincus que Winblows est parfait en tant qu'OS d'entreprise. La toute dernière nouveauté de Winblows 2075 réside dans son code source revu et amélioré qui ne gaspille plus que 15% des cycles du processeur dans l'administration du système, contrairement aux versions précédentes qui gaspillaient jusqu'à 25% des cycles. Cette fois encore, l'utilisateur est au centre des considérations. Comme dans la version précédente, les commandes usuelles Recherche, Ajout, Déplacer, Effacer et Formater sont accessibles à l'utilisateur.}

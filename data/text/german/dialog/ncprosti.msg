@@ -318,7 +318,7 @@
 {492}{}{Möchtest du eine Verabredung?}
 {493}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {494}{}{Suchst du Unterhaltung?}
-{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{495}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
 {496}{}{Möchtest du tanzen?}
 {497}{}{Vergiss die Spielautomaten. Bei mir ist die Gewinnauszahlung VIEL besser.}
 {498}{}{Ich kann nicht fassen wie viele Stripper auf Feargus Junggesellenabend waren.}
@@ -490,7 +490,7 @@
 {664}{}{Möchtest du eine Verabredung?}
 {665}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {666}{}{Suchst du Unterhaltung?}
-{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{667}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
 {668}{}{Möchtest du tanzen?}
 {669}{}{Vergiss die Spielautomaten. Bei mir ist die Gewinnauszahlung VIEL besser.}
 {670}{}{Ich kann nicht fassen wie viele Stripper auf Feargus Junggesellenabend waren.}
@@ -718,7 +718,7 @@
 {892}{}{Hier gibt es nichts umsonst.}
 {893}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {894}{}{Suchst du Unterhaltung?}
-{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{895}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
 {896}{}{Willst du tanzen Sklavenhändler?}
 {897}{}{Sklavenhändler, du hattest noch nie richtig Sex, wenn du noch keinen Reno Sex hattest.}
 {898}{}{Ich kann nicht fassen wie viele Stripper auf Feargus Junggesellenabend waren.}
@@ -891,7 +891,7 @@
 {1065}{}{Hier gibt es nichts umsonst.}
 {1066}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {1067}{}{Suchst du Unterhaltung?}
-{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1068}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
 {1069}{}{Möchtest du tanzen?}
 {1070}{}{Du weißt nicht was Liebe ist, bis du die Liebe in Reno kennenlernst.}
 {1071}{}{Mein Job? Ich verwandle Jungs in Männer.}
@@ -1064,7 +1064,7 @@
 {1238}{}{Pass auf hier gibt es nichts umsonst.}
 {1239}{}{Hab gehört, es gab Schwierigkeiten in der Commercial Row...}
 {1240}{}{Suchst du Unterhaltung?}
-{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1241}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
 {1242}{}{Möchtest du tanzen?}
 {1243}{}{Du weißt nicht was Liebe ist, bis du die Liebe in Reno kennenlernst.}
 {1244}{}{Mein Job? Ich verwandle Jungs in Männer.}

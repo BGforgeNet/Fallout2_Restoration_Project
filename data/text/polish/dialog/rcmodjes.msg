@@ -15,7 +15,7 @@
 {114}{}{Rozumiem. Do widzenia.}
 {115}{}{Ostatnio Jet stał się bardzo drogi. To po prostu zbrodnia. A propos... Słyszałam, że nasz wspaniały burmistrz Ascorti pracuje nad tym, aby zdobyć dla nas więcej Jetu. Ten człowiek zawsze jest bohaterem dla mas..}
 {116}{}{Pozwól, że zapytam o coś innego.}
-{117}{}{Mayor Ascorti? Who is that exactly?}
+{117}{}{Burmistrz Ascorti? Kto to dokładnie jest?}
 {118}{}{Jet? Co to jest Jet?}
 {119}{}{Rozumiem. Do widzenia.}
 {120}{}{Wygląda na to, że wszyscy są chorzy. Ostatnia partia Jetu spowodowała, że wszyscy patrzą na ten towar z obrzydzeniem. Według mnie wrócą do niego jednak wystarczająco szybko.}

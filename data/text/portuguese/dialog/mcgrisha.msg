@@ -168,10 +168,9 @@
 {1159}{}{Cuide bem de minha filha.}
 {1160}{}{Cuide bem da minha sobrinha.}
 {1161}{}{Cuide bem do meu sobrinho.}
-{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
- this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
- wanted. You two are going to have to get hitched and leave.}
+{1228}{}{Cara, nem tente explicar isso, não quero ouvir. Vou chamar o pastor, vamos fazer isso legalmente,
+ e você vai levar meu sobrinho com você quando sair daqui.}
+{1229}{}{Não posso dizer que isso não me excita um pouco, mas tenho que fazer o que Grisham gostaria que eu fizesse. Vocês dois vão ter que se casar e ir embora.}
 {1230}{}{Se importaria em explicar o que está fazendo com minha sobrinha?}
 {1231}{}{Se importaria em explicar o que está fazendo com meu sobrinho?}
 {1232}{}{Vou tentar explicar gentilmente, tio Biff. Existe umas flores e abelhas, você sabe, elas deixam sua sementinha }

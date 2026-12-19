@@ -17,7 +17,7 @@
 {500}{}{La inscripción reza: "Aquí yace el más tonto hijo de puta que alguna vez haya puesto los pies en Nuevo Reno".}
 {550}{}{Emana un terrible hedor de la tumba.}
 {600}{}{¡Oye!}
-{601}{}{I ken hear someone movin' round out there!}
+{601}{}{¡Oigo a alguien merodeando por ahí!}
 {602}{}{¡No pisotees la tumba! ¡La tierra se cuela!}
 {603}{}{Rápido, ¡COGE UNA PALA!}
 {604}{}{¿Alguien de por ahí podría cavar un poco? ¡Necesito una copa!}

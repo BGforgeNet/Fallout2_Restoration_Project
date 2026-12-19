@@ -34,7 +34,7 @@
  done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
 {241}{}{Read about plant experiments.}
 {242}{}{Read about Spore Plants.}
-{243}{}{Read about Centaurs and Floaters.}
+{243}{}{Läs om kentaurer och svävare.}
 {244}{}{Read about Radscorpions.}
 {250}{}{Various experiments have been conducted to grow new plant life. Several of these attempts have been successful
  and can now be seen growing in a healthy state in the arboretum. Storage tanks currently indicate seed samples are still available for further testing.}

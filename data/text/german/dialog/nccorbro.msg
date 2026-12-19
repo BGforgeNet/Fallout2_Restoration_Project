@@ -46,7 +46,7 @@
 {292}{}{Wir haben schon einen Mutanten-Film gedreht - der Mutant hat alle Schauspielerinnen vernascht. Und das meine ich jetzt im konventionellen Sinne.}
 {300}{}{Iiiii-gitt! Bring diesen stinkenden Ghul hier raus, bevor sich der Gestank festsetzt.}
 {301}{}{Wir haben kein Interesse an Schauerfilmen. Bring den Ghul hier raus.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
+{302}{}{*Puuuh* Dieser Ghul stinkt ja zum Himmel! Hol schnell einen Luftauffrischer, bevor ich in Ohnmacht falle.}
 {310}{}{Tja, die Beleuchtung ist aus...}
 {311}{}{Als ob es irgend jemanden KÜMMERT, wenn das Mikro im Bild ist!}
 {312}{}{Können wir uns bitte auf den Hintern konzentrieren?}

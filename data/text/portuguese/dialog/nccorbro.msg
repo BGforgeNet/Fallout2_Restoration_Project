@@ -46,7 +46,7 @@
 {292}{}{Já fizemos fotos com mutantes - o mutante comeu todas as atrizes. E eu falo isso no sentido literal da coisa.}
 {300}{}{Cristo! Tire esse ghoul fedorento daqui antes que o cheiro impregne.}
 {301}{}{Não estamos interessados em fotos com ghouls. Tire-o daqui.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
+{302}{}{*Phewww* Esse ghoul fede para um caralho! Traga um purificador de ar aqui, estou ficando tonto.}
 {310}{}{Bem, a luz está apagada...}
 {311}{}{Como se alguém fosse se importar se o BOOM está no tiro!}
 {312}{}{Podemos nos concentrar no saque, por favor?}

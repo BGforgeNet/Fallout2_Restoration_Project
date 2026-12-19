@@ -65,8 +65,7 @@
 {335}{}{Ha! Pontosan ezt fogom tenni. Figyelem, ahogy elmegy innen. Pont. Távozzon, mielőtt hívom az őrséget!}
 {336}{}{Értem.}
 {337}{}{Megyek... ::aztán magadban hozzáteszed:: kopasz kurva.}
-{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
- called Jet.}
+{345}{}{Hmmmm. Jól van. Hadd vázoljam, mit is csinálunk itt. Egy Jetnek nevezett metamfetamin hatásait és hatékonyságát vizsgáljuk.}
 {346}{}{Értem. És hogy halad a kutatás?}
 {347}{}{Azt hiszem, támadt egy ötletem. Egyedül fogom szemrevételezni a tesztterület többi részét.}
 {355}{}{Nem túl rózsás. A határidők szorosak és rövid időn belül le kell tisztáznunk a Jet gyártási folyamatát.}
@@ -98,7 +97,7 @@
 {437}{}{Hát csak úgy megkérdeztem. Mindenesetre köszönöm.}
 {445}{}{Oh, not THAT busy... heh... well, no, pretty busy. I mean, mostly it's routine drug testing, and occasionally we have
  a slave go over the edge...}
-{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
+{446}{}{A kísérleti metamfetamin rabszolgasorba hajtott emberi lényekbe való szándékos injektálása nem kérdőjelezi meg az alapvető emberiességét?}
 {447}{}{Úh. Ez aztán veszélyesnek hangzik! Nem szokott megsérülni? Sok halálos műhiba szokott történni?}
 {448}{}{Drogteszt? Tényleg? Hogy áll a projekt?}
 {449}{}{Érdekesen hangzik, de most mennem kell... ööö, később biztos visszajövök.}

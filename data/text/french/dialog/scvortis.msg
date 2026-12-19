@@ -77,7 +77,7 @@
 {176}{}{Si tu rentres là-dedans, j't'éclate la tête. Tu piges ?}
 {177}{}{Il est tard et nous sommes fermés. Revenez dans la matinée.}
 {200}{}{Bon travail. Une petite chose en plus, cependant. Tu es un esclavagiste, n'est-ce pas ? Que dirais-tu de raser ces avant-postes pour moi. Je pourrais te payer le travail... Disons $1 000.}
-{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
+{201}{}{Bon travail. Une chose en plus cependant. Tu es un sacré fils de pute. Que dirais-tu de raser ces avant-postes pour moi. Je pourrais te payer le travail... Disons $1 000.}
 {202}{}{Certainement.}
 {203}{}{Pas intéressé.}
 {204}{}{Excellent. Ici, laisse-moi marquer ces coordonnées sur ta carte Pip-Boy. Fais-moi ton rapport quand ça sera fait.}

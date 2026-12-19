@@ -78,7 +78,7 @@
 {177}{}{Es tarde y hemos cerrado. Vuelve por la mañana.}
 {200}{}{Buen trabajo. Una cosa más, aunque. Eres un esclavista, ¿verdad? ¿Cómo 'bout you echar una mano y limpie esas casas de seguridad para mí. Yo podría
  usted paga por el trabajo - por ejemplo, de $1000.}
-{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
+{201}{}{Buen trabajo. Una cosa más. Pareces un hijo de puta de cuidado. ¿Qué tal si acabas con esos refugios por mí? Hay recompensa... digamos $1000.}
 {202}{}{Claro.}
 {203}{}{No estoy interesado.}
 {204}{}{Excelente. Aquí, permítanme marca de estas coordenadas en el mapa cosita. Informe cuando haya terminado.}

@@ -59,7 +59,7 @@
 {313}{}{¡No podrás escaparte de nosotros!}
 {314}{}{¡Proteged a la Elegida de las idioteces del Spammer!}
 {315}{}{¡Elegida! ¡Únete a nosotros!}
-{316}{}{UNWASHED VENGEANCE!}
+{316}{}{¡VENGANZA DE LOS SUCIOS!}
 {317}{}{Nunca serás un Sucio, ¡crío estúpido!}
 {318}{}{¡No tienes una sola oportunidad!}
 {319}{}{¡Todavía no hemos acabado!}

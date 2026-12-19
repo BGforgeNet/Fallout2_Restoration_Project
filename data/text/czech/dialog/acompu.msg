@@ -27,7 +27,7 @@
 {126}{}{Pokračuješ v procházení souborů, ale jediná další zmínka o Vaultu 13 jen oznamuje, že se nachází někde v Kalifornii, což ti moc nepomůže.}
 {130}{}{Přidat informaci.}
 {131}{}{(Nemáš co přidat.) Zpět.}
-{132}{}{Input Botany information.}
+{132}{}{Vložit informace o botanice.}
 {133}{}{Vložit (Blabla.) informaci.}
 {140}{}{Přečíst Nápovědu.}
 {141}{}{Gratulujeme k úspěšné instalaci Winblows 2075. Tato verze je poslední a nejdokonalejší verzí programu Winblows. Díky potvrzené pravděpodobnosti jednoho pádu na milion operací, jsou naši technici přesvědčeni, že je Winblows perfektní pro jakékoliv firemní prostředí. Nejnovějším doplňkem Winblows 2075 je zdokonalený a vylepšený zdrojový kód, který nyní využívá pouze 15% vašeho CPU pro chod nutných základních operací oproti minulé verzi, která využívala až 25%. Samozřejmě i v této nejnovější verzi byl kladen velký důraz na požadavky uživatelů a tak jako v minulých verzích Winblows, i zde jsou běžné příkazy jako Hledat, Přidat, Přesunout, Smazat, a Formátovat plně k dispozici uživateli.}

@@ -119,7 +119,7 @@
 {1042}{}{Non mi interessa. Ciao.}
 {1045}{}{Vai e semina il caos, figlio mio.}
 {1046}{}{Vattene!}
-{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
+{1050}{}{Ecceeeellente. Allora prendi quest'arma Java. Usala. Uccidi indiscriminatamente. USA I TUOI SENTIMENTI AGGRESSIVI, FIGLIO! (Ti porge una spada laser rossa.)}
 {1051}{}{Quindi.... in pratica continuo come ho fatto finora. Nessun problema. Ciao!}
 {1052}{}{Non ti deludero', mio maestro.}
 {1053}{}{Uccidere tutti? Intendi... persino i bambini?}

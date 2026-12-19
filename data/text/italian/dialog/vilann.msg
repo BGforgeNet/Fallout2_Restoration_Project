@@ -37,8 +37,7 @@
 {412}{}{Lasciamo perdere. Ciao.}
 {420}{}{Com'e' andata?}
 {421}{}{Come e' andata cosa? Oh, il mercante. A dire il vero, ho perso interesse e ho lasciato perdere.}
-{430}{}{What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.
- You've doomed us.}
+{430}{}{Cosa!? Ti rendi conto che questa era la nostra ultima occasione per prendere accordi con lui? Ora sembriamo degli idioti per avergli dato buca. Ci hai condannati.}
 {431}{}{Mi spiace, capita di sbagliare. Ciao.}
 {432}{}{Non e' un mio problema. Ciao.}
 {433}{}{Non dovete preoccuparvi di nessun dannato mercante. Perche' ho intenzione di uccidere tutti voi.}

@@ -189,10 +189,8 @@ UWAGA! Połączenie z centralnym serwerem CSW w Pekinie niedostępne. Odzyskiwan
 {345}{}{Od: Wydziału Kontrwywiadu
                                        Rozruchy w Tybecie i sąsiadujących prowincjach nadal trwają, zagrażając budowie kompleksu łączności satelitarnej Wschodniego Smoka. Prezydent Xin wydał rozkaz interwencji militarnej przeciwko tamtejszej ludności. W wyniku walk zginęło wielu wywrotowców, prowincja wróciła pod kontrole Chin, a pozostali wywrotowcy zostali przesiedleni.}
 {346}{}{::wróć::}
-{350}{}{From: Biochemical Warfare Division
-                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
- WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
- and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
+{350}{}{Od: Wydziału Broni Biochemicznej
+                             Wybuch epidemii w Związku Radzieckim zagraża północnym protektoratom ChRL. Wydział Broni Biochemicznej doradza kwarantannę i odizolowanie zagrożonych terenów. Potencjalne miejsce przesiedlenia wywrotowców, terrorystów i elementu niepożądanego, oraz znakomity obszar pozyskiwania szczepów nowej broni biologicznej. Plan przesłany Partii do zatwierdzenia.}
 {351}{}{::wróć::}
 {360}{}{Od: Dowódcy Frontu Alaska, Generała Jingwei
                 Szczep #23-110 został zrzucony na amerykańskich żołnierzy, demoralizując ich i osłabiając ich możliwości operacyjne. Zwracam się o przydział dodatkowych żołnierzy, oraz zbroi Battlemaster do decydującego ataku przeciwko okopanym na granicach Alaski amerykańskim żołnierzom.}

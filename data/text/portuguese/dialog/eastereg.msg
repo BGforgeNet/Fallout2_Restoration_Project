@@ -119,7 +119,7 @@
 {1042}{}{Não interessado. Tchau.}
 {1045}{}{Vá em frente e cause estragos meu filho.}
 {1046}{}{Vá-se embora!}
-{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
+{1050}{}{Eeeexcellente. Em seguida, pegue essa arma Java. Use-o. Mate indiscriminadamente. USE SEUS SENTIMENTOS AGRESSIVOS, CRIANÇA! (Ele lhe dá um sabre de luz vermelho.)}
 {1051}{}{Então, basicamente, continue como eu fiz. Sem problemas. Tchau!}
 {1052}{}{Eu não falharei com você, meu mestre.}
 {1053}{}{Matar tudo? você quer dizer ... até mesmo as crianças?}

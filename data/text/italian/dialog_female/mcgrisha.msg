@@ -137,10 +137,8 @@
 {1159}{}{Credo che adesso tu faccia parte della famiglia.}
 {1160}{}{Prenditi cura di mia nipote.}
 {1161}{}{Prenditi cura di mio nipote.}
-{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
- this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
- wanted. You two are going to have to get hitched and leave.}
+{1228}{}{Ragazzo, non provarci nemmeno a spiegare questa cosa. Non voglio stare ad ascoltarti. Adesso andiamo a prendere il prete, diamo un qualche valore legale a questa storia e poi tu e mio nipote ve ne andate da qui.}
+{1229}{}{Non posso negare che questo spettacolo mi eccita un po', ma devo fare quel che avrebbe fatto Grisham. Voi due adesso vi sposate e poi sparite da questa citta'.}
 {1230}{}{Ti dispiacerebbe spiegarmi cosa stai facendo a mia nipote?}
 {1231}{}{Ti dispiacerebbe spiegarmi cosa stai facendo a mio nipote?}
 {1232}{}{Lascia che te lo spieghi con parole semplici, zio Biff. Ci sono api e fiori e... }

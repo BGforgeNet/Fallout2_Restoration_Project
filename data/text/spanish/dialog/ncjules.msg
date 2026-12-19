@@ -255,8 +255,8 @@ La pregunta es: Tengo la solución, así que ¿cual es tu problema?}
 {910}{}{¡Ja! ¿John Bishop? No hay mucho que decir: Bishop es un tipo inteligente, duro, y está intentando hacerse con TODO.}
 {911}{}{Sí, bueno, tendrá que pelear conmigo para eso. ¿Dónde está el territorio de ese capullo?}
 {912}{}{¿Dónde está su territorio?}
-{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
- business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
+{925}{}{Pasa el rato en el Club Shark de la calle Segunda. Está rodeado de guardias, así que no vayas a hacerle una visita a menos que tengas AUTÉNTICOS
+ negocios que tratar con él. (Sonríe maliciosamente). Y aléjate de su mujer. Y TAMBIÉN de su hija.}
 {926}{}{Eh, ¿alejarme?}
 {927}{}{No hay peligro con eso.}
 {935}{}{Ya sabes a lo que me refiero, hermano. Simplemente no te acerques a ninguna de las dos, a menos que la idea de formar parte de la lista de Bishop sea algo que

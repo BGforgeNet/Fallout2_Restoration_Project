@@ -21,11 +21,10 @@
  Reszta informacji to wykresy, tabele oraz fotografie różnych roślin.}
 {231}{}{Skopiuj dane na holodysk.}
 {232}{}{Wróć.}
-{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
- done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
+{240}{}{W tej placówce przeprowadzane są liczne badania na biologicznych formach życia. Badania zostały wyjątkowo szeroko przeprowadzone na roślinach, roślino-podobnych formach życia przypominających rosiczkę, oraz podobnych zwierzętom formach życia znanych jako Centaury, Wisielce, i Radskorpiony.}
 {241}{}{Czytaj o eksperymentach na roślinach.}
 {242}{}{Czytaj o drapieżnych roślinach.}
-{243}{}{Read about Centaurs and Floaters.}
+{243}{}{Czytaj o Centaurach i Wisielcach.}
 {244}{}{Czytaj o Radskorpionach.}
 {250}{}{Przeprowadziliśmy różne eksperymenty mające na celu wyhodowanie nowej rośliny. Kilka z tych prób było udanych, a powstałe w ten sposób rośliny można zobaczyć w szkółce leśnej. Stan zbiorników wskazuje, że pozostały w nich próbki nasion do dalszych testów.}
 {251}{}{Drapieżna roślina jest zmutowaną formą gatunku przypominającego rosiczkę. Dodatkowe testy wykazały, że jest wyjątkowo 

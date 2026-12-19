@@ -205,10 +205,10 @@ Avviso! Collegamento al server centrale CIN di Pechino non disponibile. Recupero
  del complesso satcom Drago d'Oriente. Il Presidente Xin ordina l'intervento militare contro la popolazione. In seguito
  a significative perdite tra gli insorti, la provincia viene ripristinata sotto il controllo cinese e i rimanenti insorti vengono reinsediati.}
 {346}{}{::indietro::}
-{350}{}{From: Biochemical Warfare Division
-                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
- WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
- and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
+{350}{}{Da: Divisione Guerra Biochimica
+                          Un'epidemia nell'Unione Sovietica minaccia i protettorati settentrionali della RPC. La Div.
+ BioChem consiglia quarantena e isolamento dei territori a rischio. Potenziale luogo di reinsediamento per insorti, terroristi
+ e indesiderabili e area di raccolta per nuovi ceppi di armi biologiche. Piano sottoposto al Partito per approvazione.}
 {351}{}{::indietro::}
 {360}{}{Da: Comandante del Fronte Alaskano, Generale Jingwei
                 Il ceppo #23-110 e' stato impiegato contro le truppe americane, demoralizzando e indebolendo la loro

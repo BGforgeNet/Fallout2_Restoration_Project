@@ -37,8 +37,7 @@
 {412}{}{Nieważne. Cześć.}
 {420}{}{I jak poszło?}
 {421}{}{Jak poszło? A, z handlarzem. Prawdę mówiąc, znudził mnie i odechciało mi się z nim gadać.}
-{430}{}{What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.
- You've doomed us.}
+{430}{}{Co!? Zdajesz sobie sprawę, że to była nasza ostatnia szansa żeby zawrzeć z nim umowę. Wystawiając go wyszliśmy na głupców. Przez ciebie jesteśmy zgubieni.}
 {431}{}{Przepraszam, każdy czasem popełnia błędy. Cześć.}
 {432}{}{Nie mój problem. Cześć.}
 {433}{}{Nie musisz się martwić o żadnych przeklętych handlarzy. Bo zamierzam zabić was wszystkich.}

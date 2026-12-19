@@ -137,10 +137,8 @@
 {1159}{}{Supongo que ahora eres parte de la familia.}
 {1160}{}{Cuida bien de mi sobrina.}
 {1161}{}{Cuida bien de mi sobrino.}
-{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
- this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
- wanted. You two are going to have to get hitched and leave.}
+{1228}{}{Chico, no intentes explicar esto. No quiero oírlo. Voy a llamar al predicador, vamos a hacer todo esto legalmente, y te llevarás a mi sobrino contigo cuando te vayas de aquí.}
+{1229}{}{No puedo decir que esto no me ponga un poco, pero tengo que hacer lo que Grisham habría querido. Os vais a tener que casar y marcharos.}
 {1230}{}{¿Te importaría explicar qué estabas haciendo con mi sobrina?}
 {1231}{}{¿Te importaría explicar qué estabas haciendo con mi sobrino?}
 {1232}{}{Déjeme explicárselo con suavidad, tío Biff. Están las flores y las abejas, sabe, y entonces éstas dejan su semillita }

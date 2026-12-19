@@ -10,7 +10,7 @@
 {109}{}{Ten spektrometr je nějaký pokurvený.}
 {110}{}{Kde jsou sakra údržbáři, když je člověk potřebuje?}
 {111}{}{Zrovna jsem provedl kalibraci infračerveného spektrometru.}
-{112}{}{How did the recrystallization go?}
+{112}{}{Jak dopadla ta rekrystalizace?}
 {113}{}{Syntéza je hotová, doktore.}
 {114}{}{Výborná práce.}
 {115}{}{Projekt pokračuje podle plánu.}

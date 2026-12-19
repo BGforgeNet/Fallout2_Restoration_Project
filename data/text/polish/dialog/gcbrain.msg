@@ -66,9 +66,7 @@
 {280}{}{Cóż, pozwolą ci, jeśli uda ci się ich przekonać, że odniosą wymierne korzyści. Mam tu raport ekonomiczny, z którego jasno wynika, że usprawnienie pracy reaktora w Gecko pozytywnie wpłynie na rozwój Kryptopolis. Powiadomię naszych towarzyszy w Gecko o twojej misji.}
 {281}{}{Jeśli uda ci się udowodnić im, że twoje działania pozytywnie wpłyną na rozwój Kryptopolis, na pewno zgodzą się wydać ci hydroelektryczny regulator magnetosfery. Przygotowałem raport ekonomiczny, z którego jasno wynika, że sprawne funkcjonowanie naszej elektrowni nie jest bez znaczenia dla Kryptopolis. Powiadomię naszych towarzyszy w Gecko o twojej misji.}
 {282}{}{To wspaniale, ale mieszkańcy Kryptopolis nie zechcą nawet spojrzeć na taki raport!}
-{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
- see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
- I'll let our comrades here in Gecko know of your mission.}
+{283}{}{Porozmawiaj z tym starym, śmierdzącym prykiem - Festusem. Znajdziesz go w elektrowni. Może uda ci się wyciągnąć od niego jakieś użyteczne informacje na temat optymalizacji pracy naszego reaktora.}
 {284}{}{To chyba dobry pomysł. Do widzenia.}
 {290}{}{McClure jest chyba jedynym członkiem Rady Kryptopolis, który ma dość sprytu, żeby dostrzec w naszym planie wielką szansę dla tego miasta. On da ci wszystko, czego potrzebujesz.}
 {291}{}{O nie! Nie zamierzam być niczyim chłopcem na posyłki.}

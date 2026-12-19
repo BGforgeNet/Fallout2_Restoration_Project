@@ -1,5 +1,5 @@
 {100}{}{You see a Hologram.}
-{101}{}{You see the Director of Security.}
+{101}{}{Bạn thấy giám đốc an ninh.}
 {102}{}{Hologram 10001. He oversees the EPA's security.}
 {200}{}{Halt! Do not attempt to come any closer. Identify yourself, intruder.}
 {201}{}{I'm the Chosen One of Arroyo. I'm exploring the EPA.}

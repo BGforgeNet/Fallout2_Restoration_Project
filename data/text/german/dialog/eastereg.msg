@@ -127,7 +127,8 @@
 {1042}{}{Kein Interesse. Tschüss.}
 {1045}{}{Geh hinaus und verbreite das Chaos, mein Kind.}
 {1046}{}{Fort mit dir!}
-{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
+{1050}{}{Eeeeeeexzellent. Dann nimm diese Java-Waffe. Benutze sie. Töte wahllos. BEDIENE DICH DEINER AGGRESSIVEN GEFÜHLE, mein Kind!
+ (Er gibt dir ein rotes Lichtschwert.)}
 {1051}{}{Also... im Prinzip soll ich so weitermachen wie bisher. Kein Problem. Tschüss!}
 {1052}{}{Ich werde dich nicht enttäuschen, mein Meister.}
 {1053}{}{Alle töten? Meinst du... auch die Kinder?}

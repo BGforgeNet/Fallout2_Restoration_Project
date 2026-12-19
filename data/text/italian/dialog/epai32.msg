@@ -29,11 +29,11 @@
  Il resto delle informazioni consiste in vari grafici, tabelle e immagini di sezioni trasversali di piante.}
 {231}{}{Scarica le informazioni su un olodisco.}
 {232}{}{Indietro.}
-{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
- done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
+{240}{}{Questa struttura e' stata il luogo di vari esperimenti su diverse forme di vita animali e vegetali. Sono stati condotti test approfonditi
+ su una forma di vita simile a una pianta chiamata pianta sporigena e su alcune creature simili ad animali note come Centauri, Fluttuanti e Radscorpioni.}
 {241}{}{Leggi sugli esperimenti botanici.}
 {242}{}{Leggi sulle Piante Sporigene.}
-{243}{}{Read about Centaurs and Floaters.}
+{243}{}{Leggi sui Centauri e i Fluttuanti.}
 {244}{}{Leggi sui Radscorpioni.}
 {250}{}{Sono stati condotti vari esperimenti per far crescere nuove forme di vita vegetale. Diversi di questi tentativi hanno avuto successo
  e ora possono essere visti crescere in buone condizioni nell'arboreto. I serbatoi di stoccaggio indicano che sono ancora disponibili campioni di semi per ulteriori test.}

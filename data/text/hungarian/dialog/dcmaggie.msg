@@ -46,7 +46,7 @@
 {193}{}{Mennem kell.}
 {194}{}{Itt az ital. Még valamit?}
 {195}{}{Kérdést?}
-{196}{}{Yeah, how about you and I...}
+{196}{}{Mi lenne, ha te és én...}
 {197}{}{Nem.}
 {198}{}{Hé, nincs elég pénzed erre az italra. Még szegényebb vagy, mint ezek a szerencsétlenek.}
 {199}{}{Elnézést.}

@@ -65,8 +65,7 @@
 {335}{}{Ah! Credo proprio che ti guardero' andare... fuori di qui. Sparisci prima che chiami le guardie.}
 {336}{}{Okay.}
 {337}{}{Me ne vado... ::borbotta:: ...troia pelata.}
-{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
- called Jet.}
+{345}{}{Hmmmm. D'accordo, allora. Lascia che ti faccia una piccola panoramica su quello che facciamo qui: noi testiamo gli effetti e l'efficacia di una metamfetamina chiamata Jet.}
 {346}{}{Capisco. E come procede la ricerca?}
 {347}{}{Credo di aver capito. Daro' un'occhiata al resto del laboratorio per conto mio.}
 {355}{}{Non troppo bene. La nostra tabella di marcia e' molto stretta e dobbiamo perfezionare il processo di produzione del Jet in fretta.}
@@ -97,7 +96,7 @@
 {436}{}{Beh, non ti dispiace, allora, se ti vengo a prendere dopo il lavoro? Non insisto... solo una cenetta, qualche chiacchiera. Sembra proprio che tu abbia bisogno di prenderti una piccola pausa dal lavoro. Le cose qui devono tenerti sempre molto occupata.}
 {437}{}{Beh, dovevo chiedertelo. Grazie lo stesso.}
 {445}{}{Oh, non COSI' occupata... heh... beh, no, un po' occupata. Cioe', per lo piu' si tratta di test di routine sulle droghe, e talvolta abbiamo qualche schiavo che da' fuori di matto...}
-{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
+{446}{}{Il fatto che somministri di proposito metamfetamine sperimentali ad umani ridotti in schiavitu' non ti fa sorgere dei dubbi sulla tua umanita'?}
 {447}{}{Wow. Sembra pericoloso. Ti sei mai fatta male? Avete avuto molte morti tra i pazienti?}
 {448}{}{Test su droghe? Davvero? Come vanno le cose?}
 {449}{}{Sembra interessante, ma devo andare... uh, tornero', pero'.}

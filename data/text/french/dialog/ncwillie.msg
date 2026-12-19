@@ -17,7 +17,7 @@
 {500}{}{Les mots suivants sont écrits sur la pierre tombale : « Ici repose le plus con jamais venu à New Reno. »}
 {550}{}{Une odeur nauséabonde se dégage de la tombe.}
 {600}{}{Hé !}
-{601}{}{I ken hear someone movin' round out there!}
+{601}{}{J'entends quelqu'un marcher par-là !}
 {602}{}{Ne marche pas sur la tombe ! Ca fait rentrer la terre !}
 {603}{}{Vite, ATTRAPE UNE PELLE !}
 {604}{}{Quelqu'un pourrait-il me faire sortir ? J'ai besoin d'un verre !}

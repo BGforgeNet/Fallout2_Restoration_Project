@@ -83,8 +83,7 @@
 {397}{}{Miben segíthetek?}
 {398}{}{Mit ajánlasz cserébe?}
 {399}{}{Nem hinném, hogy tudnék segíteni, Lloyd. Szerintem felejtsük el, hogy valaha találkoztunk. Légy jó.}
-{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
+{405}{}{Hmmmm... elég jól felszereltnek tűnsz, hogy akár testőr is lehess. Segíts kijutnom a városból! Vezess el, kérlek, a délen fekvő Golgota mezőhöz, és kapsz tőlem némi pénzt a fáradozásodért!}
 {407}{}{Legyen. Menjünk! (Utána mész.)}
 {415}{}{(Elsápad, aztán összeszedi magát.) Éppen eleget, hogy berágjanak. A legjavát Salvatore keményfiúinak megvesztegetésére költöttem, hogy egyáltalán le tudjak ide jönni és elbújni. Nagyon félek kimenni a városba...}
 {416}{}{(Meglepődik, aztán összeszedi magát.) Éppen eleget, hogy berágjanak. A legjavát Salvatore keményfiúinak megvesztegetésére költöttem, hogy egyáltalán le tudjak ide jönni és elbújni. Nagyon félek kimenni a városba...}

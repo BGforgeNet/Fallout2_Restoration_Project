@@ -46,7 +46,7 @@
 {292}{}{On a déjà fait un film avec un mutant. Il a bouffé toutes nos actrices.}
 {300}{}{Nom de nom ! Fais-moi sortir d'ici cette Goule infecte avant que ça ne commence à puer.}
 {301}{}{On ne tourne pas avec les Goules. Sors-la d'ici.}
-{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
+{302}{}{<Pouah> Cette Goule pue comme c'est pas croyable ! Vite, un désodorisant, je m'évanouis.}
 {310}{}{Il n'y a plus de lumière...}
 {311}{}{Qu'est-ce que ça peut foutre que la perche soit dans la prise de vue ?}
 {312}{}{On peut se concentrer sur notre trésor, s'il vous plaît ?}

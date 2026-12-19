@@ -1,4 +1,4 @@
-{100}{}{Unauthorized Access Requested. Locking door.}
+{100}{}{Autorisation nécessaire. Porte verrouillée.}
 {101}{}{Autorisation acceptée. Déverrouillage de la porte.}
 {102}{}{La porte est déjà déverrouillée.}
 {103}{}{Tu vois une porte dans l'aile de sécurité.}

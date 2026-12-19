@@ -37,8 +37,7 @@
 {412}{}{Schon gut. Tschüss.}
 {420}{}{Hast du etwas erreicht?}
 {421}{}{Was erreicht? Oh, die Händler. Eigentlich, ich habe das Interesse an ihm verloren und verschwand.}
-{430}{}{What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.
- You've doomed us.}
+{430}{}{Was!? Es ist dir wohl klar, dass dies unsere letzte Chance war, Vereinbarungen mit ihm zu machen. Jetzt sehen wir ihm gegenüber wie Narren aus. Du hast uns zum Untergang verurteilt.}
 {431}{}{Tut mir leid, Fehler passieren. Tschüss.}
 {432}{}{Nicht mein Problem. Tschüss.}
 {433}{}{Du brauchst dir keine Sorgen über irgendwelche Händler zu machen. Ich werde eure ganze Bande sowieso unter die Erde bringen.}

@@ -1,7 +1,5 @@
 {100}{}{Vidíš běžnou domestikovanou brahmínu.}
-{101}{}{The reason for brahmin having two heads is due to
- early exposure of radiation to what used to be called a
- cow.}
+{101}{}{Důvod, proč má brahmína dvě hlavy, je ten, že kdysi dávno byl tvor, kterému říkali kráva, vystaven radiaci.}
 {102}{}{Nevidíš na této brahmíně nic zvláštního.}
 {103}{}{Brahmíny toho moc nenamluví.}
 {104}{}{To nemáš nic jiného na práci, než tu tvrdnout a kecat s dvouhlavou krávou?}

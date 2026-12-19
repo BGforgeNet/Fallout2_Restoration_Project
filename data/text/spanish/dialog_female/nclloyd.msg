@@ -107,8 +107,8 @@
 {397}{}{¿Cómo puedo ayudar?}
 {398}{}{¿Qué hay para mí?}
 {399}{}{No creo que pueda ayudarte, Lloyd. Creo que lo mejor será que olvidemos este encuentro. Adiós.}
-{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
+{405}{}{Hmmmm… pareces bien equipado para servir como guardaespaldas. Ayúdame a salir de la ciudad. Escóltame
+ a la llanura del Gólgota, al sur, y podré pagarte algunas fichas por las molestias.}
 {407}{}{Hecho. Vamos. (Le sigues).}
 {415}{}{(Palidece, y luego recupera la compostura). Lo bastante como para volverlos locos. Gasté la mayor parte en sobornos para mantener alejados a los matones
  de los Salvatore el tiempo suficiente como para huir aquí abajo y esconderme. Temo dejarme ver por la ciudad…}
@@ -222,7 +222,7 @@
 {1050}{}{(Dejas marchar a Lloyd).}
 {1051}{}{*queja* Podría haber sido mi dinero.}
 {1052}{}{Uh... Gracias por dejarme vivir.}
-{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
+{1053}{}{Cuando reapareces a la tumba, Lloyd no se ve en ninguna parte.}
 {1054}{}{Olvido tú. Este es mi dinero y ¡no estás recibiendo nada de eso!}
 {5213}{}{ yo }
 {7213}{}{Quien tú.}

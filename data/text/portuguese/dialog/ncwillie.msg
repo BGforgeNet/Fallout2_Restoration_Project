@@ -17,7 +17,7 @@
 {500}{}{Na lápide está escrito: "Aqui está o filho da puta mais burro que já pisou em New Reno."}
 {550}{}{Um cheiro horrível está saindo desse túmulo.}
 {600}{}{Hey!}
-{601}{}{I ken hear someone movin' round out there!}
+{601}{}{Eu to escutando alguém aí fora!}
 {602}{}{Não pisa no túmulo! Ta cheio de sujeira aqui!}
 {603}{}{Rápido, PEGUE UMA PÁ!}
 {604}{}{Alguém pode me desenterrar? Eu preciso de uma bebida!}

@@ -318,7 +318,7 @@
 {492}{}{Szukasz towarzystwa, Łowco?}
 {493}{}{Podobno w Dzielnicy Handlowej były jakieś kłopoty...}
 {494}{}{Szukasz towarzystwa?}
-{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{495}{}{Od rana nie miałam w ustach nic ciepłego...}
 {496}{}{Zatańczymy?}
 {497}{}{Zapomnij o automatach do gry. U mnie sukses masz gwarantowany.}
 {498}{}{Aż trudno uwierzyć, ile striptizerek ściągnęli na wieczór kawalerski Feargusa.}
@@ -490,7 +490,7 @@
 {664}{}{Szukasz towarzystwa, Łowco?}
 {665}{}{Podobno w Dzielnicy Handlowej były jakieś kłopoty...}
 {666}{}{Szukasz towarzystwa?}
-{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{667}{}{Od rana nie miałam w ustach nic ciepłego...}
 {668}{}{Zatańczymy?}
 {669}{}{Zapomnij o automatach do gry. U mnie sukses masz gwarantowany.}
 {670}{}{Aż trudno uwierzyć, ile striptizerek ściągnęli na wieczór kawalerski Feargusa.}
@@ -718,7 +718,7 @@
 {892}{}{Słuchaj, nie dajemy darmowych próbek.}
 {893}{}{Podobno w Dzielnicy Handlowej były jakieś kłopoty...}
 {894}{}{Szukasz towarzystwa?}
-{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{895}{}{Od rana nie miałam w ustach nic ciepłego...}
 {896}{}{Zatańczymy, Łowco?}
 {897}{}{Łowco, prawdziwy seks znajdziesz tylko w Nowym Reno.}
 {898}{}{Aż trudno uwierzyć, ile striptizerek ściągnęli na wieczór kawalerski Feargusa.}
@@ -891,7 +891,7 @@
 {1065}{}{Słuchaj, nie dajemy darmowych próbek.}
 {1066}{}{Podobno w Dzielnicy Handlowej były jakieś kłopoty...}
 {1067}{}{Szukasz towarzystwa?}
-{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1068}{}{Od rana nie miałam w ustach nic ciepłego...}
 {1069}{}{Zatańczymy?}
 {1070}{}{Prawdziwy seks znajdziesz tylko w Nowym Reno.}
 {1071}{}{Czym się zajmuję? Zmieniam chłopców w MĘŻCZYZN.}
@@ -1064,7 +1064,7 @@
 {1238}{}{Słuchaj, nie daję darmowych próbek.}
 {1239}{}{Podobno w Dzielnicy Handlowej były jakieś kłopoty...}
 {1240}{}{Szukasz towarzystwa?}
-{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1241}{}{Od rana nie miałam w ustach nic ciepłego...}
 {1242}{}{Zatańczymy?}
 {1243}{}{Prawdziwy seks znajdziesz tylko w Nowym Reno.}
 {1244}{}{Czym się zajmuję? Zmieniam chłopców w MĘŻCZYZN.}

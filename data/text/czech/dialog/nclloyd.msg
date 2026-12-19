@@ -83,8 +83,7 @@
 {397}{}{Jak ti můžu pomoct?}
 {398}{}{Co z toho budu mít?}
 {399}{}{Myslím, že ti nepomůžu, Lloyde. Asi bude lepší, když zapomeneme na to, že jsme se někdy potkali. Sbohem.}
-{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
+{405}{}{Hmmmm... zdá se, že máš dost dobré vybavení na bodyguarda. Pomoz mi dostat se ven z města. Doprovoď mě na jih do Golgoty a já ti za to zaplatím.}
 {407}{}{Dobře. Pojďme. [Následovat ho]}
 {415}{}{(Zbledne, ale poté se ovládne.) Dost na to, aby byli vzteky šílení. Většinu už jsem utratil na úplatcích, abych si udržel Salvatorovy řezníky od těla, dokud jsem se neschoval tady. Mám strach se ukazovat ve městě...}
 {416}{}{(Vypadá překvapeně, ale poté se ovládne.) Dost na to, aby byli vzteky šílení. Většinu už jsem utratil na úplatcích, abych si udržel Salvatorovy řezníky od těla, dokud jsem se neschoval tady. Mám strach se ukazovat ve městě...}
@@ -169,7 +168,7 @@
 {1050}{}{Necháváš Lloyda odejít.}
 {1051}{}{*mumlání* Mohlo to být všecko moje.}
 {1052}{}{Eh... díky za to, že mě necháš žít.}
-{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
+{1053}{}{Jakmile vylezeš z hrobu, po Lloydovi jako by se slehla zem.}
 {1054}{}{Na to zapomeň. Tohle jsou moje prachy a ty z nich neuvidíš ani cent!}
 {5213}{}{ Já }
 {7213}{}{Kdo ty?}

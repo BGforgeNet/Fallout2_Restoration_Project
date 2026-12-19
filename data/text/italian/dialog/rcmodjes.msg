@@ -15,7 +15,7 @@
 {114}{}{Capisco. Arrivederci.}
 {115}{}{Il Jet e' molto costoso, ultimamente. E' una cosa da criminali. A proposito... ho sentito che Ascorti, il nostro amato sindaco, si sta dando da fare per fornirci una maggior quantita' di Jet. Il solito eroe del popolo...}
 {116}{}{Lascia che ti chieda qualcos'altro.}
-{117}{}{Mayor Ascorti? Who is that exactly?}
+{117}{}{Il sindaco Ascorti? Di chi si tratta, esattamente?}
 {118}{}{Jet? Cos'e' il Jet?}
 {119}{}{Capisco. Arrivederci.}
 {120}{}{Pare che tutti stiano male. L'ultima partita di Jet aveva qualcosa che li ha costretti a smettere di prendere quella roba. Io credo che torneranno al Jet piuttosto presto, pero'.}

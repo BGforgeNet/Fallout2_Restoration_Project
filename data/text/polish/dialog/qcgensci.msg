@@ -10,7 +10,7 @@
 {109}{}{Spektrometr diabli wzięli.}
 {110}{}{Gdzie jest ta cholerna obsługa techniczna, kiedy człowiek jej potrzebuje?}
 {111}{}{Właśnie wykalibrowałem spektrometr podczerwieni.}
-{112}{}{How did the recrystallization go?}
+{112}{}{Jak wam poszło z rekrystalizacją?}
 {113}{}{Synteza zakończona, doktorze.}
 {114}{}{Świetna robota.}
 {115}{}{Projekt rozwija się zgodnie z planem.}

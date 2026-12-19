@@ -25,8 +25,8 @@
 {281}{}{Je vois. Merci pour tout.}
 {290}{}{Pas de problème. Revenez me voir si vous passez par ici. Vous pourriez avoir faim.}
 {291}{}{J'en doute. Au revoir.}
-{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
-{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
+{300}{}{Je savais que vous reviendriez. Ils reviennent toujours. Désirez-vous un toast ?}
+{301}{}{Je savais que vous reviendriez. Ils reviennent toujours. Et maintenant que je suis totalement opérationnel, je peux faire des toasts encore meilleurs. Désirez-vous un toast ?}
 {302}{}{En fait non. Je dois te demander quelque chose.}
 {303}{}{Non. Je dois y aller.}
 {310}{}{Bien, que voulez-vous savoir ? J'espère que cela concerne les toasts.}

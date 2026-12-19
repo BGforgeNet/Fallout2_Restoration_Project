@@ -65,8 +65,7 @@
 {335}{}{Nie! Chcę zobaczyć jak stąd wychodzisz! Zmykaj, zanim wezwę straże.}
 {336}{}{Dobrze.}
 {337}{}{Już idę... ::pod nosem::... ty łysa zdziro.}
-{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
- called Jet.}
+{345}{}{Hmmmm. W porządku. Pozwól, że przedstawię ci pokrótce obszar naszych badań: testujemy tu efekty działania metamfetaminy zwanej Jet i pracujemy nad jej udoskonaleniem.}
 {346}{}{Rozumiem. I jak postępują badania?}
 {347}{}{Rozumiem. Jeśli pozwolisz, chętnie się tutaj rozejrzę.}
 {355}{}{Nie najlepiej. Goni nas termin i musimy jak najszybciej udoskonalić proces produkcji Jetu.}
@@ -97,7 +96,7 @@
 {436}{}{Cóż, może w takim razie odbiorę cię z pracy i pójdziemy na kolację? Żadnych zobowiązań. Wyglądasz na kogoś, komu przyda się przerwa w pracy... odrobina relaksu.}
 {437}{}{Cóż, warto było spróbować. Do zobaczenia.}
 {445}{}{Cóż, nie jestem aż tak zajęta... ha... prawdę mówiąc, to jestem bardzo zajęta. To znaczy: zwykle wykonuję tylko rutynowe testy chemiczne. Tylko od czasu do czasu jakiś niewolnik zeświruje...}
-{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
+{446}{}{Czy celowe podawanie eksperymentalnej metamfetaminy nie kłóci się z twoim sumieniem?}
 {447}{}{Ojej. To brzmi niebezpiecznie. Nie boisz się, że coś ci się stanie? Czy śmiertelność wśród pacjentów jest wysoka?}
 {448}{}{Testy chemiczne? Naprawdę? I jak posuwają się badania?}
 {449}{}{Brzmi fascynująco, ale muszę już iść.... wrócę... innym razem.}

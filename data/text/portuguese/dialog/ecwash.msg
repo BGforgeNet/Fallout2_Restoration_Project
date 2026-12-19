@@ -59,7 +59,7 @@
 {313}{}{Você não pode escapar a nós neste momento!}
 {314}{}{Proteja o escolhido das idiotices do Spammer!}
 {315}{}{Escolhido! Junte-se a nós!}
-{316}{}{UNWASHED VENGEANCE!}
+{316}{}{NÃO-LAVADA VINGANÇA!}
 {317}{}{Você nunca será um "não lavado" idiota infantil!}
 {318}{}{Você não tem uma chance!}
 {319}{}{Ainda não terminamos!}

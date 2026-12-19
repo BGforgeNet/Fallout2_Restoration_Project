@@ -37,8 +37,7 @@
 {412}{}{Ale nic. Nashle.}
 {420}{}{Jak to šlo?}
 {421}{}{Co jak šlo? Jóó, to s tím obchodníkem. Vlastně jsem se na něj vykašlal a vypadnul odtamtud.}
-{430}{}{What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.
- You've doomed us.}
+{430}{}{Cože!? Uvědomuješ si, že to byla naše poslední šance, jak se s ním domluvit? Jsme teď za úplné hlupáky. Odsoudil jsi nás k záhubě.}
 {431}{}{Promiň, chybička se vloudila. Nashle.}
 {432}{}{To není můj problém. Nashle.}
 {433}{}{O žádné obchodníky se už nebudeš muset starat, protože vás teď všechny zabiju.}

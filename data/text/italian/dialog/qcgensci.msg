@@ -10,7 +10,7 @@
 {109}{}{Questo spettrometro e' andato a puttane.}
 {110}{}{Dove sono quelli della manutenzione quando servono?}
 {111}{}{Ho appena tarato lo spettrometro a raggi infrarossi.}
-{112}{}{How did the recrystallization go?}
+{112}{}{Com'e' andata la ricristallizzazione?}
 {113}{}{La sintesi e' completa, dottore.}
 {114}{}{Ottimo lavoro.}
 {115}{}{Il Progetto procede come da programma.}

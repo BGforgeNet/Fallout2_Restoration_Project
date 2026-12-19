@@ -60,7 +60,7 @@
 {211}{}{[Retour]}
 {212}{}{[Télécharger]}
 {213}{}{[Déconnexion]}
-{220}{}{Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123.}
+{220}{}{Connexion au réseau central PoséidoNet en cours. Entrer la Séquence du code d'accès de sécurité primaire : 70Y644, 008Z21, 9X7299, A46123.}
 {221}{}{70Y644}
 {222}{}{008Z21}
 {223}{}{9X7299}

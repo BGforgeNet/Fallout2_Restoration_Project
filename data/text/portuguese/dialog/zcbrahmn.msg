@@ -1,7 +1,7 @@
 {100}{}{Você vê um brahmin doméstico regular.}
-{101}{}{The reason for brahmin having two heads is due to
- early exposure of radiation to what used to be called a
- cow.}
+{101}{}{A razão para o brahmin ter duas cabeças é devido
+ exposição precoce de radiação para o que costumava ser chamado 
+ de vaca.}
 {102}{}{Você não percebe nada de estranho no brahmin.}
 {103}{}{Brahmin não é muito para conversas.}
 {104}{}{Não tem nada melhor para fazer do que ficar falando com

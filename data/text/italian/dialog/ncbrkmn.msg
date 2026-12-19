@@ -13,7 +13,7 @@
 {253}{}{Grrrrrrrrrr!}
 {254}{}{[Allontanati barcollando]}
 {255}{}{Grrrrrr! Grrr! Woof!}
-{256}{}{(The man whimpers and scurries away.)}
+{256}{}{(L'uomo mugola e se la squaglia.)}
 {257}{}{Hehe... bel cagnolino...}
 {258}{}{Hehe. Me super cagnolino...}
 {300}{}{Woof?}

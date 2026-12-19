@@ -78,7 +78,7 @@
 {177}{}{E' tardi e siamo chiusi. Torna al mattino.}
 {200}{}{Bel lavoro. Un'ultima cosa pero'. Sei uno schiavista, giusto? Che ne dici di darmi una mano e ripulire quei rifugi per me? Potrei
  pagarti -- diciamo 1000$.}
-{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
+{201}{}{Bel lavoro. Un'ultima cosa pero'. Sembri un tipo tosto. Che ne dici di ripulire quei rifugi per me? C'e' una ricompensa -- diciamo 1000$.}
 {202}{}{Certo.}
 {203}{}{Non mi interessa.}
 {204}{}{Eccellente. Ecco, lascia che ti segni queste coordinate sulla tua mappetta. Riferisci quando hai finito.}

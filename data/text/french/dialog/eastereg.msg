@@ -97,7 +97,7 @@
 {1042}{}{Jamais de la vie, espèce de... Salut.}
 {1045}{}{Va et fais des ravages mon fils.}
 {1046}{}{Adieu !}
-{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
+{1050}{}{Eeeeeeexcellent. Prends cette arme. Utilise-la. Tue tout ce qui croise ton chemin. UTILISE TES SENTIMENTS AGRESSIFS, MON ENFANT ! [Il te tend un sabre-laser rouge.]}
 {1051}{}{Donc... En gros, je dois continuer ce que je faisais avant. Pas de problème, salut !}
 {1052}{}{Je ne te décevrai pas, mon maître.}
 {1053}{}{Tuer tout le monde ? Tu veux dire... même les enfants ?}

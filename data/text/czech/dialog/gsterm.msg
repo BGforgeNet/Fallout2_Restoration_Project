@@ -60,7 +60,7 @@
 {211}{}{Zpět.}
 {212}{}{Stáhnout servisní proceduru ze sítě.}
 {213}{}{Odhlásit se.}
-{220}{}{Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123.}
+{220}{}{Připojení k sítí PoseidoNet zahájeno. Zadejte primární sekvenci bezpečnostního přístupového kódu: 70Y644, 008Z21, 9X7299, A46123.}
 {221}{}{70Y644}
 {222}{}{008Z21}
 {223}{}{9X7299}

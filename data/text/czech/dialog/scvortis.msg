@@ -77,7 +77,7 @@
 {176}{}{Ještě jeden krok a vystřelím ti mozek. Rozumíš?}
 {177}{}{Je pozdě, už máme zavřeno. Přijď ráno.}
 {200}{}{Dobrá práce, ale je tu ještě jedna věc. Ty jseš otrokář, že jo? Nechceš mi pomoct a zničit pro mě ty úkryty? Zaplatím ti za to... řekněme $1000.}
-{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
+{201}{}{Dobrá práce, ale je tu ještě jedna věc. Vypadáš jako pěknej hajzl. Nechceš mi pomoct a zničit pro mě ty úkryty? Byla by za to i odměna... řekněme $1000.}
 {202}{}{Jasně.}
 {203}{}{Nemám zájem.}
 {204}{}{Výborně. Ukaž, vyznačím ti souřadnice na tý tvý mapovací věcičce. Pak se ohlaš, až bude práce hotová.}

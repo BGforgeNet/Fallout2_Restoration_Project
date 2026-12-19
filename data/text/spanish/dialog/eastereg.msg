@@ -118,7 +118,7 @@ Tu odio te ha hecho poderoso y tu personaje se ha desarrollado de acuerdo con mi
 {1042}{}{No estoy interesado. Adiós.}
 {1045}{}{Ve y causa estragos, hijo mio.}
 {1046}{}{¡Vete!}
-{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
+{1050}{}{Eeeeeexcelente. Entonces toma esta arma de Java. Úsala. Mata indiscriminadamente. USA TUS SENTIMIENTOS AGRESIVOS, HIJO MIO! (Te da un sable de luz rojo.)}
 {1051}{}{Así que ... básicamente sigo como lo he estado haciendo. No hay problema. ¡Adiós!}
 {1052}{}{No te fallaré, mi amo.}
 {1053}{}{¿Matar a todos? Quieres decir... ¿incluso a los niños?}

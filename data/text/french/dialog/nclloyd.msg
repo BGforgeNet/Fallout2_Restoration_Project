@@ -83,8 +83,7 @@
 {397}{}{Que puis-je faire ?}
 {398}{}{Qu'est-ce que j'y gagne ?}
 {399}{}{Je pense pas que je puisse t'aider, Lloyd. Je crois qu'on ferait mieux d'oublier cette rencontre. Au revoir.}
-{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
+{405}{}{Hum... J'ai l'impression que tu ferais un bon garde du corps. Aide-moi à quitter la ville. Escorte-moi vers le Sud jusqu'à la plaine du Golgotha, je te donnerai quelques jetons pour ta peine.}
 {407}{}{C'est bon. On y va. [Tu le suis.]}
 {415}{}{[Il pâlit, puis se reprend.] Assez pour les rendre fous. J'ai presque tout dépensé en pots-de-vin pour que les brutes de Salvatore me laissent me planquer. J'ai peur de me montrer en ville...}
 {416}{}{[Il a l'air surpris, puis se reprend.] Assez pour les rendre fous. J'ai presque tout dépensé en pots-de-vin pour que les brutes de Salvatore me laissent me planquer. J'ai peur de me montrer en ville...}
@@ -169,7 +168,7 @@
 {1050}{}{Tu laisses partir Lloyd.}
 {1051}{}{::Marmonne:: Ca aurait pu être mon argent.}
 {1052}{}{Euh... Merci de m'avoir laissé en vie.}
-{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
+{1053}{}{Quand tu ressors de la tombe, Lloyd a disparu.}
 {1054}{}{Oublie ça. C'est mon argent et tu n'auras rien du tout !}
 {5213}{}{ Moi }
 {7213}{}{Qui tu}

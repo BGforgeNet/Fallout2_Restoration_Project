@@ -34,7 +34,7 @@
 {126}{}{Szukasz dalej, ale jedyna wzmianka jaką znajdujesz na temat Krypty 13, wspomina tylko, ze znajduje się ona w Kalifornii, co nie jest zbyt pomocne.}
 {130}{}{Dodaj informację.}
 {131}{}{[Nie masz co dodać.] Wróć.}
-{132}{}{Input Botany information.}
+{132}{}{Wprowadź informacje o Botanice.}
 {133}{}{Wprowadź informacje [Blaaa].}
 {140}{}{Czytaj plik Pomocy/O.}
 {141}{}{Gratulacje udało ci się poprawnie zainstalować Windę 2075. Ta wersja jest najbardziej zaawansowaną i najnowszą wersją Windy. Z prawdopodobieństwem jednego na milion błędu krytycznego potwierdzanego telefonicznie. Nasi technicy zapewniają, że Winda jest najlepszym systemem operacyjnym do zastosowań biznesowych. Najnowszym dodatkiem do Windy 2075 jest ulepszony i podkręcony kod źródłowy, który pochłania tylko 15% zasobów twojego procesora na procesy administracyjne działające w tle w przeciwieństwie do poprzednich wersji pochłaniających aż 25%. Ponownie wiele uwagi poświecono trosce o wygodę użytkownika. Tak jak w poprzednich wersjach Windy popularne komendy jak Szukaj, Dodaj, Przenieś, Usuń, oraz format c: są dostępne dla użytkownika.}

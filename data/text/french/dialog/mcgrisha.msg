@@ -137,10 +137,8 @@
 {1159}{}{Vous faites partie de la famille maintenant.}
 {1160}{}{Prenez bien soin de ma nièce.}
 {1161}{}{Prenez bien soin de mon neveu.}
-{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
- this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
- wanted. You two are going to have to get hitched and leave.}
+{1228}{}{Bon sang, n'essayez même pas de vous expliquer. Je ne veux rien entendre. Je vais aller chercher le prêtre pour que tout soit fait dans les règles. Vous partirez en emmenant mon neveu avec vous.}
+{1229}{}{Je ne peux pas dire que ça ne m'excite pas un peu, mais je dois faire ce que Grisham aurait souhaité. Vous deux, il va falloir vous marier et partir.}
 {1230}{}{Ca vous ferait rien de m'expliquer ce que vous faites avec ma nièce ?}
 {1231}{}{Ca vous ferait rien de m'expliquer ce que vous faites avec mon neveu ?}
 {1232}{}{Je vais vous expliquer ça gentiment, oncle Biff. Vous voyez, il y a les oiseaux et les abeilles... }

@@ -318,7 +318,7 @@
 {492}{}{Tu cherches un rendez-vous ?}
 {493}{}{J'ai entendu dire qu'il y a eu du grabuge dans la rue Commerciale...}
 {494}{}{Tu cherches de la compagnie ?}
-{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{495}{}{Le seul sport de New Reno ces derniers temps, c'est les patins...}
 {496}{}{Tu danses ?}
 {497}{}{Oublie les machines à sous. Avec moi c'est BIEN mieux.}
 {498}{}{Je ne peux pas croire qu'autant de strip-teaseuses soient venues à la fête de Feargus.}
@@ -490,7 +490,7 @@
 {664}{}{Tu cherches un rendez-vous ?}
 {665}{}{J'ai entendu dire qu'il y a eu du grabuge dans la rue Commerciale...}
 {666}{}{Tu cherches de la compagnie ?}
-{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{667}{}{Le seul sport de New Reno ces derniers temps, c'est les patins...}
 {668}{}{Tu danses ?}
 {669}{}{Oublie les machines à sous. Avec moi c'est BIEN mieux.}
 {670}{}{Je ne peux pas croire qu'autant de strip-teaseuses soient venues à la fête de Feargus.}
@@ -718,7 +718,7 @@
 {892}{}{Non, pas d'échantillon gratuit.}
 {893}{}{J'ai entendu dire qu'il y a eu du grabuge dans la rue Commerciale...}
 {894}{}{Tu cherches de la compagnie ?}
-{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{895}{}{Le seul sport de New Reno ces derniers temps, c'est les patins...}
 {896}{}{Tu danses, l'esclavagiste ?}
 {897}{}{Esclavagiste, tu sais pas c'que c'est qu'l'amour tant qu't'as pas eu l'amour à Reno.}
 {898}{}{Je ne peux pas croire qu'autant de strip-teaseuses soient venues à la fête de Feargus.}
@@ -891,7 +891,7 @@
 {1065}{}{Non, pas d'échantillon gratuit.}
 {1066}{}{J'ai entendu dire qu'il y a eu du grabuge dans la rue Commerciale...}
 {1067}{}{Tu cherches de la compagnie ?}
-{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1068}{}{Le seul sport de New Reno ces derniers temps, c'est les patins...}
 {1069}{}{Tu danses ?}
 {1070}{}{Tu sais pas c'que c'est qu'l'amour tant qu't'as pas eu l'amour à Reno.}
 {1071}{}{Mon travail ? Je transforme les garçons en HOMMES.}
@@ -1064,7 +1064,7 @@
 {1238}{}{Non, pas d'échantillon gratuit.}
 {1239}{}{J'ai entendu dire qu'il y a eu du grabuge dans la rue Commerciale...}
 {1240}{}{Tu cherches de la compagnie ?}
-{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
+{1241}{}{Le seul sport de New Reno ces derniers temps, c'est les patins...}
 {1242}{}{Tu danses ?}
 {1243}{}{Tu sais pas c'que c'est qu'l'amour tant qu't'as pas eu l'amour à Reno.}
 {1244}{}{Mon travail ? Je transforme les garçons en HOMMES.}

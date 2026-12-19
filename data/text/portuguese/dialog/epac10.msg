@@ -194,8 +194,8 @@
 {580}{}{Tudo bem, você realmente precisa saber? Bem. Basicamente, esses malditos médicos fodidos estavam fazendo algum tipo de testes sobre a "natureza do mal humano" ou alguma porcaria.
   Eles me injetaram as memórias de um maníaco para ver como isso afetaria a personalidade de um cara digno e respeitador da lei como eu. Pelo menos, é o melhor que eu poderia imaginar.}
 {581}{}{Entendo. Então, *como* afetou você?}
-{582}{}{I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.
- I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
+{582}{}{Sei lá, isso me deu uns pesadelos, tá? Olha, querida, já passei por muita coisa e não tô a fim de um interrogatório de merda agora.
+ Respondi às suas perguntas. Agora, que tal me contar o que diabos aconteceu desde que me congelaram? Quero dizer, esse lugar foi pro saco, e você parece ter saído de uma aventura de ficção científica.}
 {600}{}{[À medida que você se aproxima da câmara criogênica, você vê um homem nu atraente esparramado no chão. Ele desenha os joelhos
   e os abraça contra o peito. Ele se senta lá por vários momentos, olhando fixamente à frente, enquanto seu corpo tremula e seu
   danças de dentes. Gradualmente, ele parece se acalmar.]}

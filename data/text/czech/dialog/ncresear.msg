@@ -65,8 +65,7 @@
 {335}{}{Ha! Myslím, že bude lepší, když odejdete, nebo zavolám stráže.}
 {336}{}{Tak dobře.}
 {337}{}{Už jdu... ::mumlat:: ...ty plešatá děvko.}
-{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
- called Jet.}
+{345}{}{Hmmmm. Dobře. Takže k naší práci: testujeme účinky a sílu metamfetaminu zvaného Jet.}
 {346}{}{Rozumím. A jak jde výzkum?}
 {347}{}{Aha, rozumím. Myslím, že si půjdu prohlídnout zbytek laboratoří bez vás.}
 {355}{}{Moc dobře ne. Náš časový plán je dost napjatý a naším úkolem je co nejdříve vylepšit a zkvalitnit výrobu Jetu.}
@@ -97,7 +96,7 @@
 {436}{}{Takže vám nebude vadit, když vás vyzvednu po práci? O nic nejde... jenom večeře a trochu rozumné konverzace. Vypadáte jako někdo, kdo by si potřeboval trochu odpočinout od práce. Musíte mít opravdu těžkou práci.}
 {437}{}{No, za zeptání nic nedám. Stejně díky.}
 {445}{}{No, TOLIK práce zase nemám... hehe... chci říct, vlastně mám. Asi takhle, většinou jde jen o rutinní testy drog... i když občas nějaký otrok spáchá sebevraždu...}
-{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
+{446}{}{Co říká na vstřikování experimentálních metamfetaminů do zotročených lidí váš smysl pro humanitu?}
 {447}{}{Páni. To zní nebezpečně. Nezranila jste se při tom někdy? Máte hodně úmrtí mezi pacienty?}
 {448}{}{Testování drog? Opravdu? Jak to jde?}
 {449}{}{To zní zajímavě, ale už musím jít... eh, ještě se vrátím.}

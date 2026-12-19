@@ -10,7 +10,7 @@
 {109}{}{A kibaszott spektrométer szétment.}
 {110}{}{Hol vannak a szerelők, ha szükség van rájuk?}
 {111}{}{Éppen most kalibráltam az Infravörös-spektrométert.}
-{112}{}{How did the recrystallization go?}
+{112}{}{Hogy ment az átkristályosítás?}
 {113}{}{A szintézis létrejött, doktor.}
 {114}{}{Kiváló munka.}
 {115}{}{A Projekt az ütemterv szerint halad.}

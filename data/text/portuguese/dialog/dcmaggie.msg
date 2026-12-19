@@ -46,7 +46,7 @@
 {193}{}{Tenho que ir.}
 {194}{}{Aqui está a bebida. Algo mais?}
 {195}{}{Pergunta?}
-{196}{}{Yeah, how about you and I...}
+{196}{}{É, que tal se você e eu...}
 {197}{}{Não.}
 {198}{}{Ei, você não tem dinheiro suficiente para esta bebida. Você é mais pobre do que esses mendigos!}
 {199}{}{Sinto.}

@@ -169,7 +169,7 @@
 {1050}{}{Hai lasciato andare Lloyd.}
 {1051}{}{Uff... potevano essere tutti miei.}
 {1052}{}{Uh... Grazie per non avermi ucciso.}
-{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
+{1053}{}{Quando riemergi dalla tomba, Lloyd e' sparito.}
 {1054}{}{Vai al diavolo. Questi soldi sono miei e non ne avrai neanche un centesimo!}
 {5213}{}{ Me }
 {7213}{}{Chi tu}

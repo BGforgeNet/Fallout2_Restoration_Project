@@ -66,9 +66,7 @@
 {280}{}{Eh bien, ils accepteront si tu leur prouves que cela peut leur être bénéfique. Nous disposons d'un rapport économique prouvant que l'optimisation de la centrale atomique de Gecko profitera directement à la Cité de l'Abri. J'avertirai nos camarades, ici à Gecko, de ta mission.}
 {281}{}{Ils te donneront la pièce si tu leur prouves que tes actions profiteront à la Cité de l'Abri. J'ai préparé un rapport économique détaillant dans quelle mesure les réparations de notre centrale profiteront à la Cité de l'Abri. J'avertirai nos camarades, ici à Gecko, de ta mission.}
 {282}{}{J'veux bien te croire, mais qui donc à la Cité de l'Abri aurait idée de lire un tel rapport ?}
-{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
- see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
- I'll let our comrades here in Gecko know of your mission.}
+{283}{}{Pourquoi ne t'adresses-tu pas à ce moulin à paroles, ce puant de Festus. Il est à la centrale, va voir s'il peut te donner des renseignements utiles avec son crâne pourri. Il connaît peut-être un moyen d'optimiser la centrale. Je vais mettre mes camarades ici, à Gecko, au courant de ta mission.}
 {284}{}{Ca semble une bonne idée. Au revoir.}
 {290}{}{Je pense que McClure est le seul membre du Conseil de la Cité de l'Abri assez intelligent pour passer outre ses préjugés. Il fera en sorte que tu obtiennes ce dont tu as besoin.}
 {291}{}{Ne compte pas sur moi pour transmettre tes messages.}

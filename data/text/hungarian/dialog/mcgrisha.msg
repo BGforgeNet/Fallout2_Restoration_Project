@@ -140,10 +140,8 @@
 {1159}{}{Gondolom most már egy a család.}
 {1160}{}{You take good care of my niece.}
 {1161}{}{You take good care of my nephew.}
-{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
- this all lawful like, and you will leave and take my nephew with you when you go.}
-{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
- wanted. You two are going to have to get hitched and leave.}
+{1228}{}{Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az unokaöcsémet.}
+{1229}{}{Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, amit Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek.}
 {1230}{}{You mind explaining what yer doing with my niece?}
 {1231}{}{You mind explaining what yer doing with my nephew?}
 {1232}{}{Let me explain it to you gently, Uncle Biff. There are these birds and bees, you see }

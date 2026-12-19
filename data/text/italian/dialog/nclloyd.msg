@@ -83,8 +83,7 @@
 {397}{}{Come posso aiutarla?}
 {398}{}{Io cosa ne ricavo?}
 {399}{}{Non credo di poterti aiutare, Lloyd. Credo sia meglio dimenticare il nostro incontro. Addio.}
-{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
- to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
+{405}{}{Hmmmm... sembri essere abbastanza ben equipaggiato per poter fare la guardia del corpo. Scortami fuori dalla citta'. Accompagnami a sud fino alla piana del Golgotha e ti daro' dei soldi in cambio del tuo aiuto.}
 {407}{}{D'accordo. Andiamo. (Seguilo.)}
 {415}{}{(Impallidisce, poi si ricompone.) Un gruzzolo sufficiente a farli arrabbiare. La maggior parte l'ho spesa per corrompere i tirapiedi di Salvatore abbastanza a lungo da permettermi di nascondermi qui sotto. Ho paura di farmi vedere in citta'...}
 {416}{}{(Sembra sorpreso, poi si ricompone.) Un gruzzolo sufficiente a farli arrabbiare. La maggior parte l'ho spesa per corrompere i tirapiedi di Salvatore abbastanza a lungo da permettermi di nascondermi qui sotto. Ho paura di farmi vedere in citta'...}
@@ -169,7 +168,7 @@
 {1050}{}{Hai lasciato andare Lloyd.}
 {1051}{}{Uff... potevano essere tutti miei.}
 {1052}{}{Uh... Grazie per non avermi ucciso.}
-{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
+{1053}{}{Quando riemergi dalla tomba, Lloyd e' sparito.}
 {1054}{}{Vai al diavolo. Questi soldi sono miei e non ne avrai neanche un centesimo!}
 {5213}{}{ Me }
 {7213}{}{Chi tu}

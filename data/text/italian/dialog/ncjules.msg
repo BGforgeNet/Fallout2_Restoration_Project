@@ -223,8 +223,7 @@
 {910}{}{Ah! John Bishop? Non c'e' molto da dire: Bishop e' un tipo sveglio e tosto, e sta cercando di prendere l'INTERA torta.}
 {911}{}{Beh, dovra' lottare con me per riuscirci. Dov'e' il territorio di questa mezza sega?}
 {912}{}{Dov'e' il suo territorio?}
-{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
- business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
+{925}{}{Si trova allo Shark Club, giu' sulla Seconda Strada. E' circondato dalle guardie, per cui non andare a fargli visita a meno che tu non abbia un VERO motivo (sorride malignamente). E tieni il tuo affare lontano da sua moglie. E da sua figlia.}
 {926}{}{Uh, affare?}
 {927}{}{Non c'e' pericolo.}
 {935}{}{Sai quello che voglio dire, fratello. Solo sta' lontano da quelle due, a meno che il pensiero di essere sulla lista nera di Bishop non sia una cosa piacevole per te.}
