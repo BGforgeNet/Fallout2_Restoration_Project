@@ -18,7 +18,7 @@
 {116}{}{Cain't hardly work enough to get the Jet I need to feel good. Mebbe' we can work somethin' out
  with New Reno, direct like. I heard that Ascorti might be workin' on that.}
 {117}{}{Låt mig fråga dig något annat.}
-{118}{}{Asctorti? Who's that?}
+{118}{}{Ascorti? Who's that?}
 {119}{}{Jet? What's Jet?}
 {120}{}{I see. Goodbye.}
 {121}{}{I don't feel so good lately, and it seems like I ain't alone, neither. I tried to fly more Jet
@@ -143,7 +143,7 @@
  for a stretch.}
 {205}{}{Let me ask you about something else.}
 {206}{}{Oh, okay. Well, go on with the rest of your story, then.}
-{207}{}{I think I've listened to you long enough. Goodbye.}
+{207}{male_addressee}{I think I've listened to you long enough. Goodbye.}
 {208}{}{Jet is jist a little somethin' from New Reno. I jist take enough to smooth out the rough edges.}
 {209}{}{Låt mig fråga dig något annat.}
 {210}{}{Interesting. Thanks and goodbye.}

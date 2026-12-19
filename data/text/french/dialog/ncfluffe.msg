@@ -5,7 +5,7 @@
 {161}{}{Tu vois une nana. Elle te dévisage comme si tu étais son adversaire.}
 {200}{}{Oh mon dieu... C'est lui.}
 {201}{}{Tu es le plus grand tombeur au monde.}
-{202}{}{Vas-y, ma fille !}
+{202}{}{::Tombe en pâmoison::}
 {203}{}{J'ai entendu que les frères te cherchaient. Ils veulent tourner un film basé sur ton aventure.}
 {204}{}{Ouais, }
 {205}{}{::Applaudissements::}

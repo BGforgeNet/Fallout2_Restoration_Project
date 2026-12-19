@@ -24,12 +24,12 @@
 {123}{}{Ves a un hombre con una bebida fría en su mano.}
 {124}{}{Ves a un hombre pidiendo una cerveza.}
 {125}{}{A este tipo le queda mucho por beber.}
-{126}{}{Ves a un borracho.}
+{126}{male_npc}{Ves a un borracho.}
 {127}{}{Este caballero parece muy feliz.}
 {128}{}{Ves a una mujer con una bebida fría en su mano.}
 {129}{}{Ves a una mujer pidiendo una cerveza.}
 {130}{}{A esta mujer todavía le queda mucho por beber.}
-{131}{}{Ves a un borracho.}
+{131}{}{Ves a una borracha.}
 {132}{}{Esta mujer parece tener un buena borrachera.}
 {133}{}{Hola, forastera.}
 {134}{}{Hola a todos.}

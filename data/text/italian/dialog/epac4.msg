@@ -1,5 +1,5 @@
 {100}{}{Vedi un ologramma.}
-{101}{}{Vedi il Direttore della Sicurezza.}
+{101}{}{You see the Director of Security.}
 {102}{}{Ologramma 10001. Supervisiona la sicurezza dell'EPA.}
 {200}{}{Alt! Non provare ad avvicinarti. Identificati, intruso.}
 {201}{}{Sono il Prescelto di Arroyo. Sto esplorando l'EPA.}

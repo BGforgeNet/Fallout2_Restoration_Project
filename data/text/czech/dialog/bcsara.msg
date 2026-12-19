@@ -1,4 +1,4 @@
-{100}{}{Vidíš bezdomovce.}
+{100}{female_npc}{Vidíš bezdomovkyni.}
 {101}{}{Vidíš bezdomovkyni Sáru.}
 {102}{}{Vidíš ženu středního věku ve starých obnošených šatech.}
 {103}{}{Prosím, neobtěžuj mě, mám teď práci.}

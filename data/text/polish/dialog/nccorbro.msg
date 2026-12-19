@@ -46,7 +46,7 @@
 {292}{}{Zrobiliśmy już jeden film o mutantach - mutant zerżnął wszystkie aktorki. I należy to rozumieć dosłownie.}
 {300}{}{Chyyy-ryste! Zabierzcie stąd tego ghulowatego śmierdziucha, zanim wszystko nasiąknie tym zapachem.}
 {301}{}{Nie jesteśmy zainteresowani robieniem filmów o ghulach. Zabieraj go stąd.}
-{302}{}{*Fiuuu* Ten ghul śmierdzi jak jasna cholera! Dajcie mi odświeżacz powietrza zanim zemdleje.}
+{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
 {310}{}{Dobra, wyłączamy wszystkie światła...}
 {311}{}{Jakby ktoś się tym PRZEJMOWAŁ, że kamerzysta wejdzie w ujęcie!}
 {312}{}{Czy moglibyśmy skoncentrować się na robocie?}

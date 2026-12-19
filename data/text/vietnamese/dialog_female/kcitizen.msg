@@ -1,4 +1,4 @@
-{100}{}{You see one of Klamath's citizens.}
+{100}{male_npc}{You see one of Klamath's citizens.}
 {101}{}{You see one of Klamath's citizens.}
 {150}{}{Why don't you go back to your tribe?}
 {151}{}{I'll give you some pretty beads if you leave me alone.}

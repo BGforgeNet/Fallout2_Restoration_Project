@@ -1,5 +1,5 @@
 {100}{}{Você vê um holograma.}
-{101}{}{Você vê o Diretor de Segurança.}
+{101}{}{You see the Director of Security.}
 {102}{}{Holograma 10001. Ele supervisiona a segurança da EPA.}
 {200}{}{Pare! Não tente aproximar-se. Identifique-se, intruso.}
 {201}{}{Eu sou o escolhido de Arroyo. Estou explorando a EPA.}

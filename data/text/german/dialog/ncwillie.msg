@@ -17,7 +17,7 @@
 {500}{}{Auf dem Kreuz steht: "Hier liegt der dümmste Hundesohn, der New Reno je betreten hat."}
 {550}{}{Von dem Grab steigt ein ekelerregender Gestank auf.}
 {600}{}{He!}
-{601}{}{Da draußen läuft doch jemand rum!}
+{601}{}{I ken hear someone movin' round out there!}
 {602}{}{Nicht aufs Grab treten! Davon wird die Erde fest!}
 {603}{}{Schnell, EINE SCHAUFEL!}
 {604}{}{Könnte mich mal jemand ausgraben? Ich brauch 'n Drink!}

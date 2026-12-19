@@ -30,7 +30,7 @@ Die Anzeige zeigt einen breit grinsenden Cartoontypen in einem Vaultanzug, der e
 {126}{}{Du durchstöberst weiter die Dateien, aber der einzige Vermerk über Vault 13 den du findest, gibt nur an, dass er in Kalifornien zu finden ist, was dir nicht wirklich weiterhilft.}
 {130}{}{Informationen hinzufügen.}
 {131}{}{[Du hast nichts hinzuzufügen.] Zurück.}
-{132}{}{Lade die Botanik Informationen hoch.}
+{132}{}{Input Botany information.}
 {133}{}{Lade [Blabla] Informationen hoch.}
 {140}{}{Lies die Info- und Hilfedatei.}
 {141}{}{Herzlichen Glückwunsch zur Installation von Winblows 2075. Diese Version ist derzeit die fortschrittlichste Winblows Version.

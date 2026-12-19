@@ -39,7 +39,7 @@
  vilket inte hjälper dig mycket.}
 {130}{}{Lägg till information.}
 {131}{}{[Du har inget att tillägga.] Tillbaka.}
-{132}{}{Ange information om Botani.}
+{132}{}{Input Botany information.}
 {133}{}{Mata in [Bla] information.}
 {140}{}{Läs Hjälp/Om-filen.}
 {141}{}{Grattis till den lyckade installationen av Vindblås 2075! Denna version är den mest avancerade Vindblås-versionen hittills.

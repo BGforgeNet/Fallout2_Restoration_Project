@@ -25,8 +25,8 @@
 {281}{}{Ya veo. Bien, gracias por tu tiempo.}
 {290}{}{No es un problema. Haz una parada de nuevo. Quizás entonces tengas hambre.}
 {291}{}{Lo dudo. Adiós.}
-{300}{}{Sabía que volverías. Siempre vuelven. Entonces, ¿quieres alguna tostada ahora?}
-{301}{}{Sabía que volverías. Siempre vuelven. Y ahora que estoy completamente funcional nuevamente, puedo hacer tostadas mejor que nunca. Entonces, ¿quieres alguna tostada ahora?}
+{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
+{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
 {302}{}{Ahora no. Necesito preguntarte algo.}
 {303}{}{Nope. He de irme.}
 {310}{}{Claro, ¿qué te gustaría saber? Espero que se trate de tostadas.}

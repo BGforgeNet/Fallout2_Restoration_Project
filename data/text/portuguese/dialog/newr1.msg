@@ -46,7 +46,7 @@
 {327}{}{Dobrador}
 {328}{}{Marceneiro}
 {329}{}{Olhos de Cobra}
-{330}{}{Furrie}
+{330}{nickname}{Furrie}
 {331}{}{Machado}
 {332}{}{Smiley}
 {333}{}{Gordola}
@@ -86,7 +86,7 @@
 {367}{}{Sortudo}
 {368}{}{Santo}
 {369}{}{Números}
-{370}{}{Mantis}
+{370}{nickname}{Mantis}
 {371}{}{Scorpio}
 {372}{}{Jubarte}
 {373}{}{Sam}
@@ -105,7 +105,7 @@
 {386}{}{Mickey}
 {387}{}{Vagabundo}
 {388}{}{Giuseppe}
-{389}{}{Açougueiro}
+{389}{nickname}{Açougueiro}
 {390}{}{Vermelho}
 {391}{}{Ruby}
 {392}{}{X}
@@ -127,13 +127,13 @@
 {414}{}{Duke}
 {415}{}{Machoman}
 {416}{}{Iron Maiden}
-{417}{}{Ripper}
+{417}{nickname}{Ripper}
 {418}{}{Valkiria}
 {419}{}{Gancho}
 {420}{}{Víbora}
 {421}{}{Bad Grrrl}
 {422}{}{Boca de Pelo}
-{423}{}{Muralha}
+{423}{nickname}{Muralha}
 {424}{}{Motoserra}
 {425}{}{Helen Rodas}
 {426}{}{Tommy Gunn}
@@ -176,9 +176,9 @@
 {463}{}{Gatinha braba}
 {464}{}{Bad Mojo}
 {465}{made_man_name}{Tanque de guerra}
-{466}{}{Brutamonte}
+{466}{nickname}{Brutamonte}
 {467}{}{Mynx}
-{468}{}{Escorpião}
+{468}{nickname}{Escorpião}
 {469}{}{Celso Portiolli}
 {470}{}{Cheetah}
 {471}{}{Veredito}
@@ -296,7 +296,7 @@
 {702}{}{Mark "Aço" Torrance}
 {703}{}{Crissie Tiro Certo}
 {704}{}{Aranha}
-{705}{}{Slim}
+{705}{nickname}{Slim}
 {706}{}{Doce Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

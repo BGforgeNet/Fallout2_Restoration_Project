@@ -17,7 +17,7 @@
 {115}{}{Jet ist in letzter Zeit so teuer. Ein richtiges Verbrechen ist das. Apropos... Ich habe gehört, dass unser geliebter
  Bürgermeister Ascorti daran arbeitet, mehr Jet für uns aufzutreiben. Ein echter Mann des Volks.}
 {116}{}{Ich möchte dich noch was anderes fragen.}
-{117}{}{Bürgermeister Ascorti? Wer ist das denn?}
+{117}{}{Mayor Ascorti? Who is that exactly?}
 {118}{}{Jet? Was ist Jet?}
 {119}{}{Ach so. Auf Wiedersehn.}
 {120}{}{Es scheinen alle krank zu sein. Nach der letzten Lieferung Jet haben alle dem Zeug abgeschworen. Aber ich

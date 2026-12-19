@@ -83,7 +83,8 @@
 {397}{}{Wie kann ich helfen?}
 {398}{}{Wieviel ist für mich drin?}
 {399}{}{Ich glaube nicht, dass ich dir helfen kann, Lloyd. Ich glaube wir vergessen lieber, dass wir uns getroffen haben. Auf Wiedersehen.}
-{405}{}{Hmmmm... du scheinst als Leibwächter bestens ausgerüstet zu sein. Hilf mir, aus der Stadt zu kommen. Begleite mich in die Golgotha-Ebene im Süden und ich kann dir ein paar Chips für deine Mühen geben.}
+{405}{}{Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me
+ to the Golgotha plain to the south, and I can pay you some chips for your trouble.}
 {407}{}{Gut. Gehen wir. (Folge ihm.)}
 {415}{}{(Wird blass, gewinnt dann die Fassung wieder.) Genug, sie rasend zu machen. Das meiste brauchte ich für Bestechungen, damit die Schläger der Salvatores sich lange genug von mir fernhielten, bis ich hier runter kommen und mich verstecken konnte. Ich hatte Angst, mich in der Stadt sehen zu lassen...}
 {416}{}{(Schaut überrascht, gewinnt dann die Fassung wieder.) Genug, sie rasend zu machen. Das meiste brauchte ich für Bestechungen, damit die Schläger der Salvatores sich lange genug von mir fernhielten, bis ich hier runter kommen und mich verstecken konnte. Ich hatte Angst, mich in der Stadt sehen zu lassen...}
@@ -168,7 +169,7 @@
 {1050}{}{Du lässt Lloyd gehen.}
 {1051}{}{*grummel* Könnte meine Kohle sein.}
 {1052}{}{Äh... Danke, dass ich noch lebe.}
-{1053}{}{Wenn du aus deinem Grab wiederauferstehst wird Loyd nirgends zu sehen sein.}
+{1053}{}{When you reemerge from the grave Lloyd is nowhere to be seen.}
 {1054}{}{Am Arsch. Das hier ist meine Kohle und sie bleibt es auch!}
 {5213}{}{ Ich }
 {7213}{}{Wer du}

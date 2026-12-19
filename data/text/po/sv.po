@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-24-17:41+0000\n"
+"POT-Creation-Date: 2026-12-19-11:31+0000\n"
 "PO-Revision-Date: 2026-12-07 14:38+0000\n"
 "Last-Translator: tygyh <jonis9898@hotmail.com>\n"
 "Language-Team: none\n"
@@ -1064,9 +1064,7 @@ msgstr "Men det finns fortfarande ett litet tvivel om vad som kunde ha varit..."
 #. indexed_txt
 #: cuts/nar_ar1.txt:1
 msgid "After the Enclave's destruction, the refugees of Arroyo and Vault 13 resettled, building a new community with the aid of the Garden of Eden Creation Kit."
-msgstr ""
-"Efter Enklavens undergång bosatte sig flyktingarna från Arroyo och Valv 13 "
-"på nytt och byggde upp ett nytt samhälle med hjälp av skapelsekitet."
+msgstr "Efter Enklavens undergång bosatte sig flyktingarna från Arroyo och Valv 13 på nytt och byggde upp ett nytt samhälle med hjälp av skapelsekitet."
 
 #. indexed_txt
 #: cuts/nar_ar1.txt:2
@@ -3772,8 +3770,7 @@ msgid ""
 "You can find Bill, our resident trader, in the building across from here. Other than that, you ought to go\n"
 " to Percy's Survival Gear Locker at the Junkyard in Gecko or Happy Harry's in the Courtyard at Vault City."
 msgstr ""
-"Du kan hitta Bill, vår lokala köpman, i byggnaden mittemot här. Annars bör "
-"du gå till Percys Överlevnadsredskap\n"
+"Du kan hitta Bill, vår lokala köpman, i byggnaden mittemot här. Annars bör du gå till Percys Överlevnadsredskap\n"
 " i skrotgården i Gecko eller Glada Glenns på innergården i Valvstaden."
 
 #: dialog/abguard.msg:401
@@ -4248,11 +4245,7 @@ msgid ""
 "Because I'm on a holy quest to find a Garden Of Eden Creation Kit. You see, my entire village will perish if\n"
 " I don't find this device in time. Your people, on the other hand, seem to live a peaceful life without much need for so\n"
 " much healing equipment. I'm not asking for a lot, even the smallest amount you could give me would help me greatly."
-msgstr ""
-"Eftersom jag är på ett heligt äventyr efter ett Garden Of Eden Creation Kit. "
-"Hela min by kommer gå under om jag inte hittar denna aparat, förstår du, men "
-"ert folk verkar leva fredfullt utan så mycket läkemedel. Jag ber inte om "
-"mycket, bara en liten mängd skulle hjälpa ytterst mycket."
+msgstr "Eftersom jag är på ett heligt äventyr efter ett Garden Of Eden Creation Kit. Hela min by kommer gå under om jag inte hittar denna aparat, förstår du, men ert folk verkar leva fredfullt utan så mycket läkemedel. Jag ber inte om mycket, bara en liten mängd skulle hjälpa ytterst mycket."
 
 #: dialog/abhealer.msg:706
 msgid ""
@@ -5253,11 +5246,6 @@ msgstr "Jag läsa tio ord. Jag gillar bildbokar mer. De kul att titta. Taack!"
 msgid "You see a merchant."
 msgstr "Du ser en handlare."
 
-#: dialog/fctnkmer.msg:100
-msgctxt "female_npc"
-msgid "You see a merchant."
-msgstr "Du ser en handlare."
-
 #: dialog/abmerch1.msg:102
 msgid "You see a merchant who is trying to fix the waterpump."
 msgstr "Du ser en handlare som försöker laga vattenpumpen."
@@ -5371,10 +5359,8 @@ msgid ""
 "[He squints at you for a moment, then slowly lets out his breath in a sigh.] Sorry friend, this thing's being a\n"
 " real bitch, and it's gotten me all worked up. I didn't mean to snap at ya. "
 msgstr ""
-"[Han kisar på dig ett ögonblick och släpper sedan långsamt ut andan i en "
-"suck.] Ledsen vän, den här saken är en\n"
-" riktig bitch, och den ha' gjort mig helt upprörd. Jag menade inte att snäsa "
-"åt dig. "
+"[Han kisar på dig ett ögonblick och släpper sedan långsamt ut andan i en suck.] Ledsen vän, den här saken är en\n"
+" riktig bitch, och den ha' gjort mig helt upprörd. Jag menade inte att snäsa åt dig. "
 
 #: dialog/abmerch1.msg:321
 msgid "Well, what seems to be the problem then?"
@@ -6042,9 +6028,7 @@ msgstr "Nej. Jag vet inte vad du menar, och jag vill aldrig göra det. Hej då."
 
 #: dialog/absamuel.msg:402
 msgid "No. I don't know what you mean. But I think I'd rather ask you something else. "
-msgstr ""
-"Nej. Jag förstår inte vad du menar. Men jag tror att jag hellre vill fråga "
-"dig något annat. "
+msgstr "Nej. Jag förstår inte vad du menar. Men jag tror att jag hellre vill fråga dig något annat. "
 
 #: dialog/absamuel.msg:403
 msgid "No. I don't know what you mean, but I'm morbidly curious..."
@@ -6052,9 +6036,7 @@ msgstr "Nej. Jag vet inte vad du menar, men jag är sjukligt nyfiken..."
 
 #: dialog/absamuel.msg:404
 msgid "Hell yeah I do. Nothing turns me on like a rotten cadaver."
-msgstr ""
-"Javisst gör jag det. Jag tänder inte på något lika mycket som ett ruttnande "
-"lik."
+msgstr "Javisst gör jag det. Jag tänder inte på något lika mycket som ett ruttnande lik."
 
 #: dialog/absamuel.msg:410
 msgid ""
@@ -6065,9 +6047,7 @@ msgstr ""
 
 #: dialog/absamuel.msg:411
 msgid "Oh, of *course* that's what you meant. [Sigh of relief.] Let me ask you something else, though."
-msgstr ""
-"Åh, *självklart* var det vad du menade. [Lättnadssuck]. Men låt mig fråga "
-"dig en sak till."
+msgstr "Åh, *självklart* var det vad du menade. [Lättnadssuck]. Men låt mig fråga dig en sak till."
 
 #: dialog/absamuel.msg:420
 msgid ""
@@ -7007,9 +6987,7 @@ msgstr ""
 
 #: dialog/acmorlis.msg:154
 msgid "Well... Oh, very well. Here is the flint. I wish you a safe journey, child. "
-msgstr ""
-"Jaha... Åh, mycket bra. Här är flintan. Jag önskar dig en säker resa, mitt "
-"barn. "
+msgstr "Jaha... Åh, mycket bra. Här är flintan. Jag önskar dig en säker resa, mitt barn. "
 
 #: dialog/acmorlis.msg:155
 msgid "No, I don't. Now stop wasting my time and get out of here!"
@@ -7285,8 +7263,7 @@ msgid ""
 " it is too late!"
 msgstr ""
 "Varför? Se dig omkring – vår by håller på att dö. Trädgårdarna vissnar och\n"
-"varje dag faller barn och gamla människor ihop. Du måste föra Eden till oss "
-"innan\n"
+"varje dag faller barn och gamla människor ihop. Du måste föra Eden till oss innan\n"
 "det är för sent!"
 
 #: dialog/acmynoc.msg:176
@@ -7519,8 +7496,7 @@ msgid ""
 " something in return."
 msgstr ""
 "Det sägs att din moster Morlis har sparat undan en bit. Hon är så\n"
-"sur att jag inte tror att någon har frågat henne. Den där häxan kommer "
-"förstås att vilja ha\n"
+"sur att jag inte tror att någon har frågat henne. Den där häxan kommer förstås att vilja ha\n"
 "något i gengäld."
 
 #: dialog/acmynoc.msg:303 dialog/dcdealer.msg:106 dialog/gcfestus.msg:452
@@ -7680,8 +7656,7 @@ msgid ""
 "Chosen One! Please tell me that you have completed your quest. Our village is dying, and so\n"
 " are our people. "
 msgstr ""
-"Utvalde! Snälla, säg att du har slutfört ditt uppdrag. Vår by håller på att "
-"dö, och så\n"
+"Utvalde! Snälla, säg att du har slutfört ditt uppdrag. Vår by håller på att dö, och så\n"
 " gör vårt folk. "
 
 #: dialog/acmynoc.msg:419
@@ -7709,8 +7684,7 @@ msgid ""
 "Our crops fail, the brahmin die, everyone goes hungry now. The cries of the children at night\n"
 " allow no one any sleep. We are becoming a desperate people."
 msgstr ""
-"Våra skördar slår fel, brahminerna dör, alla svälter nu. Barnens gråt på "
-"nätterna\n"
+"Våra skördar slår fel, brahminerna dör, alla svälter nu. Barnens gråt på nätterna\n"
 " gör att ingen kan sova. Vi håller på att bli ett desperat folk."
 
 #: dialog/acmynoc.msg:424
@@ -7755,9 +7729,7 @@ msgstr "Har du något sista råd till mig innan jag ger mig ut i det okända?"
 
 #: dialog/acmynoc.msg:601
 msgid "Certainly. Beware the weapons of the Outsiders. The gecko's bite is nothing compared to the destructive power of their boom-sticks."
-msgstr ""
-"Absolut. Se upp för Utomståendes vapen. Geckons bett är ingenting jämfört "
-"med den förödande kraften i deras dunderpinnar."
+msgstr "Absolut. Se upp för Utomståendes vapen. Geckons bett är ingenting jämfört med den förödande kraften i deras dunderpinnar."
 
 #: dialog/acmynoc.msg:602
 msgid "Got it. Anything else?"
@@ -7765,9 +7737,7 @@ msgstr "Okej. Något mer?"
 
 #: dialog/acmynoc.msg:603
 msgid "Do not give your trust freely. Honor means very little out in the wastes. Stay alert and always question the motives of others."
-msgstr ""
-"Ge inte bort ditt förtroende så lättvindigt. Ära betyder inte mycket ute i "
-"ödemarken. Var på din vakt och ifrågasätt alltid andras motiv."
+msgstr "Ge inte bort ditt förtroende så lättvindigt. Ära betyder inte mycket ute i ödemarken. Var på din vakt och ifrågasätt alltid andras motiv."
 
 #: dialog/acmynoc.msg:604
 msgid "Sure thing. Is that all?"
@@ -7778,12 +7748,8 @@ msgid ""
 "Never forget your roots. The world outside our village is full of shiny toys and luxuries that might make our life here in Arroyo appear simple and plain.\n"
 " But remember that the lifestyle of the Outsiders produces wicked men ruled by greed and corruption. Be wary not to become like He-Who-Must-Not-Be-Named."
 msgstr ""
-"Glöm aldrig dina rötter. Världen utanför vår by är full av glänsande "
-"leksaker och lyx som kan få vårt liv här i Arroyo att verka enkelt och "
-"anspråkslöst.\n"
-" Men kom ihåg att livet bland de utomstående skapar onda människor som styrs "
-"av girighet och korruption. Se till att du inte blir som Han-Som-Inte-Får-"
-"Nämnas."
+"Glöm aldrig dina rötter. Världen utanför vår by är full av glänsande leksaker och lyx som kan få vårt liv här i Arroyo att verka enkelt och anspråkslöst.\n"
+" Men kom ihåg att livet bland de utomstående skapar onda människor som styrs av girighet och korruption. Se till att du inte blir som Han-Som-Inte-Får-Nämnas."
 
 #: dialog/acmynoc.msg:606
 msgid "I'll never forget my roots. Thanks for the advice, Mynoc."
@@ -7795,16 +7761,11 @@ msgstr "Han-som-inte-får-nämnas-vid-namn? Eh... vem då?"
 
 #: dialog/acmynoc.msg:608
 msgid "Are you so drunk with the glory of being the Chosen One that you've forgotten about... [Mynoc quickly glances around to be sure no one is listening in, then leans forward and lowers his voice to a whisper.] ... Kaga?"
-msgstr ""
-"Är du så berusad av äran att vara den Utvalde att du har glömt bort... ["
-"Mynoc ser sig snabbt omkring för att försäkra sig om att ingen lyssnar, "
-"lutar sig sedan framåt och sänker rösten till en viskning.] ... Kaga?"
+msgstr "Är du så berusad av äran att vara den Utvalde att du har glömt bort... [Mynoc ser sig snabbt omkring för att försäkra sig om att ingen lyssnar, lutar sig sedan framåt och sänker rösten till en viskning.] ... Kaga?"
 
 #: dialog/acmynoc.msg:609
 msgid "Oh! Yeah, that guy. I'll make sure I don't end up like him. Thanks."
-msgstr ""
-"Åh! Ja, den där killen. Jag ska se till att jag inte hamnar i samma "
-"situation som han. Tack."
+msgstr "Åh! Ja, den där killen. Jag ska se till att jag inte hamnar i samma situation som han. Tack."
 
 #: dialog/acmynoc.msg:610
 msgid "Oh, that's who I thought you meant. But, uh, why don't you go ahead and tell me what his deal is again. I really love that story."
@@ -8444,7 +8405,9 @@ msgid "[You have nothing to add.] Back."
 msgstr "[Du har inget att tillägga.] Tillbaka."
 
 #: dialog/acompu.msg:132
-msgid "Input Botony information."
+#, fuzzy
+#| msgid "Input Botony information."
+msgid "Input Botany information."
 msgstr "Ange information om Botani."
 
 #: dialog/acompu.msg:133
@@ -9102,10 +9065,7 @@ msgstr "Tack, men jag tror att jag klarar mig bra själv."
 
 #: dialog/actemvil.msg:307
 msgid "You learn well, Chosen One. I think you will be able to handle yourself in a fight now. However, remember that even the strongest of warriors must sometimes retreat. There is no shame in living to fight another day."
-msgstr ""
-"Du lär dig snabbt, Utvalde. Jag tror att du nu klarar dig i en strid. Men "
-"kom ihåg att även den starkaste krigaren ibland måste dra sig tillbaka. Det "
-"är ingen skam att överleva för att kunna komma tillbaka starkare senare."
+msgstr "Du lär dig snabbt, Utvalde. Jag tror att du nu klarar dig i en strid. Men kom ihåg att även den starkaste krigaren ibland måste dra sig tillbaka. Det är ingen skam att överleva för att kunna komma tillbaka starkare senare."
 
 #: dialog/actemvil.msg:308 dialog/actemvil.msg:311
 msgid "Me thank you, Cameron."
@@ -9209,8 +9169,7 @@ msgid ""
 "Oh, it's not my place to deal with the traders. Talk to Mynoc, the guardian of the\n"
 " great bridge. He sees them all."
 msgstr ""
-"Åh, det är inte min sak att ta itu med handlarna. Prata med Mynoc, vakten "
-"vid den\n"
+"Åh, det är inte min sak att ta itu med handlarna. Prata med Mynoc, vakten vid den\n"
 " stora bron. Han träffar dem alla."
 
 #: dialog/acvillgr.msg:163
@@ -9289,22 +9248,15 @@ msgstr "De kommer till vår by österifrån, men deras varor är av dålig kvali
 
 #: dialog/acvillgr.msg:300
 msgid "Hello, Chosen One. Nice to see you again. I pray that your holy quest is going well. Is there something I can help you with?"
-msgstr ""
-"Hej, utvalde. Trevligt att se dig igen. Jag hoppas att ditt heliga uppdrag "
-"går bra. Är det något jag kan hjälpa dig med?"
+msgstr "Hej, utvalde. Trevligt att se dig igen. Jag hoppas att ditt heliga uppdrag går bra. Är det något jag kan hjälpa dig med?"
 
 #: dialog/acvillgr.msg:301
 msgid "Chosen One, our people are dying. You must hurry your search for the holy GECK. What may I do to aid you in this most holy of quests?"
-msgstr ""
-"Utvalde, vårt folk dör. Du måste skynda dig att hitta den heliga GECK:en. "
-"Vad kan jag göra för att hjälpa dig i detta allra heligaste uppdrag?"
+msgstr "Utvalde, vårt folk dör. Du måste skynda dig att hitta den heliga GECK:en. Vad kan jag göra för att hjälpa dig i detta allra heligaste uppdrag?"
 
 #: dialog/acvillgr.msg:302
 msgid "We are running out of time, Chosen One. Please, finish your holy quest soon. We cannot afford to wait much longer. If there's anything I can do to help you to save us, let me know."
-msgstr ""
-"Tiden börjar rinna ut, Utvalde. Snälla, avsluta ditt heliga uppdrag snart. "
-"Vi har inte råd att vänta mycket längre. Om det finns något jag kan göra för "
-"att hjälpa dig att rädda oss, säg till."
+msgstr "Tiden börjar rinna ut, Utvalde. Snälla, avsluta ditt heliga uppdrag snart. Vi har inte råd att vänta mycket längre. Om det finns något jag kan göra för att hjälpa dig att rädda oss, säg till."
 
 #: dialog/acvillgr.msg:303
 msgid ""
@@ -9384,8 +9336,7 @@ msgid ""
 "Oh, you're testing me. Go see Hakunin in the northern corner of the village. He makes our\n"
 " medicines."
 msgstr ""
-"Åh, nu testar du mig. Gå och träffa Hakunin i byns norra hörn. Det är han "
-"som tillverkar våra\n"
+"Åh, nu testar du mig. Gå och träffa Hakunin i byns norra hörn. Det är han som tillverkar våra\n"
 "läkemedel."
 
 #: dialog/acwarior.msg:161
@@ -9393,8 +9344,7 @@ msgid ""
 "Well, I've seen them when Mynoc has us guard the bridge, but he does all the dealing.\n"
 " Talk to him at the Great Bridge."
 msgstr ""
-"Ja, jag har sett dem när Mynoc låter oss bevaka bron, men det är han som "
-"sköter alla förhandlingar.\n"
+"Ja, jag har sett dem när Mynoc låter oss bevaka bron, men det är han som sköter alla förhandlingar.\n"
 " Prata med honom vid den stora bron."
 
 #: dialog/acwarior.msg:163
@@ -9455,15 +9405,11 @@ msgstr "Har du problem, utvalde? Du får inte svika oss –- skynda dig, snälla
 
 #: dialog/acwarior.msg:302
 msgid "Why do you wait so long? We must have the GECK soon. Chosen One, our village is dying."
-msgstr ""
-"Varför dröjer du så länge? Vi måste få tag på GECK:en snart. Utvalde, vår by "
-"håller på att dö ut."
+msgstr "Varför dröjer du så länge? Vi måste få tag på GECK:en snart. Utvalde, vår by håller på att dö ut."
 
 #: dialog/acwarior.msg:303
 msgid "Chosen One, our village is almost dead. Why have you not brought the holy GECK to us yet?"
-msgstr ""
-"Utvalde, vår by är nästan utdöd. Varför har du inte tagit med den heliga "
-"GECK till oss än?"
+msgstr "Utvalde, vår by är nästan utdöd. Varför har du inte tagit med den heliga GECK till oss än?"
 
 #: dialog/acwarior.msg:970 dialog/template.msg:970
 msgid "That is my name."
@@ -9552,12 +9498,9 @@ msgid ""
 " He is a trader in Klamath. Klamath. Go to Vic. Find Vault 13. Find GECK. Come home. Do\n"
 " your best, child."
 msgstr ""
-"Jag är stolt över dig, Utvalde. Du har genomlidit mycket. Nu måste du ge dig "
-"iväg och hitta Valv\n"
-" 13. Valv 13. Ta med GECK:en hem. GECK. Här är en blänkande flaska. Vic gav "
-"oss den här. Vic.\n"
-" Han är en handlare i Klamath. Klamath. Gå till Vic. Hitta Valv 13. Hitta "
-"GECK. Kom hem. Gör\n"
+"Jag är stolt över dig, Utvalde. Du har genomlidit mycket. Nu måste du ge dig iväg och hitta Valv\n"
+" 13. Valv 13. Ta med GECK:en hem. GECK. Här är en blänkande flaska. Vic gav oss den här. Vic.\n"
+" Han är en handlare i Klamath. Klamath. Gå till Vic. Hitta Valv 13. Hitta GECK. Kom hem. Gör\n"
 "ditt bästa, mitt barn."
 
 #: dialog/ahelder.msg:112
@@ -9631,8 +9574,7 @@ msgid ""
 "You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
 " prepared for your quest?"
 msgstr ""
-"Du överlevde. Den Utvalde får inte vara svag, annars är vi alla förlorade. "
-"Är du\n"
+"Du överlevde. Den Utvalde får inte vara svag, annars är vi alla förlorade. Är du\n"
 "redo för ditt uppdrag?"
 
 #: dialog/ahelder.msg:128
@@ -9665,16 +9607,12 @@ msgstr "Hej då. Jag kommer inte att svika stammen."
 #: dialog/ahelder.msg:135
 msgctxt "aeld8"
 msgid "Very well. See me when you decide - but do not wait too long."
-msgstr ""
-"Okej. Kom och prata med mig när du har bestämt dig – men vänta inte för "
-"länge."
+msgstr "Okej. Kom och prata med mig när du har bestämt dig – men vänta inte för länge."
 
 #: dialog/ahelder.msg:137
 msgctxt "aeld9"
 msgid "I cannot help much. So much has been lost from the Long Ago. What wisdom do you seek?"
-msgstr ""
-"Jag kan inte hjälpa dig särskilt mycket. Så mycket har gått förlorat från "
-"Den Svunna Tiden. Vilken visdom söker du?"
+msgstr "Jag kan inte hjälpa dig särskilt mycket. Så mycket har gått förlorat från Den Svunna Tiden. Vilken visdom söker du?"
 
 #: dialog/ahelder.msg:138
 msgctxt "aeld9b"
@@ -9727,8 +9665,7 @@ msgid ""
 "The holy Thirteen? I cannot help you. Only the Vault Dweller knew. His tales have\n"
 " the sound of a perilous journey. "
 msgstr ""
-"Det heliga Tretton? Jag kan inte hjälpa dig. Bara Valvinvånaren visste. Hans "
-"berättelser har\n"
+"Det heliga Tretton? Jag kan inte hjälpa dig. Bara Valvinvånaren visste. Hans berättelser har\n"
 " toner av en farofylld resa. "
 
 #: dialog/ahelder.msg:150
@@ -10052,10 +9989,7 @@ msgstr "Jag förstår."
 #: dialog/ahelder.msg:234
 msgctxt "eeld13"
 msgid "That is what they call it. They stick needles into our skin, like stimpaks, but then terrible things happen. Then... (chokes up)"
-msgstr ""
-"Det är vad de kallar det. De sticker in nålar i vår hud, precis som med "
-"stimpaks, men sedan händer det fruktansvärda saker. Sen... (håller tillbaka "
-"tårar)"
+msgstr "Det är vad de kallar det. De sticker in nålar i vår hud, precis som med stimpaks, men sedan händer det fruktansvärda saker. Sen... (håller tillbaka tårar)"
 
 #: dialog/ahelder.msg:235 dialog/gcbrain.msg:381 dialog/hcmarcus.msg:139
 #: dialog/rcjane.msg:174
@@ -10388,9 +10322,7 @@ msgstr "Du är vis och vänlig, O Helige."
 #: dialog/ahhakun.msg:176
 msgctxt "hak017"
 msgid "In what way may I touch the chosen soul, Seed of the Dweller?"
-msgstr ""
-"På vilket sätt kan jag beröra den utvalda själen, Du som är den Inre "
-"Bosättarens Frö?"
+msgstr "På vilket sätt kan jag beröra den utvalda själen, Du som är den Inre Bosättarens Frö?"
 
 #: dialog/ahhakun.msg:177
 msgid "Uh, where exactly is your garden?"
@@ -10403,10 +10335,7 @@ msgstr "Åh, ingenting. Hej då."
 #: dialog/ahhakun.msg:180
 msgctxt "hak018"
 msgid "Ahh. You return the spirit of the Dweller to the world and bring a smile to the soul of an old man in passing. For this, I give you powders of healing. Remember, they fog the mind as they cleanse the body."
-msgstr ""
-"Åhh. Du återför Bosättarens ande till världen och får en gammal man att le i "
-"förbifarten. För detta ger jag dig läkande pulver. Kom ihåg att det "
-"fördunklar sinnet samtidigt som det renar kroppen."
+msgstr "Åhh. Du återför Bosättarens ande till världen och får en gammal man att le i förbifarten. För detta ger jag dig läkande pulver. Kom ihåg att det fördunklar sinnet samtidigt som det renar kroppen."
 
 #: dialog/ahhakun.msg:182
 msgctxt "hak018a"
@@ -11804,11 +11733,6 @@ msgstr "Rör inte mina saker!"
 msgid "You see a squatter."
 msgstr "Du ser en ockupant."
 
-#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
-msgctxt "female_npc"
-msgid "You see a squatter."
-msgstr "Du ser en ockupant."
-
 #: dialog/bcbill.msg:101
 msgid "You see Bill, the squatter."
 msgstr "Du ser Bill, ockupanten."
@@ -12165,9 +12089,7 @@ msgstr "Såg du någon ha bråttom förbi här?"
 
 #: dialog/bcdalia.msg:145
 msgid "I see people go by here every day. I really don't pay much attention to them."
-msgstr ""
-"Jag ser folk gå förbi här varje dag. Jag lägger egentligen inte särskilt "
-"mycket märke till dem."
+msgstr "Jag ser folk gå förbi här varje dag. Jag lägger egentligen inte särskilt mycket märke till dem."
 
 #: dialog/bcdalia.msg:146
 msgid "Me not have time for you crap."
@@ -12268,11 +12190,6 @@ msgid ""
 msgstr ""
 
 #: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bcphil.msg:100
-msgid "You see a Khan raider."
-msgstr "Du ser en Khan-plundare."
-
-#: dialog/bckarla.msg:100
-msgctxt "female_npc"
 msgid "You see a Khan raider."
 msgstr "Du ser en Khan-plundare."
 
@@ -12398,9 +12315,7 @@ msgstr "Allt jag gör är att stå, stå, stå."
 
 #: dialog/bcgengrd.msg:132
 msgid "I think we should just waste everyone upstairs and say to hell with this place."
-msgstr ""
-"Jag tycker att vi helt enkelt ska göra slut på alla där uppe och säga åt "
-"helvete med det här stället."
+msgstr "Jag tycker att vi helt enkelt ska göra slut på alla där uppe och säga åt helvete med det här stället."
 
 #: dialog/bcgengrd.msg:133
 msgid "What the hell is your problem with rats?"
@@ -12436,9 +12351,7 @@ msgstr ""
 
 #: dialog/bcgengrd.msg:141
 msgid "Darion said he'd get the damn lights fixed. I guess he came through."
-msgstr ""
-"Darion sa att han skulle se till att de där jäkla lamporna blev fixade. Jag "
-"antar att han höll vad han lovade."
+msgstr "Darion sa att han skulle se till att de där jäkla lamporna blev fixade. Jag antar att han höll vad han lovade."
 
 #: dialog/bcgengrd.msg:142
 msgid "I don't think the generator just fixes itself, does it?"
@@ -12670,12 +12583,9 @@ msgid ""
 " be here for the people in the town above. They have no medical help at all, and there is a lot I can\n"
 " do to aid them."
 msgstr ""
-"Tja, både ja och nej. Det är inte mitt eget val. Jag är fånge här. Darion "
-"börjar bli till åren\n"
-" och han behöver en dedikerad läkare som tar hand om honom. Khan-klanen "
-"håller mig här för hans skull. Jag skulle hellre\n"
-" vara här för folket i staden där uppe. De har ingen medicinsk hjälp alls, "
-"och det finns mycket jag kan\n"
+"Tja, både ja och nej. Det är inte mitt eget val. Jag är fånge här. Darion börjar bli till åren\n"
+" och han behöver en dedikerad läkare som tar hand om honom. Khan-klanen håller mig här för hans skull. Jag skulle hellre\n"
+" vara här för folket i staden där uppe. De har ingen medicinsk hjälp alls, och det finns mycket jag kan\n"
 " göra för att hjälpa dem."
 
 #: dialog/bcjones.msg:137 dialog/ocjoseph.msg:135
@@ -12699,8 +12609,7 @@ msgid ""
 "No, I'm pretty much trapped here. I can't even leave to refill my medical supplies. Darion\n"
 " sends out for anything I need."
 msgstr ""
-"Nej, jag sitter i princip en fånge här. Jag kan inte ens gå ut för att fylla "
-"på mina mediciner. Darion\n"
+"Nej, jag sitter i princip en fånge här. Jag kan inte ens gå ut för att fylla på mina mediciner. Darion\n"
 "beställer allt jag behöver."
 
 #: dialog/bcjones.msg:143 dialog/ocjoseph.msg:141
@@ -12713,8 +12622,7 @@ msgstr "Behöv fråga mer."
 
 #: dialog/bcjones.msg:145
 msgid "I guess you just aren't a trustworthy enough person to be allowed freedom."
-msgstr ""
-"Jag antar att du helt enkelt inte är tillräckligt pålitlig för att få frihet."
+msgstr "Jag antar att du helt enkelt inte är tillräckligt pålitlig för att få frihet."
 
 #: dialog/bcjones.msg:146
 msgid "All right. I'm sorry, but I have to get going."
@@ -12817,10 +12725,8 @@ msgid ""
 " wants Tandi dead. He's riddled with guilt 'cause he hid and lived, rather than dying with his\n"
 " gang... and the list goes on and on."
 msgstr ""
-"Nu är han paranoid. Han tror att Tandi är ute efter honom. Han är besatt av "
-"hämnd och han\n"
-"vill se Tandi död. Han plågas av skuldkänslor eftersom han gömde sig och "
-"överlevde, istället för att dö tillsammans med sitt\n"
+"Nu är han paranoid. Han tror att Tandi är ute efter honom. Han är besatt av hämnd och han\n"
+"vill se Tandi död. Han plågas av skuldkänslor eftersom han gömde sig och överlevde, istället för att dö tillsammans med sitt\n"
 "gäng... och listan kan göras hur lång som helst."
 
 #: dialog/bcjones.msg:200
@@ -12895,6 +12801,11 @@ msgstr ""
 #: dialog/bcjones.msg:251
 msgid "It feels good to be helping civilized people again."
 msgstr ""
+
+#: dialog/bckarla.msg:100
+msgctxt "female_npc"
+msgid "You see a Khan raider."
+msgstr "Du ser en Khan-plundare."
 
 #: dialog/bckarla.msg:101
 msgid "You see Karla, a Khan."
@@ -13551,6 +13462,11 @@ msgid ""
 " with the vault. He's afraid that someone will take it all away from us if they find out. So, we're told\n"
 " to drive off anyone who shows up here -- especially the NCR."
 msgstr ""
+
+#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
+msgctxt "female_npc"
+msgid "You see a squatter."
+msgstr "Du ser en ockupant."
 
 #: dialog/bcrobert.msg:101
 msgid "You see Roberta, a squatter."
@@ -18152,8 +18068,7 @@ msgid ""
 "He's got some kind of insignia on his chest that different from any of the others you've seen\n"
 " around here. "
 msgstr ""
-"Han har något slags märke på bröstet som skiljer sig från alla andra du "
-"sett\n"
+"Han har något slags märke på bröstet som skiljer sig från alla andra du sett\n"
 " häromkring. "
 
 #: dialog/ccmaster.msg:103
@@ -21471,10 +21386,7 @@ msgstr "Utmärkt."
 
 #: dialog/dcanan.msg:141
 msgid "There you go! The MUMMY! (the door to the sarcophagus swings open to reveal a desiccated corpse, that looks very much like an ordinary ghoul, standing in a poorly painted, chipped and cracked paper-mache sarcophagus.)"
-msgstr ""
-"Så där ja! MUMIEN! (dörren till sarkofagen svängs upp och avslöjar ett "
-"uttorkat lik, som ser mycket ut som en vanlig ghul, som står i en dåligt "
-"målad, flisig och sprucken sarkofag av papier-maché.)"
+msgstr "Så där ja! MUMIEN! (dörren till sarkofagen svängs upp och avslöjar ett uttorkat lik, som ser mycket ut som en vanlig ghul, som står i en dåligt målad, flisig och sprucken sarkofag av papier-maché.)"
 
 #: dialog/dcanan.msg:142
 msgid "There you go! Presenting, the MUMMY! (a crypt-like door swings open to reveal a jan-u-wine Egyptian mummy standing in an open sarcophagus that looks as though it's made out of pure gold!)"
@@ -22394,8 +22306,7 @@ msgstr "Rap."
 
 #: dialog/dccaesar.msg:174
 msgid "I am Metzger, Head of the Slaver's Guild. Whatcha need?"
-msgstr ""
-"Jag heter Metzger och är ordförande för Slavhandlargillet. Vad behöver 'u?"
+msgstr "Jag heter Metzger och är ordförande för Slavhandlargillet. Vad behöver 'u?"
 
 #: dialog/dccaesar.msg:175 dialog/fcoz7.msg:169
 msgid "Yes, I have some questions."
@@ -22854,9 +22765,7 @@ msgstr ""
 
 #: dialog/dccaesar.msg:331
 msgid "Damn it! I hate losing any guild member on a Run. Try to watch each other's back!"
-msgstr ""
-"Fan också! Jag hatar att förlora en medlem i gillet under ett Uppdrag. Se "
-"till att ni håller koll på varandra!"
+msgstr "Fan också! Jag hatar att förlora en medlem i gillet under ett Uppdrag. Se till att ni håller koll på varandra!"
 
 #: dialog/dccaesar.msg:332
 msgid "Overall, you did well this Run. Here is $"
@@ -23188,8 +23097,7 @@ msgstr "Det finns inget bättre än goda drinkar och trevligt sällskap."
 
 #: dialog/dccustmr.msg:318
 msgid "Only trouble with Becky's drinks is you tend to drink to many!"
-msgstr ""
-"Det enda problemet med Beckys drinkar är att man lätt dricker för mycket!"
+msgstr "Det enda problemet med Beckys drinkar är att man lätt dricker för mycket!"
 
 #: dialog/dccustmr.msg:319
 msgid "Becky... I mean Rebecca sure is a sweetheart."
@@ -23338,15 +23246,11 @@ msgstr "Tubby sålde en massa skit till dig, eller hur?"
 
 #: dialog/dccustmr.msg:434
 msgid "The rumor is you whacked Tubby because of a bad deal or something."
-msgstr ""
-"Det ryktas att du gjorde dig av med Tubby på grund av en dålig affär eller "
-"något sånt."
+msgstr "Det ryktas att du gjorde dig av med Tubby på grund av en dålig affär eller något sånt."
 
 #: dialog/dccustmr.msg:435
 msgid "Not surprised really. A lot of people have been sore with Tubby lately."
-msgstr ""
-"Det förvånar mig egentligen inte. Många har varit missnöjda med Tubby på "
-"sistone."
+msgstr "Det förvånar mig egentligen inte. Många har varit missnöjda med Tubby på sistone."
 
 #: dialog/dccustmr.msg:440
 msgid "Nothing I'm interested in today..."
@@ -23487,8 +23391,7 @@ msgstr "Du ser en ligist."
 
 #: dialog/dcdealer.msg:202
 msgid "I'm here for protection. Talk to the dealer if you wanna buy."
-msgstr ""
-"Jag är här för att skydda stället. Prata med langaren om du vill köpa något."
+msgstr "Jag är här för att skydda stället. Prata med langaren om du vill köpa något."
 
 #: dialog/dcderek.msg:100 dialog/dcfred.msg:100
 msgid "You see a citizen of the Den."
@@ -23651,9 +23554,7 @@ msgstr "Du, vill du ha lite av det där brödet?"
 
 #: dialog/dcderek.msg:280
 msgid "Ha! So am I. Have I told you what a great cook I am? Becky wont' hire me for some reason. She says I'm unstable."
-msgstr ""
-"Ha! Det är jag också. Har jag berättat vilken fantastisk kock jag är? Becky "
-"vill inte anställa mig av någon anledning. Hon säger att jag är instabil."
+msgstr "Ha! Det är jag också. Har jag berättat vilken fantastisk kock jag är? Becky vill inte anställa mig av någon anledning. Hon säger att jag är instabil."
 
 #: dialog/dcderek.msg:281
 msgid "She's probably right."
@@ -23681,17 +23582,11 @@ msgstr "Så e de'."
 
 #: dialog/dcderek.msg:300
 msgid "Oh yeah. I didn't like it. Too much kissing. I threw it in the corner of that building... no that building... no... was it a building? Maybe I dropped it somewhere else... or did I throw it? Ow! My head!"
-msgstr ""
-"Jaha. Jag tyckte inte om den. För mycket kyssar. Jag slängde den i hörnet i "
-"den där byggnaden... nä den där byggnaden... nej... var det en byggnad? "
-"Kanske tappade jag den någon annanstans... eller kastade jag den? Aj! Mitt "
-"huvud!"
+msgstr "Jaha. Jag tyckte inte om den. För mycket kyssar. Jag slängde den i hörnet i den där byggnaden... nä den där byggnaden... nej... var det en byggnad? Kanske tappade jag den någon annanstans... eller kastade jag den? Aj! Mitt huvud!"
 
 #: dialog/dcderek.msg:301
 msgid "Book? Oh, that book. Who sent you? I'm not sure if that's the proper side. Don't forget the tissue."
-msgstr ""
-"Boken? Åh, den boken. Vem skickade dig? Jag är inte säker på om du står på "
-"rätt sida. Glöm inte näsduken."
+msgstr "Boken? Åh, den boken. Vem skickade dig? Jag är inte säker på om du står på rätt sida. Glöm inte näsduken."
 
 #: dialog/dcderek.msg:302
 msgid "I can't! They're... oh crap... Do you have the cheese? Hide!"
@@ -23699,9 +23594,7 @@ msgstr "Jag kan inte! De är... åh nej... Har du osten? Göm dig!"
 
 #: dialog/dcderek.msg:303
 msgid "Hey! Not my problem. What was I supposed to do? Fight them? Little green men, big pointy teeth! Fuck! Ouch! Stop that!"
-msgstr ""
-"Hallå! Det är inte mitt problem. Vad skulle jag ha gjort? Slåss mot dem? Små "
-"gröna män med stora spetsiga tänder! Fan! Aj! Sluta med det där!"
+msgstr "Hallå! Det är inte mitt problem. Vad skulle jag ha gjort? Slåss mot dem? Små gröna män med stora spetsiga tänder! Fan! Aj! Sluta med det där!"
 
 #: dialog/dcderek.msg:304
 msgid "My head hurts! What... who said that?"
@@ -23713,15 +23606,11 @@ msgstr "Det där hjälper verkligen."
 
 #: dialog/dcderek.msg:310
 msgid "What? Are you mocking me! Screw you! I'm not unstable! I can cook! I don't have voices in my head!"
-msgstr ""
-"Va? Driver du med mig! Dra åt helvete! Jag är inte instabil! Jag kan laga "
-"mat! Jag hör inga röster i huvudet!"
+msgstr "Va? Driver du med mig! Dra åt helvete! Jag är inte instabil! Jag kan laga mat! Jag hör inga röster i huvudet!"
 
 #: dialog/dcderek.msg:311
 msgid "I'm gonna- shit! Fuck! Damn it! Stop that. Be quiet! What?... Okay."
-msgstr ""
-"Jag ska - fan! Skit också! Förbannat! Sluta med det där. Var tyst! Vadå?... "
-"Okej."
+msgstr "Jag ska - fan! Skit också! Förbannat! Sluta med det där. Var tyst! Vadå?... Okej."
 
 #: dialog/dcderek.msg:312
 msgid "Hey! Sto- do... fuck."
@@ -23805,9 +23694,7 @@ msgstr "Det var allt. Vi ses, Flick."
 
 #: dialog/dcflick.msg:260
 msgid "I'm a fuckin' provider, waddya think? I'm like a good Samurai-itan guy."
-msgstr ""
-"Jag är en jävla försörjare, va' trodde 'u? Jag är som en god samuraj-it, "
-"eller nåt."
+msgstr "Jag är en jävla försörjare, va' trodde 'u? Jag är som en god samuraj-it, eller nåt."
 
 #: dialog/dcflick.msg:261
 msgid "Say what?"
@@ -23931,16 +23818,11 @@ msgstr "Tack, Hur blev det med den där Metzger som har tagit Vic?"
 
 #: dialog/dcflick.msg:400
 msgid "That's right. Metzger, that stronzo, he's dead. I don't know what happen to Vic."
-msgstr ""
-"Det stämmer. Metzger, den där stronzon, han är död. Jag vet inte vad som har "
-"hänt med Vic."
+msgstr "Det stämmer. Metzger, den där stronzon, han är död. Jag vet inte vad som har hänt med Vic."
 
 #: dialog/dcflick.msg:401
 msgid "That Metzger, he's a real rompiballe, that one. Runs the Slaver's Guild. East side of town, just north of Momma's. Anyhow, he got Vic, I know."
-msgstr ""
-"Den där Metzger, han är en riktig rompiballe, den jäveln. Han driver "
-"Slavhandlargillet. På stadens östra sida, precis norr om Morsans. Hur som "
-"helst, han har tagit Vic, det vet jag."
+msgstr "Den där Metzger, han är en riktig rompiballe, den jäveln. Han driver Slavhandlargillet. På stadens östra sida, precis norr om Morsans. Hur som helst, han har tagit Vic, det vet jag."
 
 #: dialog/dcflick.msg:402
 msgid "Thanks, now what about Momma?"
@@ -24166,9 +24048,7 @@ msgstr "Okej, då går jag."
 
 #: dialog/dcfranki.msg:190
 msgid "Those New Reno families charge an arm and a leg for their booze. I don't know how she does it!"
-msgstr ""
-"New Reno-familjerna tar skyhöga priser för sin sprit. Jag fattar inte hur "
-"hon klarar det!"
+msgstr "New Reno-familjerna tar skyhöga priser för sin sprit. Jag fattar inte hur hon klarar det!"
 
 #: dialog/dcfranki.msg:191
 msgid "Well, you should try to find out."
@@ -24212,11 +24092,7 @@ msgstr "Jag vet inte än. Jag kommer tillbaka."
 
 #: dialog/dcfranki.msg:201
 msgid "What? A still! Damn. Hey, here's the $100, and I'll pay you $500 to destroy it. You can use my crowbar, in the back room over there. That'll do a number on her stupid little still!"
-msgstr ""
-"Va? En destillationsapparat! Fan också. Hördu, här har du $100, och jag "
-"betalar dig $500 om du förstör den. Du kan använda min kofot – den står där "
-"borta i skrubben. Det kommer verkligen att sätta stopp för hennes dumma "
-"lilla destillationsapparat!"
+msgstr "Va? En destillationsapparat! Fan också. Hördu, här har du $100, och jag betalar dig $500 om du förstör den. Du kan använda min kofot – den står där borta i skrubben. Det kommer verkligen att sätta stopp för hennes dumma lilla destillationsapparat!"
 
 #: dialog/dcfranki.msg:202
 msgid "I already did."
@@ -24228,9 +24104,7 @@ msgstr "Okej, jag ska förstöra den."
 
 #: dialog/dcfranki.msg:204
 msgid "No way. That's too much. I got the information. You handle it."
-msgstr ""
-"Aldrig i livet. Det är för mycket. Jag fick tag på informationen. Du får ta "
-"hand om det."
+msgstr "Aldrig i livet. Det är för mycket. Jag fick tag på informationen. Du får ta hand om det."
 
 #: dialog/dcfranki.msg:205
 msgid "No, I have a better idea."
@@ -24238,9 +24112,7 @@ msgstr "Nej, jag har en bättre idé."
 
 #: dialog/dcfranki.msg:206
 msgid "So, is the still destroyed? Like I said, just use my crowbar on it. That'll really fuck it up fast."
-msgstr ""
-"Så, är destilleriet förstört nu? Som jag sa, använd bara min kofot på den. "
-"Då blir den verkligen förstörd på nolltid."
+msgstr "Så, är destilleriet förstört nu? Som jag sa, använd bara min kofot på den. Då blir den verkligen förstörd på nolltid."
 
 #: dialog/dcfranki.msg:207
 msgid "Yes, it is."
@@ -24290,9 +24162,7 @@ msgstr "Vad menar du?"
 
 #: dialog/dcfranki.msg:218
 msgid "Buy liquor from her. It's cheaper than New Reno's, so you'll make more money, too."
-msgstr ""
-"Köp sprit av henne. Det är billigare än i New Reno, så du tjänar mer pengar "
-"också."
+msgstr "Köp sprit av henne. Det är billigare än i New Reno, så du tjänar mer pengar också."
 
 #: dialog/dcfranki.msg:219
 msgid "I don't want to do this."
@@ -24300,9 +24170,7 @@ msgstr "Jag vill inte göra det här."
 
 #: dialog/dcfranki.msg:221
 msgid "Look, I just want her still destroyed. Will you do it?"
-msgstr ""
-"Hör här, jag vill bara att hennes apparat ska bli helt förstörd. Kan du fixa "
-"det?"
+msgstr "Hör här, jag vill bara att hennes apparat ska bli helt förstörd. Kan du fixa det?"
 
 #: dialog/dcfranki.msg:222
 msgid "Alright, I will."
@@ -24346,10 +24214,7 @@ msgstr "Vänta, det är inte det jag vill!"
 
 #: dialog/dcfranki.msg:234
 msgid "Yeah, I bet. You must have the damnedest time getting men. Try your luck somewhere else, sister. I ain't into no charities."
-msgstr ""
-"Ja, det tror jag verkligen. Det måste vara en upplevelse för dig att försöka "
-"få tag på män. Leta vidare någon annanstans, syster. Välgörenhet är inte för "
-"mig."
+msgstr "Ja, det tror jag verkligen. Det måste vara en upplevelse för dig att försöka få tag på män. Leta vidare någon annanstans, syster. Välgörenhet är inte för mig."
 
 #: dialog/dcfranki.msg:235
 msgid "Fine! Something else then."
@@ -24373,8 +24238,7 @@ msgstr "Det var inte du heller."
 
 #: dialog/dcfranki.msg:243
 msgid "I might have tried if you knew how to please a woman."
-msgstr ""
-"Jag hade kanske försökt om du visste hur man tillfredsställer en kvinna."
+msgstr "Jag hade kanske försökt om du visste hur man tillfredsställer en kvinna."
 
 #: dialog/dcfranki.msg:244
 msgid "You were the best I ever had. Really. I mean that."
@@ -24434,21 +24298,15 @@ msgstr "Ingen kvinna lämnar mig i sticket. Dra härifrån!"
 
 #: dialog/dcfranki.msg:261
 msgid "I forgot; I had something else I had to attend to right away. Please forgive me, baby."
-msgstr ""
-"Jag glömde; jag hade något annat jag var tvungen att ta itu med direkt. "
-"Förlåt mig, älskling."
+msgstr "Jag glömde; jag hade något annat jag var tvungen att ta itu med direkt. Förlåt mig, älskling."
 
 #: dialog/dcfranki.msg:262
 msgid "I decided I didn't want to sleep with your ugly ass after all."
-msgstr ""
-"Jag bestämde mig för att jag trots allt inte ville ligga med dig, din fule "
-"fan."
+msgstr "Jag bestämde mig för att jag trots allt inte ville ligga med dig, din fule fan."
 
 #: dialog/dcfranki.msg:263
 msgid "Lucky for you, I'm a nice guy. Just don't pull that crap with me again."
-msgstr ""
-"Tur för dig att jag är en snäll kille. Men försök inte med den där skiten "
-"igen."
+msgstr "Tur för dig att jag är en snäll kille. Men försök inte med den där skiten igen."
 
 #: dialog/dcfranki.msg:264
 msgid "I won't, baby, I promise."
@@ -24472,9 +24330,7 @@ msgstr "Du får inte gå in i mitt förråd med det där skräpet!"
 
 #: dialog/dcfranki.msg:300
 msgid "Hey, I didn't fucking say I'd pay you to kill the bitch. Get the fuck out!"
-msgstr ""
-"Hördu, jag sa fan inte att jag skulle betala dig för att döda den där "
-"subban. Stick härifrån!"
+msgstr "Hördu, jag sa fan inte att jag skulle betala dig för att döda den där subban. Stick härifrån!"
 
 #: dialog/dcfranki.msg:350
 msgid "Wow! Holy fuck. That was amazing."
@@ -24498,9 +24354,7 @@ msgstr "Tja, jag har aldrig varit med om någon värre än det där."
 
 #: dialog/dcfranki.msg:400
 msgid "You know baby, you might be hot and all, but you've got lots and lots to learn."
-msgstr ""
-"Du vet, raring, du må vara snygg och allt det där, men du har väldigt mycket "
-"att lära dig."
+msgstr "Du vet, raring, du må vara snygg och allt det där, men du har väldigt mycket att lära dig."
 
 #: dialog/dcfranki.msg:410
 msgid ""
@@ -27098,8 +26952,7 @@ msgstr "Jag går nu."
 
 #: dialog/dcmaggie.msg:164
 msgid "Sorry, no offense was meant. Can I ask something?"
-msgstr ""
-"Förlåt, det var inte menat som någon förolämpning. Får jag fråga en sak?"
+msgstr "Förlåt, det var inte menat som någon förolämpning. Får jag fråga en sak?"
 
 #: dialog/dcmaggie.msg:165
 msgid "Drink of whiskey is $5 and the gambling tables are right over there. Have a good one."
@@ -27203,7 +27056,7 @@ msgid "Question?"
 msgstr "Fråga?"
 
 #: dialog/dcmaggie.msg:196
-msgid "Yeha, how about you and I..."
+msgid "Yeah, how about you and I..."
 msgstr ""
 
 #: dialog/dcmaggie.msg:198
@@ -27612,8 +27465,7 @@ msgid ""
 "Do I look like your fucking dad or something? I sure as hell hope not. Now spit it\n"
 " out, what do you want?"
 msgstr ""
-"Ser jag ut som din jävla pappa eller nåt? Det hoppas jag fan inte. Nu, ut "
-"med det\n"
+"Ser jag ut som din jävla pappa eller nåt? Det hoppas jag fan inte. Nu, ut med det\n"
 ", vad vill du?"
 
 #: dialog/dcmetzge.msg:220
@@ -27621,8 +27473,7 @@ msgid ""
 "Oh, look who's here. You think you're special or something? Speak up or get the\n"
 " fuck out."
 msgstr ""
-"Åh, se vem som är här. Tror du att du är något speciellt eller? Säg vad du "
-"har att säga, annars kan du\n"
+"Åh, se vem som är här. Tror du att du är något speciellt eller? Säg vad du har att säga, annars kan du\n"
 " dra åt helvete."
 
 #: dialog/dcmetzge.msg:221
@@ -27639,17 +27490,14 @@ msgstr ""
 
 #: dialog/dcmetzge.msg:230
 msgid "Oh, and 'who' would that be? I hope you don't plan on seeing this person again..."
-msgstr ""
-"Åh, och ”vem” skulle det vara? Jag hoppas att du inte har tänkt träffa den "
-"här personen igen..."
+msgstr "Åh, och ”vem” skulle det vara? Jag hoppas att du inte har tänkt träffa den här personen igen..."
 
 #: dialog/dcmetzge.msg:231
 msgid ""
 "You don't have anyone that I'm interested in. I'm only interested in people -\n"
 " normal ones, that is."
 msgstr ""
-"Du har ingen som jag är intresserad av. Jag är bara intresserad av människor "
-"–\n"
+"Du har ingen som jag är intresserad av. Jag är bara intresserad av människor –\n"
 "normala människor, alltså."
 
 #: dialog/dcmetzge.msg:232
@@ -27657,10 +27505,8 @@ msgid ""
 "You fucking moron, what do you think I am, a fucking store or something? If you get\n"
 " a slave you'd like to sell, let me know. If you want to sell something else, go to a fucking store."
 msgstr ""
-"Din jävla idiot, vad tror du att jag är, en jävla affär eller nåt? Om du "
-"har\n"
-"en slav som du vill sälja, säg till. Om du vill sälja något annat, gå till "
-"en jävla affär."
+"Din jävla idiot, vad tror du att jag är, en jävla affär eller nåt? Om du har\n"
+"en slav som du vill sälja, säg till. Om du vill sälja något annat, gå till en jävla affär."
 
 #: dialog/dcmetzge.msg:233 dialog/mcgrisha.msg:412 dialog/mcjo.msg:629
 #: game/pro_crit.msg:16400 game/scrname.msg:206
@@ -27790,10 +27636,8 @@ msgid ""
 " If you fuck up, I'll just sell you off. If you think you can cut it you'll have\n"
 " to get a tattoo on your forehead identifying you to everyone as slaver."
 msgstr ""
-"Ja, det kanske du kan... Man behöver inte vara särskilt smart för att ge sig "
-"ut på ett uppdrag.\n"
-"Om du klantat dig säljer jag bara av dig. Om du tror att du klarar det måste "
-"du\n"
+"Ja, det kanske du kan... Man behöver inte vara särskilt smart för att ge sig ut på ett uppdrag.\n"
+"Om du klantat dig säljer jag bara av dig. Om du tror att du klarar det måste du\n"
 "skaffa en tatuering i pannan som visar alla att du är en slavhandlare."
 
 #: dialog/dcmetzge.msg:273 dialog/epai37.msg:501 dialog/epai37.msg:511
@@ -27820,9 +27664,7 @@ msgstr "Nej nej nej nej nej!"
 
 #: dialog/dcmetzge.msg:285
 msgid "What do you fucking think? This is a slaving guild. I buy and sell slaves."
-msgstr ""
-"Vad fan tror du egentligen? Det här är en slavgilde. Jag köper och säljer "
-"slavar."
+msgstr "Vad fan tror du egentligen? Det här är en slavgilde. Jag köper och säljer slavar."
 
 #: dialog/dcmetzge.msg:286
 msgid "Where do you get the slaves?"
@@ -27912,8 +27754,7 @@ msgid ""
 " the other slavers will round up and tag the rest."
 msgstr ""
 "Döda bara alla fientliga. Om de attackerar dig, döda dem. Jag vill inte\n"
-"ha med dem att göra längre, det är för jävla krångligt. När du är klar "
-"kommer\n"
+"ha med dem att göra längre, det är för jävla krångligt. När du är klar kommer\n"
 "de andra slavhandlarna att samla ihop och märka resten."
 
 #: dialog/dcmetzge.msg:350
@@ -28029,8 +27870,7 @@ msgid ""
 "Well, I did say the offer would remain open. If she finally thinks she can kick his ass and\n"
 " is better able to guard my shit..."
 msgstr ""
-"Tja, jag sa ju att erbjudandet skulle fortsätta gälla. Om hon till slut tror "
-"att hon kan ge honom en omgång och\n"
+"Tja, jag sa ju att erbjudandet skulle fortsätta gälla. Om hon till slut tror att hon kan ge honom en omgång och\n"
 "är bättre på att vakta mina grejer..."
 
 #: dialog/dcmetzge.msg:421 dialog/nhmyron.msg:931 dialog/scvortis.msg:117
@@ -28867,17 +28707,11 @@ msgstr ""
 
 #: dialog/dcmom.msg:465
 msgid "Metzger's the head of the local Slaver's Guild. He's got all kinds of people locked up in his place. It's right up the street, just north of here."
-msgstr ""
-"Metzger är ordförande för det lokala Slavhandlargillet. Han håller alla "
-"möjliga slags människor inlåsta hos sig. Det ligger längre upp på gatan, "
-"strax norrut."
+msgstr "Metzger är ordförande för det lokala Slavhandlargillet. Han håller alla möjliga slags människor inlåsta hos sig. Det ligger längre upp på gatan, strax norrut."
 
 #: dialog/dcmom.msg:466
 msgid "Metzger used to be the head of the local Slaver's Guild. He had all kinds of people locked up in his place. But I don't know now - I heard he's been killed."
-msgstr ""
-"Metzger var ledare för det lokala Slavhandlargillet förr. Han höll alla "
-"möjliga slags människor inlåsta hos sig. Men jag vet inte hur det är nu – "
-"jag har hört att han har blivit mördad."
+msgstr "Metzger var ledare för det lokala Slavhandlargillet förr. Han höll alla möjliga slags människor inlåsta hos sig. Men jag vet inte hur det är nu – jag har hört att han har blivit mördad."
 
 #: dialog/dcmom.msg:467
 msgid "Thanks for the information. Let me ask you something else, Mom."
@@ -31702,8 +31536,7 @@ msgid ""
 "Ah, fresh meat.... Welcome ta the slaver's guild. The name's Aidan. Ya here on\n"
 " business? Ya better be."
 msgstr ""
-"Åh, en gröngöling... Välkommen till slavhandlargillet. Jag heter Aidan. Är "
-"du här i\n"
+"Åh, en gröngöling... Välkommen till slavhandlargillet. Jag heter Aidan. Är du här i\n"
 "affärer? Det är bäst att du är det."
 
 #: dialog/dcslvgrt.msg:201
@@ -31877,9 +31710,7 @@ msgstr ""
 
 #: dialog/dcslvgrt.msg:320
 msgid "Damn, you don't know Metzger? What're ya doin' in this town, if not ta see him? He's the head of the Slaver's Guild."
-msgstr ""
-"Vafan, känner 'u 'nt' te Metzger? Vad gör 'u egentli'n här i stan om du int' "
-"ska träffa honom? Han är ledar'n fö' Slavhandlargillet."
+msgstr "Vafan, känner 'u 'nt' te Metzger? Vad gör 'u egentli'n här i stan om du int' ska träffa honom? Han är ledar'n fö' Slavhandlargillet."
 
 #: dialog/dcslvgrt.msg:321
 msgid "How many times do I have to tell ya? He's the slave master. He runs things in this town."
@@ -31903,15 +31734,11 @@ msgstr ""
 
 #: dialog/dcslvgrt.msg:340
 msgid "Listen here, ya li'le shit head, don't you dare threaten me or anyone else in our guild, or you're dead. Get that? Dead."
-msgstr ""
-"Hörru, din lilla skitstövel, våga 'nte hota mig eller någon annan i vårt "
-"gille, annars är du död. Fattar 'u? Död."
+msgstr "Hörru, din lilla skitstövel, våga 'nte hota mig eller någon annan i vårt gille, annars är du död. Fattar 'u? Död."
 
 #: dialog/dcslvgrt.msg:341
 msgid "Listen here, ya li'l cunt. Don't you dare threaten me or anyone else in our guild, or your dead. Get that? Dead."
-msgstr ""
-"Hörru, din lilla fitta, våga 'nte hota mig eller någon annan i vårt gille, "
-"annars är du död. Fattar 'u? Död."
+msgstr "Hörru, din lilla fitta, våga 'nte hota mig eller någon annan i vårt gille, annars är du död. Fattar 'u? Död."
 
 #: dialog/dcslvgrt.msg:342
 msgid "Now, young Jet eye, you will die."
@@ -32407,10 +32234,6 @@ msgstr ""
 
 #: dialog/dcsmitty.msg:652
 msgid "Uggg-K"
-msgstr ""
-
-#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
-msgid "You see a bar patron."
 msgstr ""
 
 #: dialog/dcstory1.msg:100
@@ -32954,8 +32777,7 @@ msgid ""
 "Oh my. I can tell we will have a communication problem. Please nod\n"
 " if you would like to trade any goods."
 msgstr ""
-"Oj då. Jag förstår att vi kommer att få problem med kommunikationen. Snälla, "
-"nicka\n"
+"Oj då. Jag förstår att vi kommer att få problem med kommunikationen. Snälla, nicka\n"
 "om du vill byta varor."
 
 #: dialog/dctubby.msg:178
@@ -33663,9 +33485,7 @@ msgstr "Stick iväg, tuffing, innan jag blir arg på Ditt ansikte."
 
 #: dialog/dctyler.msg:301
 msgid "Beat it, bitch. Metzger wouldn't have sent a woman anyhow, so take a hike."
-msgstr ""
-"Stick härifrån, din subba. Metzger skulle ändå aldrig ha skickat en kvinna, "
-"så dra åt helvete."
+msgstr "Stick härifrån, din subba. Metzger skulle ändå aldrig ha skickat en kvinna, så dra åt helvete."
 
 #: dialog/dctyler.msg:302
 msgid "Bitch? I'll show you what this bitch can do."
@@ -33713,8 +33533,7 @@ msgstr "Ja, det har du redan sagt, rövhatt. Vem har skickat dig?"
 
 #: dialog/dctyler.msg:352
 msgid "Who do you think, moron? Now stop dicking around and let me in."
-msgstr ""
-"Vem tror du det är, din idiot? Sluta nu att jävlas med mig och släpp in mig."
+msgstr "Vem tror du det är, din idiot? Sluta nu att jävlas med mig och släpp in mig."
 
 #: dialog/dctyler.msg:353
 msgid "The pink panther."
@@ -33755,10 +33574,7 @@ msgstr ""
 
 #: dialog/dctyler.msg:380
 msgid "Actually, great! Almost forgot - a buddy of mine won it big at the tables and he's sharing the wealth, if you know what I mean."
-msgstr ""
-"Det är faktiskt toppen! Jag glömde nästan – en kompis till mig har vunnit "
-"stort vid spelborden och han delar med sig av vinsten, om du förstår vad jag "
-"menar."
+msgstr "Det är faktiskt toppen! Jag glömde nästan – en kompis till mig har vunnit stort vid spelborden och han delar med sig av vinsten, om du förstår vad jag menar."
 
 #: dialog/dctyler.msg:381
 msgid "Pretty fucking bored. I hate guarding - but, hey, things can't be that bad. A buddy of mine won it big at the tables and he's sharing the wealth, if you know what I mean."
@@ -34201,9 +34017,7 @@ msgstr "Det är precis här. [pekar mot en karta]"
 
 #: dialog/dcvic.msg:220
 msgid "Darn it. That's close, but I need the radio from my shack in Klamath. I know that one has the parts I need."
-msgstr ""
-"Jäklar. Det är nära, men jag behöver radion från min stuga i Klamath. Jag "
-"vet att den har de delar jag behöver."
+msgstr "Jäklar. Det är nära, men jag behöver radion från min stuga i Klamath. Jag vet att den har de delar jag behöver."
 
 #: dialog/dcvic.msg:300
 msgid "Yeah, I can probably help you, but you've got to get me out of here first."
@@ -35174,9 +34988,7 @@ msgstr ""
 
 #: dialog/dcvicgrd.msg:310
 msgid "Huh? You just in the habit of walking around into places you don't know? This is the Slaver's Guild."
-msgstr ""
-"Va? Har du för vana att bara strosa in på ställen du inte känner till? Det "
-"här är Slavhandlargillet."
+msgstr "Va? Har du för vana att bara strosa in på ställen du inte känner till? Det här är Slavhandlargillet."
 
 #: dialog/dcvicgrd.msg:311
 msgid "Oh, so that would make your boss's name..."
@@ -35431,7 +35243,9 @@ msgid "You have gotten permission for Lara's gang to attack."
 msgstr ""
 
 #: dialog/denbus2.msg:100
-msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
+#, fuzzy
+#| msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
+msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
 msgstr "*** HÄR SKA MEDDELANDET FÖR INFARTEN TILL STADEN STÅ ***."
 
 #: dialog/denres1.msg:100
@@ -35556,8 +35370,7 @@ msgstr ""
 
 #: dialog/dibulbrd.msg:225
 msgid "The Slaver's Guild is the best and only supplier of slaves in the wastes."
-msgstr ""
-"Slavhandlargillet är den bästa och enda leverantören av slavar i ödemarken."
+msgstr "Slavhandlargillet är den bästa och enda leverantören av slavar i ödemarken."
 
 #: dialog/dibulbrd.msg:250
 msgid "For employment opportunities, buying or selling of slaves, see Slave Master Metzger."
@@ -35565,9 +35378,7 @@ msgstr ""
 
 #: dialog/dibulbrd.msg:275
 msgid "The Slaver's Guild is located on the east side of town, past Becky's and Frankie's."
-msgstr ""
-"Slavhandlargillet ligger på östra sidan av staden, förbi Becky’s och "
-"Frankie’s."
+msgstr "Slavhandlargillet ligger på östra sidan av staden, förbi Becky’s och Frankie’s."
 
 #: dialog/dibulbrd.msg:300
 msgid "They are currently not selling slaves to the general public, due to increased demand."
@@ -35607,9 +35418,7 @@ msgstr ""
 
 #: dialog/dibulbrd.msg:475
 msgid "Mom's is the only restaurant in the Den. She's located on the east side of town just south of the Slaver's Guild."
-msgstr ""
-"Mamsens är den enda restaurangen i Lyan. Den ligger på stadens östra sida, "
-"strax söder om Slavhandlargillet."
+msgstr "Mamsens är den enda restaurangen i Lyan. Den ligger på stadens östra sida, strax söder om Slavhandlargillet."
 
 #: dialog/dibulbrd.msg:500
 msgid "[It looks like someone tried to set it on fire. You can't make out any of the posts.]"
@@ -36227,7 +36036,7 @@ msgid "Begone!"
 msgstr ""
 
 #: dialog/eastereg.msg:1050
-msgid "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
+msgid "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgstr ""
 
 #: dialog/eastereg.msg:1051
@@ -38548,10 +38357,6 @@ msgctxt "male_npc"
 msgid "You see a farmer."
 msgstr "Du ser en bonde."
 
-#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
-msgid "You see a farmer."
-msgstr "Du ser en bonde."
-
 #: dialog/ecfarmer.msg:102 dialog/echomest.msg:102
 msgid "You notice he has a farmer's tan."
 msgstr ""
@@ -38662,6 +38467,10 @@ msgstr ""
 #: dialog/ecfarmer.msg:200
 msgid "You see a lean, tanned woman."
 msgstr "Du ser en smal, solbränd kvinna."
+
+#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
+msgid "You see a farmer."
+msgstr "Du ser en bonde."
 
 #: dialog/ecfarmer.msg:202 dialog/echomwfe.msg:102
 msgid "You notice she has a farmer's tan."
@@ -38774,8 +38583,7 @@ msgid ""
 " Goddess deems us worthy, she will turn the Xander root into Broc flowers. "
 msgstr ""
 "Varje år offrar vi till havsgudinnan i form av Xander-rot. Om\n"
-" gudinnan anser oss värdiga kommer hon att förvandla Xander-roten till Broc-"
-"blommor. "
+" gudinnan anser oss värdiga kommer hon att förvandla Xander-roten till Broc-blommor. "
 
 #: dialog/ecfshrmn.msg:107
 msgid ""
@@ -42204,7 +42012,7 @@ msgid "Chosen One! Join us!"
 msgstr ""
 
 #: dialog/ecwash.msg:316
-msgid "UNWASHED VENGENCE!"
+msgid "UNWASHED VENGEANCE!"
 msgstr ""
 
 #: dialog/ecwash.msg:317
@@ -42804,10 +42612,6 @@ msgctxt "male_pc"
 msgid "Huh. Well, I'm glad I could help... I think."
 msgstr ""
 
-#: dialog/epac10.msg:542
-msgid "Huh. Well, I'm glad I could help... I think."
-msgstr ""
-
 #: dialog/epac10.msg:332 dialog/epac10.msg:543
 msgid "Actually, asshole, your nightmare's just begun, because I'm not buying a word of this."
 msgstr ""
@@ -43073,6 +42877,10 @@ msgstr ""
 msgid ", I'm finally free of that nightmare."
 msgstr ""
 
+#: dialog/epac10.msg:542
+msgid "Huh. Well, I'm glad I could help... I think."
+msgstr ""
+
 #: dialog/epac10.msg:550
 msgid ""
 "So how 'bout it, babe? Can we partner up? Not only do I bring my striking good looks to the table, but I can\n"
@@ -43122,7 +42930,7 @@ msgstr ""
 #: dialog/epac10.msg:582
 msgid ""
 "I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.\n"
-" I answered your questions, now how 'bout you you fill me on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale."
+" I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale."
 msgstr ""
 
 #: dialog/epac10.msg:600 dialog/epac10.msg:800
@@ -47372,11 +47180,11 @@ msgid "I doubt it. Bye."
 msgstr ""
 
 #: dialog/epac3.msg:300
-msgid "I knew you you'd be back. They always are. So, do you want any toast now?"
+msgid "I knew you'd be back. They always are. So, do you want any toast now?"
 msgstr ""
 
 #: dialog/epac3.msg:301
-msgid "I knew you you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?"
+msgid "I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?"
 msgstr ""
 
 #: dialog/epac3.msg:302
@@ -47436,8 +47244,10 @@ msgid " fails to repair the toaster."
 msgstr ""
 
 #: dialog/epac4.msg:101
-msgid "You see the The Director of Security."
-msgstr ""
+#, fuzzy
+#| msgid "You see the Elder of your village."
+msgid "You see the Director of Security."
+msgstr "Du ser din bys Äldste."
 
 #: dialog/epac4.msg:102
 msgid "Hologram 10001. He oversees the EPA's security."
@@ -49164,7 +48974,7 @@ msgstr ""
 #: dialog/epai32.msg:240
 msgid ""
 "This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been\n"
-" done on the a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions."
+" done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions."
 msgstr ""
 
 #: dialog/epai32.msg:241
@@ -49176,8 +48986,10 @@ msgid "Read about Spore Plants."
 msgstr ""
 
 #: dialog/epai32.msg:243
-msgid "Read about Centuars and Floaters."
-msgstr ""
+#, fuzzy
+#| msgid "You encounter centaurs and floaters."
+msgid "Read about Centaurs and Floaters."
+msgstr "Man möter kentaurer och svävare."
 
 #: dialog/epai32.msg:244
 msgid "Read about Radscorpions."
@@ -49811,7 +49623,7 @@ msgid "Generator for the Holograms. DO NOT TAMPER WITH THIS!"
 msgstr ""
 
 #: dialog/epai7.msg:100
-msgid "Unauthrorized Access Requested. Locking door."
+msgid "Unauthorized Access Requested. Locking door."
 msgstr ""
 
 #: dialog/epai7.msg:101
@@ -52198,9 +52010,7 @@ msgstr ""
 
 #: dialog/fcdjosh.msg:128
 msgid "Vic has run afoul of the slaver's guild. You can find him there. Good luck,"
-msgstr ""
-"Vic har hamnat i konflikt med slavhandlargillet. Du hittar honom där. Lycka "
-"till,"
+msgstr "Vic har hamnat i konflikt med slavhandlargillet. Du hittar honom där. Lycka till,"
 
 #: dialog/fcdjosh.msg:129
 msgid "Wait! Where I find guild?"
@@ -56286,9 +56096,7 @@ msgstr "Ja, det låter fascinerande."
 
 #: dialog/fcjuavki.msg:162
 msgid "I'd heard this was science fiction, but I didn't know how much. The Hub must have been quite a crackpot."
-msgstr ""
-"Jag hade hört att det här var science fiction, men jag visste inte i vilken "
-"utsträckning. Hubben måste ha varit en riktig galning."
+msgstr "Jag hade hört att det här var science fiction, men jag visste inte i vilken utsträckning. Hubben måste ha varit en riktig galning."
 
 #: dialog/fcjuavki.msg:163
 msgid "Well, I'm definitely curious about what you've got. Count me in."
@@ -56324,9 +56132,7 @@ msgstr ""
 
 #: dialog/fcjuavki.msg:174
 msgid "Gee, thanks. Invite me in to recruit me and shoot me if I don't sign up? Nice gig."
-msgstr ""
-"Jösses, tack. Bjuder ni in mig för att värva mig och skjuter mig om jag inte "
-"skriver på? Intressant taktik."
+msgstr "Jösses, tack. Bjuder ni in mig för att värva mig och skjuter mig om jag inte skriver på? Intressant taktik."
 
 #: dialog/fcjuavki.msg:175
 msgid "Maybe I'd better shoot you first."
@@ -56386,9 +56192,7 @@ msgstr "-FÄRDIG-"
 
 #: dialog/fcjuavki.msg:191
 msgid "Him: You made a life-altering decision. Her: And sadly, it was the wrong one. Both: Guards! Guards!"
-msgstr ""
-"Han: Du fattade ett beslut som förändrade hela ditt liv. Hon: Och tyvärr var "
-"det fel beslut. Båda: Vakter! Vakter!"
+msgstr "Han: Du fattade ett beslut som förändrade hela ditt liv. Hon: Och tyvärr var det fel beslut. Båda: Vakter! Vakter!"
 
 #: dialog/fcjuavki.msg:193
 msgid "Him: Greetings,"
@@ -56602,9 +56406,7 @@ msgstr "Dod dag!"
 
 #: dialog/fckenlee.msg:120
 msgid "I am Ken Lee. I am the advisor to the Emperor of the Shi. I bring forth the wisdom of the Emperor. And who are you?"
-msgstr ""
-"Jag heter Ken Lee. Jag är rådgivare åt Shi-kejsaren. Jag förmedlar Kejsarens "
-"visdom. Och vem är du?"
+msgstr "Jag heter Ken Lee. Jag är rådgivare åt Shi-kejsaren. Jag förmedlar Kejsarens visdom. Och vem är du?"
 
 #: dialog/fckenlee.msg:121
 msgid "I'd like to see the Emperor."
@@ -60587,6 +60389,11 @@ msgstr ""
 msgid "I hope that shipment comes in soon."
 msgstr ""
 
+#: dialog/fctnkmer.msg:100
+msgctxt "female_npc"
+msgid "You see a merchant."
+msgstr "Du ser en handlare."
+
 #: dialog/fctnkmer.msg:101
 msgid "You see Jenna, the merchant."
 msgstr ""
@@ -61485,7 +61292,7 @@ msgstr ""
 msgid ""
 "From: Biochemical Warfare Division\n"
 "                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem\n"
-" WD advises quarantine andisolation of endangered territories. Potential resettlement location for insurgents, terrorists\n"
+" WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists\n"
 " and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval."
 msgstr ""
 
@@ -62522,7 +62329,7 @@ msgstr ""
 #: dialog/gcbrain.msg:283
 msgid ""
 "Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and\n"
-" see if he can dredge some useful information out of his rotting skull. He may know of a means of optimzing the power plant.\n"
+" see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.\n"
 " I'll let our comrades here in Gecko know of your mission."
 msgstr ""
 
@@ -71871,7 +71678,7 @@ msgid "Download."
 msgstr ""
 
 #: dialog/gsterm.msg:220
-msgid "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
+msgid "Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgstr ""
 
 #: dialog/gsterm.msg:221 dialog/gsterm.msg:311 dialog/gsterm.msg:321
@@ -87897,6 +87704,10 @@ msgstr ""
 msgid "You see a bar patron drinking a mug of beer."
 msgstr ""
 
+#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+msgid "You see a bar patron."
+msgstr ""
+
 #: dialog/kcggcust.msg:104
 msgid "You see a scruffy looking bar patron. Possibly a trapper."
 msgstr ""
@@ -95575,10 +95386,6 @@ msgctxt "male_speaker"
 msgid "I'm completely healed and ready to go."
 msgstr ""
 
-#: dialog/mcmiria.msg:1100
-msgid "I'm completely healed and ready to go."
-msgstr ""
-
 #: dialog/mcdavin.msg:1200 dialog/mcmiria.msg:1200
 msgid "Hardly more than a scratch left on me now."
 msgstr ""
@@ -96546,13 +96353,13 @@ msgstr ""
 
 #: dialog/mcgrisha.msg:1228
 msgid ""
-"Boy, dont even try to explain this. I dont want to hear it. I'm gonna get the preacher, make\n"
+"Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make\n"
 " this all lawful like, and you will leave and take my nephew with you when you go."
 msgstr ""
 
 #: dialog/mcgrisha.msg:1229
 msgid ""
-"I can't say Im not just a little turned on by this, but I've got to do what Grisham would've\n"
+"I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
 msgstr ""
 
@@ -98681,6 +98488,10 @@ msgstr ""
 msgid ""
 "Sharp weapons like knives get me excited although I can use weapons like an SMG in\n"
 " a pinch if I need to. Just don't expect me to actually hit anything."
+msgstr ""
+
+#: dialog/mcmiria.msg:1100
+msgid "I'm completely healed and ready to go."
 msgstr ""
 
 #: dialog/mcmiria.msg:1300
@@ -106784,10 +106595,6 @@ msgctxt "male_speaker"
 msgid "Punch me! Punch me! I want to tell my kids you punched me!"
 msgstr ""
 
-#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
-msgid "Punch me! Punch me! I want to tell my kids you punched me!"
-msgstr ""
-
 #: dialog/ncboxfan.msg:267 dialog/ncboxfan.msg:300 dialog/ncboxfan.msg:365
 #: dialog/ncboxfan.msg:399
 msgid "You're tougher than Robbin' Givens!"
@@ -106795,6 +106602,10 @@ msgstr ""
 
 #: dialog/ncboxfan.msg:280 dialog/ncboxfan.msg:380
 msgid "Kiss for luck?"
+msgstr ""
+
+#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
+msgid "Punch me! Punch me! I want to tell my kids you punched me!"
 msgstr ""
 
 #: dialog/ncboxfan.msg:289 dialog/ncboxfan.msg:354 dialog/ncboxfan.msg:387
@@ -106995,7 +106806,7 @@ msgid "Grrrrrrrrr! Grrr! Woof!"
 msgstr ""
 
 #: dialog/ncbrkmn.msg:256
-msgid "(The man wimpers and scurries away.)"
+msgid "(The man whimpers and scurries away.)"
 msgstr ""
 
 #: dialog/ncbrkmn.msg:257
@@ -109730,7 +109541,7 @@ msgid "We ain't interested in ghoul pictures. Get him outta here."
 msgstr ""
 
 #: dialog/nccorbro.msg:302
-msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here before I pass out."
+msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out."
 msgstr ""
 
 #: dialog/nccorbro.msg:310
@@ -111773,10 +111584,6 @@ msgstr ""
 
 #: dialog/ncethwri.msg:217
 msgctxt "female_addressee"
-msgid "Sorry. I thought you were someone else."
-msgstr ""
-
-#: dialog/ncliljes.msg:513
 msgid "Sorry. I thought you were someone else."
 msgstr ""
 
@@ -116300,7 +116107,7 @@ msgstr ""
 #: dialog/ncjules.msg:925
 msgid ""
 "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL\n"
-" business with him. (Smiles evily.) And keep yer business away from his wife. AND his daughter."
+" business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter."
 msgstr ""
 
 #: dialog/ncjules.msg:926
@@ -120747,6 +120554,10 @@ msgstr ""
 msgid "Hoo ooh?"
 msgstr ""
 
+#: dialog/ncliljes.msg:513
+msgid "Sorry. I thought you were someone else."
+msgstr ""
+
 #: dialog/ncliljes.msg:522
 msgid "Eh...? You again? What do you want now?"
 msgstr ""
@@ -122005,7 +121816,7 @@ msgstr ""
 #: dialog/nclloyd.msg:405
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me\n"
-" to the Gologtha plain to the south, and I can pay you some chips for your trouble."
+" to the Golgotha plain to the south, and I can pay you some chips for your trouble."
 msgstr ""
 
 #: dialog/nclloyd.msg:407
@@ -122396,7 +122207,7 @@ msgid "Uh... Thanks for letting me live."
 msgstr ""
 
 #: dialog/nclloyd.msg:1053
-msgid "When you reemerge from the grave Llyod is nowhere to be seen."
+msgid "When you reemerge from the grave Lloyd is nowhere to be seen."
 msgstr ""
 
 #: dialog/nclloyd.msg:1054
@@ -124193,11 +124004,6 @@ msgid "Don't go too far, Myron."
 msgstr ""
 
 #: dialog/ncmyrgrd.msg:230 dialog/ncwritee.msg:245 dialog/ncwritee.msg:255
-msgid "It's one of the "
-msgstr ""
-
-#: dialog/ncwritee.msg:250
-msgctxt "female_pc"
 msgid "It's one of the "
 msgstr ""
 
@@ -128021,8 +127827,8 @@ msgstr ""
 msgid "Sure, I'll be one of your 'companions' for a few chips."
 msgstr ""
 
-#: dialog/ncprosti.msg:314
-msgid "New stranger in towm, looks like..."
+#: dialog/ncprosti.msg:314 dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
+msgid "New stranger in town, looks like..."
 msgstr ""
 
 #: dialog/ncprosti.msg:315
@@ -128759,7 +128565,7 @@ msgstr ""
 
 #: dialog/ncprosti.msg:495 dialog/ncprosti.msg:667 dialog/ncprosti.msg:895
 #: dialog/ncprosti.msg:1068 dialog/ncprosti.msg:1241
-msgid "Only sports going on in Reno nowdays in tonsil hockey..."
+msgid "Only sports going on in Reno nowadays is tonsil hockey..."
 msgstr ""
 
 #: dialog/ncprosti.msg:497 dialog/ncprosti.msg:669 dialog/ncprosti.msg:923
@@ -128771,10 +128577,6 @@ msgstr ""
 #: dialog/ncprosti.msg:498 dialog/ncprosti.msg:670 dialog/ncprosti.msg:898
 #: dialog/ncprosti.msg:1123 dialog/ncprosti.msg:1296
 msgid "I can't believe how many strippers were at Feargus' bachelor party."
-msgstr ""
-
-#: dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
-msgid "New stranger in town, looks like..."
 msgstr ""
 
 #: dialog/ncprosti.msg:501 dialog/ncprosti.msg:673 dialog/ncprosti.msg:903
@@ -128843,8 +128645,8 @@ msgstr ""
 msgid "That man makes my Geiger counter tick."
 msgstr ""
 
-#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:916 dialog/ncprosti.msg:1090
-#: dialog/ncprosti.msg:1263
+#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:693 dialog/ncprosti.msg:916
+#: dialog/ncprosti.msg:1090 dialog/ncprosti.msg:1263
 msgid "If I have to talk to you afterwards, that's extra."
 msgstr ""
 
@@ -129117,10 +128919,6 @@ msgstr ""
 
 #: dialog/ncprosti.msg:690
 msgid "Mmmmm-mmmmm."
-msgstr ""
-
-#: dialog/ncprosti.msg:693
-msgid "If I have to talk to you aftewards, that's extra."
 msgstr ""
 
 #: dialog/ncprosti.msg:734 dialog/ncprosti.msg:965 dialog/ncprosti.msg:1140
@@ -131346,7 +131144,7 @@ msgid "I... SUPPOSE... your thrice damned pills are a small price to pay. And if
 msgstr ""
 
 #: dialog/ncrenesc.msg:6120
-msgid "(Renesco gazes around wide-eyed at the rest of the shop's chemically stupefied patrons before leaning in and rounding on you in a lowered voice, sibilant with rage) You. IGNORANT. Toad-licking, tumleweed worshipping ass. I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that one of the talking brahmin turds on his payroll had been dropping his name while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
+msgid "(Renesco gazes around wide-eyed at the rest of the shop's chemically stupefied patrons before leaning in and rounding on you in a lowered voice, sibilant with rage) You. IGNORANT. Toad-licking, tumbleweed worshipping ass. I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that one of the talking brahmin turds on his payroll had been dropping his name while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
 msgstr ""
 
 #: dialog/ncrenesc.msg:6121
@@ -131626,7 +131424,7 @@ msgstr ""
 
 #: dialog/ncresear.msg:345
 msgid ""
-"Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a metamphetamine\n"
+"Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine\n"
 " called Jet."
 msgstr ""
 
@@ -131767,7 +131565,7 @@ msgid ""
 msgstr ""
 
 #: dialog/ncresear.msg:446
-msgid "Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?"
+msgid "Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?"
 msgstr ""
 
 #: dialog/ncresear.msg:447
@@ -136142,7 +135940,7 @@ msgid "There's a horrible odor flowing from the grave."
 msgstr ""
 
 #: dialog/ncwillie.msg:601
-msgid "I ken hear someome movin' round out there!"
+msgid "I ken hear someone movin' round out there!"
 msgstr ""
 
 #: dialog/ncwillie.msg:602
@@ -137881,6 +137679,11 @@ msgstr ""
 msgid "Damn hot, innit,"
 msgstr ""
 
+#: dialog/ncwritee.msg:250
+msgctxt "female_pc"
+msgid "It's one of the "
+msgstr ""
+
 #: dialog/ncwritee.msg:260
 msgid "Get outta here, 'fore we fill you full of holes!"
 msgstr ""
@@ -138394,10 +138197,6 @@ msgctxt "nickname"
 msgid "Wolf"
 msgstr ""
 
-#: game/scrname.msg:443
-msgid "Wolf"
-msgstr ""
-
 #: dialog/newr1.msg:331
 msgid "Hatchetman"
 msgstr ""
@@ -138555,10 +138354,6 @@ msgctxt "nickname"
 msgid "Mantis"
 msgstr ""
 
-#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
-msgid "Mantis"
-msgstr ""
-
 #: dialog/newr1.msg:371
 msgid "Scorpio"
 msgstr ""
@@ -138633,10 +138428,6 @@ msgstr ""
 
 #: dialog/newr1.msg:389
 msgctxt "nickname"
-msgid "Butcher"
-msgstr ""
-
-#: game/pro_crit.msg:20000 game/scrname.msg:654
 msgid "Butcher"
 msgstr ""
 
@@ -138717,10 +138508,6 @@ msgctxt "nickname"
 msgid "Ripper"
 msgstr ""
 
-#: game/pro_item.msg:11600
-msgid "Ripper"
-msgstr ""
-
 #: dialog/newr1.msg:418
 msgid "Valkyrie"
 msgstr ""
@@ -138743,10 +138530,6 @@ msgstr ""
 
 #: dialog/newr1.msg:423
 msgctxt "nickname"
-msgid "Stonewall"
-msgstr ""
-
-#: game/perk.msg:205
 msgid "Stonewall"
 msgstr ""
 
@@ -138924,20 +138707,12 @@ msgctxt "nickname"
 msgid "Bruiser"
 msgstr ""
 
-#: game/trait.msg:101
-msgid "Bruiser"
-msgstr ""
-
 #: dialog/newr1.msg:467 dialog/newr1.msg:595
 msgid "Mynx"
 msgstr ""
 
 #: dialog/newr1.msg:468
 msgctxt "nickname"
-msgid "Scorpion"
-msgstr "Skorpion"
-
-#: game/scrname.msg:402 game/scrname.msg:1300
 msgid "Scorpion"
 msgstr "Skorpion"
 
@@ -139303,10 +139078,6 @@ msgstr ""
 
 #: dialog/newr1.msg:705
 msgctxt "nickname"
-msgid "Slim"
-msgstr ""
-
-#: game/scrname.msg:185 game/scrname.msg:1203
 msgid "Slim"
 msgstr ""
 
@@ -142907,10 +142678,6 @@ msgstr ""
 msgid "Forgive me, but I don't have the time for someone with your attitude. Good-day."
 msgstr ""
 
-#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
-msgid "You prisoner?"
-msgstr ""
-
 #: dialog/ocariel.msg:128
 msgctxt "female_addressee"
 msgid "You prisoner?"
@@ -142934,10 +142701,6 @@ msgstr ""
 
 #: dialog/ocariel.msg:134 dialog/ocdalia.msg:120
 msgctxt "female_addressee"
-msgid "Are you a prisoner here?"
-msgstr ""
-
-#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
 msgid "Are you a prisoner here?"
 msgstr ""
 
@@ -144016,6 +143779,10 @@ msgstr ""
 
 #: dialog/ocgoris.msg:121
 msgid "Besides, I couldn't refuse a friend of Gruthar."
+msgstr ""
+
+#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
+msgid "Are you a prisoner here?"
 msgstr ""
 
 #: dialog/ocgoris.msg:126
@@ -145411,6 +145178,10 @@ msgstr ""
 msgid ""
 "I'm sorry, but I'm not a medical doctor and I can't perform surgery. I would suggest that you\n"
 " go to one of the bigger cities and see a surgeon. Try the New California Republic. It's east of here."
+msgstr ""
+
+#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+msgid "You prisoner?"
 msgstr ""
 
 #: dialog/ocjoseph.msg:126
@@ -148702,7 +148473,7 @@ msgid "I just calibrated the IR-spectrometer."
 msgstr ""
 
 #: dialog/qcgensci.msg:112
-msgid "How did the recrystalization go?"
+msgid "How did the recrystallization go?"
 msgstr ""
 
 #: dialog/qcgensci.msg:113
@@ -153080,8 +152851,8 @@ msgid ""
 " with New Reno, direct like. I heard that Ascorti might be workin' on that."
 msgstr ""
 
-#: dialog/rcdick.msg:118
-msgid "Asctorti? Who's that?"
+#: dialog/rcdick.msg:118 dialog/rcrooney.msg:128
+msgid "Ascorti? Who's that?"
 msgstr ""
 
 #: dialog/rcdick.msg:121
@@ -153447,10 +153218,6 @@ msgstr ""
 
 #: dialog/rcdick.msg:207
 msgctxt "male_addressee"
-msgid "I think I've listened to you long enough. Goodbye."
-msgstr ""
-
-#: dialog/rcmodjes.msg:213
 msgid "I think I've listened to you long enough. Goodbye."
 msgstr ""
 
@@ -155315,10 +155082,6 @@ msgctxt "male_npc"
 msgid "You see a tippler."
 msgstr ""
 
-#: dialog/rcgenpes.msg:131
-msgid "You see a tippler."
-msgstr ""
-
 #: dialog/rcgenpes.msg:127
 msgid "This gentleman looks very happy."
 msgstr ""
@@ -155333,6 +155096,10 @@ msgstr ""
 
 #: dialog/rcgenpes.msg:130
 msgid "This gal's already had too much to drink."
+msgstr ""
+
+#: dialog/rcgenpes.msg:131
+msgid "You see a tippler."
 msgstr ""
 
 #: dialog/rcgenpes.msg:132
@@ -159897,7 +159664,7 @@ msgid ""
 msgstr ""
 
 #: dialog/rcmodjes.msg:117
-msgid "Mayor Asctorti? Who is that exactly?"
+msgid "Mayor Ascorti? Who is that exactly?"
 msgstr ""
 
 #: dialog/rcmodjes.msg:120
@@ -160167,6 +159934,10 @@ msgstr ""
 msgid ""
 "Ascorti's the Mayor. He runs Ascorti's Ace downtown. He takes care of buying and selling a lot\n"
 " of stuff. He's right in the middle of all kinds o' thangs."
+msgstr ""
+
+#: dialog/rcmodjes.msg:213
+msgid "I think I've listened to you long enough. Goodbye."
 msgstr ""
 
 #: dialog/rcmodjes.msg:214
@@ -160600,10 +160371,6 @@ msgstr ""
 
 #: dialog/rcrooney.msg:127
 msgid "I hope that eases what serves you for a conscience."
-msgstr ""
-
-#: dialog/rcrooney.msg:128
-msgid "Ascorti? Who's that?"
 msgstr ""
 
 #: dialog/rcrooney.msg:129
@@ -168672,7 +168439,7 @@ msgid ""
 msgstr ""
 
 #: dialog/scvortis.msg:201
-msgid "Good work. One more thing though. You look like a mean sonuvabith. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000."
+msgid "Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000."
 msgstr ""
 
 #: dialog/scvortis.msg:204
@@ -183332,9 +183099,7 @@ msgstr ""
 #: dialog/vclynett.msg:619
 msgctxt "lyn098"
 msgid "Your hypocrisy is quite remarkable. You have the mark of the Slaver's Guild, yet you disagree with slavery."
-msgstr ""
-"Din hyckleri är verkligen anmärkningsvärt. Du bär Slavhandlargillets märke, "
-"men ändå är du emot slaveri."
+msgstr "Din hyckleri är verkligen anmärkningsvärt. Du bär Slavhandlargillets märke, men ändå är du emot slaveri."
 
 #: dialog/vclynett.msg:620
 msgid "I don't disagree with slavery, I'm just pointing out they do all the real work around here."
@@ -187734,12 +187499,7 @@ msgstr ""
 
 #: dialog/vcoldjoe.msg:136
 msgid "Ah, so that's his new plan, eh? Well, head over to Happy Harry's general store. Tell Harry Connar sent you, and he should be able to fix you up -- I believe he's got some guns stashed away for just such an occasion. But if you ask me, I'm not sure this is the best way to handle things."
-msgstr ""
-"Jaha, så det är alltså hans nya plan, va? Gå till Glada Glenns lanthandel. "
-"Säg att Glenn Connar har skickat dig, så borde han kunna fixa något åt dig – "
-"jag tror att han har några vapen undangömda just för ett sådant tillfälle. "
-"Men om du frågar mig är jag inte säker på att det här är det bästa sättet "
-"att hantera saken."
+msgstr "Jaha, så det är alltså hans nya plan, va? Gå till Glada Glenns lanthandel. Säg att Glenn Connar har skickat dig, så borde han kunna fixa något åt dig – jag tror att han har några vapen undangömda just för ett sådant tillfälle. Men om du frågar mig är jag inte säker på att det här är det bästa sättet att hantera saken."
 
 #: dialog/vcoldjoe.msg:137
 msgid "I'm off to speak with Harry then. Take care ol' friend."
@@ -188071,10 +187831,7 @@ msgstr ""
 
 #: dialog/vcrandal.msg:169 dialog/vcrandal.msg:170
 msgid "Well, sorry to break it to you, but I'm only authorized to do transactions with Citizens. No offense to you, but it's the rule, you know? You might try Happy Harry's out in the Courtyard."
-msgstr ""
-"Tja, jag är ledsen att behöva säga det, men jag har bara tillåtelse att göra "
-"affärer med Medborgare. Ta det inte personligt, men så är reglerna, förstår "
-"du? Du kan ju prova Glada Glenns affär ute på Torget."
+msgstr "Tja, jag är ledsen att behöva säga det, men jag har bara tillåtelse att göra affärer med Medborgare. Ta det inte personligt, men så är reglerna, förstår du? Du kan ju prova Glada Glenns affär ute på Torget."
 
 #: dialog/vcrandal.msg:172
 msgid "But... uh, I am a Citizen. Don't you remember me?"
@@ -188896,8 +188653,7 @@ msgstr "Jag har hört att de gör hemska saker mot slavarna i New Reno."
 
 #: dialog/vcslav2.msg:143 dialog/vcslave.msg:143
 msgid "The Citizens brought my entire tribe inside the City to serve as servants. "
-msgstr ""
-"Medborgarna tog med sig hela min stam in i staden för att tjäna som tjänare. "
+msgstr "Medborgarna tog med sig hela min stam in i staden för att tjäna som tjänare. "
 
 #: dialog/vcslav2.msg:144 dialog/vcslave.msg:144
 msgid "The Citizens brought me in out of the wastes and taught me to read."
@@ -189921,11 +189677,7 @@ msgstr ""
 
 #: dialog/vcstark.msg:427
 msgid "Happy Harry, you say? ... figures it'd be one of them scumbags in the courtyard. Ok I'll deal with him. We'll see how \"Happy\" he is when I'm through. As for you, you can take whatever you find in his store as a reward for selling him out."
-msgstr ""
-"Glada Glenn, säger du? … Det var väl typiskt att det skulle vara en av de "
-"där lurendrejarna på torget. Okej, jag tar hand om honom. Vi får se hur glad "
-"han är när jag är klar. Och du, du kan ta allt du hittar i hans butik som "
-"belöning för att du angav honom."
+msgstr "Glada Glenn, säger du? … Det var väl typiskt att det skulle vara en av de där lurendrejarna på torget. Okej, jag tar hand om honom. Vi får se hur glad han är när jag är klar. Och du, du kan ta allt du hittar i hans butik som belöning för att du angav honom."
 
 #: dialog/vcstark.msg:428
 msgid "I don't know why, but proconsul McClure has ordered me to wait with the village a little. It's applying to you as well. "
@@ -192406,7 +192158,7 @@ msgstr ""
 
 #: dialog/vilann.msg:430
 msgid ""
-"What!? You realize this was our last chance to make arragements with him. We look like fools now standing him up.\n"
+"What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.\n"
 " You've doomed us."
 msgstr ""
 
@@ -193444,12 +193196,14 @@ msgid "The firing mechanism is fused. You're now looking at a 2-ton paperweight.
 msgstr ""
 
 #: dialog/wihowitz.msg:200
-msgid "The howizter is already loaded."
+msgid "The howitzer is already loaded."
 msgstr ""
 
 #: dialog/wihowitz.msg:201
-msgid "You load the shell into the howizter."
-msgstr ""
+#, fuzzy
+#| msgid "You be careful out there in the wastes."
+msgid "You load the shell into the howitzer."
+msgstr "Var försiktig där ute i ödemarken."
 
 #: dialog/wihowitz.msg:210
 msgid "You fire the howitzer at the door, blowing it open."
@@ -195236,7 +194990,7 @@ msgstr ""
 #: dialog/zcbrahmn.msg:101
 msgid ""
 "The reason for brahmin having two heads is due to\n"
-" early exposure of radation to what used to be called a\n"
+" early exposure of radiation to what used to be called a\n"
 " cow."
 msgstr ""
 
@@ -202714,17 +202468,9 @@ msgstr ""
 msgid " and "
 msgstr ""
 
-#: game/combat.msg:300
-msgid "knocked out"
-msgstr ""
-
 #: game/combat.msg:200
 msgctxt "male_pc"
 msgid "knocked out"
-msgstr ""
-
-#: game/combat.msg:301
-msgid "knocked down"
 msgstr ""
 
 #: game/combat.msg:201
@@ -202748,10 +202494,6 @@ msgstr ""
 msgid "crippled your right arm"
 msgstr ""
 
-#: game/combat.msg:306
-msgid "blinded"
-msgstr ""
-
 #: game/combat.msg:206
 msgctxt "male_pc"
 msgid "blinded"
@@ -202759,10 +202501,6 @@ msgstr ""
 
 #: game/combat.msg:207
 msgid "were killed"
-msgstr ""
-
-#: game/combat.msg:308
-msgid "hit"
 msgstr ""
 
 #: game/combat.msg:208
@@ -202773,20 +202511,6 @@ msgstr ""
 #: game/combat.msg:209 game/combat.msg:259 game/combat.msg:309
 #: game/combat.msg:409
 msgid "critical"
-msgstr ""
-
-#: game/combat.msg:310
-msgid "on fire"
-msgstr ""
-
-#: game/combat.msg:410
-msgctxt "female_npc"
-msgid "on fire"
-msgstr ""
-
-#: game/combat.msg:260
-msgctxt "female_pc"
-msgid "on fire"
 msgstr ""
 
 #: game/combat.msg:210
@@ -202827,16 +202551,8 @@ msgctxt "male_pc"
 msgid "fired a dud shot"
 msgstr ""
 
-#: game/combat.msg:318
-msgid "fired a dud shot"
-msgstr ""
-
 #: game/combat.msg:219
 msgid "hurt yourself"
-msgstr ""
-
-#: game/combat.msg:320
-msgid "hit randomly"
 msgstr ""
 
 #: game/combat.msg:220
@@ -202847,14 +202563,6 @@ msgstr ""
 #: game/combat.msg:221
 msgctxt "male_pc"
 msgid "crippled a random limb"
-msgstr ""
-
-#: game/combat.msg:321
-msgid "crippled a random limb"
-msgstr ""
-
-#: game/combat.msg:322
-msgid "peppered with fragments"
 msgstr ""
 
 #: game/combat.msg:222
@@ -202906,6 +202614,11 @@ msgstr "dödades"
 msgctxt "female_pc"
 msgid "hit"
 msgstr "träff"
+
+#: game/combat.msg:260
+msgctxt "female_pc"
+msgid "on fire"
+msgstr ""
 
 #: game/combat.msg:261
 msgctxt "female_pc"
@@ -202967,6 +202680,14 @@ msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr ""
 
+#: game/combat.msg:300
+msgid "knocked out"
+msgstr ""
+
+#: game/combat.msg:301
+msgid "knocked down"
+msgstr ""
+
 #: game/combat.msg:302
 msgid "crippled his left leg"
 msgstr ""
@@ -202983,8 +202704,20 @@ msgstr ""
 msgid "crippled his right arm"
 msgstr ""
 
+#: game/combat.msg:306
+msgid "blinded"
+msgstr ""
+
 #: game/combat.msg:307
 msgid "was killed"
+msgstr ""
+
+#: game/combat.msg:308
+msgid "hit"
+msgstr ""
+
+#: game/combat.msg:310
+msgid "on fire"
 msgstr ""
 
 #: game/combat.msg:311
@@ -203015,8 +202748,24 @@ msgstr ""
 msgid "lost the rest of his ammo"
 msgstr ""
 
+#: game/combat.msg:318
+msgid "fired a dud shot"
+msgstr ""
+
 #: game/combat.msg:319
 msgid "hurt himself"
+msgstr ""
+
+#: game/combat.msg:320
+msgid "hit randomly"
+msgstr ""
+
+#: game/combat.msg:321
+msgid "crippled a random limb"
+msgstr ""
+
+#: game/combat.msg:322
+msgid "peppered with fragments"
 msgstr ""
 
 #: game/combat.msg:400
@@ -203059,6 +202808,11 @@ msgstr "dödades"
 msgctxt "female_npc"
 msgid "hit"
 msgstr "träff"
+
+#: game/combat.msg:410
+msgctxt "female_npc"
+msgid "on fire"
+msgstr ""
 
 #: game/combat.msg:411
 msgid "had her armor bypassed"
@@ -203137,16 +202891,8 @@ msgctxt "male_pc"
 msgid "%s critically missed"
 msgstr ""
 
-#: game/combat.msg:614
-msgid "%s critically missed"
-msgstr ""
-
 #: game/combat.msg:515
 msgctxt "male_pc"
-msgid "%s missed"
-msgstr ""
-
-#: game/combat.msg:615
 msgid "%s missed"
 msgstr ""
 
@@ -203191,16 +202937,8 @@ msgctxt "male_pc"
 msgid "%s critically missed and took 1 hit point"
 msgstr ""
 
-#: game/combat.msg:633
-msgid "%s critically missed and took 1 hit point"
-msgstr ""
-
 #: game/combat.msg:534
 msgctxt "male_pc"
-msgid "%s critically missed and took %d hit points"
-msgstr ""
-
-#: game/combat.msg:634
 msgid "%s critically missed and took %d hit points"
 msgstr ""
 
@@ -203309,6 +203047,14 @@ msgstr ""
 msgid "%s was hit for %d hit points"
 msgstr ""
 
+#: game/combat.msg:614
+msgid "%s critically missed"
+msgstr ""
+
+#: game/combat.msg:615
+msgid "%s missed"
+msgstr ""
+
 #: game/combat.msg:620
 msgid "%s was critically hit for %d hit points"
 msgstr ""
@@ -203343,6 +203089,14 @@ msgstr ""
 
 #: game/combat.msg:628
 msgid "%s was critically hit for no damage"
+msgstr ""
+
+#: game/combat.msg:633
+msgid "%s critically missed and took 1 hit point"
+msgstr ""
+
+#: game/combat.msg:634
+msgid "%s critically missed and took %d hit points"
 msgstr ""
 
 #: game/combat.msg:708
@@ -203477,31 +203231,11 @@ msgstr ""
 msgid "the right leg"
 msgstr ""
 
-#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
-msgctxt "hind_leg"
-msgid "the right leg"
-msgstr ""
-
-#: game/combat.msg:1254
-msgctxt "creature_leg"
-msgid "the right leg"
-msgstr ""
-
 #: game/combat.msg:1115 game/combat.msg:1185 game/combat.msg:1215
 #: game/combat.msg:1275 game/combat.msg:1465 game/combat.msg:1495
 #: game/combat.msg:1515 game/combat.msg:1605 game/combat.msg:1665
 #: game/combat.msg:1675 game/combat.msg:1685 game/combat.msg:1855
 #: game/combat.msg:1995 game/combat.msg:2005
-msgid "the left leg"
-msgstr ""
-
-#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
-msgctxt "hind_leg"
-msgid "the left leg"
-msgstr ""
-
-#: game/combat.msg:1255
-msgctxt "creature_leg"
 msgid "the left leg"
 msgstr ""
 
@@ -203613,6 +203347,16 @@ msgstr ""
 msgid "the right paw"
 msgstr ""
 
+#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
+msgctxt "hind_leg"
+msgid "the right leg"
+msgstr ""
+
+#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
+msgctxt "hind_leg"
+msgid "the left leg"
+msgstr ""
+
 #: game/combat.msg:1221 game/combat.msg:1235 game/combat.msg:1591
 msgid "the tail"
 msgstr ""
@@ -203655,6 +203399,16 @@ msgstr ""
 
 #: game/combat.msg:1237
 msgid "the ovipositor"
+msgstr ""
+
+#: game/combat.msg:1254
+msgctxt "creature_leg"
+msgid "the right leg"
+msgstr ""
+
+#: game/combat.msg:1255
+msgctxt "creature_leg"
+msgid "the left leg"
 msgstr ""
 
 #: game/combat.msg:1501 game/combat.msg:1502 game/combat.msg:1504
@@ -204699,11 +204453,6 @@ msgctxt "spore_plant"
 msgid ", almost tipping it over"
 msgstr ""
 
-#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
-#: game/combat.msg:7005
-msgid ", almost tipping it over"
-msgstr ""
-
 #: game/combat.msg:6406
 msgid ", damaging some of its branches"
 msgstr ""
@@ -204834,6 +204583,11 @@ msgstr ""
 
 #: game/combat.msg:6704
 msgid ", knocking the stuffing out of it"
+msgstr ""
+
+#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
+#: game/combat.msg:7005
+msgid ", almost tipping it over"
 msgstr ""
 
 #: game/combat.msg:6706
@@ -212397,17 +212151,8 @@ msgstr ""
 msgid "You must use all character points"
 msgstr ""
 
-#: game/editor.msg:158
-msgid "before starting the game!"
-msgstr ""
-
 #: game/editor.msg:119
 msgctxt "character_points"
-msgid "before starting the game!"
-msgstr ""
-
-#: game/editor.msg:143
-msgctxt "tag_skills"
 msgid "before starting the game!"
 msgstr ""
 
@@ -212496,16 +212241,17 @@ msgctxt "tag_skills"
 msgid "You already have the maximum of"
 msgstr ""
 
-#: game/editor.msg:148
-msgid "You already have the maximum of"
-msgstr ""
-
 #: game/editor.msg:141
 msgid "three tag skills!"
 msgstr ""
 
 #: game/editor.msg:142
 msgid "You must select all tag skills"
+msgstr ""
+
+#: game/editor.msg:143
+msgctxt "tag_skills"
+msgid "before starting the game!"
 msgstr ""
 
 #: game/editor.msg:144
@@ -212522,6 +212268,10 @@ msgstr ""
 
 #: game/editor.msg:147
 msgid "Optional traits describe your character in more detail.  All traits will have positive and negative effects.  You may choose up to two traits during creation."
+msgstr ""
+
+#: game/editor.msg:148
+msgid "You already have the maximum of"
 msgstr ""
 
 #: game/editor.msg:149
@@ -212558,6 +212308,10 @@ msgstr ""
 
 #: game/editor.msg:157
 msgid "All stats must be between 1 and 10"
+msgstr ""
+
+#: game/editor.msg:158
+msgid "before starting the game!"
 msgstr ""
 
 #: game/editor.msg:160
@@ -213074,11 +212828,6 @@ msgstr ""
 msgid "Slaver"
 msgstr ""
 
-#: game/pro_crit.msg:21800
-msgctxt "female_npc"
-msgid "Slaver"
-msgstr ""
-
 #: game/editor.msg:1021
 msgid "Virgin of the Wastes"
 msgstr ""
@@ -213185,9 +212934,7 @@ msgstr ""
 
 #: game/editor.msg:1120
 msgid "You have been marked as a member of the Slaver's Guild. The tattoo on your forehead makes your profession evident to everyone you meet."
-msgstr ""
-"Du har markerats som medlem i Slavhandlargillet. Tatueringen på din panna "
-"avslöjar ditt yrke för alla du möter."
+msgstr "Du har markerats som medlem i Slavhandlargillet. Tatueringen på din panna avslöjar ditt yrke för alla du möter."
 
 #: game/editor.msg:1121
 msgid "You really need to get out more. Your sexual exploits have been... well, two dimensional."
@@ -215295,15 +215042,6 @@ msgctxt "perk"
 msgid "Master Trader"
 msgstr ""
 
-#: game/pro_crit.msg:6000
-msgctxt "male_npc"
-msgid "Master Trader"
-msgstr ""
-
-#: game/pro_crit.msg:6100
-msgid "Master Trader"
-msgstr ""
-
 #: game/perk.msg:119
 msgid "Educated"
 msgstr ""
@@ -215418,17 +215156,6 @@ msgstr ""
 
 #: game/perk.msg:147
 msgctxt "perk"
-msgid "Mysterious Stranger"
-msgstr ""
-
-#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
-#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
-msgctxt "male_npc"
-msgid "Mysterious Stranger"
-msgstr ""
-
-#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
-#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
 msgid "Mysterious Stranger"
 msgstr ""
 
@@ -215658,6 +215385,10 @@ msgstr ""
 
 #: game/perk.msg:204
 msgid "Salesman"
+msgstr ""
+
+#: game/perk.msg:205
+msgid "Stonewall"
 msgstr ""
 
 #: game/perk.msg:206
@@ -216127,13 +215858,11 @@ msgstr ""
 
 #: game/perk.msg:1215
 msgctxt "rank_one"
-msgid ""
-"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgid "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
 msgstr ""
 
 #: game/perk.msg:1216
-msgid ""
-"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgid "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
 msgstr ""
 
 #: game/perk.msg:1217
@@ -216213,6 +215942,10 @@ msgstr ""
 msgid "A typical large rat."
 msgstr ""
 
+#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
+msgid "Mantis"
+msgstr ""
+
 #: game/pro_crit.msg:1201
 msgid "A mutated Mantis."
 msgstr ""
@@ -216242,21 +215975,21 @@ msgstr ""
 msgid "Healthy Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2200
-msgid "Strong Slave"
-msgstr ""
-
 #: game/pro_crit.msg:2100
 msgctxt "female_npc"
 msgid "Strong Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2400
-msgid "Combat Slave"
+#: game/pro_crit.msg:2200
+msgid "Strong Slave"
 msgstr ""
 
 #: game/pro_crit.msg:2300
 msgctxt "female_npc"
+msgid "Combat Slave"
+msgstr ""
+
+#: game/pro_crit.msg:2400
 msgid "Combat Slave"
 msgstr ""
 
@@ -216269,12 +216002,12 @@ msgstr ""
 msgid "Clever Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2800
+#: game/pro_crit.msg:2700
+msgctxt "female_npc"
 msgid "Generic Slave"
 msgstr ""
 
-#: game/pro_crit.msg:2700
-msgctxt "female_npc"
+#: game/pro_crit.msg:2800
 msgid "Generic Slave"
 msgstr ""
 
@@ -216413,6 +216146,15 @@ msgstr ""
 
 #: game/pro_crit.msg:5900
 msgid "Average Merchant"
+msgstr ""
+
+#: game/pro_crit.msg:6000
+msgctxt "male_npc"
+msgid "Master Trader"
+msgstr ""
+
+#: game/pro_crit.msg:6100
+msgid "Master Trader"
 msgstr ""
 
 #: game/pro_crit.msg:6300
@@ -216880,6 +216622,10 @@ msgstr ""
 msgid "Zeke"
 msgstr ""
 
+#: game/pro_crit.msg:20000 game/scrname.msg:654
+msgid "Butcher"
+msgstr ""
+
 #: game/pro_crit.msg:20100 game/scrname.msg:144
 msgid "Petey"
 msgstr ""
@@ -216910,13 +216656,13 @@ msgstr ""
 msgid "Nomad- Low"
 msgstr ""
 
+#: game/pro_crit.msg:20900 game/pro_crit.msg:21100
+msgid "Nomad- Med"
+msgstr ""
+
 #: game/pro_crit.msg:21000
 msgctxt "female_npc"
 msgid "Nomad- Low"
-msgstr ""
-
-#: game/pro_crit.msg:20900 game/pro_crit.msg:21100
-msgid "Nomad- Med"
 msgstr ""
 
 #: game/pro_crit.msg:21200 game/pro_crit.msg:21300 game/scrname.msg:724
@@ -216930,6 +216676,11 @@ msgstr ""
 
 #: game/pro_crit.msg:21500 game/scrname.msg:593
 msgid "Farmer"
+msgstr ""
+
+#: game/pro_crit.msg:21800
+msgctxt "female_npc"
+msgid "Slaver"
 msgstr ""
 
 #: game/pro_crit.msg:21900
@@ -217144,6 +216895,17 @@ msgstr ""
 
 #: game/pro_crit.msg:26900
 msgid "Bridge Guardian"
+msgstr ""
+
+#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
+#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
+msgctxt "male_npc"
+msgid "Mysterious Stranger"
+msgstr ""
+
+#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
+#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
+msgid "Mysterious Stranger"
 msgstr ""
 
 #: game/pro_crit.msg:27200 game/scrname.msg:778
@@ -217463,12 +217225,12 @@ msgstr ""
 msgid "Shadow-Who-Walks"
 msgstr ""
 
-#: game/pro_crit.msg:36300 game/scrname.msg:1091
+#: game/pro_crit.msg:36200 game/scrname.msg:1090
+msgctxt "female_npc"
 msgid "Punk"
 msgstr ""
 
-#: game/pro_crit.msg:36200 game/scrname.msg:1090
-msgctxt "female_npc"
+#: game/pro_crit.msg:36300 game/scrname.msg:1091
 msgid "Punk"
 msgstr ""
 
@@ -218628,10 +218390,6 @@ msgctxt "inactive_item"
 msgid "Geiger Counter"
 msgstr ""
 
-#: game/pro_item.msg:20700
-msgid "Geiger Counter"
-msgstr ""
-
 #: game/pro_item.msg:5201
 msgid "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields."
 msgstr ""
@@ -218642,10 +218400,6 @@ msgstr ""
 
 #: game/pro_item.msg:5400
 msgctxt "inactive_item"
-msgid "Stealth Boy"
-msgstr ""
-
-#: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr ""
 
@@ -218687,10 +218441,6 @@ msgstr ""
 
 #: game/pro_item.msg:5900
 msgctxt "inactive_item"
-msgid "Motion Sensor"
-msgstr ""
-
-#: game/pro_item.msg:20800
 msgid "Motion Sensor"
 msgstr ""
 
@@ -218796,10 +218546,6 @@ msgstr ""
 
 #: game/pro_item.msg:7900
 msgctxt "inactive_item"
-msgid "Flare"
-msgstr ""
-
-#: game/pro_item.msg:20500 game/pro_misc.msg:2400
 msgid "Flare"
 msgstr ""
 
@@ -219061,6 +218807,10 @@ msgstr ""
 
 #: game/pro_item.msg:11501
 msgid "A Super Sledgehammer, manufactured by the Brotherhood of Steel, using the finest weapons technology available. Includes a kinetic energy storage device, to increase knockback. Min ST: 5."
+msgstr ""
+
+#: game/pro_item.msg:11600
+msgid "Ripper"
 msgstr ""
 
 #: game/pro_item.msg:11601
@@ -219456,6 +219206,10 @@ msgstr ""
 msgid "Box"
 msgstr ""
 
+#: game/pro_item.msg:20500 game/pro_misc.msg:2400
+msgid "Flare"
+msgstr ""
+
 #: game/pro_item.msg:20501
 msgid "A flare. Creates light for a short period of time. The paper is a little worn, but otherwise it is in good condition. It is lit."
 msgstr ""
@@ -219464,8 +219218,16 @@ msgstr ""
 msgid "A high explosive, consisting of nitroglycerin mixed with the absorbent substance kieselguhr. Includes a timer, which is ticking."
 msgstr ""
 
+#: game/pro_item.msg:20700
+msgid "Geiger Counter"
+msgstr ""
+
 #: game/pro_item.msg:20701
 msgid "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields. It is on."
+msgstr ""
+
+#: game/pro_item.msg:20800
+msgid "Motion Sensor"
 msgstr ""
 
 #: game/pro_item.msg:20801
@@ -219474,6 +219236,10 @@ msgstr ""
 
 #: game/pro_item.msg:20901
 msgid "A chunk of Cordex, a military brand of plastic explosives. Highly stable, very destructive. Includes a timer, which is ticking."
+msgstr ""
+
+#: game/pro_item.msg:21000
+msgid "Stealth Boy"
 msgstr ""
 
 #: game/pro_item.msg:21101
@@ -221955,10 +221721,6 @@ msgctxt "inactive_item"
 msgid "Trigger activated dynamite"
 msgstr ""
 
-#: game/pro_item.msg:56800
-msgid "Trigger activated dynamite"
-msgstr ""
-
 #: game/pro_item.msg:56301
 msgid "Unlike normal dynamite which is set by a timer, this dynamite is activated by a trigger."
 msgstr ""
@@ -221993,6 +221755,10 @@ msgstr ""
 
 #: game/pro_item.msg:56701
 msgid "An electric powered drill."
+msgstr ""
+
+#: game/pro_item.msg:56800
+msgid "Trigger activated dynamite"
 msgstr ""
 
 #: game/pro_item.msg:56801
@@ -229774,6 +229540,10 @@ msgstr ""
 msgid "Jenny"
 msgstr ""
 
+#: game/scrname.msg:185 game/scrname.msg:1203
+msgid "Slim"
+msgstr ""
+
 #: game/scrname.msg:187
 msgid "Dunton"
 msgstr ""
@@ -230105,6 +229875,10 @@ msgstr "Badvakt"
 msgid "Slaves"
 msgstr "Slavar"
 
+#: game/scrname.msg:402 game/scrname.msg:1300
+msgid "Scorpion"
+msgstr "Skorpion"
+
 #: game/scrname.msg:410
 msgid "Corvega"
 msgstr "Corvega"
@@ -230155,6 +229929,10 @@ msgstr "Porrskådespelerska"
 
 #: game/scrname.msg:441
 msgid "Fluffer"
+msgstr ""
+
+#: game/scrname.msg:443
+msgid "Wolf"
 msgstr ""
 
 #: game/scrname.msg:444 game/scrname.msg:1233 game/scrname.msg:1301
@@ -232673,6 +232451,10 @@ msgstr ""
 
 #: game/trait.msg:100
 msgid "Fast Metabolism"
+msgstr ""
+
+#: game/trait.msg:101
+msgid "Bruiser"
 msgstr ""
 
 #: game/trait.msg:102

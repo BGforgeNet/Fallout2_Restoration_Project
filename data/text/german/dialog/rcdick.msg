@@ -161,7 +161,7 @@ entgegenzutreten. Danach ist die Mine gleich geschlossen worden und seitdem war 
  nicht mehr gesehen.}
 {205}{}{Ich möchte dich noch etwas fragen.}
 {206}{}{Oh, OK. Na, dann erzähl mir mal den Rest deiner Geschichte.}
-{207}{}{Ich glaub, ich hab dir wohl lang genug zugehört. Wiedersehn.}
+{207}{male_addressee}{Ich glaub, ich hab dir wohl lang genug zugehört. Wiedersehn.}
 {208}{}{Jet ist nur ein kleines Etwas aus New Reno. Ich nehm gerade genug, um die scharfen Kanten
  abzurunden.}
 {209}{}{Ich möchte dich noch was anderes fragen.}

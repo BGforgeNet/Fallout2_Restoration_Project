@@ -7,17 +7,17 @@
 {106}{}{Törött karral nem használhatsz kétkezes fegyvereket.}
 {107}{}{Nem vagy elég erős ahhoz, hogy pontosan kezeld ezt a fegyvert.}
 {108}{}{ és }
-{200}{}{kiütött}
-{201}{}{padlóra küldött}
+{200}{male_pc}{kiütött}
+{201}{male_pc}{padlóra küldött}
 {202}{}{szétroncsolta a bal lábad}
 {203}{}{szétroncsolta a jobb lábad}
 {204}{}{szétroncsolta a bal kezed}
 {205}{}{szétroncsolta a jobb kezed}
-{206}{}{megvakított}
+{206}{male_pc}{megvakított}
 {207}{}{végzett veled}
-{208}{}{eltalált}
+{208}{male_pc}{eltalált}
 {209}{}{súlyos}
-{210}{}{égsz}
+{210}{male_pc}{égsz}
 {211}{}{átütötte a páncélzatodat}
 {212}{}{felrobbant a fegyvered}
 {213}{}{destroyed your weapon}
@@ -25,45 +25,45 @@
 {215}{}{kimaradsz a következő körből}
 {216}{}{eltaláltad magad}
 {217}{}{elvesztetted a maradék muníciód}
-{218}{}{csütörtököt mondott a fegyvered}
+{218}{male_pc}{csütörtököt mondott a fegyvered}
 {219}{}{megsebezted magad}
-{220}{}{véletlenszerűen talált el}
-{221}{}{véletlenszerűen roncsolta szét egy végtagod}
-{222}{}{beterítettek a repeszek}
-{250}{female_pc}{knocked out}
-{251}{female_pc}{knocked down}
-{252}{female_pc}{crippled your left leg}
-{253}{female_pc}{crippled your right leg}
-{254}{female_pc}{crippled your left arm}
-{255}{female_pc}{crippled your right arm}
-{256}{female_pc}{blinded}
-{257}{female_pc}{were killed}
-{258}{female_pc}{hit}
+{220}{male_pc}{véletlenszerűen talált el}
+{221}{male_pc}{véletlenszerűen roncsolta szét egy végtagod}
+{222}{male_pc}{beterítettek a repeszek}
+{250}{female_pc}{kiütött}
+{251}{female_pc}{padlóra küldött}
+{252}{female_pc}{szétroncsolta a bal lábad}
+{253}{female_pc}{szétroncsolta a jobb lábad}
+{254}{female_pc}{szétroncsolta a bal kezed}
+{255}{female_pc}{szétroncsolta a jobb kezed}
+{256}{female_pc}{megvakított}
+{257}{female_pc}{végzett veled}
+{258}{female_pc}{eltalált}
 {259}{}{súlyos}
-{260}{}{égsz}
-{261}{female_pc}{had your armor bypassed}
-{262}{female_pc}{your weapon exploded}
+{260}{female_pc}{égsz}
+{261}{female_pc}{átütötte a páncélzatodat}
+{262}{female_pc}{felrobbant a fegyvered}
 {263}{female_pc}{destroyed your weapon}
 {264}{female_pc}{dropped your weapon}
-{265}{female_pc}{lost your next turn}
-{266}{female_pc}{hit yourself}
-{267}{female_pc}{lost the rest of your ammo}
-{268}{female_pc}{fired a dud shot}
-{269}{female_pc}{hurt yourself}
-{270}{female_pc}{hit randomly}
-{271}{female_pc}{crippled a random limb}
-{272}{female_pc}{peppered with fragments}
-{300}{}{kiütött}
-{301}{}{padlóra küldött}
+{265}{female_pc}{kimaradsz a következő körből}
+{266}{female_pc}{eltaláltad magad}
+{267}{female_pc}{elvesztetted a maradék muníciód}
+{268}{female_pc}{csütörtököt mondott a fegyvered}
+{269}{female_pc}{megsebezted magad}
+{270}{female_pc}{véletlenszerűen talált el}
+{271}{female_pc}{véletlenszerűen roncsolta szét egy végtagod}
+{272}{female_pc}{beterítettek a repeszek}
+{300}{}{kiütötték}
+{301}{}{padlóra küldték}
 {302}{}{szétroncsolta a bal lábát}
 {303}{}{szétroncsolta a jobb lábát}
 {304}{}{szétroncsolta a bal kezét}
 {305}{}{szétroncsolta a jobb kezét}
-{306}{}{megvakított}
+{306}{}{megvakította}
 {307}{}{meghalt}
-{308}{}{eltalált}
+{308}{}{eltalálta}
 {309}{}{súlyos}
-{310}{}{égsz}
+{310}{}{ég}
 {311}{}{átütötte a páncélzatát}
 {312}{}{felrobbant a fegyvere}
 {313}{}{destroyed his weapon}
@@ -71,22 +71,22 @@
 {315}{}{kimarad a következő körből}
 {316}{}{eltalálta magát}
 {317}{}{elvesztette a maradék munícióját}
-{318}{}{csütörtököt mondott a fegyvered}
+{318}{}{csütörtököt mondott a fegyvere}
 {319}{}{megsebezte magát}
-{320}{}{véletlenszerűen talált el}
-{321}{}{véletlenszerűen roncsolta szét egy végtagod}
-{322}{}{beterítettek a repeszek}
-{400}{female_npc}{knocked out}
-{401}{female_npc}{knocked down}
+{320}{}{véletlenszerűen találta el}
+{321}{}{megsérült az egyik végtagja}
+{322}{}{beterítették a repeszek}
+{400}{female_npc}{kiütötték}
+{401}{female_npc}{padlóra küldték}
 {402}{}{szétroncsolta a bal lábát}
 {403}{}{szétroncsolta a jobb lábát}
 {404}{}{szétroncsolta a bal kezét}
 {405}{}{szétroncsolta a jobb kezét}
-{406}{female_npc}{blinded}
-{407}{female_npc}{was killed}
-{408}{female_npc}{hit}
+{406}{female_npc}{megvakította}
+{407}{female_npc}{meghalt}
+{408}{female_npc}{eltalálta}
 {409}{}{súlyos}
-{410}{}{égsz}
+{410}{female_npc}{ég}
 {411}{}{átütötte a páncélzatát}
 {412}{}{felrobbant a fegyvere}
 {413}{}{destroyed her weapon}
@@ -94,18 +94,18 @@
 {415}{}{kimarad a következő körből}
 {416}{}{eltalálta magát}
 {417}{}{elveszette a maradék munícióját}
-{418}{female_npc}{fired a dud shot}
+{418}{female_npc}{csütörtököt mondott a fegyvere}
 {419}{}{megsebezte magát}
-{420}{female_npc}{hit randomly}
-{421}{female_npc}{crippled a random limb}
-{422}{female_npc}{peppered with fragments}
+{420}{female_npc}{véletlenszerűen találta el}
+{421}{female_npc}{megsérült az egyik végtagja}
+{422}{female_npc}{beterítették a repeszek}
 {506}{}{You}
 {509}{}{Francba! Téged találtak el %s%s helyett!}
 {511}{}{%s A karaktered csúnyán megsérült %s, %d ÉP-t vesztett}
 {512}{}{%s A karaktered megsérült %s, %d ÉP-t vesztett}
 {513}{}{%s Megsérültél, %d ÉP-t vesztettél}
-{514}{}{%s Béna voltál}
-{515}{}{%s Elvétetted}
+{514}{male_pc}{%s Béna voltál}
+{515}{male_pc}{%s Elvétetted}
 {520}{}{%s Csúnyán megsebesí- tettek, ezért %d ÉP-t vesztettél}
 {521}{}{%s A karaktered könnyebben megsérült %s, így 1 ÉP-t vesztett}
 {522}{}{%s A karaktered apró sebet kapott %s, ezért 1 ÉP-t vesztett}
@@ -115,8 +115,8 @@
 {526}{}{%s A karaktered megsérült %s. Ez csak egy jelentéktelen karcolás}
 {527}{}{%s A hajad szála sem görbült}
 {528}{}{%s Nem sérültél meg}
-{533}{}{%s Hát ezt elcseszted, és megsebesítetted magad. Vesztettél 1 ÉP-t}
-{534}{}{%s Nagyon melléfogtál, és csúnyán megsebesítetted magad. %d ÉP-t vesztettél}
+{533}{male_pc}{%s Hát ezt elcseszted, és megsebesítetted magad. Vesztettél 1 ÉP-t}
+{534}{male_pc}{%s Nagyon melléfogtál, és csúnyán megsebesítetted magad. %d ÉP-t vesztettél}
 {556}{}{You}
 {559}{female_pc}{Oops! %s were hit instead of %s!}
 {561}{female_pc}{%s were critically hit in %s for %d hit points}
@@ -140,8 +140,8 @@
 {611}{}{%s csúnyán megsérült %s, %d ÉP-t vesztett}
 {612}{}{%s megsérült %s, %d ÉP-t vesztett}
 {613}{}{%s megsérült, %d ÉP-t vesztett}
-{614}{}{%s Béna voltál}
-{615}{}{%s Elvétetted}
+{614}{}{%s kritikusan elhibázta a lövést}
+{615}{}{%s elvétette a célt}
 {620}{}{%s súlyosan megsérült, %d ÉP-t vesztett}
 {621}{}{%s apró sebet kapott %s, és 1 ÉP-t vesztett}
 {622}{}{%s könnyebben megsebesült %s, és 1 ÉP-t vesztett}
@@ -151,26 +151,26 @@
 {626}{}{%s könnyebben megsebesült %s. Apró karcolás az egész}
 {627}{}{%s ezt meg sem érezte}
 {628}{}{%s megúszta egy karcolással}
-{633}{}{%s Hát ezt elcseszted, és megsebesítetted magad. Vesztettél 1 ÉP-t}
-{634}{}{%s Nagyon melléfogtál, és csúnyán megsebesítetted magad. %d ÉP-t vesztettél}
-{708}{female_npc}{Oops! %s was hit instead of you!}
+{633}{}{%s kritikusan elhibázta a lövést és 1 ÉP-t vesztett}
+{634}{}{%s kritikusan elhibázta a lövést és %d ÉP-t vesztett}
+{708}{female_npc}{Hehe... %s kapta az áldást!}
 {709}{female_npc}{Oops! %s was hit instead of %s!}
-{711}{female_npc}{%s was critically hit in %s for %d hit points}
-{712}{female_npc}{%s was hit in %s for %d hit points}
-{713}{female_npc}{%s was hit for %d hit points}
-{714}{female_npc}{%s critically missed}
-{715}{female_npc}{%s missed}
-{720}{female_npc}{%s was critically hit for %d hit points}
-{721}{female_npc}{%s was critically hit in %s for 1 hit point}
-{722}{female_npc}{%s was hit in %s for 1 hit point}
-{723}{female_npc}{%s was hit for 1 hit point}
-{724}{female_npc}{%s was critically hit for 1 hit point}
-{725}{female_npc}{%s was critically hit in %s for no damage}
-{726}{female_npc}{%s was hit in %s for no damage}
-{727}{female_npc}{%s was hit for no damage}
-{728}{female_npc}{%s was critically hit for no damage}
-{733}{female_npc}{%s critically missed and took 1 hit point}
-{734}{female_npc}{%s critically missed and took %d hit points}
+{711}{female_npc}{%s csúnyán megsérült %s, %d ÉP-t vesztett}
+{712}{female_npc}{%s megsérült %s, %d ÉP-t vesztett}
+{713}{female_npc}{%s megsérült, %d ÉP-t vesztett}
+{714}{female_npc}{%s kritikusan elhibázta a lövést}
+{715}{female_npc}{%s elvétette a célt}
+{720}{female_npc}{%s súlyosan megsérült, %d ÉP-t vesztett}
+{721}{female_npc}{%s apró sebet kapott %s, és 1 ÉP-t vesztett}
+{722}{female_npc}{%s könnyebben megsebesült %s, és 1 ÉP-t vesztett}
+{723}{female_npc}{%s 1 ÉP-t vesztett}
+{724}{female_npc}{%s ezt szinte meg se érezte. 1 ÉP-t vesztett}
+{725}{female_npc}{%s jelentéktelen sebet kapott %s. Meg sem érezte}
+{726}{female_npc}{%s könnyebben megsebesült %s. Apró karcolás az egész}
+{727}{female_npc}{%s ezt meg sem érezte}
+{728}{female_npc}{%s megúszta egy karcolással}
+{733}{female_npc}{%s kritikusan elhibázta a lövést és 1 ÉP-t vesztett}
+{734}{female_npc}{%s kritikusan elhibázta a lövést és %d ÉP-t vesztett}
 {1110}{}{a fején}
 {1111}{}{a bal karján}
 {1112}{}{a jobb karján}
@@ -220,8 +220,8 @@
 {1191}{}{a bal mancsán}
 {1192}{}{a jobb mancsán}
 {1193}{}{a testén}
-{1194}{}{a jobb lábán}
-{1195}{}{a bal lábán}
+{1194}{hind_leg}{a jobb hátsó lábán}
+{1195}{hind_leg}{a bal hátsó lábán}
 {1196}{}{a szemén}
 {1197}{}{a lágyékán}
 {1198}{}{ismeretlen helyen}
@@ -256,8 +256,8 @@
 {1241}{}{a bal mancsán}
 {1242}{}{a jobb mancsán}
 {1243}{}{a testén}
-{1244}{}{a jobb lábán}
-{1245}{}{a bal lábán}
+{1244}{hind_leg}{a jobb hátsó lábán}
+{1245}{hind_leg}{a bal hátsó lábán}
 {1246}{}{a szemén}
 {1247}{}{a lágyékán}
 {1248}{}{ismeretlen helyen}
@@ -265,8 +265,8 @@
 {1251}{}{a bal karján}
 {1252}{}{a jobb karján}
 {1253}{}{a testén}
-{1254}{}{a jobb lábán}
-{1255}{}{a bal lábán}
+{1254}{creature_leg}{a jobb lábán}
+{1255}{creature_leg}{a bal lábán}
 {1256}{}{a szemén}
 {1257}{}{a lágyékán}
 {1258}{}{ismeretlen helyen}
@@ -346,8 +346,8 @@
 {1551}{}{a bal mancsán}
 {1552}{}{a jobb mancsán}
 {1553}{}{a testén}
-{1554}{}{a jobb lábán}
-{1555}{}{a bal lábán}
+{1554}{hind_leg}{a jobb hátsó lábán}
+{1555}{hind_leg}{a bal hátsó lábán}
 {1556}{}{a szemén}
 {1557}{}{a lágyékán}
 {1558}{}{ismeretlen helyen}
@@ -736,7 +736,7 @@
 {6402}{}{, megcibálja a lombozatát}
 {6403}{}{, eltalálja a levelét}
 {6404}{}{, kiszóródik belőle a virágpor}
-{6405}{}{ és a földre zuhan}
+{6405}{spore_plant}{, és majdnem felborul}
 {6406}{}{, megsebesíti az ágait}
 {6500}{}{. Holnap kissé kótyagos lesz a fejed, már ha megéred...}
 {6501}{}{. A páncélzatod nem nyújt kellő védelmet a jól irányzott lövés ellen}

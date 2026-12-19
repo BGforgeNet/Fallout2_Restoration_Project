@@ -1,4 +1,4 @@
-{100}{}{Vidíš členku Khanů.}
+{100}{female_npc}{Vidíš členku Khanů.}
 {101}{}{Vidíš Karlu, členku gangu Khanů.}
 {102}{}{Vidíš drsně vypadající ženu v kovovém brnění. Nebýt jizev v obličeji, byla by docela hezká.}
 {103}{}{Promluv si s Philem, kreténe.}

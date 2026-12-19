@@ -15,7 +15,7 @@
 {114}{}{Aha. Viszlát!}
 {115}{}{A Jet ára nagyon felment mostanában. Bár azt hallottam, hogy a népszerűségnek örvendő Ascorti polgármester már dolgozik az ellátás javításán. Mindig is a népet szolgálta. }
 {116}{}{Hadd kérdezzek valami mást!}
-{117}{}{Ascorti polgármester? Ki ő pontosan?}
+{117}{}{Mayor Ascorti? Who is that exactly?}
 {118}{}{Mi az a Jet?}
 {119}{}{Aha. Viszlát!}
 {120}{}{Szinte mindenki beteg. Az utolsó Jet szállítmány után mindenki leállt az anyaggal. Szerintem már nem bírják sokáig. }

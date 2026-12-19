@@ -2,7 +2,7 @@
 {101}{}{}
 {200}{}{Hősnő}
 {201}{}{}
-{300}{}{Falusi ember}
+{300}{male_npc}{Falusi ember}
 {400}{}{Falusi ember}
 {500}{}{Radskorpió}
 {501}{}{Egy kis, mutáns skorpió.}
@@ -27,59 +27,59 @@
 {1601}{}{Egy húsevő növény.}
 {1700}{}{Csinos rabszolga}
 {1800}{}{Jóképű rabszolga}
-{1900}{}{Egészséges rabszolga}
+{1900}{female_npc}{Egészséges rabszolga}
 {2000}{}{Egészséges rabszolga}
-{2100}{}{Erős rabszolga}
+{2100}{female_npc}{Erős rabszolga}
 {2200}{}{Erős rabszolga}
-{2300}{}{Harci rabszolga}
+{2300}{female_npc}{Harci rabszolga}
 {2400}{}{Harci rabszolga}
-{2500}{}{Ügyes rabszolga}
+{2500}{female_npc}{Ügyes rabszolga}
 {2600}{}{Ügyes rabszolga}
-{2700}{}{Sima rabszolga}
+{2700}{female_npc}{Sima rabszolga}
 {2800}{}{Sima rabszolga}
 {2900}{}{Anna}
-{3000}{}{Vállas bandatag}
+{3000}{male_npc}{Vállas bandatag}
 {3100}{}{Vállas bandatag}
-{3200}{}{Közelharci bandatag}
+{3200}{male_npc}{Közelharci bandatag}
 {3300}{}{Közelharci bandatag}
-{3400}{}{Fürge bandatag}
+{3400}{male_npc}{Fürge bandatag}
 {3500}{}{Fürge bandatag}
-{3600}{}{Fegyveres bandatag}
+{3600}{male_npc}{Fegyveres bandatag}
 {3700}{}{Fegyveres bandatag}
-{3800}{}{Nehézfegyveres bandatag}
+{3800}{male_npc}{Nehézfegyveres bandatag}
 {3900}{}{Nehézfegyveres bandatag}
-{4000}{}{Kemény őr}
+{4000}{male_npc}{Kemény őr}
 {4100}{}{Kemény őr}
 {4200}{}{Közelharci őr}
-{4300}{}{Közelharci őr}
+{4300}{female_npc}{Közelharci őr}
 {4400}{}{Fürge őr}
-{4500}{}{Fürge őr}
-{4600}{}{Fegyveres őr}
+{4500}{female_npc}{Fürge őr}
+{4600}{male_npc}{Fegyveres őr}
 {4700}{}{Fegyveres őr}
-{4800}{}{Nehézfegyveres őr}
+{4800}{male_npc}{Nehézfegyveres őr}
 {4900}{}{Nehézfegyveres őr}
 {5000}{}{Árva (fiú)}
 {5100}{}{Árva (lány)}
 {5200}{}{Gyerek (fiú)}
 {5300}{}{Gyerek (lány)}
-{5400}{}{Lúzer!}
+{5400}{male_npc}{Lúzer!}
 {5500}{}{Lúzer!}
-{5600}{}{Rossz kereskedő}
+{5600}{male_npc}{Rossz kereskedő}
 {5700}{}{Rossz kereskedő}
-{5800}{}{Átlagos kereskedő}
+{5800}{male_npc}{Átlagos kereskedő}
 {5900}{}{Átlagos kereskedő}
-{6000}{}{Ügyes kereskedő}
+{6000}{male_npc}{Ügyes kereskedő}
 {6100}{}{Ügyes kereskedő}
 {6200}{}{Vic}
-{6300}{}{Gyenge paraszt}
+{6300}{male_npc}{Gyenge paraszt}
 {6400}{}{Gyenge paraszt}
-{6500}{}{Átlagos paraszt}
+{6500}{male_npc}{Átlagos paraszt}
 {6600}{}{Átlagos paraszt}
-{6700}{}{Erős paraszt}
+{6700}{male_npc}{Erős paraszt}
 {6800}{}{Erős paraszt}
 {6900}{}{Gyenge közelharci őr}
-{7000}{}{Gyenge közelharci őr}
-{7100}{}{Gyenge fegyveres őr}
+{7000}{female_npc}{Gyenge közelharci őr}
+{7100}{male_npc}{Gyenge fegyveres őr}
 {7200}{}{Gyenge fegyveres őr}
 {7300}{}{Javítórobot}
 {7400}{}{Javítórobot v2.}
@@ -105,7 +105,7 @@
 {9300}{}{Felsőbb rangú Polgár (n)}
 {9400}{}{Felsőbb rangú Polgár (f)}
 {9500}{}{Prémvadász}
-{9600}{}{Prémvadász}
+{9600}{female_npc}{Prémvadász}
 {9700}{}{Sulik}
 {9800}{}{Maida Buckner}
 {9900}{}{Torr}
@@ -155,7 +155,7 @@
 {13900}{}{ÚKK-s közelharci őr}
 {14000}{}{Hajcsár őr}
 {14100}{}{Hajcsár felügyelő}
-{14200}{}{Mester kereskedő}
+{14200}{male_npc}{Mester kereskedő}
 {14300}{}{Mester kereskedő}
 {14400}{}{Tandi}
 {14500}{}{Zsoldos}
@@ -181,7 +181,7 @@
 {16500}{}{Öcsi}
 {16600}{}{Rondo}
 {16700}{}{Ranchsegéd}
-{16800}{}{Ranchsegéd}
+{16800}{female_npc}{Ranchsegéd}
 {16900}{}{Ranchsegéd}
 {17000}{}{Kidobóember}
 {17100}{}{Kidobóember}
@@ -198,10 +198,10 @@
 {18200}{}{Fejvadász (1-6)}
 {18300}{}{fejvadász vezető(7-12)}
 {18400}{}{Fejvadász (7-12)}
-{18500}{}{Fejvadász (7-12)}
+{18500}{female_npc}{Fejvadász (7-12)}
 {18600}{}{Fejvadász Vezető (13-18)}
 {18700}{}{Fejvadász (13-18)}
-{18800}{}{Fejvadász (13-18)}
+{18800}{female_npc}{Fejvadász (13-18)}
 {18900}{}{Fejvadász Vezető (19-?)}
 {19000}{}{Fejvadász (19-?)}
 {19100}{}{Bess}
@@ -217,29 +217,29 @@
 {20000}{}{Mészáros}
 {20100}{}{Petey}
 {20200}{}{Törzsbéli vadász}
-{20300}{}{Törzsbéli vadász}
+{20300}{female_npc}{Törzsbéli vadász}
 {20400}{}{Kannibál}
 {20500}{}{Kannibál}
 {20600}{}{Szent Férfi}
 {20700}{}{Szent Nő}
 {20800}{}{Nomád- kis}
 {20900}{}{Nomád- köz}
-{21000}{}{Nomád- kis}
+{21000}{female_npc}{Nomád- kis}
 {21100}{}{Nomád- köz}
 {21200}{}{Bandita}
 {21300}{}{Bandita}
-{21400}{}{Farmer}
+{21400}{male_npc}{Farmer}
 {21500}{}{Farmer}
 {21600}{}{Imádkozó-sáska}
 {21700}{}{Rabszolga-kereskedő}
-{21800}{}{Rabszolga-kereskedő}
+{21800}{female_npc}{Rabszolga-kereskedő}
 {21900}{}{Vad brahmin}
 {22000}{}{Telepes}
-{22100}{}{Telepes}
+{22100}{female_npc}{Telepes}
 {22200}{}{Menedékvárosi őrjárat}
-{22300}{}{Menedékvárosi őrjárat}
+{22300}{female_npc}{Menedékvárosi őrjárat}
 {22400}{}{Erős hajcsár}
-{22500}{}{Erős hajcsár}
+{22500}{female_npc}{Erős hajcsár}
 {22600}{}{Őrültek}
 {22700}{}{Guberálók}
 {22800}{}{Őrült "Fénylők"}
@@ -247,13 +247,13 @@
 {23000}{}{Halász}
 {23100}{}{Halászasszony}
 {23200}{}{Vadonlakó}
-{23300}{}{Vadonlakó}
+{23300}{female_npc}{Vadonlakó}
 {23400}{}{Szeszcsempész}
-{23500}{}{Szeszcsempész}
-{23600}{}{Földmérő}
+{23500}{female_npc}{Szeszcsempész}
+{23600}{male_npc}{Földmérő}
 {23700}{}{Földmérő}
 {23800}{}{Fosztogató}
-{23900}{}{Fosztogató}
+{23900}{female_npc}{Fosztogató}
 {24000}{}{Tűzgekkó}
 {24100}{}{Erős Tűzgekkó}
 {24200}{}{Idegen}
@@ -265,11 +265,11 @@
 {24800}{}{Kentaur}
 {24900}{}{Aljas kentaur}
 {25000}{}{Enklávé őrjárat}
-{25100}{}{Enklávé őrjárat}
-{25200}{}{Toborzók}
+{25100}{female_npc}{Enklávé őrjárat}
+{25200}{male_npc}{Toborzók}
 {25300}{}{Toborzók}
 {25400}{}{Zsoldos}
-{25500}{}{Zsoldos}
+{25500}{female_npc}{Zsoldos}
 {25600}{}{Éjfajzat}
 {25700}{}{Izmos éjfajzat}
 {25800}{}{Erős ghoul}
@@ -278,13 +278,13 @@
 {26100}{}{ÚKK-s Felderítő}
 {26200}{}{ÚKK-s Felderítő}
 {26300}{}{Martalóc}
-{26400}{}{Martalóc}
+{26400}{female_npc}{Martalóc}
 {26500}{}{Szépfiú Lloyd}
 {26600}{}{Vorpal patkány}
 {26700}{}{13-as Menedék lakója}
 {26800}{}{13-as Menedék lakója}
 {26900}{}{A Híd őrzője}
-{27000}{}{Titokzatos idegen}
+{27000}{male_npc}{Titokzatos idegen}
 {27100}{}{Titokzatos idegen}
 {27200}{}{Hakeswill}
 {27300}{}{Nagy Jesus Mordino}
@@ -293,14 +293,14 @@
 {27600}{}{A Sárkány}
 {27700}{}{Lo Pan}
 {27800}{}{Hubologista}
-{27900}{}{Hubologista}
-{28000}{}{Titokzatos idegen}
+{27900}{female_npc}{Hubologista}
+{28000}{male_npc}{Titokzatos idegen}
 {28100}{}{Titokzatos idegen}
-{28200}{}{Titokzatos idegen}
+{28200}{male_npc}{Titokzatos idegen}
 {28300}{}{Titokzatos idegen}
-{28400}{}{Titokzatos idegen}
+{28400}{male_npc}{Titokzatos idegen}
 {28500}{}{Titokzatos idegen}
-{28600}{}{Titokzatos idegen}
+{28600}{male_npc}{Titokzatos idegen}
 {28700}{}{Titokzatos idegen}
 {28800}{}{Elnöki testőr}
 {28900}{}{Halálkarom tojás}
@@ -313,14 +313,14 @@
 {29600}{}{A Borz}
 {29700}{}{Dr. Fung}
 {29800}{}{Kölyök}
-{29900}{}{Kölyök}
+{29900}{female_npc}{Kölyök}
 {30000}{}{Fegyverkereskedő}
 {30100}{}{Shi labortechnikus}
 {30200}{}{Shi őr}
 {30300}{}{Shi közember}
-{30400}{}{Shi közember}
+{30400}{female_npc}{Shi közember}
 {30500}{}{Lo Pan követője}
-{30600}{}{Lo Pan követője}
+{30600}{female_npc}{Lo Pan követője}
 {30700}{}{Dokkmunkás}
 {30800}{}{Shi kereskedő}
 {30900}{}{Pat'káány Khiráály}
@@ -376,7 +376,7 @@
 {35900}{}{Zsoldos}
 {36000}{}{Zsoldos}
 {36100}{}{Árnyék-Aki-Jár}
-{36200}{}{Punk!}
+{36200}{female_npc}{Punk!}
 {36300}{}{Punk!}
 {36400}{}{Marc}
 {36500}{}{Dave H.}

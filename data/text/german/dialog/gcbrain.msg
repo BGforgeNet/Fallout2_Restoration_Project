@@ -68,7 +68,9 @@
 {280}{}{Sie werden dich lassen, wenn du ihnen zeigst, was für sie dabei rausspringt. Wir haben einen Wirtschaftsbericht, der beweist, dass Vault City unmittelbar davon profitiert, wenn wir das Atomkraftwerk in Gecko verbessern. Ich werde unsere Kameraden hier in Gecko in deine Mission einweihen.}
 {281}{}{Sie werden dir den Hydroelektrischen Magnetosphären- Regulator geben, wenn du beweisen kannst, dass Vault City davon profitiert. Ich hab einen Wirtschaftsbericht vorbe- reitet, aus dem hervorgeht, wie gut es für Vault City ist, wenn wir unser Kraftwerk reparieren. Ich werde unsere Kameraden hier in Gecko in deine Mission einweihen.}
 {282}{}{Nicht schlecht. Aber wer in Vault City würde das lesen?}
-{283}{}{Wieso redest du nicht mal mit dem alten Schwätzer, diesem Stinkbeutel Festus im Kraftwerk, und siehst, ob er aus seinem verrotteten Schädel nicht noch ein paar nützliche Informationen wringen kann. Vielleicht kennt er ein Mittel, das Kraftwerk zu optimieren. Ich werde unseren Genossen hier in Gecko von deiner Mission berichten.}
+{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
+ see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
+ I'll let our comrades here in Gecko know of your mission.}
 {284}{}{Das hört sich gut an. Wiedersehen.}
 {290}{}{Stadtrat McClure ist wahrscheinlich der einzige in Vault City mit genug Verstand. Er gibt nicht viel auf Vorurteile. Er wird sich um das kümmern, was du willst.}
 {291}{}{Nie! Ich bin doch nicht dein Kurier!}

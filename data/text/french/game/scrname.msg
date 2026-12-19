@@ -82,7 +82,7 @@
 {182}{}{Sally}
 {183}{}{Souriant}
 {184}{}{Jenny}
-{185}{}{Svelte}
+{185}{}{Slim}
 {186}{}{Torr}
 {187}{}{Dunton}
 {188}{}{Citoyen}
@@ -143,9 +143,9 @@
 {243}{}{Garde Goule}
 {244}{}{Robot}
 {245}{}{Citoyen Goule}
-{246}{}{Script de Cart}
-{247}{}{Script de Cart}
-{248}{}{Script de Cart}
+{246}{}{Script de carte}
+{247}{}{Script de carte}
+{248}{}{Script de carte}
 {249}{}{Robot de sécurité}
 {250}{}{Robot de réparation}
 {251}{}{Holodisque}
@@ -216,8 +216,8 @@
 {316}{}{Feargus}
 {317}{}{Puits}
 {318}{}{Gruthar}
-{319}{}{Script de Cart}
-{320}{}{Skeeter}
+{319}{}{Script de carte}
+{320}{}{Doofus}
 {321}{}{Nagor}
 {322}{}{Fumace}
 {323}{}{RNC Zone 1}
@@ -269,50 +269,50 @@
 {369}{}{Porte}
 {370}{}{}
 {371}{}{}
-{372}{}{Script de Cart}
-{373}{}{Script de Cart}
-{374}{}{Script de Cart}
-{375}{}{Script de Cart}
-{376}{}{Script de Cart}
-{377}{}{Script de Cart}
-{378}{}{Script de Cart}
-{379}{}{Script de Cart}
-{380}{}{Script de Cart}
-{381}{}{Script de Cart}
-{382}{}{Script de Cart}
-{383}{}{Script de Cart}
-{384}{}{Script de Cart}
-{385}{}{Script de Cart}
-{386}{}{Script de Cart}
-{387}{}{Script de Cart}
-{388}{}{Script de Cart}
-{389}{}{Script de Cart}
-{390}{}{Script de Cart}
-{391}{}{Script de Cart}
-{392}{}{Script de Cart}
-{393}{}{Script de Cart}
-{394}{}{Script de Cart}
-{395}{}{Script de Cart}
+{372}{}{Script de carte}
+{373}{}{Script de carte}
+{374}{}{Script de carte}
+{375}{}{Script de carte}
+{376}{}{Script de carte}
+{377}{}{Script de carte}
+{378}{}{Script de carte}
+{379}{}{Script de carte}
+{380}{}{Script de carte}
+{381}{}{Script de carte}
+{382}{}{Script de carte}
+{383}{}{Script de carte}
+{384}{}{Script de carte}
+{385}{}{Script de carte}
+{386}{}{Script de carte}
+{387}{}{Script de carte}
+{388}{}{Script de carte}
+{389}{}{Script de carte}
+{390}{}{Script de carte}
+{391}{}{Script de carte}
+{392}{}{Script de carte}
+{393}{}{Script de carte}
+{394}{}{Script de carte}
+{395}{}{Script de carte}
 {396}{}{Alambic}
 {397}{}{Client du bar}
 {398}{}{Client du bar}
 {399}{}{Vortis}
 {400}{}{Hôtesse des bains}
 {401}{}{Esclaves}
-{402}{}{L'Alligator}
+{402}{}{Radscorpion}
 {403}{}{Brahmine}
 {404}{}{Voiture}
 {405}{}{Table}
-{406}{}{Script de Cart}
-{407}{}{Script de Cart}
-{408}{}{Script de Cart}
-{409}{}{Script de Cart}
+{406}{}{Script de carte}
+{407}{}{Script de carte}
+{408}{}{Script de carte}
+{409}{}{Script de carte}
 {410}{}{Corvega}
-{411}{}{Script de Cart}
+{411}{}{Script de carte}
 {412}{}{Porte de métal}
-{413}{}{Script de Cart}
-{414}{}{Script de Cart}
-{415}{}{Script de Cart}
+{413}{}{Script de carte}
+{414}{}{Script de carte}
+{415}{}{Script de carte}
 {416}{}{Coffre à fermeture de sécurité}
 {417}{}{Coffre à fermeture de sécurité}
 {418}{}{Coffre à fermeture de sécurité}
@@ -339,8 +339,8 @@
 {439}{}{Rico}
 {440}{}{Actrice de film porno}
 {441}{}{Nana}
-{442}{}{Script de Cart}
-{443}{}{Le Loup}
+{442}{}{Script de carte}
+{443}{}{Loup}
 {444}{}{Générateur}
 {445}{}{Porte}
 {446}{}{Des Super Mutants ?}
@@ -532,7 +532,7 @@
 {632}{}{Joseph}
 {633}{}{Matt}
 {634}{}{}
-{635}{}{Script de Cart}
+{635}{}{Script de carte}
 {636}{}{Script de carte A13}
 {637}{}{Sandy}
 {638}{}{Boîte}
@@ -551,7 +551,7 @@
 {651}{}{Script de carte A15}
 {652}{}{Phil}
 {653}{}{Bill}
-{654}{}{Le Boucher}
+{654}{}{Boucher}
 {655}{}{Dalia}
 {656}{}{John}
 {657}{}{Jones}
@@ -627,7 +627,7 @@
 {727}{}{Esclavagiste}
 {728}{}{Esclave}
 {729}{}{Fêtard}
-{730}{}{La Mante}
+{730}{}{Mante}
 {731}{}{Brahmine}
 {732}{}{Chien sauvage}
 {733}{}{Ordinateur}
@@ -662,7 +662,7 @@
 {762}{}{Grotte 4-Carte des rencontres aléatoires}
 {763}{}{Grotte 2-Carte des rencontres aléatoires}
 {764}{}{Porte}
-{765}{}{Script de Cart}
+{765}{}{Script de carte}
 {766}{}{Trappe}
 {767}{}{Coffre à fermeture de sécurité}
 {768}{}{Pièce}
@@ -672,13 +672,13 @@
 {772}{}{Trou d'égouts}
 {773}{}{Tombe}
 {774}{}{Garde de la réserve}
-{775}{}{Script de Cart}
-{776}{}{Script de Cart}
+{775}{}{Script de carte}
+{776}{}{Script de carte}
 {777}{}{Brahmines folles}
 {778}{}{Hakeswill}
 {779}{}{Centre-ville de Redding}
-{780}{}{Script de Cart}
-{781}{}{Script de Cart}
+{780}{}{Script de carte}
+{781}{}{Script de carte}
 {782}{}{Lou}
 {783}{}{Arthur}
 {784}{}{Robin}
@@ -694,7 +694,7 @@
 {794}{}{Marge}
 {795}{}{Madame Modjeska}
 {796}{}{James Hoffy}
-{797}{}{Script de Cart}
+{797}{}{Script de carte}
 {798}{}{Patsy}
 {799}{}{Concorde}
 {800}{}{Eric}
@@ -712,7 +712,7 @@
 {812}{}{Boîte}
 {813}{}{Boîte}
 {814}{}{Boîte}
-{815}{}{Script de Cart}
+{815}{}{Script de carte}
 {816}{}{Rat Vorpal}
 {817}{}{Chien}
 {818}{}{Sergent instructeur}
@@ -728,7 +728,7 @@
 {828}{}{Tombe}
 {829}{}{Personnage en aube}
 {830}{}{Acheteur de bétail}
-{831}{}{Script de Cart}
+{831}{}{Script de carte}
 {832}{}{Etrangère mystérieuse}
 {833}{}{Brahmines folles}
 {834}{}{Membre des Yakuza}
@@ -856,8 +856,8 @@
 {956}{}{Ken Lee}
 {957}{}{Sergent Granit}
 {958}{}{Frank Horrigan}
-{959}{}{Script de Cart}
-{960}{}{Script de Cart}
+{959}{}{Script de carte}
+{960}{}{Script de carte}
 {961}{}{Porte}
 {962}{}{Porte}
 {963}{}{Porte}
@@ -896,7 +896,7 @@
 {996}{}{Porte d'ascenseur}
 {997}{}{Réceptacle cybernétique}
 {998}{}{Mur}
-{999}{}{Script de Cart}
+{999}{}{Script de carte}
 {1000}{}{Stock de Farrell}
 {1001}{}{Stock de Harry}
 {1002}{}{Boîte}
@@ -925,7 +925,7 @@
 {1025}{}{Lao Chou}
 {1026}{}{}
 {1027}{}{Conduit d'aération}
-{1028}{}{Script de Cart}
+{1028}{}{Script de carte}
 {1029}{}{Cadavre}
 {1030}{}{Câbles mis à nu}
 {1031}{}{Boîte}
@@ -952,7 +952,7 @@
 {1052}{}{Porte}
 {1053}{}{Charlie LaGerbe}
 {1054}{}{Peinture}
-{1055}{}{Script de Cart}
+{1055}{}{Script de carte}
 {1056}{}{Tenancier}
 {1057}{}{Boîte}
 {1058}{}{Auto-Doc}
@@ -960,8 +960,8 @@
 {1060}{}{Galerie de mine}
 {1061}{}{Robot}
 {1062}{}{}
-{1063}{}{Script de Cart}
-{1064}{}{Script de Cart}
+{1063}{}{Script de carte}
+{1064}{}{Script de carte}
 {1065}{}{Lydia}
 {1066}{}{}
 {1067}{}{Homme-fusée}
@@ -987,13 +987,13 @@
 {1087}{}{Docteur Wong}
 {1088}{}{Table}
 {1089}{}{Porte}
-{1090}{}{Crapule}
+{1090}{female_npc}{Crapule}
 {1091}{}{Crapule}
 {1092}{}{Ryan}
 {1093}{}{Boîte}
 {1094}{}{}
 {1095}{}{Trou d'égouts}
-{1096}{}{Script de Cart}
+{1096}{}{Script de carte}
 {1097}{}{Echelle}
 {1098}{}{Sac de frappe}
 {1099}{}{Porte}
@@ -1027,9 +1027,9 @@
 {1127}{}{Emetteur}
 {1128}{}{Emetteur}
 {1129}{}{Emetteur}
-{1130}{}{Script de Cart}
+{1130}{}{Script de carte}
 {1131}{}{Chet}
-{1132}{}{Script de Cart}
+{1132}{}{Script de carte}
 {1133}{}{Hélico}
 {1134}{}{Garde Salvatore}
 {1135}{}{Garde Salvatore}
@@ -1043,7 +1043,7 @@
 {1143}{}{Porte}
 {1144}{}{Porte}
 {1145}{}{}
-{1146}{}{Script de Cart}
+{1146}{}{Script de carte}
 {1147}{}{Esclave}
 {1148}{}{Citoyen de l'Abri}
 {1149}{}{Porte}
@@ -1069,12 +1069,12 @@
 {1169}{}{Entassement de rochers}
 {1170}{}{Patrouilleur de l'Enclave}
 {1171}{}{Porte anti-souffle}
-{1172}{}{Script de Cart}
-{1173}{}{Script de Cart}
-{1174}{}{Script de Cart}
-{1175}{}{Script de Cart}
-{1176}{}{Script de Cart}
-{1177}{}{Script de Cart}
+{1172}{}{Script de carte}
+{1173}{}{Script de carte}
+{1174}{}{Script de carte}
+{1175}{}{Script de carte}
+{1176}{}{Script de carte}
+{1177}{}{Script de carte}
 {1178}{}{Robot de sécurité}
 {1179}{}{Tronc des pauvres}
 {1180}{}{Cadavre}
@@ -1100,7 +1100,7 @@
 {1200}{}{Mine}
 {1201}{}{Puits}
 {1202}{}{Voiture}
-{1203}{}{Svelte}
+{1203}{}{Slim}
 {1204}{}{Jenny}
 {1205}{}{}
 {1206}{}{}
@@ -1118,7 +1118,7 @@
 {1218}{}{Dan}
 {1219}{}{Comédien nul}
 {1220}{}{Chanteuse nulle}
-{1221}{}{Script de Cart}
+{1221}{}{Script de carte}
 {1222}{}{}
 {1223}{}{Tombe}
 {1224}{}{Willie Cercueil}
@@ -1143,13 +1143,13 @@
 {1243}{}{Radcorpion géant}
 {1244}{}{Jane}
 {1245}{}{}
-{1246}{}{Script de Cart}
+{1246}{}{Script de carte}
 {1247}{}{Pip-Boy dermique}
 {1248}{}{Toutou}
 {1249}{}{Plateau}
 {1250}{}{Moitié}
 {1251}{}{Garde LoPan}
-{1252}{}{Script de Cart}
+{1252}{}{Script de carte}
 {1253}{}{Porte}
 {1254}{}{Chien cybernétique}
 {1255}{}{Luke}
@@ -1185,7 +1185,7 @@
 {1285}{}{}
 {1286}{}{Typhon}
 {1287}{}{Garde du corps}
-{1288}{}{Script de Cart}
+{1288}{}{Script de carte}
 {1289}{}{Placard}
 {1290}{}{Puits}
 {1291}{}{Micky}
@@ -1197,7 +1197,7 @@
 {1297}{}{Croix}
 {1298}{}{Charrue}
 {1299}{}{Charrue}
-{1300}{}{L'Alligator}
+{1300}{}{Radscorpion}
 {1301}{}{Générateur}
 {1302}{}{Porte}
 {1303}{}{Porte}
@@ -1222,16 +1222,16 @@
 {1322}{}{Placard}
 {1323}{}{Placard}
 {1324}{}{Placard}
-{1325}{}{Script de Cart}
+{1325}{}{Script de carte}
 {1326}{}{Tu ne me vois pas}
 {1327}{}{Homme en fer-blanc}
-{1328}{}{Script de Cart}
+{1328}{}{Script de carte}
 {1329}{}{Concrétion rocheuse}
 {1330}{}{}
 {1331}{}{Terminal}
 {1332}{}{Placard}
 {1333}{}{}
-{1334}{}{Script de Cart}
+{1334}{}{Script de carte}
 {1335}{}{Robot de sécurité}
 {1336}{}{Robot de sécurité}
 {1337}{}{Placard}
@@ -1256,20 +1256,20 @@
 {1356}{}{Placard}
 {1357}{}{Squatteur du port}
 {1358}{}{Gosse du port}
-{1359}{}{Script de Cart}
+{1359}{}{Script de carte}
 {1360}{}{Percy Crump}
 {1361}{}{Boîte}
 {1362}{}{Boîte}
 {1363}{}{Porte}
 {1364}{}{Le Grand Ananias}
-{1365}{}{Script de Cart}
+{1365}{}{Script de carte}
 {1366}{}{Villageois mal lavé}
 {1367}{}{Camelot}
 {1368}{}{Carte}
-{1369}{}{Script de Cart}
-{1370}{}{Script de Cart}
-{1371}{}{Script de Cart}
-{1372}{}{Script de Cart}
+{1369}{}{Script de carte}
+{1370}{}{Script de carte}
+{1371}{}{Script de carte}
+{1372}{}{Script de carte}
 {1373}{}{Machine à Nuka-Cola}
 {1374}{}{Quai}
 {1375}{}{Porte}
@@ -1497,12 +1497,12 @@
 {1597}{}{Chambre d'Hibernation}
 {1598}{}{}
 {1599}{}{Placard}
-{1600}{}{Script de Cart}
+{1600}{}{Script de carte}
 {1601}{}{Moddeurs}
 {1602}{}{Fumeurs}
 {1603}{}{En train de pisser}
-{1604}{}{Script de Cart}
-{1605}{}{Script de Cart}
+{1604}{}{Script de carte}
+{1605}{}{Script de carte}
 {1606}{}{Marchand}
 {1607}{}{Garde du Marchand}
 {1608}{}{Garde du Marchand}

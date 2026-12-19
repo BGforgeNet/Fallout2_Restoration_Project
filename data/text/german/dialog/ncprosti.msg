@@ -137,7 +137,7 @@
 {311}{}{Möchtest du tanzen?}
 {312}{}{Sklavenhändler, du hattest noch nie richtig Sex, wenn du noch keinen Reno Sex hattest.}
 {313}{}{Natürlich leiste ich dir Gesellschaft, für ein paar Chips natürlich.}
-{314}{}{Ein neuer in der Stadt, sieht wie ein...}
+{314}{}{Ein neuer Fremder in der Stadt, sieht aus wie...}
 {315}{}{Willst du fliegen Sklavenhändler?}
 {316}{}{Willst du Meister und Sklave spielen?}
 {317}{}{Nette Gurke.}
@@ -318,7 +318,7 @@
 {492}{}{Möchtest du eine Verabredung?}
 {493}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {494}{}{Suchst du Unterhaltung?}
-{495}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{Möchtest du tanzen?}
 {497}{}{Vergiss die Spielautomaten. Bei mir ist die Gewinnauszahlung VIEL besser.}
 {498}{}{Ich kann nicht fassen wie viele Stripper auf Feargus Junggesellenabend waren.}
@@ -490,7 +490,7 @@
 {664}{}{Möchtest du eine Verabredung?}
 {665}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {666}{}{Suchst du Unterhaltung?}
-{667}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{Möchtest du tanzen?}
 {669}{}{Vergiss die Spielautomaten. Bei mir ist die Gewinnauszahlung VIEL besser.}
 {670}{}{Ich kann nicht fassen wie viele Stripper auf Feargus Junggesellenabend waren.}
@@ -516,7 +516,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Willst du die Paarungszeit der Deathclaws nachspielen?}
 {692}{}{Dieser Mann lässt meinen Geigerzähler durchbrennen.}
-{693}{}{Wenn ich nachher noch mit dir reden soll kostet das extra..}
+{693}{}{Wenn ich hinterher mit dir reden soll, kostet's extra.}
 {694}{}{Kann ich dir irgendwie helfen Fremder?}
 {695}{}{Du weißt nicht was Liebe ist, bis du die Liebe in Reno kennenlernst.}
 {696}{}{Ich habe endlich das gepolsterte Kopfteil installiert.}
@@ -718,7 +718,7 @@
 {892}{}{Hier gibt es nichts umsonst.}
 {893}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {894}{}{Suchst du Unterhaltung?}
-{895}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{Willst du tanzen Sklavenhändler?}
 {897}{}{Sklavenhändler, du hattest noch nie richtig Sex, wenn du noch keinen Reno Sex hattest.}
 {898}{}{Ich kann nicht fassen wie viele Stripper auf Feargus Junggesellenabend waren.}
@@ -891,7 +891,7 @@
 {1065}{}{Hier gibt es nichts umsonst.}
 {1066}{}{Ich habe gehört es gab Ärger im Einkaufsviertel...}
 {1067}{}{Suchst du Unterhaltung?}
-{1068}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{Möchtest du tanzen?}
 {1070}{}{Du weißt nicht was Liebe ist, bis du die Liebe in Reno kennenlernst.}
 {1071}{}{Mein Job? Ich verwandle Jungs in Männer.}
@@ -1064,7 +1064,7 @@
 {1238}{}{Pass auf hier gibt es nichts umsonst.}
 {1239}{}{Hab gehört, es gab Schwierigkeiten in der Commercial Row...}
 {1240}{}{Suchst du Unterhaltung?}
-{1241}{}{Der einzige Sport, der gerade in Reno angesagt ist, ist Mandelhockey...}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{Möchtest du tanzen?}
 {1243}{}{Du weißt nicht was Liebe ist, bis du die Liebe in Reno kennenlernst.}
 {1244}{}{Mein Job? Ich verwandle Jungs in Männer.}

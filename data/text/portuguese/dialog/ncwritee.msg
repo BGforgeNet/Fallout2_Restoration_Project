@@ -35,7 +35,7 @@
 {241}{}{Maldito calor esses dias.}
 {242}{}{Saudações, }
 {245}{}{É um dos }
-{250}{}{É um dos }
+{250}{female_pc}{Ela é dos }
 {255}{}{É um dos }
 {260}{}{Saia daqui, antes de te enchermos de buracos!}
 {261}{}{Saia daqui! Você e sua família não são bem-vindos aqui!}

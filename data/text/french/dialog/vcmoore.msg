@@ -5,7 +5,7 @@
 {104}{}{Uumph.}
 {105}{}{Ecch.}
 {106}{}{Portzebie.}
-{107}{}{Dégage !}
+{107}{}{[S'en aller en traînant les pieds]}
 {108}{}{Ben, non... non, non.}
 {109}{}{Et tu es... ?}
 {110}{}{Euh, non, et j'en ai pas envie. Au revoir.}
@@ -100,7 +100,7 @@
 {199}{}{Uumph.}
 {200}{}{Ecch.}
 {201}{}{Portzebie.}
-{202}{}{Dégage !}
+{202}{}{[S'en aller en traînant les pieds]}
 {203}{}{Hé, je faisais seulement semblant d'être esclavagiste pour avoir des renseignements.}
 {204}{}{Ben, j'avais quelque chose à te demander : pourquoi y a-t-il des esclaves dans la Cité de l'Abri ? Je croyais que c'était une ville libre.}
 {205}{}{Hé, même les moyens les plus méprisables justifient une fin honorable.}

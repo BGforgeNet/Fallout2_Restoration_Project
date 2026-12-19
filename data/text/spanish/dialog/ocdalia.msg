@@ -20,7 +20,7 @@
 {117}{}{¿Cómo vienes aquí?}
 {118}{}{¿Por qué preocupa estar seguro tú?}
 {119}{}{Gracias. Marcho.}
-{120}{}{¿Eres prisionero aquí?}
+{120}{female_addressee}{¿Eres prisionera aquí?}
 {121}{}{¿Puedes marcharte en el momento que quieras?}
 {122}{}{¿Qué puedes contarme de los sanguinarios?}
 {123}{}{¿Cómo llegaste hasta aquí?}

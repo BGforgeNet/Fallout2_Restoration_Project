@@ -59,7 +59,7 @@
 {313}{}{You can not escape us this time!}
 {314}{}{Protect the Chosen One from the Spammer's idiocies!}
 {315}{}{Chosen One! Join us!}
-{316}{}{UNWASHED VENGENCE!}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{You will never be 'Unwashed', childish fool!}
 {318}{}{You don't have a chance!}
 {319}{}{We're not finished yet!}

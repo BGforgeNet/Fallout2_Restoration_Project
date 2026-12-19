@@ -17,7 +17,7 @@
 {214}{}{Du nicht Mama...Mama? Maamaaaa...?! Mama! Ich gehen nach Mama gucken}
 {215}{}{Wer bist du?}
 {216}{}{Ich hab gehört, wie du vor dich hingesummt hast, und dachte mir, dass ich mal stehenbleibe und ein wenig mit dir plaudere. Schönes Wetter heute, nicht wahr?}
-{217}{}{Tut mir leid. Ich dachte, du wärst jemand anderes.}
+{217}{female_addressee}{Tut mir leid. Ich dachte, du wärst jemand anderes.}
 {220}{}{(Sieht verwundert aus, dann sieht sie dich von oben bis unten an) }
 {222}{}{(Sie fischt eine Weile in ihren Kleidern herum, dann zieht sie ein paar Objekte heraus und drückt sie dir in die Hände.) Da hast du, Schatz. Nimm das.}
 {223}{}{Dankkke}

@@ -17,7 +17,7 @@
 {500}{}{La lapide dice: "Qui giace il piu' idiota figlio di puttana che abbia mai messo piede a New Reno."}
 {550}{}{C'e' una puzza orribile che proviene da questa tomba.}
 {600}{}{Ehi!}
-{601}{}{S'nto che c'e' qualcuno lassu'!}
+{601}{}{I ken hear someone movin' round out there!}
 {602}{}{Non camminate sulla t'mba! Mi f'te cadere tutta la t'rra addosso!}
 {603}{}{Presto, PRENDETE UN B'DILE!}
 {604}{}{Qualcuno si d'gna di tirarmi fuori di qui? Ho bisogno di b're qualcosa!}

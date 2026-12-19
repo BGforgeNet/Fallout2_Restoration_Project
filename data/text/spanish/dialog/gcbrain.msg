@@ -66,7 +66,9 @@
 {280}{}{Bien, te dejarán si les puedes mostrar lo mucho que les beneficiaría. Tenemos un informe económico que demuestra que optimizar la central nuclear de Gecko beneficiará directamente a Ciudad Refugio. Haré saber a nuestros camaradas aquí en Gecko de tu misión.}
 {281}{}{Te darán el regulador hidroeléctrico magnetosférico si puedes demostrar que hacerlo les beneficiará. He preparado un informe económico que detalla lo mucho que ayudaría a Ciudad Refugio el reparar nuestra central. Haré saber a nuestros camaradas aquí en Gecko de tu misión.}
 {282}{}{Eso es fantástico pero, ¿quién en Ciudad Refugio pensaría siquiera en leer tal cosa?}
-{283}{}{¿Por qué no hablas con esa vieja cotorra del apestoso Festus en la central y compruebas si puede extraerse alguna información útil de su podrida cabeza? Podría conocer algún medio de optimizar la central. Haré saber a nuestros camaradas aquí en Gecko de tu misión.}
+{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
+ see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
+ I'll let our comrades here in Gecko know of your mission.}
 {284}{}{Eso parece una buena idea. Adiós.}
 {290}{}{Creo que McClure es el único miembro del consejo de Ciudad Refugio con suficiente cerebro como para ver más allá de sus prejuicios. Él se asegurará de que consigas lo que necesitas.}
 {291}{}{De ninguna manera voy a ser tu chico de los recados.}

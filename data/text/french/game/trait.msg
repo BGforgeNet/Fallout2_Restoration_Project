@@ -1,5 +1,5 @@
 {100}{}{Métabofast}
-{101}{}{La Châtaigne}
+{101}{}{M. Muscle}
 {102}{}{Gringalet}
 {103}{}{Main-d'Or}
 {104}{}{Finesse}

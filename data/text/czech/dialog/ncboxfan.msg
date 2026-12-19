@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{Slyšela jsem, že byla }
 {254}{}{Panebože! }
-{255}{}{Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!}
+{255}{male_speaker}{Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!}
 {256}{}{Jseš nejlepší, }
 {257}{}{Zabij ho, }
 {258}{}{Jseš nejlepší, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{Doma mám trochu tvýho potu schovanýho v láhvi.}
 {352}{}{Panebože! }
-{353}{}{Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!}
+{353}{male_speaker}{Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!}
 {354}{}{Jseš nejlepší }
 {355}{}{Jseš nejlepší, }
 {356}{}{Jdi a nandej jim to, }

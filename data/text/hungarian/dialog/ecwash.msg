@@ -59,7 +59,7 @@
 {313}{}{Ezúttal nem fogsz meglógni!}
 {314}{}{Védjük meg a Kiválasztottat a Spammerek hülyeségétől!}
 {315}{}{Kiválasztott! Csatlakozz hozzánk!}
-{316}{}{MOSDATLAN BOSSZÚ!}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{Soha nem leszel "Mosdatlan", te naiv bolond!}
 {318}{}{Nincs esélyed!}
 {319}{}{Még nem fejeztük be!}

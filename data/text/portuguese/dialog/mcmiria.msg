@@ -102,7 +102,7 @@ aqui e sentar-se perto de mim.}
 {1010}{}{Armas cortantes, como facas me animado, embora eu possa usar armas como uma SMG em
   uma pitada se eu precisar. Só não espere que eu realmente vá bater em nada.}
 {1020}{}{Precisamos falar a distância entre nós.}
-{1100}{}{Estou completamente curado e pronto para ir.}
+{1100}{}{Estou completamente curada e pronta para ir.}
 {1200}{}{Arduamente, mais do que um arranhão deixado em mim.}
 {1300}{}{Bem, eu estou na maior parte curado - mas eu poderia usar mais a cura quando nós tivemos uma chance.}
 {1400}{}{Eu curei a mim mesmo como pude, mas ainda estou um pouco ferido.}

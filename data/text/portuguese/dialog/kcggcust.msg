@@ -1,7 +1,7 @@
 {100}{}{Você vê um cliente do bar olhando pra você.}
 {101}{}{Você vê um cliente do bar comendo um Jerky.}
 {102}{}{Você vê um cliente bebendo uma caneca de cerveja.}
-{103}{}{Você vê o dono do bar.}
+{103}{}{Você vê um cliente do bar.}
 {104}{}{Você vê um mal vestido olhando para os clientes do bar, possivelmente é um caçador.}
 {105}{}{Você vê um cliente com aparência de durão, possivelmente seja um caçador.}
 {106}{}{Você vê um cliente encharcado, provavelmente seja um caçador ou um fazendeiro.}

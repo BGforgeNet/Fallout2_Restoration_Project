@@ -12,7 +12,7 @@
 {253}{}{Wrrrrrrrrrr!}
 {254}{}{[Odchodzi.]}
 {255}{}{Wrrrrrrrrr! Wrrr! Hał!}
-{256}{}{(Mężczyzna skamle i ucieka.)}
+{256}{}{(The man whimpers and scurries away.)}
 {257}{}{Hehe. Dobry piesek...}
 {258}{}{Hehe. Mój super piesek...}
 {300}{}{Hau?}

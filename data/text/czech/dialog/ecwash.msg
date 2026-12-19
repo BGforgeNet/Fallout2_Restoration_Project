@@ -59,7 +59,7 @@
 {313}{}{Tentokrát nám neunikneš!}
 {314}{}{Ochraňte Vyvoleného před Spammerovou pošetilostí!}
 {315}{}{Vyvolený! Připoj se k nám!}
-{316}{}{ODPLATA HUMUSÁKŮ!}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{Nikdy nebudeš 'Humusák', dětinský pošetilče!}
 {318}{}{Nemáš šanci!}
 {319}{}{Ještě jsme neskončili!}

@@ -150,7 +150,7 @@
 {318}{}{Ben}
 {320}{}{Krępy}
 {321}{}{Szatkownik}
-{322}{}{Rozpruwacz}
+{322}{nickname}{Rozpruwacz}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

@@ -17,7 +17,7 @@
 {116}{}{PUNTOS PJ.}
 {117}{}{HABILIDADES}
 {118}{}{¡Debes usar todos los puntos de personaje}
-{119}{}{antes de comenzar el juego!}
+{119}{character_points}{antes de comenzar el juego!}
 {120}{}{Puntos de personaje}
 {121}{}{Cantidad de puntos de personaje que se pueden añadir a los atributos básicos.}
 {122}{}{Nuevo nivel}
@@ -38,15 +38,15 @@
 {137}{}{Base:}
 {138}{}{HAB. DEST.}
 {139}{}{RASGOS OPCIONALES}
-{140}{}{¡Ya tienes el máximos de}
+{140}{tag_skills}{¡Ya tienes el máximo de tres}
 {141}{}{habilidades destacadas!}
 {142}{}{¡Debes seleccionar todas las habilidades}
-{143}{}{antes de comenzar el juego!}
+{143}{tag_skills}{antes de comenzar el juego!}
 {144}{}{Habilidades destacadas}
 {145}{}{Habilidades destacadas son habilidades en las que tu personaje se especializa. Cada Habilidad destacada gana un 20% y aumenta el doble de rápido. Debes elegir 3 de ellas.}
 {146}{}{Rasgos opcionales}
 {147}{}{Los rasgos opcionales describen a tu personaje con más detalle. Todos los rasgos tienen efectos positivos y negativos. Debes elegir dos.}
-{148}{}{¡Ya tienes el máximos de}
+{148}{}{¡Ya tienes el máximo de}
 {149}{}{dos rasgos!}
 {150}{}{Habilidades}
 {151}{}{Las habilidades son conocimiento aprendido. Se incrementan por la experiencia o por eventos especiales durante el curso del juego. Cuanto más alto sea el nivel, mejor eres en esa habilidad..}
@@ -74,7 +74,7 @@
 {301}{}{Ptos acción}
 {302}{editor}{Clase de armad.}
 {303}{}{Daño desarmado}
-{304}{editor}{Melee Damage}
+{304}{editor}{Daño a Melé}
 {305}{}{Resist daño}
 {306}{}{Resis veneno}
 {307}{}{Resis radiación}

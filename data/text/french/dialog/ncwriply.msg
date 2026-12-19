@@ -73,7 +73,7 @@
 {335}{}{Ooooh... Qu'est qu'ya ici ?}
 {340}{}{[Le petit laisse tomber le pot de sa tête, et recommence son bruit d'abeille.]}
 {341}{}{[Courir un instant avec lui en faisant des *bzzzz*...]}
-{342}{}{Dégage !}
+{342}{}{[S'en aller en traînant les pieds]}
 {343}{}{[Partir]}
 {350}{}{INSECTE, Imbécile ! On en a vu un quand on était dans le désert ! Il était gros... [Il prend une profonde inspiration.] ... Aussi grand qu'une MAISON ! Et y'avait des monsieurs en métal dedans.}
 {351}{}{Heu-heu.}

@@ -340,7 +340,7 @@
 {440}{}{Atriz porno}
 {441}{}{Punhetinha}
 {442}{}{Roteiro do mapa}
-{443}{}{Furrie}
+{443}{}{Lobo}
 {444}{}{Gerador}
 {445}{}{Porta}
 {446}{}{Super mutante}
@@ -466,7 +466,7 @@
 {566}{}{Estante}
 {567}{}{Sheriff Dumont}
 {568}{}{Elise}
-{569}{}{Peao}
+{569}{}{Peão}
 {570}{}{Felix}
 {571}{}{Westin}
 {572}{}{Rondo}
@@ -987,7 +987,7 @@
 {1087}{}{Dr. Wong}
 {1088}{}{Mesa}
 {1089}{}{Porta}
-{1090}{}{Vagabundo}
+{1090}{female_npc}{Vagabundo}
 {1091}{}{Vagabundo}
 {1092}{}{Ryan}
 {1093}{}{Caixa}

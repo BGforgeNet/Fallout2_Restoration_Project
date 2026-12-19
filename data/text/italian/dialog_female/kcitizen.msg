@@ -1,5 +1,5 @@
-{100}{}{Vedi uno degli abitanti di Klamath.}
-{101}{}{Vedi uno degli abitanti di Klamath.}
+{100}{male_npc}{Vedi uno degli abitanti di Klamath.}
+{101}{}{Vedi una delle abitanti di Klamath.}
 {150}{}{Perche' non te ne torni nella tua tribu'?}
 {151}{}{Ti daro' delle belle perline se mi lasci in pace.}
 {152}{}{Bella tribale, buona tribale, non farmi male.}

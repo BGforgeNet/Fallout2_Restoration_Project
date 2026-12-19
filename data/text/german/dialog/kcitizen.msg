@@ -1,5 +1,5 @@
-{100}{}{Du siehst einen der Bürger von Klamath.}
-{101}{}{Du siehst einen der Bürger von Klamath.}
+{100}{male_npc}{Du siehst einen der Bürger von Klamath.}
+{101}{}{Du siehst eine Bürgerin von Klamath.}
 {150}{}{Warum gehst du nicht zurück zu deinem Stamm?}
 {151}{}{Ich gebe dir ein paar schöne Glasperlen, wenn du mich in Ruhe lässt.}
 {152}{}{Guter Wilder, braver Wilder, tu mir nicht weh.}

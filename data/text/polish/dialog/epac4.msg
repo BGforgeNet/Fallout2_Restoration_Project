@@ -1,5 +1,5 @@
 {100}{}{Widzisz Hologram.}
-{101}{}{Widzisz Dyrektora do spraw Ochrony.}
+{101}{}{You see the Director of Security.}
 {102}{}{Hologram 10001. Nadzoruje ochronę AOŚ.}
 {200}{}{Stać! Nie próbuj się zbliżyć. Zidentyfikuj się intruzie.}
 {201}{}{Jestem Dzieckiem Przeznaczenia z Arroyo. Zwiedzam AOŚ.}

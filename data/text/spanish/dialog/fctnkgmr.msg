@@ -1,4 +1,4 @@
-{100}{}{Ves a una comerciante.}
+{100}{}{Ves a un comerciante.}
 {101}{}{Ves a Cal, el comerciante de armas.}
 {102}{}{Ves a un hombre de apariencia aburrida pero amigable.}
 {103}{}{Buenos días, señor. ¿Puedo ayudarle?}

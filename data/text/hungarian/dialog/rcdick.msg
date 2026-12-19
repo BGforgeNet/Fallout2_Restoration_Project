@@ -16,7 +16,7 @@
 {115}{}{Aha. Viszlát!}
 {116}{}{Nem tudok én annyit dógozni, amennyi Jet kéne nekem ahhoz, hogy jól érezzem magam. Tán ki tudnánk ókumulálni valamit New Renóval, má' direktbe értem. Hallottam, hogy Ascorti mán ügyködik ezen.}
 {117}{}{Hadd kérdezzek valami mást!}
-{118}{}{Ascorti? Az ki?}
+{118}{}{Ascorti? Az meg kicsoda?}
 {119}{}{Mi az a Jet?}
 {120}{}{Aha. Viszlát!}
 {121}{}{Nem érzem magam valami jól mostanában, és úgy néz ki, ezzel nem vagyok egyedül. Próbáltam még több Jetet benyomni, de szart se segít. Inkább csak rosszabbul érzem magam tőle. A béka segge alatt vagyok, akárcsak a többi bányász.}
@@ -105,7 +105,7 @@
 {204}{}{Ascorti Redding polgármestere. Mondjuk nem igazán tudom, merre lehet. Jó ideje nem láttam.}
 {205}{}{Inkább valami más érdekelne.}
 {206}{}{Ó, rendben. Halljuk a történet folytatását!}
-{207}{}{Azt hiszem, eleget hallgattalak. Viszlát!}
+{207}{male_addressee}{Azt hiszem, eleget hallgattalak. Viszlát!}
 {208}{}{A Jet egy kis New Reno-i meglepi. Épp csak annyit szedek be, hogy kisimítsa az idegeimet.}
 {209}{}{Hadd kérdezzek valami mást!}
 {210}{}{Érdekes. Kösz és viszlát!}

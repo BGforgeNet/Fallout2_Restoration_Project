@@ -255,8 +255,8 @@
 {910}{}{Ah! John Bishop? Nao ha muito a dizer: Bishop é esperto, durao, e esta querendo conseguir TUDO.}
 {911}{}{Sim, bem, ele vai ter que lutar comigo por isso. Onde fica o territorio desse idiota?}
 {912}{}{Onde fica o territorio dele?}
-{925}{}{Ele frequenta o Shark Club na Segunda Rua. Fica sempre cercado por guardas, entao nao va fazer uma visita a menos que
- ALGUMA coisa para falar com ele. (Sorri maliciosamente.) E mantenha seus negocios longe da esposa dele. E sua filha.}
+{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
+ business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
 {926}{}{Eh, negocios?}
 {927}{}{Nao tem perigo com isso.}
 {935}{}{Voce sabe o que quero dizer, irmao. Apenas fique longe dos dois, a menos voce goste de entrar na lista negra do

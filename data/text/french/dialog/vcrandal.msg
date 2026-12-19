@@ -21,24 +21,24 @@
 {120}{}{Bonjour. Ca fait toujours plaisir de voir une nouvelle tête. Je m'appelle Randal... Je suis le chef du Bureau des Equipements Collectifs. Tu veux quelque chose ?}
 {121}{}{Jechkk.}
 {122}{}{Nooooooooon.}
-{123}{}{Dégage !}
+{123}{}{[S'en aller en traînant les pieds]}
 {124}{}{Eh bien, ça dépend. Dans quel bureau suis-je ?}
 {125}{}{Rien aujourd'hui en fait.}
 {126}{}{Un J.E.K ? C'est un jardin d'Eden en Kit, un genre de valise grise, n'est-ce pas ? Je n'ai pas entendu parler de ce machin-là depuis... voyons... depuis une éternité.}
 {127}{}{BESOIN DE J.E.Kkkk.}
-{128}{}{Dégage !}
+{128}{}{[S'en aller en traînant les pieds]}
 {129}{}{En as-tu un ?}
 {130}{}{Puis-je te demander autre chose ?}
 {131}{}{Bon, c'est pas grave.}
 {132}{}{Je regrette de devoir te dire ça, mais nous n'avons plus le nôtre. Nous l'avons utilisé pour créer la Cité de l'Abri... *pouf*, terminé.}
 {133}{}{BESOIN DE J.E.Kkkk.}
-{134}{}{Dégage !}
+{134}{}{[S'en aller en traînant les pieds]}
 {135}{}{Ah... Et tu ne sais pas où je pourrais en trouver ?}
 {136}{}{Puis-je te demander autre chose ?}
 {137}{}{Bon, c'est pas grave.}
 {138}{}{Hummm. Ca ne va pas être facile, le J.E.K, c'est de la vieille technologie... De la technologie d'avant-guerre, même. On n'en trouve plus. Ils n'ont été délivrés qu'aux abris.}
 {139}{}{BESOIN DE Abroui.}
-{140}{}{Dégage !}
+{140}{}{[S'en aller en traînant les pieds]}
 {141}{}{Sais-tu où je pourrais trouver d'autres abris ?}
 {142}{}{Puis-je te demander autre chose ?}
 {143}{}{Bon, c'est pas grave.}
@@ -50,7 +50,7 @@
 {149}{}{Salut, content de te revoir. Puis-je faire quelque chose pour toi ?}
 {150}{}{Bien sûr. A quoi tu penses ?}
 {151}{}{Jechkk ?}
-{152}{}{Dégage !}
+{152}{}{[S'en aller en traînant les pieds]}
 {153}{}{C'est quoi, déjà, cet endroit ?}
 {154}{}{T'aurais pas un J.E.K en stock par hasard ?}
 {155}{}{Valérie, de l'atelier de maintenance, aurait besoin d'une nouvelle clé et de quelques tenailles.}

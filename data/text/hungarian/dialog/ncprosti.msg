@@ -137,7 +137,7 @@
 {311}{}{Nem akarsz táncolni?}
 {312}{}{Hajcsár, addig fogalmad nem lesz a szerelemről, amíg a renói szerelmet ki nem próbáltad.}
 {313}{}{Hogyne, néhány dolcsiért én leszek az egyik partnered.}
-{314}{}{Nocsak, új idegen tűnt fel a városban...}
+{314}{}{Idegen a városban... ha a szemem nem csal...}
 {315}{}{Akarsz szárnyalni, hajcsár?}
 {316}{}{Nem akarsz hajcsárosdit játszani?}
 {317}{}{Szép dákó!}
@@ -318,7 +318,7 @@
 {492}{}{Partnert keresel?}
 {493}{}{Azt hallottam, volt egy kis balhé a Kereskedelmi Negyedben...}
 {494}{}{Csak nem partnert keresel?}
-{495}{}{Az egyetlen sport manapság Renóban a fedettpályás szájtépés.}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{Nem akarsz táncolni?}
 {497}{}{Felejtsd el a játékautomatákat! Én jobban megérem a pénzemet.}
 {498}{}{Nem hiszem el, mennyi sztriptíztáncos volt Feargus legénybúcsúján.}
@@ -490,7 +490,7 @@
 {664}{}{Partnert keresel?}
 {665}{}{Azt hallottam, volt egy kis balhé a Kereskedelmi Negyedben...}
 {666}{}{Csak nem partnert keresel?}
-{667}{}{Az egyetlen sport manapság Renóban a fedettpályás szájtépés.}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{Nem akarsz táncolni?}
 {669}{}{Felejtsd el a játékautomatákat! Én jobban megérem a pénzemet.}
 {670}{}{Nem hiszem el, mennyi sztriptíztáncos volt Feargus legénybúcsúján.}
@@ -718,7 +718,7 @@
 {892}{}{Egyet leszögezek. Ingyenes kóstoló nincs.}
 {893}{}{Azt hallottam, volt egy kis balhé a Kereskedelmi Negyedben...}
 {894}{}{Csak nem partnert keresel?}
-{895}{}{Az egyetlen sport manapság Renóban a fedettpályás szájtépés.}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{Nem akarsz táncolni, hajcsár?}
 {897}{}{Hajcsár, addig fogalmad nem lesz a szerelemről, amíg a renói szerelmet ki nem próbáltad.}
 {898}{}{Nem hiszem el, mennyi sztriptíztáncos volt Feargus legénybúcsúján.}
@@ -891,7 +891,7 @@
 {1065}{}{Egyet leszögezek. Ingyenes kóstoló nincs.}
 {1066}{}{Azt hallottam, volt egy kis balhé a Kereskedelmi Negyedben...}
 {1067}{}{Csak nem partnert keresel?}
-{1068}{}{Az egyetlen sport manapság Renóban a fedettpályás szájtépés.}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{Nem akarsz táncolni?}
 {1070}{}{Addig fogalmad nem lesz a szerelemről, amíg a renói szerelmet ki nem próbáltad.}
 {1071}{}{Hogy mi a munkám? Fiúkat FÉRFIVÁ avatok.}
@@ -1064,7 +1064,7 @@
 {1238}{}{Egyet leszögezek. Ingyenes kóstoló nincs.}
 {1239}{}{Azt hallottam, volt egy kis balhé a Kereskedelmi Negyedben...}
 {1240}{}{Csak nem partnert keresel?}
-{1241}{}{Az egyetlen sport manapság Renóban a fedettpályás szájtépés.}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{Nem akarsz táncolni?}
 {1243}{}{Addig fogalmad nem lesz a szerelemről, amíg a renói szerelmet ki nem próbáltad.}
 {1244}{}{Hogy mi a munkám? Fiúkat FÉRFIVÁ avatok.}

@@ -35,7 +35,7 @@
 {241}{}{Fa un caldo del diavolo, eh, }
 {242}{}{Ehila', }
 {245}{}{E' una della famiglia }
-{250}{}{E' una della famiglia }
+{250}{female_pc}{E' una della famiglia }
 {255}{}{E' una della famiglia }
 {260}{}{Vattene da qui, prima che ti riempiamo di buchi!}
 {261}{}{Vattene da qui! Tu e la tua famiglia non siete i benvenuti, qui!}

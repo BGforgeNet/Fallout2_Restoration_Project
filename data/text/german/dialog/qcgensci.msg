@@ -10,7 +10,7 @@
 {109}{}{Dieses Spektrometer ist im Eimer.}
 {110}{}{Wo sind bloß die Techniker, wenn man sie mal braucht?}
 {111}{}{Ich habe gerade das IR-Spektrometer kalibriert.}
-{112}{}{Wie lief die Rekristallisierung?}
+{112}{}{How did the recrystallization go?}
 {113}{}{Die Synthese ist fertig, Doktor.}
 {114}{}{Ausgezeichnet.}
 {115}{}{Das Projekt läuft nach Plan.}

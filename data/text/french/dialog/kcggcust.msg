@@ -1,7 +1,7 @@
 {100}{}{Tu vois un client qui te regarde.}
 {101}{}{Tu vois un client qui mange de la viande séchée.}
 {102}{}{Tu vois un client qui boit une chope de bière.}
-{103}{}{Tu vois une cliente du bar.}
+{103}{}{Tu vois un client du bar.}
 {104}{}{Tu vois un client crasseux. Probablement un trappeur.}
 {105}{}{Tu vois un client qui n'a pas l'air commode. Probablement un trappeur.}
 {106}{}{Tu vois un client au visage hâlé. Probablement un trappeur ou un fermier.}

@@ -77,7 +77,7 @@
 {176}{}{Wejdź tam, a rozpierdolę ci łeb. Kapujesz?}
 {177}{}{Jest już późno, mamy zamknięte. Wróć rano.}
 {200}{}{Dobra robota. Ale mam dla ciebie jeszcze jedną propozycję. Jesteś łowcą niewolników, prawda? Co powiesz na użyczenie mi swoich talentów i zniszczenie tych kryjówek. Mógłbym ci zapłacić, powiedzmy 1000$.}
-{201}{}{Dobra robota. Ale mam dla ciebie jeszcze jedną propozycję. Wyglądasz na twardego skurczybyka. Co powiesz na wymiecenie Strażników z ich kryjówek. Jest za to nagroda, powiedzmy 1000$.}
+{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
 {202}{}{Jasne.}
 {203}{}{Nie interesuje mnie to.}
 {204}{}{Wyśmienicie. Czekaj, zaznaczę ci ich położenie. Zgłoś się jak skończysz.}

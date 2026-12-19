@@ -17,7 +17,7 @@
 {116}{}{CHAR POINTS}
 {117}{}{SKILLS}
 {118}{}{You must use all character points}
-{119}{}{before starting the game!}
+{119}{character_points}{before starting the game!}
 {120}{}{Character Points}
 {121}{}{Amount of free character points that can be added to one of the basic stats.}
 {122}{}{Next Level}
@@ -38,10 +38,10 @@
 {137}{}{Base:}
 {138}{}{TAG SKILLS}
 {139}{}{OPTIONAL TRAITS}
-{140}{}{You already have the maximum of}
+{140}{tag_skills}{You already have the maximum of}
 {141}{}{three tag skills!}
 {142}{}{You must select all tag skills}
-{143}{}{before starting the game!}
+{143}{tag_skills}{before starting the game!}
 {144}{}{Tag Skills}
 {145}{}{Tag skills are skills your character specializes in.  Each tag skill gains +20%, and increases twice as fast.  You must pick three tag skills.}
 {146}{}{Optional Traits}

@@ -32,8 +32,8 @@
 {281}{}{Aha, verstehe. Dann also danke für deine Zeit.}
 {290}{}{Kein Problem. Schau mal wieder vorbei. Vielleicht hast du dann Appetit auf Toast.}
 {291}{}{Bezweifle ich. Tschüss.}
-{300}{}{Ich wusste du kommst wieder. Das tun sie immer. Also, möchtest du etwas Toast?}
-{301}{}{Ich wusste du kommst wieder. Das tun sie immer. Und jetzt, da ich voll funktionsfähig bin, kann ich besseren Toast denn je herstellen. Also, möchtest du etwas Toast?}
+{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
+{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
 {302}{}{Nicht jetzt. Ich muss dich noch was Anderes fragen.}
 {303}{}{Nein. Ich muss weg.}
 {310}{}{Sicher, was möchtest du wissen? Ich hoffe es geht um Toast.}

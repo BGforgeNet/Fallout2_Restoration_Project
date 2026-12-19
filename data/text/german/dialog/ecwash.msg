@@ -67,7 +67,7 @@
 {313}{}{Diesmal entkommst Du uns nicht!}
 {314}{}{Beschützt den Auserwählten von den Hirngespinsten des Spammers!}
 {315}{}{Auserwähltes Wesen! Komm zu uns!}
-{316}{}{Die Rache der Ungewaschenen!}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{Du wirst niemals ein Ungewaschenes Wesen sein, Du Dummkopf!}
 {318}{}{Du hast keine Chance!}
 {319}{}{Wir sind noch nicht fertig!}

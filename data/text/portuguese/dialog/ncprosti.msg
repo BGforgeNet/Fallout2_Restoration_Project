@@ -318,7 +318,7 @@
 {492}{}{Procurando por um encontro?}
 {493}{}{Ouvi dizer que teve confusão em Commercial Row...}
 {494}{}{Procurando por companhia?}
-{495}{}{O único esporte rolando em Reno agora é o hockey de amídalas...}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{Quer dançar?}
 {497}{}{Esqueça os caça-níqueis. Minha recompensa é MUITO melhor.}
 {498}{}{Eu não acredito no número de strippers que estavam na festa do Feargus.}
@@ -490,7 +490,7 @@
 {664}{}{Procurando por um encontro?}
 {665}{}{Ouvi dizer que teve confusão em Commercial Row...}
 {666}{}{Procurando por companhia?}
-{667}{}{O único esporte rolando em Reno agora é o hockey de amídalas...}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{Quer dançar?}
 {669}{}{Esqueça os caça-níqueis. Minha recompensa é MUITO melhor.}
 {670}{}{Eu não acredito no número de strippers que estavam na festa do Feargus.}
@@ -516,7 +516,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Quer fazer de conta que somos deathclaws em época de acasalamento?}
 {692}{}{Aquele homem faz até o meu Geiger counter apitar.}
-{693}{}{Se eu tiver que conversar com você depois do serviço, vai custar mais caro.}
+{693}{}{Se eu tiver que conversar com você depois, vai custar mais.}
 {694}{}{Posso ajudar?}
 {695}{}{Você nunca fez amor se não provou o amor de Reno.}
 {696}{}{Finalmente instalei aquela cabeceira acolchoada.}
@@ -721,7 +721,7 @@
 {892}{}{Olha, sem amostras grátis.}
 {893}{}{Ouvi dizer que teve confusão em Commercial Row...}
 {894}{}{Procurando por companhia?}
-{895}{}{O único esporte rolando em Reno agora é o hockey de amídalas...}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{Quer dançar, escravagista?}
 {897}{}{Escravagista, você nunca fez amor até ter provado o amor de Reno.}
 {898}{}{Eu não acredito no número de strippers que estavam na festa do Feargus.}
@@ -894,7 +894,7 @@
 {1065}{}{Olha, sem amostras grátis.}
 {1066}{}{Ouvi dizer que teve confusão em Commercial Row...}
 {1067}{}{Procurando por companhia?}
-{1068}{}{O único esporte rolando em Reno agora é o hockey de amídalas...}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{Quer dançar?}
 {1070}{}{Você nunca fez amor se não provou o amor de Reno.}
 {1071}{}{Meu trabalho? Eu transformo garotos em HOMENS.}
@@ -1067,7 +1067,7 @@
 {1238}{}{Olha, eu não dou amostra grátis.}
 {1239}{}{Ouvi dizer que teve confusão em Commercial Row...}
 {1240}{}{Procurando por companhia?}
-{1241}{}{O único esporte rolando em Reno agora é o hockey de amídalas...}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{Quer dançar?}
 {1243}{}{Você nunca fez amor se não provou o amor de Reno.}
 {1244}{}{Meu trabalho? Eu transformo garotos em HOMENS.}

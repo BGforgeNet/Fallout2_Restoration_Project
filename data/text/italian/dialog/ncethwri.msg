@@ -17,7 +17,7 @@
 {214}{}{Tu non mamma...Mamma? Mammaaaaaa...?! Mamma! Me va cercare mamma}
 {215}{}{Chi sei?}
 {216}{}{L'ho vista mentre canticchiava e ho pensato di fermarmi a parlare un po' con lei, signora. Che tempo magnifico, non trova?}
-{217}{}{Scusa. Credevo fossi qualcun altro.}
+{217}{female_addressee}{Scusa. Credevo fossi qualcun'altra.}
 {220}{}{(Sembra perplessa, poi ti guarda meglio.) }
 {222}{}{(Mette le mani nelle sue vesti per qualche istante, tira fuori degli oggetti e te li mette nelle mani.) Ecco qua, caro. Prendi queste cose.}
 {223}{}{Grassshie}

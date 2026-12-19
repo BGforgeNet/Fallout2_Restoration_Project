@@ -46,7 +46,7 @@
 {292}{}{Už jsme jeden film s mutantem natočili. Všechny herečky sežral. A to doslova.}
 {300}{}{Ježišmarjá! Koukej toho smradlavýho ghoula odvýst pryč, než se tady ten smrad usadí napořád.}
 {301}{}{O filmy s ghoulama nemáme zájem. Odveď ho pryč.}
-{302}{}{*Fíha* Ten ghoul smrdí až do nebe! Rychle přineste osvěžovač, než tady chcípnu.}
+{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
 {310}{}{No a osvětlení je v čudu...}
 {311}{}{Jako kdyby někoho ZAJÍMALO, jestli ty kozy budou v záběru!}
 {312}{}{Můžeme se soustředit na šoustání, prosím?}

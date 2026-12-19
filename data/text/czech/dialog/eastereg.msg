@@ -97,7 +97,7 @@
 {1042}{}{Nemám zájem. Nashle.}
 {1045}{}{Odejdi a vykonávej zkázu mé dítě.}
 {1046}{}{Zmiz!}
-{1050}{}{Výýýýýborně. Vezmi si tedy tuto Java zbraň. Používej ji. Zabíjej bezmyšlenkovitě. POUŽIJ SVOJE AGRESIVNÍ POCITY, DÍTĚ! (Podává ti červený světelný meč.)}
+{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
 {1051}{}{Takže... v podstatě mám pokračovat v tom, co jsem dělal doteď. Žádný problém. Nashle!}
 {1052}{}{Nezklamu tě, můj mistře.}
 {1053}{}{Zabít všechny? Myslíš... i děti?}

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-24-17:41+0000\n"
+"POT-Creation-Date: 2026-12-19-11:31+0000\n"
 "PO-Revision-Date: 2026-05-19 20:14+0000\n"
 "Last-Translator: Deleted User <noreply+207@weblate.org>\n"
 "Language-Team: Spanish <https://hive.bgforge.net/projects/fallout/rp/es/>\n"
@@ -6574,11 +6574,6 @@ msgstr ""
 msgid "You see a merchant."
 msgstr "Ves a un comerciante."
 
-#: dialog/fctnkmer.msg:100
-msgctxt "female_npc"
-msgid "You see a merchant."
-msgstr "Ves a una comerciante."
-
 #: dialog/abmerch1.msg:102
 msgid "You see a merchant who is trying to fix the waterpump."
 msgstr "Ves a un comerciante que está tratando de arreglar la bomba de agua."
@@ -10394,7 +10389,9 @@ msgid "[You have nothing to add.] Back."
 msgstr "[No tienes nada que agregar]. Volver."
 
 #: dialog/acompu.msg:132
-msgid "Input Botony information."
+#, fuzzy
+#| msgid "Input Botony information."
+msgid "Input Botany information."
 msgstr "Ingresar información de Botánica."
 
 #: dialog/acompu.msg:133
@@ -14596,11 +14593,6 @@ msgstr "¡No te metas con mis cosas!"
 msgid "You see a squatter."
 msgstr "Ves a un okupa."
 
-#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
-msgctxt "female_npc"
-msgid "You see a squatter."
-msgstr "Ves a una okupa."
-
 #: dialog/bcbill.msg:101
 msgid "You see Bill, the squatter."
 msgstr "Ves a Bill, un okupa."
@@ -15128,11 +15120,6 @@ msgstr ""
 #: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bcphil.msg:100
 msgid "You see a Khan raider."
 msgstr "Ves a un Nuevo Khan."
-
-#: dialog/bckarla.msg:100
-msgctxt "female_npc"
-msgid "You see a Khan raider."
-msgstr "Ves a una Nueva Khan."
 
 #: dialog/bcgengrd.msg:102
 msgid ""
@@ -15821,6 +15808,11 @@ msgstr "Gracias de nuevo por todo."
 #: dialog/bcjones.msg:251
 msgid "It feels good to be helping civilized people again."
 msgstr "Se siente bien ayudar a la gente civilizada de nuevo."
+
+#: dialog/bckarla.msg:100
+msgctxt "female_npc"
+msgid "You see a Khan raider."
+msgstr "Ves a una Nueva Khan."
 
 #: dialog/bckarla.msg:101
 msgid "You see Karla, a Khan."
@@ -16610,6 +16602,11 @@ msgstr ""
 "miedo de que alguien nos lo arrebate todo si lo encuentran. Así que nos dijo "
 "que espantáramos a todos los que se acercaran por aquí... especialmente a la "
 "RNC."
+
+#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
+msgctxt "female_npc"
+msgid "You see a squatter."
+msgstr "Ves a una okupa."
 
 #: dialog/bcrobert.msg:101
 msgid "You see Roberta, a squatter."
@@ -32492,7 +32489,9 @@ msgid "Question?"
 msgstr "¿Una pregunta?"
 
 #: dialog/dcmaggie.msg:196
-msgid "Yeha, how about you and I..."
+#, fuzzy
+#| msgid "Yeha, how about you and I..."
+msgid "Yeah, how about you and I..."
 msgstr "Seh, y si tú y yo..."
 
 #: dialog/dcmaggie.msg:198
@@ -38395,10 +38394,6 @@ msgstr "No lo haré más."
 msgid "Uggg-K"
 msgstr "Uggg-K"
 
-#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
-msgid "You see a bar patron."
-msgstr "Ves a un cliente del bar."
-
 #: dialog/dcstory1.msg:100
 msgctxt "female_npc"
 msgid "You see a bar patron."
@@ -41872,7 +41867,9 @@ msgid "You have gotten permission for Lara's gang to attack."
 msgstr "Has conseguido permiso para que la banda de Lara pueda atacar."
 
 #: dialog/denbus2.msg:100
-msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
+#, fuzzy
+#| msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
+msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
 msgstr "*** AQUI DEBERIA ESTAR EL MENSAJE DE ENTRADA AL PUEBLO ***"
 
 #: dialog/denres1.msg:100
@@ -42951,9 +42948,13 @@ msgid "Begone!"
 msgstr "¡Vete!"
 
 #: dialog/eastereg.msg:1050
+#, fuzzy
+#| msgid ""
+#| "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
+#| "USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgid ""
 "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
-"USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
+"USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgstr ""
 "Eeeeeexcelente. Entonces toma esta arma de Java. Úsala. Mata "
 "indiscriminadamente. USA TUS SENTIMIENTOS AGRESIVOS, HIJO MIO! (Te da un "
@@ -45679,10 +45680,6 @@ msgctxt "male_npc"
 msgid "You see a farmer."
 msgstr "Ves a un granjero."
 
-#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
-msgid "You see a farmer."
-msgstr "Ves a una granjera."
-
 #: dialog/ecfarmer.msg:102 dialog/echomest.msg:102
 msgid "You notice he has a farmer's tan."
 msgstr "Te das cuenta de que tiene un moreno de granjero."
@@ -45808,6 +45805,10 @@ msgstr "Llévate a mi mujer... por favor..."
 #: dialog/ecfarmer.msg:200
 msgid "You see a lean, tanned woman."
 msgstr "Ves a una mujer delgada y bronceada."
+
+#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
+msgid "You see a farmer."
+msgstr "Ves a una granjera."
 
 #: dialog/ecfarmer.msg:202 dialog/echomwfe.msg:102
 msgid "You notice she has a farmer's tan."
@@ -49738,7 +49739,9 @@ msgid "Chosen One! Join us!"
 msgstr "¡Elegido! ¡Únete a nosotros!"
 
 #: dialog/ecwash.msg:316
-msgid "UNWASHED VENGENCE!"
+#, fuzzy
+#| msgid "UNWASHED VENGENCE!"
+msgid "UNWASHED VENGEANCE!"
 msgstr "¡VENGANZA DE LOS SUCIOS!"
 
 #: dialog/ecwash.msg:317
@@ -50589,10 +50592,6 @@ msgctxt "male_pc"
 msgid "Huh. Well, I'm glad I could help... I think."
 msgstr "Eh. Bien, me alegra poder ayudar... Yo creo."
 
-#: dialog/epac10.msg:542
-msgid "Huh. Well, I'm glad I could help... I think."
-msgstr "Eh. Bien, me alegra poder ayudar... Yo creo."
-
 #: dialog/epac10.msg:332 dialog/epac10.msg:543
 msgid ""
 "Actually, asshole, your nightmare's just begun, because I'm not buying a "
@@ -51103,6 +51102,10 @@ msgstr ""
 msgid ", I'm finally free of that nightmare."
 msgstr "Finalmente estoy libre de esa pesadilla."
 
+#: dialog/epac10.msg:542
+msgid "Huh. Well, I'm glad I could help... I think."
+msgstr "Eh. Bien, me alegra poder ayudar... Yo creo."
+
 #: dialog/epac10.msg:550
 msgid ""
 "So how 'bout it, babe? Can we partner up? Not only do I bring my striking "
@@ -51189,11 +51192,19 @@ msgid "I see. So, how *did* it affect you?"
 msgstr "Ya veo. Entonces, ¿cómo *te* afectó?"
 
 #: dialog/epac10.msg:582
+#, fuzzy
+#| msgid ""
+#| "I don't know, it gave me some nightmares, alright? Look honey, I've been "
+#| "through a lot and I'm not in the mood for a fucking interrogation right now."
+#| "\n"
+#| " I answered your questions, now how 'bout you you fill me on what the hell "
+#| "happened since they put me on ice. I mean, this place has gone to shit, and "
+#| "you look like you've walked out of some kind of sci-fi adventure tale."
 msgid ""
 "I don't know, it gave me some nightmares, alright? Look honey, I've been "
 "through a lot and I'm not in the mood for a fucking interrogation right now."
 "\n"
-" I answered your questions, now how 'bout you you fill me on what the hell "
+" I answered your questions, now how 'bout you fill me in on what the hell "
 "happened since they put me on ice. I mean, this place has gone to shit, and "
 "you look like you've walked out of some kind of sci-fi adventure tale."
 msgstr ""
@@ -57436,15 +57447,21 @@ msgid "I doubt it. Bye."
 msgstr "Lo dudo. Adiós."
 
 #: dialog/epac3.msg:300
-msgid ""
-"I knew you you'd be back. They always are. So, do you want any toast now?"
+#, fuzzy
+#| msgid ""
+#| "I knew you you'd be back. They always are. So, do you want any toast now?"
+msgid "I knew you'd be back. They always are. So, do you want any toast now?"
 msgstr ""
 "Sabía que volverías. Siempre vuelven. Entonces, ¿quieres alguna tostada "
 "ahora?"
 
 #: dialog/epac3.msg:301
+#, fuzzy
+#| msgid ""
+#| "I knew you you'd be back. They always are. And now that I'm fully functional "
+#| "again, I can make toast better than ever. So, do you want any toast now?"
 msgid ""
-"I knew you you'd be back. They always are. And now that I'm fully functional "
+"I knew you'd be back. They always are. And now that I'm fully functional "
 "again, I can make toast better than ever. So, do you want any toast now?"
 msgstr ""
 "Sabía que volverías. Siempre vuelven. Y ahora que estoy completamente "
@@ -57527,7 +57544,9 @@ msgid " fails to repair the toaster."
 msgstr " No reparás la tostadora. "
 
 #: dialog/epac4.msg:101
-msgid "You see the The Director of Security."
+#, fuzzy
+#| msgid "You see the The Director of Security."
+msgid "You see the Director of Security."
 msgstr "Tú ves al Director de Seguridad."
 
 #: dialog/epac4.msg:102
@@ -60197,11 +60216,17 @@ msgid "Download information to a holodisk."
 msgstr "Información de descarga a un holodisk."
 
 #: dialog/epai32.msg:240
+#, fuzzy
+#| msgid ""
+#| "This facility has been the site of various experiments on various animal and "
+#| "plant life forms. Extensive testing has been\n"
+#| " done on the a plant-like life form known as a spore plant and some animal-"
+#| "like creatures known as Centaurs, Floaters, and Radscorpions."
 msgid ""
 "This facility has been the site of various experiments on various animal and "
 "plant life forms. Extensive testing has been\n"
-" done on the a plant-like life form known as a spore plant and some animal-"
-"like creatures known as Centaurs, Floaters, and Radscorpions."
+" done on a plant-like life form known as a spore plant and some animal-like "
+"creatures known as Centaurs, Floaters, and Radscorpions."
 msgstr ""
 "Este centro ha sido el sitio de varios experimentos de varios animales y "
 "vegetales formas de vida. Numerosas pruebas han sido\n"
@@ -60218,7 +60243,9 @@ msgid "Read about Spore Plants."
 msgstr "Leer acerca de las Esporas de las Plantas."
 
 #: dialog/epai32.msg:243
-msgid "Read about Centuars and Floaters."
+#, fuzzy
+#| msgid "Read about Centuars and Floaters."
+msgid "Read about Centaurs and Floaters."
 msgstr "Leer acerca de Centuars y los Flotadores."
 
 #: dialog/epai32.msg:244
@@ -61198,7 +61225,9 @@ msgid "Generator for the Holograms. DO NOT TAMPER WITH THIS!"
 msgstr "Generador para los Hologramas. NO MANIPULE CON ESTO!"
 
 #: dialog/epai7.msg:100
-msgid "Unauthrorized Access Requested. Locking door."
+#, fuzzy
+#| msgid "Unauthrorized Access Requested. Locking door."
+msgid "Unauthorized Access Requested. Locking door."
 msgstr "Unauthrorized Acceso Solicitado. Bloqueo de la puerta."
 
 #: dialog/epai7.msg:101
@@ -75415,6 +75444,11 @@ msgstr "A ti no te venderé nada. ¡Lárgate de mi tienda!"
 msgid "I hope that shipment comes in soon."
 msgstr "Espero que ese cargamento llegue pronto."
 
+#: dialog/fctnkmer.msg:100
+msgctxt "female_npc"
+msgid "You see a merchant."
+msgstr "Ves a una comerciante."
+
 #: dialog/fctnkmer.msg:101
 msgid "You see Jenna, the merchant."
 msgstr "Ves a Jenna, la comerciante."
@@ -76701,11 +76735,20 @@ msgstr ""
 "son reasentados."
 
 #: dialog/fsempter.msg:350
+#, fuzzy
+#| msgid ""
+#| "From: Biochemical Warfare Division\n"
+#| "                          Outbreak of epidemic in the Soviet Union threatens "
+#| "northern protectorates of the PRC. BioChem\n"
+#| " WD advises quarantine andisolation of endangered territories. Potential "
+#| "resettlement location for insurgents, terrorists\n"
+#| " and undesirables and harvesting area for new strains of biological weapons. "
+#| "Plan submitted to Party for approval."
 msgid ""
 "From: Biochemical Warfare Division\n"
 "                          Outbreak of epidemic in the Soviet Union threatens "
 "northern protectorates of the PRC. BioChem\n"
-" WD advises quarantine andisolation of endangered territories. Potential "
+" WD advises quarantine and isolation of endangered territories. Potential "
 "resettlement location for insurgents, terrorists\n"
 " and undesirables and harvesting area for new strains of biological weapons. "
 "Plan submitted to Party for approval."
@@ -78291,11 +78334,18 @@ msgstr ""
 "tal cosa?"
 
 #: dialog/gcbrain.msg:283
+#, fuzzy
+#| msgid ""
+#| "Why don't you talk to that old windbag, that stinking sack Festus, in the "
+#| "power plant and\n"
+#| " see if he can dredge some useful information out of his rotting skull. He "
+#| "may know of a means of optimzing the power plant.\n"
+#| " I'll let our comrades here in Gecko know of your mission."
 msgid ""
 "Why don't you talk to that old windbag, that stinking sack Festus, in the "
 "power plant and\n"
 " see if he can dredge some useful information out of his rotting skull. He "
-"may know of a means of optimzing the power plant.\n"
+"may know of a means of optimizing the power plant.\n"
 " I'll let our comrades here in Gecko know of your mission."
 msgstr ""
 "¿Por qué no hablas con esa vieja cotorra del apestoso Festus en la central y "
@@ -90393,8 +90443,12 @@ msgid "Download."
 msgstr "Descarga."
 
 #: dialog/gsterm.msg:220
+#, fuzzy
+#| msgid ""
+#| "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code "
+#| "Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgid ""
-"Uplink with central PosiedoNet initiated. Enter Primary Security Access Code "
+"Uplink with central PoseidoNet initiated. Enter Primary Security Access Code "
 "Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgstr ""
 "Enlace con PoseidoNet central iniciada. Introducir código secuencial de "
@@ -111110,6 +111164,10 @@ msgstr "Ves a un parroquiano comiendo cecina."
 msgid "You see a bar patron drinking a mug of beer."
 msgstr "Ves a un parroquiano bebiendo una jarra de cerveza."
 
+#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+msgid "You see a bar patron."
+msgstr "Ves a un cliente del bar."
+
 #: dialog/kcggcust.msg:104
 msgid "You see a scruffy looking bar patron. Possibly a trapper."
 msgstr "Ves a un parroquiano desaliñado. Seguramente un trampero."
@@ -120681,10 +120739,6 @@ msgctxt "male_speaker"
 msgid "I'm completely healed and ready to go."
 msgstr "Estoy completamente sano y listo para irnos."
 
-#: dialog/mcmiria.msg:1100
-msgid "I'm completely healed and ready to go."
-msgstr "Estoy completamente sana y lista para irnos."
-
 #: dialog/mcdavin.msg:1200 dialog/mcmiria.msg:1200
 msgid "Hardly more than a scratch left on me now."
 msgstr "No me queda más que algún rasguño."
@@ -121995,8 +122049,14 @@ msgid "You take good care of my nephew."
 msgstr "Cuida bien de mi sobrino."
 
 #: dialog/mcgrisha.msg:1228
+#, fuzzy
+#| msgid ""
+#| "Boy, dont even try to explain this. I dont want to hear it. I'm gonna get "
+#| "the preacher, make\n"
+#| " this all lawful like, and you will leave and take my nephew with you when "
+#| "you go."
 msgid ""
-"Boy, dont even try to explain this. I dont want to hear it. I'm gonna get "
+"Boy, don't even try to explain this. I don't want to hear it. I'm gonna get "
 "the preacher, make\n"
 " this all lawful like, and you will leave and take my nephew with you when "
 "you go."
@@ -122006,8 +122066,13 @@ msgstr ""
 "contigo cuando te vayas de aquí."
 
 #: dialog/mcgrisha.msg:1229
+#, fuzzy
+#| msgid ""
+#| "I can't say Im not just a little turned on by this, but I've got to do what "
+#| "Grisham would've\n"
+#| " wanted. You two are going to have to get hitched and leave."
 msgid ""
-"I can't say Im not just a little turned on by this, but I've got to do what "
+"I can't say I'm not just a little turned on by this, but I've got to do what "
 "Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
 msgstr ""
@@ -124855,6 +124920,10 @@ msgstr ""
 "Los objetos punzantes como los cuchillos me excitan mucho, aunque también "
 "puedo usar armas como una ametralladora si no hay más remedio. Pero no "
 "esperes que le dé a nada."
+
+#: dialog/mcmiria.msg:1100
+msgid "I'm completely healed and ready to go."
+msgstr "Estoy completamente sana y lista para irnos."
 
 #: dialog/mcmiria.msg:1300
 msgid ""
@@ -135027,10 +135096,6 @@ msgctxt "male_speaker"
 msgid "Punch me! Punch me! I want to tell my kids you punched me!"
 msgstr "¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!"
 
-#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
-msgid "Punch me! Punch me! I want to tell my kids you punched me!"
-msgstr "¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!"
-
 #: dialog/ncboxfan.msg:267 dialog/ncboxfan.msg:300 dialog/ncboxfan.msg:365
 #: dialog/ncboxfan.msg:399
 msgid "You're tougher than Robbin' Givens!"
@@ -135039,6 +135104,10 @@ msgstr "¡Eres más dura que Robin Givens!"
 #: dialog/ncboxfan.msg:280 dialog/ncboxfan.msg:380
 msgid "Kiss for luck?"
 msgstr "¿Un beso de la suerte?"
+
+#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
+msgid "Punch me! Punch me! I want to tell my kids you punched me!"
+msgstr "¡Pégame! ¡Pégame! ¡Quiero contarle a mis hijos que tú me golpeaste!"
 
 #: dialog/ncboxfan.msg:289 dialog/ncboxfan.msg:354 dialog/ncboxfan.msg:387
 msgid "You're the best "
@@ -135264,7 +135333,9 @@ msgid "Grrrrrrrrr! Grrr! Woof!"
 msgstr "Grrrrrrrrr! Grrr! Guau!"
 
 #: dialog/ncbrkmn.msg:256
-msgid "(The man wimpers and scurries away.)"
+#, fuzzy
+#| msgid "(The man wimpers and scurries away.)"
+msgid "(The man whimpers and scurries away.)"
 msgstr "(El hombre wimpers y se escabulle de distancia.)"
 
 #: dialog/ncbrkmn.msg:257
@@ -138569,8 +138640,12 @@ msgid "We ain't interested in ghoul pictures. Get him outta here."
 msgstr "No nos interesan las películas con necrófagos. Sácalo de aquí."
 
 #: dialog/nccorbro.msg:302
+#, fuzzy
+#| msgid ""
+#| "*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here "
+#| "before I pass out."
 msgid ""
-"*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here "
+"*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here "
 "before I pass out."
 msgstr ""
 "*Bufff* ¡Ese necrófago apesta lo que no está escrito! Pon un reciclador de "
@@ -141297,10 +141372,6 @@ msgstr ""
 
 #: dialog/ncethwri.msg:217
 msgctxt "female_addressee"
-msgid "Sorry. I thought you were someone else."
-msgstr "Lo siento. Creí que eras otra persona."
-
-#: dialog/ncliljes.msg:513
 msgid "Sorry. I thought you were someone else."
 msgstr "Lo siento. Creí que eras otra persona."
 
@@ -147321,10 +147392,16 @@ msgid "Where's his territory?"
 msgstr "¿Dónde está su territorio?"
 
 #: dialog/ncjules.msg:925
+#, fuzzy
+#| msgid ""
+#| "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, "
+#| "so don't go paying a visit unless you got REAL\n"
+#| " business with him. (Smiles evily.) And keep yer business away from his "
+#| "wife. AND his daughter."
 msgid ""
 "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, "
 "so don't go paying a visit unless you got REAL\n"
-" business with him. (Smiles evily.) And keep yer business away from his "
+" business with him. (Smiles evilly.) And keep yer business away from his "
 "wife. AND his daughter."
 msgstr ""
 "Pasa el rato en el Club Shark de la calle Segunda. Está rodeado de guardias, "
@@ -153096,6 +153173,10 @@ msgstr "¿Quieres algo, chica?"
 msgid "Hoo ooh?"
 msgstr "¿Hoo ooh?"
 
+#: dialog/ncliljes.msg:513
+msgid "Sorry. I thought you were someone else."
+msgstr "Lo siento. Creí que eras otra persona."
+
 #: dialog/ncliljes.msg:522
 msgid "Eh...? You again? What do you want now?"
 msgstr "¿Eh...? ¿Otra vez tú? ¿Qué quieres ahora?"
@@ -154768,10 +154849,16 @@ msgstr ""
 "encuentro. Adiós."
 
 #: dialog/nclloyd.msg:405
+#, fuzzy
+#| msgid ""
+#| "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
+#| "town. Escort me\n"
+#| " to the Gologtha plain to the south, and I can pay you some chips for your "
+#| "trouble."
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
 "town. Escort me\n"
-" to the Gologtha plain to the south, and I can pay you some chips for your "
+" to the Golgotha plain to the south, and I can pay you some chips for your "
 "trouble."
 msgstr ""
 "Hmmmm… pareces bien equipado para servir como guardaespaldas. Ayúdame a "
@@ -155337,7 +155424,9 @@ msgid "Uh... Thanks for letting me live."
 msgstr "Uh... Gracias por dejarme vivir."
 
 #: dialog/nclloyd.msg:1053
-msgid "When you reemerge from the grave Llyod is nowhere to be seen."
+#, fuzzy
+#| msgid "When you reemerge from the grave Llyod is nowhere to be seen."
+msgid "When you reemerge from the grave Lloyd is nowhere to be seen."
 msgstr "Cuando reapareces a la tumba, Lloyd no se ve en ninguna parte."
 
 #: dialog/nclloyd.msg:1054
@@ -157675,11 +157764,6 @@ msgid "Don't go too far, Myron."
 msgstr "No te vayas muy lejos, Myron."
 
 #: dialog/ncmyrgrd.msg:230 dialog/ncwritee.msg:245 dialog/ncwritee.msg:255
-msgid "It's one of the "
-msgstr "¡Es de la Familia "
-
-#: dialog/ncwritee.msg:250
-msgctxt "female_pc"
 msgid "It's one of the "
 msgstr "¡Es de la Familia "
 
@@ -162478,9 +162562,9 @@ msgstr "¿Quieres bailar?"
 msgid "Sure, I'll be one of your 'companions' for a few chips."
 msgstr "Desde luego, seré una de tus 'compañeros' por unas pocas fichas."
 
-#: dialog/ncprosti.msg:314
-msgid "New stranger in towm, looks like..."
-msgstr "Parece que hay nuevos forasteros en la ciudad…"
+#: dialog/ncprosti.msg:314 dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
+msgid "New stranger in town, looks like..."
+msgstr "Parece que hay un nuevo forastero en la ciudad…"
 
 #: dialog/ncprosti.msg:315
 msgid "Wanna fly, slaver?"
@@ -163227,7 +163311,9 @@ msgstr "Nunca habrás amado hasta que no pruebes el amor de Reno."
 
 #: dialog/ncprosti.msg:495 dialog/ncprosti.msg:667 dialog/ncprosti.msg:895
 #: dialog/ncprosti.msg:1068 dialog/ncprosti.msg:1241
-msgid "Only sports going on in Reno nowdays in tonsil hockey..."
+#, fuzzy
+#| msgid "Only sports going on in Reno nowdays in tonsil hockey..."
+msgid "Only sports going on in Reno nowadays is tonsil hockey..."
 msgstr ""
 "El único deporte que se practica en Nuevo Reno últimamente es el beso "
 "francés..."
@@ -163244,10 +163330,6 @@ msgid "I can't believe how many strippers were at Feargus' bachelor party."
 msgstr ""
 "No puedo creer la cantidad de strippers que había en la despedida de soltero "
 "de Feargus."
-
-#: dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
-msgid "New stranger in town, looks like..."
-msgstr "Parece que hay un nuevo forastero en la ciudad…"
 
 #: dialog/ncprosti.msg:501 dialog/ncprosti.msg:673 dialog/ncprosti.msg:903
 #: dialog/ncprosti.msg:1075 dialog/ncprosti.msg:1248
@@ -163319,8 +163401,8 @@ msgstr ""
 msgid "That man makes my Geiger counter tick."
 msgstr "Ese hombre hace titilar mi contador Geiger."
 
-#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:916 dialog/ncprosti.msg:1090
-#: dialog/ncprosti.msg:1263
+#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:693 dialog/ncprosti.msg:916
+#: dialog/ncprosti.msg:1090 dialog/ncprosti.msg:1263
 msgid "If I have to talk to you afterwards, that's extra."
 msgstr "Si tengo que hablar contigo al terminar, es un extra."
 
@@ -163603,10 +163685,6 @@ msgstr "¿Necesitas una guía por la ciudad, corazón?"
 #: dialog/ncprosti.msg:690
 msgid "Mmmmm-mmmmm."
 msgstr "Mmmmm-mmmmm."
-
-#: dialog/ncprosti.msg:693
-msgid "If I have to talk to you aftewards, that's extra."
-msgstr "Si tengo que hablar contigo al terminar, es un extra."
 
 #: dialog/ncprosti.msg:734 dialog/ncprosti.msg:965 dialog/ncprosti.msg:1140
 msgid "Helloooo, stranger."
@@ -166639,10 +166717,18 @@ msgstr ""
 "trabajar.)"
 
 #: dialog/ncrenesc.msg:6120
+#, fuzzy
+#| msgid ""
+#| "(Renesco gazes around wide-eyed at the rest of the shop's chemically "
+#| "stupefied patrons before leaning in and rounding on you in a lowered voice, "
+#| "sibilant with rage) You. IGNORANT. Toad-licking, tumleweed worshipping ass. "
+#| "I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that "
+#| "one of the talking brahmin turds on his payroll had been dropping his name "
+#| "while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
 msgid ""
 "(Renesco gazes around wide-eyed at the rest of the shop's chemically "
 "stupefied patrons before leaning in and rounding on you in a lowered voice, "
-"sibilant with rage) You. IGNORANT. Toad-licking, tumleweed worshipping ass. "
+"sibilant with rage) You. IGNORANT. Toad-licking, tumbleweed worshipping ass. "
 "I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that "
 "one of the talking brahmin turds on his payroll had been dropping his name "
 "while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
@@ -167074,9 +167160,14 @@ msgid "I'm going...::mumble::...you bald-headed bitch."
 msgstr "Me marcho… ::murmuras::… zorra calva."
 
 #: dialog/ncresear.msg:345
+#, fuzzy
+#| msgid ""
+#| "Hmmmm. All right then. Let me give you a run-down on what we do here: we "
+#| "test the effects and potency of a metamphetamine\n"
+#| " called Jet."
 msgid ""
 "Hmmmm. All right then. Let me give you a run-down on what we do here: we "
-"test the effects and potency of a metamphetamine\n"
+"test the effects and potency of a methamphetamine\n"
 " called Jet."
 msgstr ""
 "Hmmmm. Muy bien entonces. Déjame que te ponga al día con lo que hacemos aquí:"
@@ -167284,8 +167375,12 @@ msgstr ""
 "un esclavo llevado al extremo…"
 
 #: dialog/ncresear.msg:446
+#, fuzzy
+#| msgid ""
+#| "Doesn't purposely injecting experimental metamphetamines into enslaved "
+#| "humans make you question your basic humanity?"
 msgid ""
-"Doesn't purposely injecting experimental metamphetamines into enslaved "
+"Doesn't purposely injecting experimental methamphetamines into enslaved "
 "humans make you question your basic humanity?"
 msgstr ""
 "¿Inyectar a propósito metanfetaminas experimentales en esclavos humanos no "
@@ -173077,7 +173172,9 @@ msgid "There's a horrible odor flowing from the grave."
 msgstr "Emana un terrible hedor de la tumba."
 
 #: dialog/ncwillie.msg:601
-msgid "I ken hear someome movin' round out there!"
+#, fuzzy
+#| msgid "I ken hear someome movin' round out there!"
+msgid "I ken hear someone movin' round out there!"
 msgstr "¡Oigo a alguien merodeando por ahí!"
 
 #: dialog/ncwillie.msg:602
@@ -175209,6 +175306,11 @@ msgstr ""
 msgid "Damn hot, innit,"
 msgstr "Maldito calor, ¿verdad,"
 
+#: dialog/ncwritee.msg:250
+msgctxt "female_pc"
+msgid "It's one of the "
+msgstr "¡Es de la Familia "
+
 #: dialog/ncwritee.msg:260
 msgid "Get outta here, 'fore we fill you full of holes!"
 msgstr "¡Lárgate, antes de que te llenemos de agujeros!"
@@ -175839,10 +175941,6 @@ msgctxt "nickname"
 msgid "Wolf"
 msgstr "Lobo"
 
-#: game/scrname.msg:443
-msgid "Wolf"
-msgstr "Lobo"
-
 #: dialog/newr1.msg:331
 msgid "Hatchetman"
 msgstr "Matón"
@@ -176000,10 +176098,6 @@ msgctxt "nickname"
 msgid "Mantis"
 msgstr "Mantis"
 
-#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
-msgid "Mantis"
-msgstr "Mantis"
-
 #: dialog/newr1.msg:371
 msgid "Scorpio"
 msgstr "Scorpio"
@@ -176078,10 +176172,6 @@ msgstr "Giuseppe"
 
 #: dialog/newr1.msg:389
 msgctxt "nickname"
-msgid "Butcher"
-msgstr "Matarife"
-
-#: game/pro_crit.msg:20000 game/scrname.msg:654
 msgid "Butcher"
 msgstr "Matarife"
 
@@ -176162,10 +176252,6 @@ msgctxt "nickname"
 msgid "Ripper"
 msgstr "Destripador"
 
-#: game/pro_item.msg:11600
-msgid "Ripper"
-msgstr "Destripador"
-
 #: dialog/newr1.msg:418
 msgid "Valkyrie"
 msgstr "Valkiria"
@@ -176188,10 +176274,6 @@ msgstr "Mandíbula de Piedra"
 
 #: dialog/newr1.msg:423
 msgctxt "nickname"
-msgid "Stonewall"
-msgstr "Muro de piedra"
-
-#: game/perk.msg:205
 msgid "Stonewall"
 msgstr "Muro de piedra"
 
@@ -176369,20 +176451,12 @@ msgctxt "nickname"
 msgid "Bruiser"
 msgstr "Grandullón"
 
-#: game/trait.msg:101
-msgid "Bruiser"
-msgstr "Grandullón"
-
 #: dialog/newr1.msg:467 dialog/newr1.msg:595
 msgid "Mynx"
 msgstr "Mynx"
 
 #: dialog/newr1.msg:468
 msgctxt "nickname"
-msgid "Scorpion"
-msgstr "Escorpión"
-
-#: game/scrname.msg:402 game/scrname.msg:1300
 msgid "Scorpion"
 msgstr "Escorpión"
 
@@ -176748,10 +176822,6 @@ msgstr "Xander \"Seguro\" Holyland"
 
 #: dialog/newr1.msg:705
 msgctxt "nickname"
-msgid "Slim"
-msgstr "Slim"
-
-#: game/scrname.msg:185 game/scrname.msg:1203
 msgid "Slim"
 msgstr "Slim"
 
@@ -181342,10 +181412,6 @@ msgid ""
 msgstr ""
 "Perdóname, pero no tengo tiempo para alguien con tu actitud. Buenos días."
 
-#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
-msgid "You prisoner?"
-msgstr "¿Tú prisionero?"
-
 #: dialog/ocariel.msg:128
 msgctxt "female_addressee"
 msgid "You prisoner?"
@@ -181371,10 +181437,6 @@ msgstr "¿Cómo llegaste aquí?"
 msgctxt "female_addressee"
 msgid "Are you a prisoner here?"
 msgstr "¿Eres prisionera aquí?"
-
-#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
-msgid "Are you a prisoner here?"
-msgstr "¿Eres prisionero aquí?"
 
 #: dialog/ocariel.msg:135
 msgid "Are you treated all right by the deathclaws?"
@@ -182751,6 +182813,10 @@ msgstr ""
 #: dialog/ocgoris.msg:121
 msgid "Besides, I couldn't refuse a friend of Gruthar."
 msgstr "Además, no puedo rechazar a un amigo de Gruthar."
+
+#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
+msgid "Are you a prisoner here?"
+msgstr "¿Eres prisionero aquí?"
 
 #: dialog/ocgoris.msg:126
 msgid "What can you tell me about the deathclaws here?"
@@ -184709,6 +184775,10 @@ msgstr ""
 "cirugía. Te sugeriría que\n"
 " fueras a una de las ciudades más grandes y buscases a un cirujano. "
 "Inténtalo en la República de Nueva California. Está al este de aquí."
+
+#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+msgid "You prisoner?"
+msgstr "¿Tú prisionero?"
 
 #: dialog/ocjoseph.msg:126
 msgid "What you know about D'claws?"
@@ -189155,7 +189225,9 @@ msgid "I just calibrated the IR-spectrometer."
 msgstr "Acabo de calibrar el espectrómetro IR."
 
 #: dialog/qcgensci.msg:112
-msgid "How did the recrystalization go?"
+#, fuzzy
+#| msgid "How did the recrystalization go?"
+msgid "How did the recrystallization go?"
 msgstr "¿Cómo ha ido la re-cristalización?"
 
 #: dialog/qcgensci.msg:113
@@ -194966,9 +195038,9 @@ msgstr ""
 "para sentirme bien. Quizá podamos trabajar en alguna otra cosa en Nuevo "
 "Reno. He oído que Ascorti podría estar trabajando en ello."
 
-#: dialog/rcdick.msg:118
-msgid "Asctorti? Who's that?"
-msgstr "¿Ascorti? ¿Quién es ese?"
+#: dialog/rcdick.msg:118 dialog/rcrooney.msg:128
+msgid "Ascorti? Who's that?"
+msgstr "¿Ascorti? ¿Quién es?"
 
 #: dialog/rcdick.msg:121
 msgid ""
@@ -195498,10 +195570,6 @@ msgstr "Oh, está bien. Bueno, continúa con el resto de tu historia."
 
 #: dialog/rcdick.msg:207
 msgctxt "male_addressee"
-msgid "I think I've listened to you long enough. Goodbye."
-msgstr "Creo que ya te he escuchado un tiempo más que suficiente. Adiós."
-
-#: dialog/rcmodjes.msg:213
 msgid "I think I've listened to you long enough. Goodbye."
 msgstr "Creo que ya te he escuchado un tiempo más que suficiente. Adiós."
 
@@ -198077,10 +198145,6 @@ msgctxt "male_npc"
 msgid "You see a tippler."
 msgstr "Ves a un borracho."
 
-#: dialog/rcgenpes.msg:131
-msgid "You see a tippler."
-msgstr "Ves a una borracha."
-
 #: dialog/rcgenpes.msg:127
 msgid "This gentleman looks very happy."
 msgstr "Este caballero parece muy feliz."
@@ -198096,6 +198160,10 @@ msgstr "Ves a una mujer pidiendo una cerveza."
 #: dialog/rcgenpes.msg:130
 msgid "This gal's already had too much to drink."
 msgstr "A esta mujer todavía le queda mucho por beber."
+
+#: dialog/rcgenpes.msg:131
+msgid "You see a tippler."
+msgstr "Ves a una borracha."
 
 #: dialog/rcgenpes.msg:132
 msgid "This woman looks intoxicated."
@@ -204164,7 +204232,9 @@ msgstr ""
 "campeón de las masas, el hombre."
 
 #: dialog/rcmodjes.msg:117
-msgid "Mayor Asctorti? Who is that exactly?"
+#, fuzzy
+#| msgid "Mayor Asctorti? Who is that exactly?"
+msgid "Mayor Ascorti? Who is that exactly?"
 msgstr "¿Alcalde Ascorti? ¿Quién es exactamente?"
 
 #: dialog/rcmodjes.msg:120
@@ -204570,6 +204640,10 @@ msgstr ""
 "Ascorti es el alcalde. Dirige El As de Ascorti en el centro de la ciudad. Se "
 "encarga de comprar y vender un montón\n"
 " de cosas. También suele estar en medio de un montón de cosas."
+
+#: dialog/rcmodjes.msg:213
+msgid "I think I've listened to you long enough. Goodbye."
+msgstr "Creo que ya te he escuchado un tiempo más que suficiente. Adiós."
 
 #: dialog/rcmodjes.msg:214
 msgid ""
@@ -205148,10 +205222,6 @@ msgstr ""
 #: dialog/rcrooney.msg:127
 msgid "I hope that eases what serves you for a conscience."
 msgstr "Espero que eso te facilite quedarte con la conciencia tranquila."
-
-#: dialog/rcrooney.msg:128
-msgid "Ascorti? Who's that?"
-msgstr "¿Ascorti? ¿Quién es?"
 
 #: dialog/rcrooney.msg:129
 msgid ""
@@ -215859,9 +215929,14 @@ msgstr ""
 " usted paga por el trabajo - por ejemplo, de $1000."
 
 #: dialog/scvortis.msg:201
+#, fuzzy
+#| msgid ""
+#| "Good work. One more thing though. You look like a mean sonuvabith. How 'bout "
+#| "you wipe out those safe houses for me. There's a reward for it - say $1000."
 msgid ""
-"Good work. One more thing though. You look like a mean sonuvabith. How 'bout "
-"you wipe out those safe houses for me. There's a reward for it - say $1000."
+"Good work. One more thing though. You look like a mean sonuvabitch. How "
+"'bout you wipe out those safe houses for me. There's a reward for it - say "
+"$1000."
 msgstr ""
 "Buen trabajo. Una cosa más, aunque. Te ves como un medio sonuvabith. ¿Cómo "
 "'bout you de borrar esas casas de seguridad para mí. Hay una recompensa por "
@@ -248257,9 +248332,14 @@ msgstr ""
 "alejó."
 
 #: dialog/vilann.msg:430
+#, fuzzy
+#| msgid ""
+#| "What!? You realize this was our last chance to make arragements with him. We "
+#| "look like fools now standing him up.\n"
+#| " You've doomed us."
 msgid ""
-"What!? You realize this was our last chance to make arragements with him. We "
-"look like fools now standing him up.\n"
+"What!? You realize this was our last chance to make arrangements with him. "
+"We look like fools now standing him up.\n"
 " You've doomed us."
 msgstr ""
 "Qué!? Te das cuenta de que esta era nuestra última oportunidad para hacer "
@@ -249529,11 +249609,15 @@ msgstr ""
 "2 toneladas."
 
 #: dialog/wihowitz.msg:200
-msgid "The howizter is already loaded."
+#, fuzzy
+#| msgid "The howizter is already loaded."
+msgid "The howitzer is already loaded."
 msgstr "El obús ya está cargado."
 
 #: dialog/wihowitz.msg:201
-msgid "You load the shell into the howizter."
+#, fuzzy
+#| msgid "You load the shell into the howizter."
+msgid "You load the shell into the howitzer."
 msgstr "Cargas el proyectil en el obús."
 
 #: dialog/wihowitz.msg:210
@@ -251910,9 +251994,14 @@ msgid " sets off the trip wire."
 msgstr " emprende el viaje de alambre."
 
 #: dialog/zcbrahmn.msg:101
+#, fuzzy
+#| msgid ""
+#| "The reason for brahmin having two heads is due to\n"
+#| " early exposure of radation to what used to be called a\n"
+#| " cow."
 msgid ""
 "The reason for brahmin having two heads is due to\n"
-" early exposure of radation to what used to be called a\n"
+" early exposure of radiation to what used to be called a\n"
 " cow."
 msgstr ""
 "La razón por la que el brahmin tiene dos cabezas es debido a\n"
@@ -259716,18 +259805,10 @@ msgstr "No eres lo suficientemente fuerte para usar esta arma correctamente."
 msgid " and "
 msgstr " y "
 
-#: game/combat.msg:300
-msgid "knocked out"
-msgstr "queda fuera de combate"
-
 #: game/combat.msg:200
 msgctxt "male_pc"
 msgid "knocked out"
 msgstr "queda fuera de combate"
-
-#: game/combat.msg:301
-msgid "knocked down"
-msgstr "derribado"
 
 #: game/combat.msg:201
 msgctxt "male_pc"
@@ -259750,10 +259831,6 @@ msgstr "te deja lisiado el brazo izquierdo"
 msgid "crippled your right arm"
 msgstr "te deja lisiado el brazo derecho"
 
-#: game/combat.msg:306
-msgid "blinded"
-msgstr "cegado"
-
 #: game/combat.msg:206
 msgctxt "male_pc"
 msgid "blinded"
@@ -259762,10 +259839,6 @@ msgstr "cegado"
 #: game/combat.msg:207
 msgid "were killed"
 msgstr "mueres"
-
-#: game/combat.msg:308
-msgid "hit"
-msgstr "es herido"
 
 #: game/combat.msg:208
 msgctxt "male_pc"
@@ -259776,20 +259849,6 @@ msgstr "es herido"
 #: game/combat.msg:409
 msgid "critical"
 msgstr "críticamente"
-
-#: game/combat.msg:310
-msgid "on fire"
-msgstr "ardiendo"
-
-#: game/combat.msg:410
-msgctxt "female_npc"
-msgid "on fire"
-msgstr "ardiendo"
-
-#: game/combat.msg:260
-msgctxt "female_pc"
-msgid "on fire"
-msgstr "ardiendo"
 
 #: game/combat.msg:210
 msgctxt "male_pc"
@@ -259829,17 +259888,9 @@ msgctxt "male_pc"
 msgid "fired a dud shot"
 msgstr "disparas un proyectil defectuoso"
 
-#: game/combat.msg:318
-msgid "fired a dud shot"
-msgstr "dispara un proyectil defectuoso"
-
 #: game/combat.msg:219
 msgid "hurt yourself"
 msgstr "hiriéndote"
-
-#: game/combat.msg:320
-msgid "hit randomly"
-msgstr "es golpeado al azar"
 
 #: game/combat.msg:220
 msgctxt "male_pc"
@@ -259850,14 +259901,6 @@ msgstr "es golpeado al azar"
 msgctxt "male_pc"
 msgid "crippled a random limb"
 msgstr "te rompes un miembro al azar"
-
-#: game/combat.msg:321
-msgid "crippled a random limb"
-msgstr "se rompe un miembro al azar"
-
-#: game/combat.msg:322
-msgid "peppered with fragments"
-msgstr "le alcanzan los fragmentos"
 
 #: game/combat.msg:222
 msgctxt "male_pc"
@@ -259908,6 +259951,11 @@ msgstr "mueres"
 msgctxt "female_pc"
 msgid "hit"
 msgstr "es herida"
+
+#: game/combat.msg:260
+msgctxt "female_pc"
+msgid "on fire"
+msgstr "ardiendo"
 
 #: game/combat.msg:261
 msgctxt "female_pc"
@@ -259969,6 +260017,14 @@ msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr "le alcanzan los fragmentos"
 
+#: game/combat.msg:300
+msgid "knocked out"
+msgstr "queda fuera de combate"
+
+#: game/combat.msg:301
+msgid "knocked down"
+msgstr "derribado"
+
 #: game/combat.msg:302
 msgid "crippled his left leg"
 msgstr "rompe su pierna izquierda"
@@ -259985,9 +260041,21 @@ msgstr "rompe su brazo izquierdo"
 msgid "crippled his right arm"
 msgstr "rompe su brazo derecho"
 
+#: game/combat.msg:306
+msgid "blinded"
+msgstr "cegado"
+
 #: game/combat.msg:307
 msgid "was killed"
 msgstr "ha muerto"
+
+#: game/combat.msg:308
+msgid "hit"
+msgstr "es herido"
+
+#: game/combat.msg:310
+msgid "on fire"
+msgstr "ardiendo"
 
 #: game/combat.msg:311
 msgid "had his armor bypassed"
@@ -260017,9 +260085,25 @@ msgstr "se hiere a sí mismo"
 msgid "lost the rest of his ammo"
 msgstr "pierde el resto de su munición"
 
+#: game/combat.msg:318
+msgid "fired a dud shot"
+msgstr "dispara un proyectil defectuoso"
+
 #: game/combat.msg:319
 msgid "hurt himself"
 msgstr "hiriéndose"
+
+#: game/combat.msg:320
+msgid "hit randomly"
+msgstr "es golpeado al azar"
+
+#: game/combat.msg:321
+msgid "crippled a random limb"
+msgstr "se rompe un miembro al azar"
+
+#: game/combat.msg:322
+msgid "peppered with fragments"
+msgstr "le alcanzan los fragmentos"
 
 #: game/combat.msg:400
 msgctxt "female_npc"
@@ -260061,6 +260145,11 @@ msgstr "ha muerto"
 msgctxt "female_npc"
 msgid "hit"
 msgstr "es herida"
+
+#: game/combat.msg:410
+msgctxt "female_npc"
+msgid "on fire"
+msgstr "ardiendo"
 
 #: game/combat.msg:411
 msgid "had her armor bypassed"
@@ -260139,16 +260228,8 @@ msgctxt "male_pc"
 msgid "%s critically missed"
 msgstr "%s falla críticamente"
 
-#: game/combat.msg:614
-msgid "%s critically missed"
-msgstr "%s falla críticamente"
-
 #: game/combat.msg:515
 msgctxt "male_pc"
-msgid "%s missed"
-msgstr "%s falla"
-
-#: game/combat.msg:615
 msgid "%s missed"
 msgstr "%s falla"
 
@@ -260193,16 +260274,8 @@ msgctxt "male_pc"
 msgid "%s critically missed and took 1 hit point"
 msgstr "%s falla críticamente y pierde 1 punto de salud"
 
-#: game/combat.msg:633
-msgid "%s critically missed and took 1 hit point"
-msgstr "%s falla críticamente y pierde 1 punto de salud"
-
 #: game/combat.msg:534
 msgctxt "male_pc"
-msgid "%s critically missed and took %d hit points"
-msgstr "%s falla críticamente y pierde %d puntos de salud"
-
-#: game/combat.msg:634
 msgid "%s critically missed and took %d hit points"
 msgstr "%s falla críticamente y pierde %d puntos de salud"
 
@@ -260311,6 +260384,14 @@ msgstr "%s es herido en %s, pierde %d puntos de salud"
 msgid "%s was hit for %d hit points"
 msgstr "%s es herido, pierde %d puntos de salud"
 
+#: game/combat.msg:614
+msgid "%s critically missed"
+msgstr "%s falla críticamente"
+
+#: game/combat.msg:615
+msgid "%s missed"
+msgstr "%s falla"
+
 #: game/combat.msg:620
 msgid "%s was critically hit for %d hit points"
 msgstr "%s es críticamente herido, pierde %d puntos de salud"
@@ -260346,6 +260427,14 @@ msgstr "%s es herido sin que sufra daño"
 #: game/combat.msg:628
 msgid "%s was critically hit for no damage"
 msgstr "%s es críticamente herido sin que sufra daño"
+
+#: game/combat.msg:633
+msgid "%s critically missed and took 1 hit point"
+msgstr "%s falla críticamente y pierde 1 punto de salud"
+
+#: game/combat.msg:634
+msgid "%s critically missed and took %d hit points"
+msgstr "%s falla críticamente y pierde %d puntos de salud"
 
 #: game/combat.msg:708
 msgctxt "female_npc"
@@ -260479,16 +260568,6 @@ msgstr "el torso"
 msgid "the right leg"
 msgstr "la pierna derecha"
 
-#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
-msgctxt "hind_leg"
-msgid "the right leg"
-msgstr "la pata trasera derecha"
-
-#: game/combat.msg:1254
-msgctxt "creature_leg"
-msgid "the right leg"
-msgstr "la pata derecha"
-
 #: game/combat.msg:1115 game/combat.msg:1185 game/combat.msg:1215
 #: game/combat.msg:1275 game/combat.msg:1465 game/combat.msg:1495
 #: game/combat.msg:1515 game/combat.msg:1605 game/combat.msg:1665
@@ -260496,16 +260575,6 @@ msgstr "la pata derecha"
 #: game/combat.msg:1995 game/combat.msg:2005
 msgid "the left leg"
 msgstr "la pierna izquierda"
-
-#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
-msgctxt "hind_leg"
-msgid "the left leg"
-msgstr "la pata trasera izquierda"
-
-#: game/combat.msg:1255
-msgctxt "creature_leg"
-msgid "the left leg"
-msgstr "la pata izquierda"
 
 #: game/combat.msg:1116 game/combat.msg:1156 game/combat.msg:1166
 #: game/combat.msg:1186 game/combat.msg:1196 game/combat.msg:1216
@@ -260615,6 +260684,16 @@ msgstr "la garra izquierda"
 msgid "the right paw"
 msgstr "la garra derecha"
 
+#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
+msgctxt "hind_leg"
+msgid "the right leg"
+msgstr "la pata trasera derecha"
+
+#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
+msgctxt "hind_leg"
+msgid "the left leg"
+msgstr "la pata trasera izquierda"
+
 #: game/combat.msg:1221 game/combat.msg:1235 game/combat.msg:1591
 msgid "the tail"
 msgstr "la cola"
@@ -260658,6 +260737,16 @@ msgstr "los ganglios"
 #: game/combat.msg:1237
 msgid "the ovipositor"
 msgstr "el ovicapto"
+
+#: game/combat.msg:1254
+msgctxt "creature_leg"
+msgid "the right leg"
+msgstr "la pata derecha"
+
+#: game/combat.msg:1255
+msgctxt "creature_leg"
+msgid "the left leg"
+msgstr "la pata izquierda"
 
 #: game/combat.msg:1501 game/combat.msg:1502 game/combat.msg:1504
 #: game/combat.msg:1505
@@ -261759,11 +261848,6 @@ msgctxt "spore_plant"
 msgid ", almost tipping it over"
 msgstr ", casi tumbándola"
 
-#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
-#: game/combat.msg:7005
-msgid ", almost tipping it over"
-msgstr ", casi tumbándola"
-
 #: game/combat.msg:6406
 msgid ", damaging some of its branches"
 msgstr ", dañando algunas de sus ramas"
@@ -261927,6 +262011,11 @@ msgstr ", dejándole sin respiración"
 #: game/combat.msg:6704
 msgid ", knocking the stuffing out of it"
 msgstr ", arrancándole las vísceras"
+
+#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
+#: game/combat.msg:7005
+msgid ", almost tipping it over"
+msgstr ", casi tumbándola"
 
 #: game/combat.msg:6706
 msgid ", damaging some of its limbs"
@@ -269578,17 +269667,8 @@ msgstr "HABILIDADES"
 msgid "You must use all character points"
 msgstr "¡Debes usar todos los puntos de personaje"
 
-#: game/editor.msg:158
-msgid "before starting the game!"
-msgstr "antes de comenzar el juego!"
-
 #: game/editor.msg:119
 msgctxt "character_points"
-msgid "before starting the game!"
-msgstr "antes de comenzar el juego!"
-
-#: game/editor.msg:143
-msgctxt "tag_skills"
 msgid "before starting the game!"
 msgstr "antes de comenzar el juego!"
 
@@ -269695,10 +269775,6 @@ msgctxt "tag_skills"
 msgid "You already have the maximum of"
 msgstr "¡Ya tienes el máximo de tres"
 
-#: game/editor.msg:148
-msgid "You already have the maximum of"
-msgstr "¡Ya tienes el máximo de"
-
 #: game/editor.msg:141
 msgid "three tag skills!"
 msgstr "habilidades destacadas!"
@@ -269706,6 +269782,11 @@ msgstr "habilidades destacadas!"
 #: game/editor.msg:142
 msgid "You must select all tag skills"
 msgstr "¡Debes seleccionar todas las habilidades"
+
+#: game/editor.msg:143
+msgctxt "tag_skills"
+msgid "before starting the game!"
+msgstr "antes de comenzar el juego!"
 
 #: game/editor.msg:144
 msgid "Tag Skills"
@@ -269732,6 +269813,10 @@ msgid ""
 msgstr ""
 "Los rasgos opcionales describen a tu personaje con más detalle. Todos los "
 "rasgos tienen efectos positivos y negativos. Debes elegir dos."
+
+#: game/editor.msg:148
+msgid "You already have the maximum of"
+msgstr "¡Ya tienes el máximo de"
 
 #: game/editor.msg:149
 msgid "two traits!"
@@ -269774,6 +269859,10 @@ msgstr "RASGOS"
 #: game/editor.msg:157
 msgid "All stats must be between 1 and 10"
 msgstr "¡Todas las estadísticas deben estar entre 1 y 10"
+
+#: game/editor.msg:158
+msgid "before starting the game!"
+msgstr "antes de comenzar el juego!"
 
 #: game/editor.msg:160
 msgid "Warning: You haven't changed your player"
@@ -270312,11 +270401,6 @@ msgstr "Estrella del Porno"
 #: game/scrname.msg:608 game/scrname.msg:727 game/scrname.msg:1009
 #: game/scrname.msg:1014 game/scrname.msg:1015 game/scrname.msg:1034
 #: game/scrname.msg:1463 game/scrname.msg:1466 game/scrname.msg:1581
-msgid "Slaver"
-msgstr "Esclavista"
-
-#: game/pro_crit.msg:21800
-msgctxt "female_npc"
 msgid "Slaver"
 msgstr "Esclavista"
 
@@ -272735,15 +272819,6 @@ msgctxt "perk"
 msgid "Master Trader"
 msgstr "Gran mercader"
 
-#: game/pro_crit.msg:6000
-msgctxt "male_npc"
-msgid "Master Trader"
-msgstr "Gran mercader"
-
-#: game/pro_crit.msg:6100
-msgid "Master Trader"
-msgstr "Gran mercader"
-
 #: game/perk.msg:119
 msgid "Educated"
 msgstr "Educado"
@@ -272858,17 +272933,6 @@ msgstr "Rastreador"
 
 #: game/perk.msg:147
 msgctxt "perk"
-msgid "Mysterious Stranger"
-msgstr "Extraño Misterioso"
-
-#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
-#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
-msgctxt "male_npc"
-msgid "Mysterious Stranger"
-msgstr "Extraño Misterioso"
-
-#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
-#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
 msgid "Mysterious Stranger"
 msgstr "Extraño Misterioso"
 
@@ -273099,6 +273163,10 @@ msgstr "Recuperación rápida"
 #: game/perk.msg:204
 msgid "Salesman"
 msgstr "Vendedor"
+
+#: game/perk.msg:205
+msgid "Stonewall"
+msgstr "Muro de piedra"
 
 #: game/perk.msg:206
 msgid "Thief"
@@ -274008,6 +274076,10 @@ msgstr "Rata"
 msgid "A typical large rat."
 msgstr "Una típica rata grande."
 
+#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
+msgid "Mantis"
+msgstr "Mantis"
+
 #: game/pro_crit.msg:1201
 msgid "A mutated Mantis."
 msgstr "Una Mantis mutante."
@@ -274037,23 +274109,23 @@ msgstr "Esclava sana"
 msgid "Healthy Slave"
 msgstr "Esclavo sano"
 
-#: game/pro_crit.msg:2200
-msgid "Strong Slave"
-msgstr "Esclavo fuerte"
-
 #: game/pro_crit.msg:2100
 msgctxt "female_npc"
 msgid "Strong Slave"
 msgstr "Esclava fuerte"
 
-#: game/pro_crit.msg:2400
-msgid "Combat Slave"
-msgstr "Esclavo de combate"
+#: game/pro_crit.msg:2200
+msgid "Strong Slave"
+msgstr "Esclavo fuerte"
 
 #: game/pro_crit.msg:2300
 msgctxt "female_npc"
 msgid "Combat Slave"
 msgstr "Esclava de combate"
+
+#: game/pro_crit.msg:2400
+msgid "Combat Slave"
+msgstr "Esclavo de combate"
 
 #: game/pro_crit.msg:2500
 msgctxt "female_npc"
@@ -274064,14 +274136,14 @@ msgstr "Esclava inteligente"
 msgid "Clever Slave"
 msgstr "Esclavo inteligente"
 
-#: game/pro_crit.msg:2800
-msgid "Generic Slave"
-msgstr "Esclavo genérico"
-
 #: game/pro_crit.msg:2700
 msgctxt "female_npc"
 msgid "Generic Slave"
 msgstr "Esclava genérica"
+
+#: game/pro_crit.msg:2800
+msgid "Generic Slave"
+msgstr "Esclavo genérico"
 
 #: game/pro_crit.msg:2900 game/scrname.msg:149
 msgid "Anna"
@@ -274209,6 +274281,15 @@ msgstr "Mercader"
 #: game/pro_crit.msg:5900
 msgid "Average Merchant"
 msgstr "Mercader"
+
+#: game/pro_crit.msg:6000
+msgctxt "male_npc"
+msgid "Master Trader"
+msgstr "Gran mercader"
+
+#: game/pro_crit.msg:6100
+msgid "Master Trader"
+msgstr "Gran mercader"
 
 #: game/pro_crit.msg:6300
 msgctxt "male_npc"
@@ -274675,6 +274756,10 @@ msgstr "Jo"
 msgid "Zeke"
 msgstr "Zeke"
 
+#: game/pro_crit.msg:20000 game/scrname.msg:654
+msgid "Butcher"
+msgstr "Matarife"
+
 #: game/pro_crit.msg:20100 game/scrname.msg:144
 msgid "Petey"
 msgstr "Petey"
@@ -274705,14 +274790,14 @@ msgstr "Santa"
 msgid "Nomad- Low"
 msgstr "Nómada - Baj"
 
+#: game/pro_crit.msg:20900 game/pro_crit.msg:21100
+msgid "Nomad- Med"
+msgstr "Nómada - Med"
+
 #: game/pro_crit.msg:21000
 msgctxt "female_npc"
 msgid "Nomad- Low"
 msgstr "Nómada - Baj"
-
-#: game/pro_crit.msg:20900 game/pro_crit.msg:21100
-msgid "Nomad- Med"
-msgstr "Nómada - Med"
 
 #: game/pro_crit.msg:21200 game/pro_crit.msg:21300 game/scrname.msg:724
 msgid "Bandit"
@@ -274726,6 +274811,11 @@ msgstr "Granjero"
 #: game/pro_crit.msg:21500 game/scrname.msg:593
 msgid "Farmer"
 msgstr "Granjero"
+
+#: game/pro_crit.msg:21800
+msgctxt "female_npc"
+msgid "Slaver"
+msgstr "Esclavista"
 
 #: game/pro_crit.msg:21900
 msgid "Wild Brahmin"
@@ -274940,6 +275030,17 @@ msgstr "Mujer del Refugio 13"
 #: game/pro_crit.msg:26900
 msgid "Bridge Guardian"
 msgstr "Guardián del puente"
+
+#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
+#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
+msgctxt "male_npc"
+msgid "Mysterious Stranger"
+msgstr "Extraño Misterioso"
+
+#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
+#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
+msgid "Mysterious Stranger"
+msgstr "Extraño Misterioso"
 
 #: game/pro_crit.msg:27200 game/scrname.msg:778
 msgid "Hakeswill"
@@ -275258,12 +275359,12 @@ msgstr "Capitán de mercenarios"
 msgid "Shadow-Who-Walks"
 msgstr "Sombra-que-Camina"
 
-#: game/pro_crit.msg:36300 game/scrname.msg:1091
+#: game/pro_crit.msg:36200 game/scrname.msg:1090
+msgctxt "female_npc"
 msgid "Punk"
 msgstr "Vagabundo"
 
-#: game/pro_crit.msg:36200 game/scrname.msg:1090
-msgctxt "female_npc"
+#: game/pro_crit.msg:36300 game/scrname.msg:1091
 msgid "Punk"
 msgstr "Vagabundo"
 
@@ -276566,10 +276667,6 @@ msgctxt "inactive_item"
 msgid "Geiger Counter"
 msgstr "Contador Geiger"
 
-#: game/pro_item.msg:20700
-msgid "Geiger Counter"
-msgstr "Contador Geiger"
-
 #: game/pro_item.msg:5201
 msgid ""
 "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and "
@@ -276589,10 +276686,6 @@ msgstr ""
 
 #: game/pro_item.msg:5400
 msgctxt "inactive_item"
-msgid "Stealth Boy"
-msgstr "Sigilante"
-
-#: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Sigilante"
 
@@ -276652,10 +276745,6 @@ msgstr ""
 
 #: game/pro_item.msg:5900
 msgctxt "inactive_item"
-msgid "Motion Sensor"
-msgstr "Sensor de movimiento"
-
-#: game/pro_item.msg:20800
 msgid "Motion Sensor"
 msgstr "Sensor de movimiento"
 
@@ -276790,10 +276879,6 @@ msgstr ""
 
 #: game/pro_item.msg:7900
 msgctxt "inactive_item"
-msgid "Flare"
-msgstr "Bengala"
-
-#: game/pro_item.msg:20500 game/pro_misc.msg:2400
 msgid "Flare"
 msgstr "Bengala"
 
@@ -277130,6 +277215,10 @@ msgstr ""
 "Una super almádena, elaborada por la Hermandad del Acero, que usa la mejor "
 "tecnología armamentística disponible. Incluye un dispositivo que almacena "
 "energía cinética, para aumentar la pegada. Min FU: 5."
+
+#: game/pro_item.msg:11600
+msgid "Ripper"
+msgstr "Destripador"
 
 #: game/pro_item.msg:11601
 msgid ""
@@ -277605,6 +277694,10 @@ msgstr ""
 msgid "Box"
 msgstr "Caja"
 
+#: game/pro_item.msg:20500 game/pro_misc.msg:2400
+msgid "Flare"
+msgstr "Bengala"
+
 #: game/pro_item.msg:20501
 msgid ""
 "A flare. Creates light for a short period of time. The paper is a little "
@@ -277622,6 +277715,10 @@ msgstr ""
 "una sustancia absorbente llamada kieselguhr. Incluye un temporizador, porque "
 "está haciendo tic-tac."
 
+#: game/pro_item.msg:20700
+msgid "Geiger Counter"
+msgstr "Contador Geiger"
+
 #: game/pro_item.msg:20701
 msgid ""
 "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and "
@@ -277629,6 +277726,10 @@ msgid ""
 msgstr ""
 "Un modelo C-Radz de contador Geiger de Wattz Electronics. Detecta la "
 "presencia y la intensidad de los campos radiactivos. Está encendido."
+
+#: game/pro_item.msg:20800
+msgid "Motion Sensor"
+msgstr "Sensor de movimiento"
 
 #: game/pro_item.msg:20801
 msgid ""
@@ -277648,6 +277749,10 @@ msgstr ""
 "Un trozo de Cordex, una marca militar de explosivo plástico. Altamente "
 "inestable, y muy destructivo. Incluye un temporizador, porque está haciendo "
 "tic-tac."
+
+#: game/pro_item.msg:21000
+msgid "Stealth Boy"
+msgstr "Sigilante"
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -281102,10 +281207,6 @@ msgctxt "inactive_item"
 msgid "Trigger activated dynamite"
 msgstr "Dinamita con detonador"
 
-#: game/pro_item.msg:56800
-msgid "Trigger activated dynamite"
-msgstr "Dinamita con detonador activado"
-
 #: game/pro_item.msg:56301
 msgid ""
 "Unlike normal dynamite which is set by a timer, this dynamite is activated "
@@ -281147,6 +281248,10 @@ msgstr "Un taladro"
 #: game/pro_item.msg:56701
 msgid "An electric powered drill."
 msgstr "Eléctrico, taladro eléctrico."
+
+#: game/pro_item.msg:56800
+msgid "Trigger activated dynamite"
+msgstr "Dinamita con detonador activado"
 
 #: game/pro_item.msg:56801
 msgid ""
@@ -289713,6 +289818,10 @@ msgstr "Sally"
 msgid "Jenny"
 msgstr "Jenny"
 
+#: game/scrname.msg:185 game/scrname.msg:1203
+msgid "Slim"
+msgstr "Slim"
+
 #: game/scrname.msg:187
 msgid "Dunton"
 msgstr "Dunton"
@@ -290044,6 +290153,10 @@ msgstr "Encargada de los aseos"
 msgid "Slaves"
 msgstr "Esclavos"
 
+#: game/scrname.msg:402 game/scrname.msg:1300
+msgid "Scorpion"
+msgstr "Escorpión"
+
 #: game/scrname.msg:410
 msgid "Corvega"
 msgstr "Corvega"
@@ -290095,6 +290208,10 @@ msgstr "Actriz porno"
 #: game/scrname.msg:441
 msgid "Fluffer"
 msgstr "Extra"
+
+#: game/scrname.msg:443
+msgid "Wolf"
+msgstr "Lobo"
 
 #: game/scrname.msg:444 game/scrname.msg:1233 game/scrname.msg:1301
 msgid "Generator"
@@ -292784,6 +292901,10 @@ msgstr "Has subido un nivel."
 msgid "Fast Metabolism"
 msgstr "Metabolismo rápido"
 
+#: game/trait.msg:101
+msgid "Bruiser"
+msgstr "Grandullón"
+
 #: game/trait.msg:102
 msgid "Small Frame"
 msgstr "Canijo"
@@ -294866,98 +294987,66 @@ msgstr ""
 "¿35 dólares? Eso parece un poco excesivo... pero supongo que estoy bastante "
 "desaliñada, así que acepto."
 
-#, fuzzy
-#| msgid "%s was critically hit for %d hit points"
 msgctxt "female"
 msgid "%s was critically hit for %d hit points"
 msgstr "%s es críticamente herida, pierde %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s was critically hit for 1 hit point"
 msgctxt "female"
 msgid "%s was critically hit for 1 hit point"
 msgstr "%s es críticamente herida y pierde 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s was critically hit in %s for %d hit points"
 msgctxt "female"
 msgid "%s was critically hit in %s for %d hit points"
 msgstr "%s es herida críticamente en %s, perdiendo %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s was critically hit in %s for 1 hit point"
 msgctxt "female"
 msgid "%s was critically hit in %s for 1 hit point"
 msgstr "%s es críticamente herida en %s y pierde 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s was hit for %d hit points"
 msgctxt "female"
 msgid "%s was hit for %d hit points"
 msgstr "%s es herida, pierde %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s was hit for 1 hit point"
 msgctxt "female"
 msgid "%s was hit for 1 hit point"
 msgstr "%s es herida y pierde 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s was hit in %s for %d hit points"
 msgctxt "female"
 msgid "%s was hit in %s for %d hit points"
 msgstr "%s es herida en %s, pierde %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s was hit in %s for 1 hit point"
 msgctxt "female"
 msgid "%s was hit in %s for 1 hit point"
 msgstr "%s es herida en %s y pierde 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s were critically hit for %d hit points"
 msgctxt "female"
 msgid "%s were critically hit for %d hit points"
 msgstr "%s es herida críticamente, pierdes %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s were critically hit for 1 hit point"
 msgctxt "female"
 msgid "%s were critically hit for 1 hit point"
 msgstr "%s eres críticamente herida y pierdes 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s were critically hit in %s for %d hit points"
 msgctxt "female"
 msgid "%s were critically hit in %s for %d hit points"
 msgstr "%s es herida críticamente en %s, pierdes %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s were critically hit in %s for 1 hit point"
 msgctxt "female"
 msgid "%s were critically hit in %s for 1 hit point"
 msgstr "%s es herida críticamente en %s perdiendo 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s were hit for %d hit points"
 msgctxt "female"
 msgid "%s were hit for %d hit points"
 msgstr "%s es herida perdiendo %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s were hit for 1 hit point"
 msgctxt "female"
 msgid "%s were hit for 1 hit point"
 msgstr "%s es herida y pierdes 1 punto de salud"
 
-#, fuzzy
-#| msgid "%s were hit in %s for %d hit points"
 msgctxt "female"
 msgid "%s were hit in %s for %d hit points"
 msgstr "%s es herida en %s perdiendo %d puntos de salud"
 
-#, fuzzy
-#| msgid "%s were hit in %s for 1 hit point"
 msgctxt "female"
 msgid "%s were hit in %s for 1 hit point"
 msgstr "%s es herida en %s y pierdes 1 punto de salud"
@@ -296644,10 +296733,14 @@ msgctxt "female"
 msgid "Educated"
 msgstr "Educada"
 
+#, fuzzy
+#| msgid ""
+#| "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
+#| "USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgctxt "female"
 msgid ""
 "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
-"USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
+"USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgstr ""
 "Eeeeeexcelente. Entonces toma esta arma de Java. Úsala. Mata "
 "indiscriminadamente. USA TUS SENTIMIENTOS AGRESIVOS, HIJA MIA! (Te da un "
@@ -301432,14 +301525,10 @@ msgctxt "female"
 msgid "Ooooooh, I'm scared. Thanks for the Day Pass, pal."
 msgstr "Ooooooh, estoy asustada. Gracias por el pase de día, amigo."
 
-#, fuzzy
-#| msgid "Oops! %s was hit instead of %s!"
 msgctxt "female"
 msgid "Oops! %s was hit instead of %s!"
 msgstr "¡Ups! ¡%s es herida en vez de %s!"
 
-#, fuzzy
-#| msgid "Oops! %s were hit instead of %s!"
 msgctxt "female"
 msgid "Oops! %s were hit instead of %s!"
 msgstr "¡Ups! %s es herida en vez de %s!"
@@ -306491,26 +306580,18 @@ msgstr ""
 "[contempla tu tamaño y calibra tu musculatura] Creo que no, amiga. No sería "
 "más que una pérdida de tiempo. Vete a la mierda."
 
-#, fuzzy
-#| msgid "blinded"
 msgctxt "female"
 msgid "blinded"
 msgstr "cegada"
 
-#, fuzzy
-#| msgid "hit"
 msgctxt "female"
 msgid "hit"
 msgstr "es herida"
 
-#, fuzzy
-#| msgid "hit randomly"
 msgctxt "female"
 msgid "hit randomly"
 msgstr "es golpeada al azar"
 
-#, fuzzy
-#| msgid "hit yourself"
 msgctxt "female"
 msgid "hit yourself"
 msgstr "te hieres a ti misma"
@@ -306530,6 +306611,15 @@ msgstr ""
 "pequeño Jonny.\n"
 " Para asegurar su regreso, les hemos asignado una escolta para que regresen "
 "a Modoc ahora mismo."
+
+#~ msgid "New stranger in towm, looks like..."
+#~ msgstr "Parece que hay nuevos forasteros en la ciudad…"
+
+#~ msgid "If I have to talk to you aftewards, that's extra."
+#~ msgstr "Si tengo que hablar contigo al terminar, es un extra."
+
+#~ msgid "Asctorti? Who's that?"
+#~ msgstr "¿Ascorti? ¿Quién es ese?"
 
 #~ msgid "You see a safe set securely into the wall. It is closed."
 #~ msgstr "Ves una caja fuerte asegurada en la pared. Está cerrada."

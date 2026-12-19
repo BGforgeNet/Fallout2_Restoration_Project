@@ -137,7 +137,7 @@
 {311}{}{¿Quieres bailar?}
 {312}{}{Esclavista, nunca habrás amado hasta que no pruebes el amor de Reno.}
 {313}{}{Desde luego, seré una de tus 'compañeros' por unas pocas fichas.}
-{314}{}{Parece que hay nuevos forasteros en la ciudad…}
+{314}{}{Parece que hay una nueva forastera en la ciudad…}
 {315}{}{¿Quieres volar, esclavista?}
 {316}{}{¿Quieres jugar a esclavista y siervo?}
 {317}{}{Buen paquete.}
@@ -318,7 +318,7 @@
 {492}{}{¿Quieres una cita?}
 {493}{}{He oído que hubo problemas en la zona comercial...}
 {494}{}{¿Buscas un poco de compañía?}
-{495}{}{El único deporte que se practica en Nuevo Reno últimamente es el beso francés...}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{¿Quieres bailar?}
 {497}{}{Olvídate de las máquinas tragaperras. Mi premio es MUCHO mejor.}
 {498}{}{No puedo creer la cantidad de strippers que había en la despedida de soltero de Feargus.}
@@ -490,7 +490,7 @@
 {664}{}{¿Quieres una cita?}
 {665}{}{He oído que hubo problemas en la zona comercial...}
 {666}{}{¿Buscas un poco de compañía?}
-{667}{}{El único deporte que se practica en Nuevo Reno últimamente es el beso francés...}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{¿Quieres bailar?}
 {669}{}{Olvídate de las máquinas tragaperras. Mi premio es MUCHO mejor.}
 {670}{}{No puedo creer la cantidad de strippers que había en la despedida de soltero de Feargus.}
@@ -722,7 +722,7 @@
 {892}{}{Oye, nada de pruebas gratuitas.}
 {893}{}{He oído que hubo problemas en la zona comercial...}
 {894}{}{¿Buscas un poco de compañía?}
-{895}{}{El único deporte que se practica en Nuevo Reno últimamente es el beso francés...}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{¿Quieres bailar, esclavista?}
 {897}{}{Esclavista, nunca habrás amado hasta que no pruebes el amor de Reno.}
 {898}{}{No puedo creer la cantidad de strippers que había en la despedida de soltero de Feargus.}
@@ -895,7 +895,7 @@
 {1065}{}{Oye, nada de pruebas gratuitas.}
 {1066}{}{He oído que hubo problemas en la zona comercial...}
 {1067}{}{¿Buscas un poco de compañía?}
-{1068}{}{El único deporte que se practica en Nuevo Reno últimamente es el beso francés...}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{¿Quieres bailar?}
 {1070}{}{Nunca habrás amado hasta que no pruebes el amor de Reno.}
 {1071}{}{¿Mi trabajo? Convierto a los niños en HOMBRES.}
@@ -1068,7 +1068,7 @@
 {1238}{}{Oye, nada de pruebas gratuitas.}
 {1239}{}{He oído que hubo problemas en la zona comercial...}
 {1240}{}{¿Buscas un poco de compañía?}
-{1241}{}{El único deporte que se practica en Nuevo Reno últimamente es el beso francés...}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{¿Quieres bailar?}
 {1243}{}{Nunca habrás amado hasta que no pruebes el amor de Reno.}
 {1244}{}{¿Mi trabajo? Convierto a los niños en HOMBRES.}

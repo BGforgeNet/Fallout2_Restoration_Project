@@ -19,7 +19,7 @@
 {118}{}{Sifflement.}
 {119}{}{Tu fourras fenir afec moi quand f'aurais pluf de plafe.}
 {120}{}{Attends, toutou. Pas bouger.}
-{121}{}{Dégage !}
+{121}{}{[S'en aller en traînant les pieds]}
 {122}{}{Allez, le chien. C'est l'heure de faire des dégâts.}
 {123}{}{Je reviendrai te chercher quand j'aurai plus de place.}
 {124}{}{Reste près de moi. D'accord ?}

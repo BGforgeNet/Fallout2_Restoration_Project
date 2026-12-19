@@ -29,7 +29,7 @@
 {126}{}{Continúas explorando los archivos, pero la única mención que encuentra del Refugio 13, simplemente indica que se encuentra en California, lo que no te ayuda mucho.}
 {130}{}{Añadir información.}
 {131}{}{[No tienes nada que agregar]. Volver.}
-{132}{}{Ingresar información de Botánica.}
+{132}{}{Input Botany information.}
 {133}{}{Ingresar [Bla] información.}
 {140}{}{Leer archivo Ayuda/Acerca.}
 {141}{}{¡Felicitaciones por la exitosa instalación de Winblows 2075! Esta versión es la versión más avanzada de Winblows hasta la fecha.

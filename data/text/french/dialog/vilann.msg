@@ -37,7 +37,8 @@
 {412}{}{Ca n'a pas d'importance. Au revoir.}
 {420}{}{Comment ça s'est passé ?}
 {421}{}{Comment ça s'est passé ? Oh, le marchand. En réalité, j'en ai eu ma claque et je suis parti.}
-{430}{}{De quoi !? Tu réalises que c'était notre seule chance de négocier avec lui ? On va avoir l'air de quoi après ça ? Tu nous as bien baisés.}
+{430}{}{What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.
+ You've doomed us.}
 {431}{}{Ouais, ça arrive, désolé. Salut.}
 {432}{}{Rien à caguer. Salut.}
 {433}{}{Vous ne devriez pas vous inquiéter pour ces putains de marchands... Parce que j'ai prévu de tous vous massacrer.}

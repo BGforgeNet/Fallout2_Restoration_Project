@@ -1249,7 +1249,7 @@
 {65500}{}{Tuyau}
 {65600}{}{Générateur électrique}
 {65601}{}{Un Générateur Wattz ElectroBox. Un équipement de secours standard d'avant guerre.}
-{65700}{}{Le Char}
+{65700}{}{Réservoir}
 {65701}{}{Grand réservoir à eau. Il semble en bon état, ce qui est une bonne chose.}
 {65800}{}{Cabine de police}
 {65801}{}{Cabine de police britannique datant de 1960.}
@@ -2036,10 +2036,10 @@
 {117000}{}{Porte}
 {117100}{}{Tuyaux rouillés}
 {117101}{}{Un ensemble de tuyaux s'enfonçant dans le réacteur.}
-{117200}{}{Le Char}
-{117300}{}{Merchi.}
-{117400}{}{Merchi.}
-{117500}{}{Merchi.}
+{117200}{}{Réservoir}
+{117300}{}{Réservoirs}
+{117400}{}{Réservoirs}
+{117500}{}{Réservoirs}
 {117600}{}{Conduit d'aération}
 {117700}{}{Conduit d'aération}
 {117800}{}{Enseigne de la Harpe}
@@ -2055,7 +2055,7 @@
 {118800}{}{Vapeur}
 {118900}{}{Machine}
 {118901}{}{Une pièce détachée pour la centrale.}
-{119000}{}{Le Char}
+{119000}{}{Réservoir}
 {119100}{}{Feu}
 {119200}{}{Eau}
 {119300}{}{Pancarte de Trapper Town}
@@ -3181,10 +3181,10 @@
 {210301}{}{Cette cave s'ouvre sur un plus large réseau de caves.}
 {210400}{}{Ordinateur de la Porte d'Entrée}
 {210401}{}{Cet ordinateur contrôle la porte de l'Abri. VOus devez entrer un code spécifique pour que ça fonctionne.}
-{210500}{}{Rusting Boat}
-{210501}{}{This boat looks barely seaworthy.}
-{210600}{}{Rusting Boat}
-{210601}{}{This boat looks barely seaworthy.}
+{210500}{}{Bateau rouillé}
+{210501}{}{Ce bateau semble à peine en état de naviguer.}
+{210600}{}{Bateau rouillé}
+{210601}{}{Ce bateau semble à peine en état de naviguer.}
 {210700}{}{Poteau d'amarrage}
 {210701}{}{Une corde relie le poteau d'amarrage au bateau}
 {210800}{}{Poteau d'amarrage}
@@ -3199,8 +3199,8 @@
 {211201}{}{Le sel de l'eau de mer dissout lentement cet escalier de métal.}
 {211300}{}{Tour rouillée de sous-marin}
 {211301}{}{Les ravages du temps et du sel consument lentement cette épave rouillée.}
-{211400}{}{Rusting Boat}
-{211401}{}{This boat looks barely seaworthy.}
+{211400}{}{Bateau rouillé}
+{211401}{}{Ce bateau semble à peine en état de naviguer.}
 {211500}{}{Océan maussade}
 {211600}{}{Epave rouillée}
 {211601}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}
@@ -3222,8 +3222,8 @@
 {212701}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}
 {212800}{}{Epave rouillée}
 {212801}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}
-{212900}{}{Rusting Boat}
-{212901}{}{This boat looks barely seaworthy.}
+{212900}{}{Bateau rouillé}
+{212901}{}{Ce bateau semble à peine en état de naviguer.}
 {213000}{}{Océan maussade}
 {213100}{}{Epave rouillée}
 {213101}{}{La carcasse rouillée du sous-marin est submergée sous les eaux glauques de cet océan.}

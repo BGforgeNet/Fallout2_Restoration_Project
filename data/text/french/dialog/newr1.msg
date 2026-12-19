@@ -42,7 +42,7 @@
 {327}{}{La Cuite}
 {328}{}{L'Epicier}
 {329}{}{Yeux de serpent}
-{330}{}{Le Loup}
+{330}{nickname}{Le Loup}
 {331}{}{Tueur à gages}
 {332}{}{Souriant}
 {333}{}{El diablo}
@@ -82,7 +82,7 @@
 {367}{}{La Chance}
 {368}{}{Le Saint}
 {369}{}{Nombres}
-{370}{}{La Mante}
+{370}{nickname}{La Mante}
 {371}{}{Le Scorpion}
 {372}{}{Gros Lard}
 {373}{}{Sam}
@@ -101,7 +101,7 @@
 {386}{}{Mickey}
 {387}{}{La Dérive}
 {388}{}{Tueur}
-{389}{}{Le Boucher}
+{389}{nickname}{Le Boucher}
 {390}{}{Rouge}
 {391}{}{Rubis}
 {392}{}{X}
@@ -123,13 +123,13 @@
 {414}{}{Le Duc}
 {415}{}{Machoman}
 {416}{}{La Vierge de Fer}
-{417}{}{l'Eventreur}
+{417}{nickname}{l'Eventreur}
 {418}{}{La Walkyrie}
 {419}{}{Le Capitaine Crochet}
 {420}{}{Le Missile}
 {421}{}{Vilaine Fi-fille}
 {422}{}{Mâchoire d'acier}
-{423}{}{Mur de pierre}
+{423}{nickname}{Mur de pierre}
 {424}{}{La Tronçonneuse}
 {425}{}{Hélène Combine}
 {426}{}{Tommy le Canon}
@@ -172,9 +172,9 @@
 {463}{}{Anne Halle}
 {464}{}{La Poisse}
 {465}{made_man_name}{Le Char}
-{466}{}{La Châtaigne}
+{466}{nickname}{La Châtaigne}
 {467}{}{Coquine}
-{468}{}{L'Alligator}
+{468}{nickname}{L'Alligator}
 {469}{}{L'Ecchymose}
 {470}{}{Cheetah}
 {471}{}{Verdict}
@@ -292,7 +292,7 @@
 {702}{}{"Acier" Mark Torrance}
 {703}{}{Xandre « La Chose Certaine » Holyland}
 {704}{}{Araignée}
-{705}{}{Svelte}
+{705}{nickname}{Svelte}
 {706}{}{Jacques Ledoux}
 {707}{}{Il Roche}
 {708}{}{Tito}

@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{Az hallottam, }
 {254}{}{Óhistenem! }
-{255}{}{Üss meg! Üss meg! El akarom mesélni a kölykeimnek, hogy megütöttél!}
+{255}{male_speaker}{Üss meg! Üss meg! El akarom mesélni a kölykeimnek, hogy megütöttél!}
 {256}{}{Te vagy a legjobb, }
 {257}{}{Öldd meg, }
 {258}{}{Te vagy a legjobb, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{Otthon egy üvegben őrzök az izzadságodból!}
 {352}{}{Óhistenem! }
-{353}{}{Üss meg! Üss meg! El akarom mesélni a kölykeimnek, hogy megütöttél!}
+{353}{male_speaker}{Üss meg! Üss meg! El akarom mesélni a kölykeimnek, hogy megütöttél!}
 {354}{}{Te vagy a legjobb, }
 {355}{}{Te vagy a legjobb, }
 {356}{}{Menj és mutasd meg nekik, }

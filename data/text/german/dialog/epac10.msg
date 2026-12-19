@@ -96,7 +96,7 @@ Du bist auf die allein gestellt, "Kumpel". Aber keine Sorge, ich bin sciher, du 
  heraus. Ich kann dir nicht mal annähernd die grauenvollen Dinge beschreiben, denen sie mich aussetzten. [Er ist den
  Tränen nahe, während er sich zurückerinnert. Er seufzt tief und wischt sich die Tränen aus dem Gesicht.] Wie auch immer,
  dank dir Kumpel, endlich bin ich von diesem Alptraum befreit.}
-{331}{}{Ähm. Gut. Schön dass ich dir helfen konnte... denke ich.}
+{331}{male_pc}{Ähm. Gut. Schön dass ich dir helfen konnte... denke ich.}
 {332}{}{Also wenn man es genau nimmt, haben deine Alpträume gerade erst begonnen, Arschloch. Ich glaub dir nämlich
  kein einziges Wort davon.}
 {340}{}{Wie steht's, Freund? Können wir uns zusammenschließen? Du wirst dir nicht nur cooler vorkommen, wenn du
@@ -267,9 +267,8 @@ Du bist auf die allein gestellt, "Kumpel". Aber keine Sorge, ich bin sciher, du 
  eingepflanzt um zu sehen wie dies die Persönlichkeit einer normalen Person beeinflusst. Im großen und ganzen ist das alles
  was ich weiß.}
 {581}{}{Ich verstehe. Und welchen Effekt hatte es auf *Dich*?}
-{582}{}{Ich weiß nicht genau, es ist wie aus einem Alptraum, oder? Schau mal Schätzchen, Ich war eingefroren für, was
- weiß ich wie lange und ich bin sicher nicht in der Stimmung für so eine scheiß Befragung. Ich hab deine Fragen
- beantwortet, jetzt würde ich gern wissen, was zum Teufel geschah, während ich auf Eis lag. Ich meine, der ganze Ort ist zur Hölle gegangen und du siehst aus, als kämst du gerade aus einer verdammten Science-Fiction Abenteuergeschichte.}
+{582}{}{I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.
+ I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
 {600}{}{Als du die Kryokammer erreichst, siehst du einen attraktiven Mann. Er ist nackt und liegt ausgestreckt auf dem
  Gang. Er zieht seine Knie an und presst sie sich gegen die Brust. Dann sitzt er eine Weile so da, starrt verblüfft über seinen
  Körper und fängt an zu zittern, wobei seine Zähne klappern. Schließlich scheint er sich langsam zu entspannen.]}

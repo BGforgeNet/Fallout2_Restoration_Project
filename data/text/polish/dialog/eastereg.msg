@@ -119,7 +119,7 @@ Dobry bug to martwy bug.}
 {1042}{}{Nie interesuje mnie to. Cześć.}
 {1045}{}{A więc ruszaj siać zniszczenie, moje dziecko.}
 {1046}{}{Przepadnij!}
-{1050}{}{Wyśmienicie. Przyjmij więc tę broń Javy. Użyj jej. Zabijaj bez wyjątków. UŻYWAJ SWOICH AGRESYWNYCH UCZUĆ, CHŁOPCZE! (Podaje ci czerwony miecz świetlny.)}
+{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
 {1051}{}{Czyli... mam dalej robić, to co do tej pory. Żaden problem. Cześć!}
 {1052}{}{Nie zawiodę cię, mój mistrzu.}
 {1053}{}{Zabić wszystko? Masz na myśli... nawet dzieci?}

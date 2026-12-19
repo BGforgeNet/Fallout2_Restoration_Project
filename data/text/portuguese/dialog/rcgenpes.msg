@@ -24,12 +24,12 @@
 {123}{}{Você vê um homem com uma bebida gelada na mão.}
 {124}{}{Você vê um homem pedindo uma cerveja.}
 {125}{}{Essa cara já bebeu demais.}
-{126}{}{Você vê um bêbado.}
+{126}{male_npc}{Você vê um bêbado.}
 {127}{}{Esse cavalheiro parece estar muito feliz.}
 {128}{}{Você vê uma mulher com uma bebida na mão.}
 {129}{}{Você vê uma mulher pedindo uma cerveja.}
 {130}{}{Essa mulher já bebeu demais.}
-{131}{}{Você vê um bêbado.}
+{131}{}{Você vê uma bêbada.}
 {132}{}{Essa mulher parece estar intoxicada.}
 {133}{}{Olá, chapa.}
 {134}{}{Olá.}

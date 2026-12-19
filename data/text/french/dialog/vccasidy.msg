@@ -4,7 +4,7 @@
 {103}{Cas0103}{Ouais. T'es pas du coin, toi, on se serait vu sinon. Moi, c'est Cassidy. Je suis le patron. Que puis-je faire pour toi ?}
 {104}{Cas0104}{Tiens, ce serait pas la créature mystérieuse ? Que puis-je pour toi ?}
 {105}{}{Ben, hein ??}
-{106}{}{Dégage !}
+{106}{}{[S'en aller en traînant les pieds]}
 {107}{}{Je recherche l'Abri.}
 {108}{}{T'as déjà cherché à te tirer d'ici ?}
 {109}{}{Qu'avez-vous à la pression ?}

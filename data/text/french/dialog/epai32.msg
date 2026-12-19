@@ -23,10 +23,11 @@
  Le reste des informations semble être composé de divers diagrammes, graphiques, et images de sections apparentées à la flore.}
 {231}{}{Télécharger l'information sur un holodisque}
 {232}{}{[Retour]}
-{240}{}{Ce complexe a été le lieu de diverses expériences sur différentes formes de vie animale et végétale. Des tests approfondis ont été faits sur une forme de vie végétale appelée plante à spores et quelques créatures animales connues sous le nom de Centaures, Flotteurs et radscorpions.}
+{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
+ done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
 {241}{}{Lire "Expérimentation sur la flore"}
 {242}{}{Lire "Les plantes à spores"}
-{243}{}{Lire "Les Centaures et Flotteurs"}
+{243}{}{Read about Centaurs and Floaters.}
 {244}{}{Lire "Les Radscorpions"}
 {250}{}{Diverses expériences ont été entreprises pour faire pousser de nouvelles plantes. Plusieurs de ces tentatives ont réussi et on peut observer les résultats de ces cultures, dans un état stable, à l'arboretum. Les réservoirs de stockage indiquent actuellement que des échantillons de graines sont encore disponibles pour d'avantages d'essais.}
 {251}{}{Une plante à spore est une forme mutée de l'Amanite-tue-mouche. Des tests additionnels ont montré que la plante est vraiment agressive et possède deux types d'attaques. L'une d'elles est l'expectoration de spores sur ses ennemis. L'autre est la morsure avec sa *bouche* épineuse. Une grande précaution est suggérée en manipulant et en travaillant avec ces formes de vie.}

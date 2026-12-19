@@ -1,4 +1,4 @@
-{100}{}{Você vê um posseiro.}
+{100}{female_npc}{Você vê uma posseira.}
 {101}{}{Você vê Roberta, um posseiro.}
 {102}{}{Você vê uma mulher de meia idade vestindo roupas usadas.}
 {103}{}{Oh, meu. Me desculpe, mas eu não tenho nada a dizer para você. Por favor, vá embora.}

@@ -65,7 +65,8 @@
 {335}{}{Ha! Ich will dich einfach nur von hinten sehen, Punkt. Geh jetzt, sonst rufe ich die Wachen.}
 {336}{}{Also gut.}
 {337}{}{Ich geh ja schon...::murmelnd::...du kahlköpfige Zicke.}
-{345}{}{Hmmmm. Na gut. Dann erklär ich dir mal kurz, was wir hier machen: Wir testen Wirkungsweise und Stärke eines Methamphetamins namens Jet.}
+{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
+ called Jet.}
 {346}{}{Verstehe. Und wie kommt ihr mit der Forschung vorwärts?}
 {347}{}{Ja, das verstehe ich glaube ich. Ich seh mir den restlichen Testbereich selber an.}
 {355}{}{Nicht so gut. Unser Zeitplan ist sehr knapp und wir müssen den Herstellungsprozess für Jet bald neu aufbereiten.}
@@ -96,7 +97,7 @@
 {436}{}{Würde es dir denn passen, wenn ich nach der Arbeit vorbeikäme? Ganz ohne Verpflichtungen, nur zusammen essen gehen und sich unterhalten. Du siehst aus, als könntest du eine kleine Arbeitsunterbrechung gut vertragen. Du stehst hier bestimmt ganz schön unter Druck.}
 {437}{}{Na gut, aber fragen musste ich einfach. Trotzdem danke.}
 {445}{}{Oh, nicht BESONDERS beschäftigt... hehe... eigentlich ist aber doch ganz gut zu tun. Also, das meiste ist routinemäßiges Testen von Jet und ab und zu gibt dabei auch mal ein Sklave den Löffel ab...}
-{446}{}{Stellst du nicht manchmal deine eigene Menschlichkeit in Frage, wenn du versklavten Menschen absichtlich Methamphetamine zu Testzwecken injizierst?}
+{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
 {447}{}{Mann, das klingt ja gefährlich. Wirst du auch manchmal verletzt? Kommt es oft zu Todesfällen unter den Patienten?}
 {448}{}{Testen von Jet? Echt? Und wie läuft's so?}
 {449}{}{Klingt ja interessant, aber ich muss leider gehen... äh, ich komme aber wieder.}

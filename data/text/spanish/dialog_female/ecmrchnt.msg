@@ -1,5 +1,5 @@
 {100}{}{Ves a una persona muy viajada.}
-{101}{}{Ves a una comerciante.}
+{101}{}{Ves a un comerciante.}
 {102}{}{Caray, pocas veces veo gente por aquí fuera.}
 {103}{}{¡Eh! ¡Espera! Tengo cosas que podrían ayudarte!}
 {104}{}{¡Eh! ¿Tienes algo con lo que comerciar por esto?}

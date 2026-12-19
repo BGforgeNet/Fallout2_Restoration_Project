@@ -62,7 +62,7 @@
 {1016}{}{Oh là là, j'allais oublier le J.E.K. Peut-être qu'il y en aurait un dans les parages...}
 {1017}{}{Avec ton code J.E.K, la porte explose.}
 {1018}{}{Tu a éliminé la bande de Gâchette Morton.}
-{1019}{}{Tu as désactivé le champ de force.}
+{1019}{}{Tu désactives les plaques électrifiées.}
 {1020}{}{Tu as mis fin à la baston au bar.}
 {1021}{}{Tu as désactivé le terminal du robot de réparation.}
 {1050}{}{Tu broies la toxine de radscorpion en antidote.}

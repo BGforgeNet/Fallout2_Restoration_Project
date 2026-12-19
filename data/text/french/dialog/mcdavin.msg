@@ -57,7 +57,7 @@
 {1009}{}{Merci, ça commençait à taquiner. Et maintenant, mon amour ?}
 {1010}{}{Avant, j'allais dépecer les Brahmines à l'abattoir, alors je me débrouille au couteau. Et une fois, mon père m'a fait battre à mort une Brahmine avec une barre de fer. Je crois que je peux utiliser une massue s'il le faut. Euuh, ah ouais, mon père m'a emmené tirer au fusil une fois, mais j'ai eu tellement peur que j'ai failli lui tirer dessus.}
 {1020}{}{J'ai besoin d'un peu d'espace, Davin.}
-{1100}{}{Je suis totalement guérie, prête à partir.}
+{1100}{male_speaker}{Je suis totalement guéri, prêt à partir.}
 {1200}{}{Il me reste à peine quelques égratignures. Ne t'en fais pas, mon canard.}
 {1300}{}{Eh bien, je suis pratiquement guéri, mais j'aimerais bien recevoir encore quelques soins à l'occasion.}
 {1400}{}{Je me suis soignée autant que j'ai pu, mais je suis encore pas mal esquintée.}

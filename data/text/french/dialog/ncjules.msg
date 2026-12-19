@@ -223,7 +223,8 @@
 {910}{}{Ha ! John Bishop ? Rien à dire, ou presque. Bishop est dur, futé, et il veut TOUT.}
 {911}{}{Dans ce cas, il faudra qu'il me batte. Où a-t-il sa base, cet imbécile ?}
 {912}{}{Où a-t-il sa base ?}
-{925}{}{Au Shark Club, sur la 2ème Rue. Il est entouré de gardes. Ne va pas lui rendre visite sans une bonne raison. [Il a un sourire mauvais.] Et ne ramène pas ta fraise auprès de sa femme. Ni de sa fille.}
+{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
+ business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
 {926}{}{Ma fraise ?}
 {927}{}{Aucune crainte à avoir.}
 {935}{}{Tu m'as compris, frère. Tiens-toi à l'écart de ces deux-là, à moins que tu veuilles te retrouver sur la liste noire de Bishop.}

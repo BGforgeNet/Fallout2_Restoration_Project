@@ -39,7 +39,7 @@
  il che non ti aiuta molto.}
 {130}{}{Aggiungi informazioni.}
 {131}{}{[Non hai nulla da aggiungere.] Indietro.}
-{132}{}{Inserisci informazioni di Botanica.}
+{132}{}{Input Botany information.}
 {133}{}{Inserisci informazioni [Blah].}
 {140}{}{Leggi il file Guida/Informazioni.}
 {141}{}{Congratulazioni per aver installato con successo Winblows 2075! Questa versione e' la piu' avanzata di Winblows fino ad oggi.

@@ -68,8 +68,8 @@
 {335}{}{¡Ja! Creo que voy a ver cómo te vas, y punto. Márchate antes de que llame a los guardias.}
 {336}{}{De acuerdo.}
 {337}{}{Me marcho… ::murmuras::… zorra calva.}
-{345}{}{Hmmmm. Muy bien entonces. Déjame que te ponga al día con lo que hacemos aquí: probamos los efectos y la potencia de una metanfetamina
- llamada Jet.}
+{345}{}{Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine
+ called Jet.}
 {346}{}{Ya veo. Y ¿cómo va la investigación?}
 {347}{}{Creo que me hago una idea. Examinaré el resto de la zona de pruebas por mí mismo.}
 {355}{}{No muy bien. Nuestro calendario es apretado, y necesitamos depurar el proceso de fabricación del Jet cuanto antes.}
@@ -104,7 +104,7 @@
  de conversación. Pareces alguien que necesite tomarse un pequeño respiro de su trabajo. Las cosas por aquí deben mantenerte muy ocupada.}
 {437}{}{Bueno, tenía que preguntarlo. Gracias de todas formas.}
 {445}{}{Oh, no TAN ocupada… je… bien, no, bastante ocupada. Quiero decir, en su mayor parte son pruebas rutinarias de la droga, y ocasionalmente tenemos a un esclavo llevado al extremo…}
-{446}{}{¿Inyectar a propósito metanfetaminas experimentales en esclavos humanos no te hace cuestionar tu humanidad básica?}
+{446}{}{Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?}
 {447}{}{Vaya. Eso suena peligroso. ¿Alguna ves te has hecho daño? ¿Hay muchas muertes de pacientes?}
 {448}{}{¿Pruebas de drogas? ¿En serio? ¿Cómo van las cosas?}
 {449}{}{Suena interesante, pero tengo que irme… eh, pero volveré.}

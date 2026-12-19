@@ -9,7 +9,7 @@
 {205}{}{Va te faire foutre, petit con.}
 {206}{}{Va te faire foutre, salope.}
 {207}{}{Moi pas aimer foutre, pas bon.}
-{208}{}{Dégage !}
+{208}{}{[S'en aller en traînant les pieds]}
 {209}{}{Si c'est ce que tu veux de gravé sur ta pierre tombale, alors...}
 {210}{}{Tu aurais pu mieux choisir tes derniers mots.}
 {211}{}{Sauve-toi.}

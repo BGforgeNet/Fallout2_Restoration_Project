@@ -223,7 +223,8 @@
 {910}{}{Ha! John Bishop? Není o čem mluvit: Bishop je mazanej, tvrdej a chce mít VŠECHNO.}
 {911}{}{No, tak to si to bude muset nejdřív vyřídit se mnou. Kde má ten kokot území?}
 {912}{}{Kde je jeho území?}
-{925}{}{Většinou je v klubu Shark na Druhý ulici. Je kolem něj spousta stráží, takže na návštěvu zapomeň, pokud s ním nemáš OPRAVDOVEJ byznys. (Šibalsky se usměje.) A drž se dál od jeho ženy. A jeho DCERY.}
+{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
+ business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
 {926}{}{Eh, byznys?}
 {927}{}{Nemusíš se bát.}
 {935}{}{Však víš, co tím myslím, brácho. Drž se dál od těch dvou, jestli se nechceš dostat na Bishopův seznam.}

@@ -206,10 +206,10 @@ Aviso! Subindo para CIN, o servidor central de Pequim não está disponível. Re
  do complexo de satcom do Dragão Oriental. O presidente Xin ordena intervenção militar contra a população. Seguindo
  vítimas insurgentes significativas, a província é restaurada ao controle chinês e os insurgentes restantes são reassentados.}
 {346}{}{::voltar::}
-{350}{}{De: Da Divisão de Bioquímica de Guerra
-                          Surto de epidemia na União Soviética ameaça protetorados do norte da RPC. BioChem
- WD aconselha quarentena e isolamento de territórios em perigo. Possível local de reassentamento para insurgentes, terroristas
- e indesejáveis e área de colheita para novas variedades de armas biológicas. Plano submetido à Parte para aprovação.}
+{350}{}{From: Biochemical Warfare Division
+                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
+ WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
+ and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
 {351}{}{::voltar::}
 {360}{}{De: Comandante da Frente do Alasca, General Jingwei
                 Cepa #23-110 implantada contra as tropas americanas, desmoralizando e enfraquecendo suas operações de

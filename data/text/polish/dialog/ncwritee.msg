@@ -35,7 +35,7 @@
 {241}{}{Straszny gorąc, nie,}
 {242}{}{Sie ma, }
 {245}{}{To ktoś z rodziny }
-{250}{}{To ktoś z rodziny }
+{250}{female_pc}{Ona jest z rodziny }
 {255}{}{To ktoś z rodziny }
 {260}{}{Spadaj stąd, zanim cię podziurawimy!}
 {261}{}{Spadaj stąd! Ludzie z twojej rodziny nie są tu mile widziani!}

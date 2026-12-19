@@ -59,7 +59,7 @@
 {313}{}{Questa volta non puoi scapparci!}
 {314}{}{Proteggiamo il Prescelto dalle idiozie dello Spammer!}
 {315}{}{Prescelto! Unisciti a noi!}
-{316}{}{UNWASHED VENDETTA!}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{Non sarai mai un "Unwashed", stupido moccioso!}
 {318}{}{Non hai scampo!}
 {319}{}{Non abbiamo ancora finito!}

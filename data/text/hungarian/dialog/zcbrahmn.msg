@@ -1,5 +1,7 @@
 {100}{}{Háziasított brahmin.}
-{101}{}{A tehenek ki voltak téve a sugárzás káros hatásainak, ezért egyel több fejük nőtt. Így lett a tehenekből brahmin.}
+{101}{}{The reason for brahmin having two heads is due to
+ early exposure of radiation to what used to be called a
+ cow.}
 {102}{}{Semmi különöset nem veszel észre a brahminon.}
 {103}{}{A brahminokkal nem sok mindenről lehet társalogni.}
 {104}{}{Nincs jobb dolgod, mint itt álldogálni és egy kétfejű tehénhez beszélni?}

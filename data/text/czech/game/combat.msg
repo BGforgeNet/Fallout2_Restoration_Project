@@ -7,29 +7,29 @@
 {106}{}{Nemůžeš používat obouruční zbraň se zmrzačenou rukou.}
 {107}{}{Pro správné použití této zbraně nemáš dost síly.}
 {108}{}{ a }
-{200}{}{byla knokautována}
-{201}{}{byla sražena k zemi}
+{200}{male_pc}{byl jsi knokautován}
+{201}{male_pc}{byl jsi sražen k zemi}
 {202}{}{tvá levá noha byla zmrzačena}
 {203}{}{tvá pravá noha byla zmrzačena}
 {204}{}{tvá levá ruka byla zmrzačena}
 {205}{}{tvá pravá ruka byla zmrzačena}
-{206}{}{byla oslepena}
-{207}{}{byla jsi zabita}
-{208}{}{byla zasažena}
+{206}{male_pc}{byl jsi oslepen}
+{207}{}{byl jsi zabit}
+{208}{male_pc}{byl jsi zasažen}
 {209}{}{kriticky}
-{210}{}{v palbě}
+{210}{male_pc}{v palbě}
 {211}{}{rána prošla tvou zbrojí}
 {212}{}{zbraň ti vybuchla v rukou}
 {213}{}{tvá zbraň byla zničena}
 {214}{}{zbraň ti upadla na zem}
 {215}{}{další tah se bude vzpamatovávat.}
-{216}{}{zasáhla jsi sama sebe}
+{216}{}{zasáhl jsi sám sebe}
 {217}{}{se ztrátou zbývající munice}
-{218}{}{vystřelila naprázdno}
-{219}{}{zranila jsi sama sebe}
-{220}{}{náhodně zasáhla}
-{221}{}{jedna z jejích končetin byla zmrzačena}
-{222}{}{byla zasypána střepinami}
+{218}{male_pc}{vystřelil jsi naprázdno}
+{219}{}{zranil jsi sám sebe}
+{220}{male_pc}{náhodně jsi zasáhl}
+{221}{male_pc}{jedna z tvých končetin byla zmrzačena}
+{222}{male_pc}{byl jsi zasypán střepinami}
 {250}{female_pc}{vyřazena}
 {251}{female_pc}{byla sražena k zemi}
 {252}{female_pc}{tvá levá noha byla zmrzačena}
@@ -40,7 +40,7 @@
 {257}{female_pc}{byla zabita}
 {258}{female_pc}{byla zasažena}
 {259}{}{kriticky}
-{260}{}{v palbě}
+{260}{female_pc}{v palbě}
 {261}{female_pc}{rána prošla tvou zbrojí}
 {262}{female_pc}{zbraň ti vybuchla v rukou}
 {263}{female_pc}{tvá zbraň byla zničena}
@@ -48,20 +48,20 @@
 {265}{female_pc}{přišla jsi o svůj další tah}
 {266}{female_pc}{zasáhla jsi sama sebe}
 {267}{female_pc}{ztratila jsi zbývající munici}
-{268}{female_pc}{vystřelila naprázdno}
+{268}{female_pc}{vystřelila jsi naprázdno}
 {269}{female_pc}{zranila jsi sama sebe}
 {270}{female_pc}{zasáhla náhodně}
-{271}{female_pc}{jedna z jejích končetin byla zmrzačena}
+{271}{female_pc}{jedna z tvých končetin byla zmrzačena}
 {272}{female_pc}{byla zasypána střepinami}
-{300}{}{byla knokautována}
-{301}{}{byla sražena k zemi}
+{300}{}{byl knokautován}
+{301}{}{byl sražen k zemi}
 {302}{}{jeho levá noha byla zmrzačena}
 {303}{}{jeho pravá noha byla zmrzačena}
 {304}{}{jeho levá ruka byla zmrzačena}
 {305}{}{jeho pravá ruka byla zmrzačena}
-{306}{}{byla oslepena}
+{306}{}{byl oslepen}
 {307}{}{byl zabit}
-{308}{}{byla zasažena}
+{308}{}{byl zasažen}
 {309}{}{kriticky}
 {310}{}{v palbě}
 {311}{}{rána prošla zbrojí}
@@ -71,11 +71,11 @@
 {315}{}{ztratil svůj další tah}
 {316}{}{zasáhl sám sebe}
 {317}{}{ztratil zbytek munice}
-{318}{}{vystřelila naprázdno}
+{318}{}{vystřelil naprázdno}
 {319}{}{zranil sám sebe}
-{320}{}{náhodně zasáhla}
-{321}{}{jedna z jejích končetin byla zmrzačena}
-{322}{}{byla zasypána střepinami}
+{320}{}{náhodně zasáhl}
+{321}{}{jedna z jeho končetin byla zmrzačena}
+{322}{}{byl zasypán střepinami}
 {400}{female_npc}{byla knokautována}
 {401}{female_npc}{byla sražena k zemi}
 {402}{}{její levá noha byla zmrzačena}
@@ -86,7 +86,7 @@
 {407}{female_npc}{byla zabita}
 {408}{female_npc}{byla zasažena}
 {409}{}{kriticky}
-{410}{}{v palbě}
+{410}{female_npc}{v palbě}
 {411}{}{rána prošla její zbrojí}
 {412}{}{její zbraň explodovala}
 {413}{}{její zbraň byla zničena}
@@ -100,48 +100,48 @@
 {421}{female_npc}{jedna z jejích končetin byla zmrzačena}
 {422}{female_npc}{byla zasypána střepinami}
 {506}{}{Ty}
-{509}{}{Jejda! %s byl zasažen namísto cíle %s!}
-{511}{}{%s byl kriticky zasažen %s a ztratil %d bodů zdraví}
+{509}{}{Jejda! %s jsi byl zasažen namísto cíle %s!}
+{511}{}{%s jsi byl kriticky zasažen %s a ztratil %d bodů zdraví}
 {512}{}{Zásah do: %s. Zasaženo: %s. Ztráta %d bodů zdraví}
 {513}{}{Cíl %s byl zasažen a ztratil %d bodů zdraví}
-{514}{}{%s: nešikovně míjí}
-{515}{}{%s míjí}
-{520}{}{%s byl kriticky zasažen a ztratil %d hit bodů}
-{521}{}{%s byla kriticky zasažena %s a ztratila 1 bod zdraví}
-{522}{}{%s byl zasažen %s a ztratila 1 bod zdraví}
-{523}{}{%s byl zasažen a ztratil 1 bod zdraví}
-{524}{}{%s byl kriticky zasažen a ztratil 1 bod zdraví}
-{525}{}{%s byl kriticky zasažen %s, ale útok nezpůsobil žádná zranění}
-{526}{}{% byl zasažen %s, ale útok nezpůsobil žádná zranění}
-{527}{}{%s byl zasažen, ale útok nezpůsobil žádná zranění}
-{528}{}{%s byl kriticky zasažen, ale útok nezpůsobil žádná zranění}
-{533}{}{%s nešikovně míjí a navíc se zraněním za1 hit bod}
-{534}{}{%s nešikovně míjí a navíc se zraněním za %d hit bodů}
+{514}{male_pc}{%s jsi kriticky minul}
+{515}{male_pc}{%s jsi minul}
+{520}{}{%s jsi byl kriticky zasažen a ztratil %d hit bodů}
+{521}{}{%s jsi byl kriticky zasažen %s a ztratil 1 bod zdraví}
+{522}{}{%s jsi byl zasažen %s a ztratil 1 bod zdraví}
+{523}{}{%s jsi byl zasažen a ztratil 1 bod zdraví}
+{524}{}{%s jsi byl kriticky zasažen a ztratil 1 bod zdraví}
+{525}{}{%s jsi byl kriticky zasažen %s, ale útok nezpůsobil žádná zranění}
+{526}{}{%s jsi byl zasažen %s, ale útok nezpůsobil žádná zranění}
+{527}{}{%s jsi byl zasažen, ale útok nezpůsobil žádná zranění}
+{528}{}{%s jsi byl kriticky zasažen, ale útok nezpůsobil žádná zranění}
+{533}{male_pc}{%s jsi kriticky minul a ztratil 1 bod zdraví}
+{534}{male_pc}{%s jsi kriticky minul a ztratil %d bodů zdraví}
 {556}{}{Ty}
-{559}{female_pc}{Jejda! %s byla zasažena namísto %s!}
-{561}{female_pc}{%s byla kriticky zasažena do %s a ztratila %d bodů zdraví}
-{562}{female_pc}{%s byla zasažena do %s , ztratila %d bodů zdraví}
-{563}{female_pc}{%s byla zasažena a ztratila %d bodů zdraví}
-{564}{female_pc}{%s kriticky minula}
-{565}{female_pc}{%s minula}
-{570}{female_pc}{%s byla kriticky zasažena a ztratila %d bodů}
-{571}{female_pc}{%s byla kriticky zasažena do %s a ztratila 1 bod zdraví}
-{572}{female_pc}{%s byal zasažena do %s a ztratila 1 bod zdraví}
-{573}{female_pc}{%s byla zasažena a ztratil 1 bod zdraví}
-{574}{female_pc}{%s byla kriticky zasažena a ztratila 1 bod zdraví}
-{575}{female_pc}{%s byla kriticky zasažena %s, ale útok nezpůsobil žádná zranění}
-{576}{female_pc}{%s byla zasažena do %s, ale útok nezpůsobil žádná zranění}
-{577}{female_pc}{%s byla zasažena, ale útok nezpůsobil žádná zranění}
-{578}{female_pc}{%s byla kriticky zasažena, ale útok nezpůsobil žádná zranění}
-{583}{female_pc}{%s kriticky minula a ztratila 1 bod zdraví}
-{584}{female_pc}{%s kriticky minula a ztratila %d bodů zdraví}
+{559}{female_pc}{Jejda! %s jsi byla zasažena namísto %s!}
+{561}{female_pc}{%s jsi byla kriticky zasažena %s a ztratila %d bodů zdraví}
+{562}{female_pc}{%s jsi byla zasažena %s, ztratila %d bodů zdraví}
+{563}{female_pc}{%s jsi byla zasažena a ztratila %d bodů zdraví}
+{564}{female_pc}{%s jsi kriticky minula}
+{565}{female_pc}{%s jsi minula}
+{570}{female_pc}{%s jsi byla kriticky zasažena a ztratila %d bodů}
+{571}{female_pc}{%s jsi byla kriticky zasažena %s a ztratila 1 bod zdraví}
+{572}{female_pc}{%s jsi byla zasažena %s a ztratila 1 bod zdraví}
+{573}{female_pc}{%s jsi byla zasažena a ztratila 1 bod zdraví}
+{574}{female_pc}{%s jsi byla kriticky zasažena a ztratila 1 bod zdraví}
+{575}{female_pc}{%s jsi byla kriticky zasažena %s, ale útok nezpůsobil žádná zranění}
+{576}{female_pc}{%s jsi byla zasažena %s, ale útok nezpůsobil žádná zranění}
+{577}{female_pc}{%s jsi byla zasažena, ale útok nezpůsobil žádná zranění}
+{578}{female_pc}{%s jsi byla kriticky zasažena, ale útok nezpůsobil žádná zranění}
+{583}{female_pc}{%s jsi kriticky minula a ztratila 1 bod zdraví}
+{584}{female_pc}{%s jsi kriticky minula a ztratila %d bodů zdraví}
 {608}{}{Jejda! %s byl zasažen místo tebe!}
 {609}{}{Jejda! Mířeno do: %s. Zasaženo: %s!}
 {611}{}{Kritický zásah do: %s. Trefeno: %s. Ztráta %d hit bodů}
 {612}{}{Zásah do: %s. Trefeno: %s. Ztráta %d hit bodů}
 {613}{}{Zásah do: %s se ztrátou %d hit bodů}
-{614}{}{%s: nešikovně míjí}
-{615}{}{%s míjí}
+{614}{}{%s kriticky minul}
+{615}{}{%s minul}
 {620}{}{Kritický zásah do: %s se ztrátou %d hit bodů}
 {621}{}{Kritický zásah do: %s se ztrátou 1 hit bodu. Místo zásahu: %s}
 {622}{}{Zásah do: %s se ztrátou 1 hit bodu. Místo zásahu: %s}
@@ -151,8 +151,8 @@
 {626}{}{Zásah do: %s. Útok nezpůsobil žádné zranění. Místo zásahu %s}
 {627}{}{Zásah do: %s. Útok nezpůsobil žádné zranění}
 {628}{}{Kritický zásah do: %s. Útok nezpůsobil žádné zranění.}
-{633}{}{%s nešikovně míjí a navíc se zraněním za1 hit bod}
-{634}{}{%s nešikovně míjí a navíc se zraněním za %d hit bodů}
+{633}{}{%s kriticky minul a ztratil 1 bod zdraví}
+{634}{}{%s kriticky minul a ztratil %d bodů zdraví}
 {708}{female_npc}{Jejda! %s byla zasažena místo tebe!}
 {709}{female_npc}{Jejda! %s byla zasažena místo %s!}
 {711}{female_npc}{%s byla kriticky zasažena do %s a ztratila %d bodů zdraví}
@@ -220,8 +220,8 @@
 {1191}{}{do levý tlapy}
 {1192}{}{do pravý tlapy}
 {1193}{}{trup}
-{1194}{}{do pravý nohy}
-{1195}{}{do levý nohy}
+{1194}{hind_leg}{do pravé zadní tlapy}
+{1195}{hind_leg}{do levé zadní tlapy}
 {1196}{}{do očí}
 {1197}{}{mezi nohy}
 {1198}{}{uncalled}
@@ -256,8 +256,8 @@
 {1241}{}{do levý tlapy}
 {1242}{}{do pravý tlapy}
 {1243}{}{trup}
-{1244}{}{do pravý nohy}
-{1245}{}{do levý nohy}
+{1244}{hind_leg}{do pravé zadní tlapy}
+{1245}{hind_leg}{do levé zadní tlapy}
 {1246}{}{do očí}
 {1247}{}{mezi nohy}
 {1248}{}{uncalled}
@@ -265,8 +265,8 @@
 {1251}{}{do levý ruky}
 {1252}{}{do pravý ruky}
 {1253}{}{trup}
-{1254}{}{do pravý nohy}
-{1255}{}{do levý nohy}
+{1254}{creature_leg}{do pravý nohy}
+{1255}{creature_leg}{do levý nohy}
 {1256}{}{do očí}
 {1257}{}{mezi nohy}
 {1258}{}{uncalled}
@@ -346,8 +346,8 @@
 {1551}{}{do levý tlapy}
 {1552}{}{do pravý tlapy}
 {1553}{}{trup}
-{1554}{}{do pravý nohy}
-{1555}{}{do levý nohy}
+{1554}{hind_leg}{do pravé zadní tlapy}
+{1555}{hind_leg}{do levé zadní tlapy}
 {1556}{}{do očí}
 {1557}{}{mezi nohy}
 {1558}{}{uncalled}
@@ -736,7 +736,7 @@
 {6402}{}{. Rána mu přelomila stonek}
 {6403}{}{. Útok mu poškodil několik kořenů}
 {6404}{}{. Rána rozprášila pyl do okolí}
-{6405}{}{. Rána ho téměř odhodila dozadu}
+{6405}{spore_plant}{. Rána ji téměř převrátila}
 {6406}{}{. Rána poškodila několik větviček}
 {6500}{}{. Pokud se dožiješ zítřka, bude tě pořádně bolet hlava}
 {6501}{}{. Proti tak skvěle mířenému zásahu ti tvoje zbroj nebyla nic platná}

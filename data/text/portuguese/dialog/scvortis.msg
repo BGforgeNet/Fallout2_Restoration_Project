@@ -78,7 +78,7 @@
 {177}{}{Já é tarde e estamos fechados. Volte pela manhã.}
 {200}{}{Bom trabalho. Só mais uma coisa, você é um escravista, certo? Que tal você dar uma mão e limpar esses esconderijos para mim. Eu
  poderia pagar pelo trabalho... digamos, $1.000.}
-{201}{}{Bom trabalho. Só mais uma coisa, você parece um cretino muito mau. Que tal você acabar com esses esconderijos para mim. Tem uma recompensa por isso... digamos $1.000.}
+{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
 {202}{}{Com certeza.}
 {203}{}{Não interessado.}
 {204}{}{Excelente. Aqui, deixe eu marcar essas coordenadas no seu mapa. Reporte quando terminar.}

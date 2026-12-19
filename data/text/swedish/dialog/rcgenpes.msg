@@ -24,7 +24,7 @@
 {123}{}{You see a man with a cool drink in his hand.}
 {124}{}{You see a man ordering a beer.}
 {125}{}{This guy's already had too much to drink.}
-{126}{}{You see a tippler.}
+{126}{male_npc}{You see a tippler.}
 {127}{}{This gentleman looks very happy.}
 {128}{}{You see a woman with a cool drink in her hand.}
 {129}{}{You see a woman ordering a beer.}

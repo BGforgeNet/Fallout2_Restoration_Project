@@ -15,7 +15,7 @@
 {114}{}{Capisco. Arrivederci.}
 {115}{}{Il Jet e' molto costoso, ultimamente. E' una cosa da criminali. A proposito... ho sentito che Ascorti, il nostro amato sindaco, si sta dando da fare per fornirci una maggior quantita' di Jet. Il solito eroe del popolo...}
 {116}{}{Lascia che ti chieda qualcos'altro.}
-{117}{}{Il sindaco Asc-torti? Di chi si tratta, esattamente?}
+{117}{}{Mayor Ascorti? Who is that exactly?}
 {118}{}{Jet? Cos'e' il Jet?}
 {119}{}{Capisco. Arrivederci.}
 {120}{}{Pare che tutti stiano male. L'ultima partita di Jet aveva qualcosa che li ha costretti a smettere di prendere quella roba. Io credo che torneranno al Jet piuttosto presto, pero'.}
@@ -111,7 +111,7 @@
 {210}{}{Ascorti e' il sindaco. Ha un locale in centro, l'Ace. Si occupa della compravendita di un sacco di cose. Ha le mani in pasta praticamente in qualsiasi faccenda.}
 {211}{}{Ascorti e' il sindaco di Redding. Ma non so dove sia finito. E' da un po' che non lo vedo in giro.}
 {212}{}{Lascia che ti chieda qualcos'altro.}
-{213}{}{Credo di averti ascoltato abbastanza. Ci vediamo.}
+{213}{}{Credo di averti ascoltata abbastanza. Ci vediamo.}
 {214}{}{Il Jet e' una droga meravigliosa che mi aiuta ad affrontare quest'esistenza miserabile, tesoro.}
 {215}{}{Lascia che ti chieda qualcos'altro.}
 {216}{}{Interessante. Grazie e arrivederci.}

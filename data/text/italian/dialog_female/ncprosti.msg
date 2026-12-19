@@ -137,7 +137,7 @@
 {311}{}{Vuoi ballare?}
 {312}{}{Schiavista, non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {313}{}{Certo, saro' una delle tue 'compagne', per qualche soldo.}
-{314}{}{Un nuovo straniero in citta', cosi' sembra...}
+{314}{}{Pare ci sia una nuova straniera in citta'...}
 {315}{}{Vuoi volare, schiavista?}
 {316}{}{Vuoi giocare a schiava e schiavista?}
 {317}{}{Bel cetriolo...}
@@ -318,7 +318,7 @@
 {492}{}{Vuoi un appuntamento?}
 {493}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {494}{}{Cerchi compagnia?}
-{495}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{Vuoi ballare?}
 {497}{}{Dimentica le slot machine. Il mio jackpot e' MOLTO piu' alto.}
 {498}{}{Non riesco a credere quante spogliarelliste c'erano all'addio al celibato di Feargus.}
@@ -490,7 +490,7 @@
 {664}{}{Vuoi un appuntamento?}
 {665}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {666}{}{Cerchi compagnia?}
-{667}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{Vuoi ballare?}
 {669}{}{Dimentica le slot machine. Il mio jackpot e' MOLTO piu' alto.}
 {670}{}{Non riesco a credere quante spogliarelliste c'erano all'addio al celibato di Feargus.}
@@ -516,7 +516,7 @@
 {690}{}{Mmmmm-mmmmm.}
 {691}{}{Facciamo finta di essere una coppia di Deathclaw nella stagione degli amori, vuoi?}
 {692}{}{Quell'uomo fa ticchettare il mio contatore Geiger.}
-{693}{}{Se dopo vuoi che parli con te, dovrai pagare un extra.}
+{693}{}{Se dopo vuoi che ti parli, devi pagarmi un extra.}
 {694}{}{Posso aiutarti in qualche modo, straniero?}
 {695}{}{Non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {696}{}{Finalmente ho imbottito la testiera del letto.}
@@ -718,7 +718,7 @@
 {892}{}{No, niente assaggi gratuiti.}
 {893}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {894}{}{Cerchi compagnia?}
-{895}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{Vuoi ballare, schiavista?}
 {897}{}{Schiavista, non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {898}{}{Non riesco a credere quante spogliarelliste c'erano all'addio al celibato di Feargus.}
@@ -891,7 +891,7 @@
 {1065}{}{No, niente assaggi gratuiti.}
 {1066}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {1067}{}{Cerchi compagnia?}
-{1068}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{Vuoi ballare?}
 {1070}{}{Non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {1071}{}{Il mio lavoro? Trasformare i ragazzi in UOMINI.}
@@ -1064,7 +1064,7 @@
 {1238}{}{No, niente prove gratuite.}
 {1239}{}{Ho sentito che c'e' stato qualche problema nella Zona Commerciale...}
 {1240}{}{Cerchi compagnia?}
-{1241}{}{L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille...}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{Vuoi ballare?}
 {1243}{}{Non puoi dire di aver fatto davvero l'amore prima di averlo fatto qui a Reno.}
 {1244}{}{Il mio lavoro? Trasformare i ragazzi in UOMINI.}

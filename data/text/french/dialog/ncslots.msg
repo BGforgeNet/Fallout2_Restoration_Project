@@ -53,8 +53,8 @@
 {237}{}{ jeton ?}
 {238}{}{Mise }
 {239}{}{ jetons ?}
-{240}{}{Ca c'est une bonne soirée.}
-{241}{}{Ca c'est une bonne journée.}
+{240}{}{Ça suffit pour ce soir.}
+{241}{}{Ça suffit pour aujourd'hui.}
 {245}{}{[La roue tourne et s'arrête sur... rien.]}
 {246}{}{[RIEN ! RIEN ! Tu l'entends rire et ça te fait enrager... les videurs sont obligés de t'arracher de force de la machine sur laquelle tu continues à te débattre en hurlant.]}
 {247}{}{[La machine glousse.] *J'ai tiré ce que je voulais de cette relation. Pardon, mon coeur. Ne laisse pas le casino te botter le cul en sortant. Ha ha ha ha ha ha ha.*}
@@ -64,8 +64,8 @@
 {251}{}{ jeton restant. Tu risques tout ?}
 {252}{}{Tu es à sec. Tu dois arrêter pour cette nuit. [Tu pars.]}
 {253}{}{Tu es à sec. Tu dois arrêter pour aujourd'hui.}
-{254}{}{Ca c'est une bonne soirée.}
-{255}{}{Ca c'est une bonne journée.}
+{254}{}{Ça suffit pour ce soir.}
+{255}{}{Ça suffit pour aujourd'hui.}
 {260}{}{[Trois dagues. Tu t'en tires sans gains ni pertes.]}
 {261}{}{[La machine continue à te murmurer.] *Allez, mon chou... Ca arrive à tout le monde au moins une fois... Essaie encore... S'il te plaît...*}
 {262}{}{[La machine continue à te murmurer.] *Allez, mon coeur... Essaie encore... Prends la poignée... Saisis-la fermement... Allez...*}
@@ -73,15 +73,15 @@
 {264}{}{ jeton. Tu continues à jouer ?}
 {265}{}{Il te reste encore }
 {266}{}{ jetons. Tu continues à jouer ?}
-{267}{}{Ca c'est une bonne soirée.}
-{268}{}{Ca c'est une bonne journée.}
+{267}{}{Ça suffit pour ce soir.}
+{268}{}{Ça suffit pour aujourd'hui.}
 {275}{}{[Trois balles ! Tu doubles tes gains !]}
 {276}{}{[La machine halète de plaisir.] *C'est ça, mon chou... Continue à tirer la poignée... Plus vite, plus fort, plus vite... Allez...*}
 {277}{}{[La machine gémit de plaisir.] *C'est ça, mon coeur... Continue à tirer la poignée... Plus vite, plus fort, plus vite... Allez...*}
 {278}{}{Tu as maintenant }
 {279}{}{ Jetons ! Tu continues à jouer ?}
-{280}{}{Ca c'est une bonne soirée.}
-{281}{}{Ca c'est une bonne journée.}
+{280}{}{Ça suffit pour ce soir.}
+{281}{}{Ça suffit pour aujourd'hui.}
 {290}{}{[Trois grenades ! Putain ! Tu triples tes gains !]}
 {291}{}{[La machine hurle de plaisir lorsque les jetons tombent bruyamment dans le panier.] *Ahhhhhh ! C'est ça, mon chou ! Oh mon dieu, oui ! Oui ! Oui ! Encore ! Plus vite, plus fort ! Qu'est-ce que t'attends ?!! Encore !*}
 {292}{}{[La machine grogne de plaisir au moment où les jetons tombent bruyamment dans le panier.] *Ohhhhhhhh ! C'est ça, mon coeur ! Oh oui, encore ?!! Oh oui, encore ?!! Refais-le encore, plus fort cette fois ! Plus fort !*}
@@ -89,8 +89,8 @@
 {294}{}{Allez, grenades ! Bébé a besoin d'une nouvelle paire de chaussures ! [Continuer de jouer]}
 {295}{}{Tu as maintenant }
 {296}{}{ jetons. Tu continues à jouer ?}
-{297}{}{Ca c'est une bonne soirée.}
-{298}{}{Ca c'est une bonne journée.}
+{297}{}{Ça suffit pour ce soir.}
+{298}{}{Ça suffit pour aujourd'hui.}
 {305}{}{[Tu vois une machine à sous. Son châssis brillant et sa poignée dorée étincellent de façon attrayante sous les lumières de New Reno. La fente des pièces te fait signe et tu te sens rougir d'avance. Au moment où tu la regardes, l'une des trois fenêtres te fait un clin d'oeil. De la fente, tu entends une voix gutturale :] *Eh bien, ma parole ! Bonjouuur, mon chou. Tu vas montrer à une fille ce que tu sais faire ?*}
 {306}{}{[Tu vois une machine à sous. Son châssis solide et rugueux et sa poignée dorée étincellent comme un dieu du soleil sous les lumières de New Reno. Sa fente te fait des signes aguicheurs et tu sens tes joues rougir d'avance. Tout à coup, au moment où tu la regardes, une voix masculine te susurre de la fente des pièces :] *Je n'ai encore jamais vu une femme aussi belle par ici. Tu veux tenter ta chance ? *}
 {307}{}{[Se pincer]}
@@ -144,8 +144,8 @@
 {388}{}{ jetons ?}
 {389}{}{Mise }
 {390}{}{ jetons ?}
-{391}{}{Ca c'est une bonne soirée.}
-{392}{}{Ca c'est une bonne journée.}
+{391}{}{Ça suffit pour ce soir.}
+{392}{}{Ça suffit pour aujourd'hui.}
 {400}{}{[La roue tourne et s'arrête sur... rien.]}
 {401}{}{RIEN ! RIEN ! Tu l'entends rire et ça te fait enrager... [Les videurs sont obligés de t'arracher de force de la machine sur laquelle tu continues à te débattre en hurlant.]}
 {402}{}{[La machine glousse.] *J'ai tiré ce que je voulais de cette relation. Pardon, mon coeur. Ne laisse pas le casino te botter le cul en sortant. Ha ha ha ha ha ha ha.*}
@@ -155,22 +155,22 @@
 {406}{}{ jetons. Tu risques tout ?}
 {407}{}{Tu ne peux pas te permettre de continuer à jouer. Tu dois arrêter pour cette nuit.}
 {408}{}{Tu ne peux pas te permettre de continuer à jouer. Tu dois arrêter pour aujourd'hui.}
-{409}{}{Ca c'est une bonne soirée.}
-{410}{}{Ca c'est une bonne journée.}
+{409}{}{Ça suffit pour ce soir.}
+{410}{}{Ça suffit pour aujourd'hui.}
 {415}{}{[Trois bombes... tu t'en sors sans gains ni pertes.]}
 {416}{}{[La machine continue à te murmurer.] *Allez, mon chou... Ca arrive à tout le monde au moins une fois... Essaie encore... S'il te plaît...*}
 {417}{}{[La machine continue à te murmurer.] *Allez, mon coeur... Essaie encore... Prends la poignée... Saisis-la fermement... Allez...*}
 {418}{}{Il te reste }
 {419}{}{ jetons. Tu continues à jouer ?}
-{420}{}{Ca c'est une bonne soirée.}
-{421}{}{Ca c'est une bonne journée.}
+{420}{}{Ça suffit pour ce soir.}
+{421}{}{Ça suffit pour aujourd'hui.}
 {425}{}{[Trois armes nucléaires ! Tu doubles ta mise !]}
 {426}{}{[La machine halète de plaisir.] *C'est ça, mon chou... Continue à tirer la poignée... Plus vite, plus fort, plus vite... Allez...*}
 {427}{}{[La machine gémit de plaisir.] *C'est ça, mon coeur... Continue à tirer la poignée... Plus vite, plus fort, plus vite... Allez...*}
 {428}{}{Tu as maintenant }
 {429}{}{ Jetons ! Tu continues à jouer ?}
-{430}{}{Ca c'est une bonne soirée.}
-{431}{}{Ca c'est une bonne journée.}
+{430}{}{Ça suffit pour ce soir.}
+{431}{}{Ça suffit pour aujourd'hui.}
 {435}{}{[Trois champignons atomiques ! Tu triples ta mise !]}
 {436}{}{[La machine hurle de plaisir au moment où les jetons tombent bruyamment dans le panier.] *Ahhhhhhh ! C'est ça, mon chou ! Oh mon dieu, oui ! Oui ! Oui ! Oui, encore ! Plus vite, plus fort ! Qu'est-ce que tu attends ! Encore !*}
 {437}{}{[La machine grogne de plaisir au moment où les jetons tombent bruyamment dans le panier.] *Ohhhhhhhh ! C'est ça, mon coeur ! Oh oui, encore ?!! Oh oui, encore ?!! Refais-le encore, plus fort cette fois ! Plus fort !*}
@@ -178,8 +178,8 @@
 {439}{}{Allez, les champignons atomiques ! Bébé a besoin d'une nouvelle paire de chaussures ! [Continue à jouer]}
 {440}{}{Tu as maintenant }
 {441}{}{ jetons. Tu continues à jouer ?}
-{442}{}{Ca c'est une bonne soirée.}
-{443}{}{Ca c'est une bonne journée.}
+{442}{}{Ça suffit pour ce soir.}
+{443}{}{Ça suffit pour aujourd'hui.}
 {1000}{}{Les chances n'ont pas l'air bonnes.}
 {1001}{}{Les chances ont l'air bonnes.}
 {1005}{}{On ne peut jamais être certain de ses chances.}

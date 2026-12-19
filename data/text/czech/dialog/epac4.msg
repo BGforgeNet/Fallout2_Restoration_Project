@@ -1,5 +1,5 @@
 {100}{}{Vidíš hologram.}
-{101}{}{Vidíš šéfa ostrahy.}
+{101}{}{You see the Director of Security.}
 {102}{}{Hologram 10001. Stará se o bezpečnost komplexu EPA.}
 {200}{}{Stát! Zůstaň, kde jsi. Identifikuj se, vetřelče.}
 {201}{}{Jsem Vyvolený z Arroya. Prozkoumávám komplex EPA.}

@@ -171,7 +171,7 @@
 {318}{}{Ben}
 {320}{}{Stumpy}
 {321}{}{Shredder}
-{322}{}{Ripper}
+{322}{nickname}{Ripper}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

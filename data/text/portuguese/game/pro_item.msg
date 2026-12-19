@@ -100,11 +100,11 @@
 {5001}{}{This is a reserved item. DO NOT USE.}
 {5100}{}{Dinamite}
 {5101}{}{Um explosivo de alta potência, que consiste em nitroglicerina misturado com a terra de diatomáceas substância absorvente. Inclui um temporizador.}
-{5200}{}{Geiger Counter}
+{5200}{inactive_item}{Contador Geiger}
 {5201}{}{Um modelo de Wattz Eletrônica C-Radz Contador Geiger. Detecta a presença e a força de campos de radiação.}
 {5300}{}{Mentats}
 {5301}{}{Uma caixa de remédios que alteram a mente. Aumenta as funções relacionadas à memória e acelera outros processos mentais. Altamente viciante.}
-{5400}{}{Stealth Boy}
+{5400}{inactive_item}{Stealth Boy}
 {5401}{}{Um dispositivo Robco de Stealth Boy 3001 discrição pessoal. Gera um campo de modulação que transmite a luz refletida de um lado de um objeto para o outro.}
 {5500}{}{Chip de água}
 {5501}{}{Este é um chip de água Vault-Tec. Eles são tipicamente embalados em grupos de cinco unidades por caixa.}
@@ -114,7 +114,7 @@
 {5701}{}{Um microfone em miniatura e dispositivo de transmissão.}
 {5800}{}{Fita}
 {5801}{}{Uma fita Wattz Eletrônica Holodisc. Esta fita em particular parece estar em muito mau estado.}
-{5900}{}{Sensor de Movimento}
+{5900}{inactive_item}{Sensor de Movimento}
 {5901}{}{Um sensor de movimento modelo Wattz Electronics C-U. Detecta movimento de material biológico de uma distância de varios metros usando um dispositivo de radar sintonizado. Ter um em seu inventário também o ajudará a evitar encontros ao ar livre (20% Habilidade Sobrevivência).}
 {6000}{}{Estante}
 {6001}{}{Uma estante de madeira.}
@@ -154,7 +154,7 @@
 {7701}{}{Uma gazua eletrônica Micromanipulator FingerStuff de Wattz Eletrônicos. Para abrir fechaduras eletrônicas e dispositivos de segurança.}
 {7800}{}{Pintura distorcida}
 {7801}{}{Uma imagem de um cantor. Obviamente, muito antiga. A imagem tem um revestimento de feltro que ainda está em boas condições.}
-{7900}{}{Chama}
+{7900}{inactive_item}{Chama}
 {7901}{}{Um Flare. Cria uma luz durante um curto período de tempo. O papel está um pouco desgastado, mas está em boas condições. Gire a parte superior para ativá-lo.}
 {8000}{}{First Aid Book}
 {8001}{}{Um livro de estudo sobre os conceitos e uso prático de técnicas de primeiros socorros.}
@@ -402,7 +402,7 @@
 {20501}{}{Um flare cria uma luz durante um curto período de tempo. O papel é um pouco desgastado, mas está em boas condições. Ele está iluminado.}
 {20600}{}{Dinamite}
 {20601}{}{Um explosivo de alta potência, que consiste em nitroglicerina misturado com a terra de diatomáceas substância absorvente. Inclui um temporizador, que está fazendo tic-tac.}
-{20700}{}{Geiger Counter}
+{20700}{}{Contador Geiger (ligado)}
 {20701}{}{Um modelo de Wattz Eletrônica C-Radz Contador Geiger. Detecta a presença e a força de campos de radiação. Está ligado.}
 {20800}{}{Sensor de Movimento}
 {20801}{}{Um sensor de movimento modelo Wattz Electronics C-U. Detecta movimento de material biológico de uma distância de vários metros usando um dispositivo de radar sintonizado. Está ligado.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Pacotes de sementes, usada para cultivar plantas. Estes são identificados como sementes de milho geneticamente modificadas para ambas as doenças do sistema imunológico e infestação de insectos.}
 {56200}{}{Pulverizador de Plantas}
 {56201}{}{Uma lata de pulverizador completa de uma substância que mata todos os tipos de plantas.}
-{56300}{}{Gatilho de dinamite ativado}
+{56300}{inactive_item}{Dinamite com detonador remoto}
 {56301}{}{Ao contrário de uma dinamite normal que é acionada por um temporizador, esta dinamite é ativada por um gatilho.}
 {56400}{}{Gatilho}
 {56401}{}{Gatilho para dinamite.}
@@ -1097,7 +1097,7 @@
 {56601}{}{Pacote de sementes experimentais. O resultado da germinação é desconhecida.}
 {56700}{}{Uma furadeira}
 {56701}{}{Uma furadeira elétrica.}
-{56800}{}{Gatilho de dinamite ativado}
+{56800}{}{Dinamite com detonador remoto ativado}
 {56801}{}{Ao contrário de uma dinamite normal que é acionada por um temporizador, esta dinamite é ativada por um gatilho.}
 {56900}{}{Pop Rocks}
 {56901}{}{Um saco fechado de um doce saboroso gaseificado feita de açúcar, lactose (mais açúcar), xarope de milho (ainda mais açúcar) e aromatizante. Há rumores de que quando misturado com a bebida Nuka-Cola seu estômago poderia explodir.}

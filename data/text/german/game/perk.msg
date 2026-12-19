@@ -15,7 +15,7 @@
 {115}{}{Scharfschütze}
 {116}{}{Leise laufen}
 {117}{}{Überlebenskünstler}
-{118}{}{Meistertauscher}
+{118}{perk}{Meistertauscher}
 {119}{}{Gebildet}
 {120}{}{Heiler}
 {121}{}{Glücksritter}
@@ -44,7 +44,7 @@
 {144}{}{Pfadfinder}
 {145}{}{Tierfreund}
 {146}{}{Späher}
-{147}{}{Mysteriöser Fremder}
+{147}{perk}{Mysteriöser Fremder}
 {148}{}{Ranger}
 {149}{}{Taschenkünstler}
 {150}{}{Schönredner}
@@ -229,11 +229,11 @@
 {1208}{}{Du hast das medizinische Training von Vault City absolviert.}
 {1209}{}{Deine Trefferpunkte sind aufgrund wiederholter Trunkenheit erhöht worden.}
 {1210}{}{Deine Trefferpunkte sind aufgrund wiederholter Trunkenheit noch ein wenig mehr erhöht worden.}
-{1211}{}{Deine Trefferpunkte sind aufgrund wiederholter Trunkenheit leicht gesenkt worden.}
+{1211}{rank_one}{Deine Trefferpunkte sind aufgrund wiederholter Trunkenheit leicht gesenkt worden.}
 {1212}{}{Deine Trefferpunkte sind aufgrund wiederholter Trunkenheit leicht gesenkt worden.}
 {1213}{}{Deine Trefferpunkte sind aufgrund wiederholter Verwendung des Auto-Doc leicht erhöht worden.}
 {1214}{}{Deine Trefferpunkte sind aufgrund wiederholter Verwendung des Auto-Doc noch ein wenig mehr erhöht worden.}
-{1215}{}{Deine Trefferpunkte sind aufgrund wiederholter Verwendung des Auto-Doc ein wenig gesenkt worden.}
+{1215}{rank_one}{Deine Trefferpunkte sind aufgrund wiederholter Verwendung des Auto-Doc ein wenig gesenkt worden.}
 {1216}{}{Deine Trefferpunkte sind aufgrund wiederholter Verwendung des Auto-Doc ein wenig gesenkt worden.}
 {1217}{}{Im Schwafeln übertrifft dich so schnell keiner.}
 {1218}{}{Durch Waffen verbesserter K.o.}

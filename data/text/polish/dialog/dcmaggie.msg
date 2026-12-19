@@ -46,7 +46,7 @@
 {193}{}{Muszę już iść.}
 {194}{}{Oto twój drink. Coś jeszcze?}
 {195}{}{Pytanko?}
-{196}{}{Tak, może byśmy tak... ty i ja... we dwoje...}
+{196}{}{Yeah, how about you and I...}
 {197}{}{Żaden.}
 {198}{}{Hej, masz trochę za mało pieniędzy. A myślałam, że tamte moczymordy są biedne!}
 {199}{}{Przykro mi.}

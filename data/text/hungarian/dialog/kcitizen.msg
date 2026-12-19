@@ -1,4 +1,4 @@
-{100}{}{Klamath egyik lakóját látod.}
+{100}{male_npc}{Klamath egyik lakóját látod.}
 {101}{}{Klamath egyik lakóját látod.}
 {150}{}{Mér nem mész vissza a törzsedbe?}
 {151}{}{Adok neked pár szép gyöngyszemet, ha békén hagysz.}

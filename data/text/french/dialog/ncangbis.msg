@@ -115,7 +115,7 @@
 {463}{}{TRES impressionnant. Je crois que tu es la personne qu'il me faut pour régler... mon problème.}
 {464}{}{Moi avoir problèmes.}
 {465}{}{Il n'y a que TOI pour empêcher les feux de forêts.}
-{466}{}{Dégage !}
+{466}{}{[S'en aller en traînant les pieds]}
 {467}{}{Quel problème ?}
 {468}{}{Non, je ne crois pas. Je dois partir.}
 {469}{}{Je n'ai pas le temps pour ça. Je m'en vais d'ici.}

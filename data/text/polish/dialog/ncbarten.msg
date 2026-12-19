@@ -1,4 +1,4 @@
-{100}{}{Widzisz kelnera.}
+{100}{}{Widzisz barmana.}
 {150}{}{Widzisz przy barze kluskowatego mężczyznę, który kiwa głową w twoją stronę.}
 {200}{}{Hej! }
 {201}{}{! Dobra robota z tą Enklawą! Chcesz się napić?}

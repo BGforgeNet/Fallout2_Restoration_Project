@@ -57,7 +57,7 @@ utilizar su poder para salvar a mi pueblo de la destrucción. Cualquier cosa que
  muchos dolares por ser sujeto de prueba sanos. Necesitaba el dinero y, bueno, resulto ser el peor error de mi vida.
  Ni siquiera puedo empezar a contarte los horrores a los que me sometieron. [Sus ojos brillan con lágrimas mientras reflexiona.
  Él suspira Profundamente y se limpia las lagrimas del rostro.] De todos modos, gracias a ti, amiga, finalmente estoy libre de esa pesadilla}
-{331}{}{Eh. Bien, me alegra poder ayudar... Yo creo.}
+{331}{male_pc}{Eh. Bien, me alegra poder ayudar... Yo creo.}
 {332}{}{En realidad, gilipollas, tu pesadilla acaba de empezar, porque no voy a comprar una palabra de esto.}
 {340}{}{Entonces, ¿qué tal, amigo? ¿Podemos asociarnos? No solo te sentirás más fresco colgándome, sino que puedo manejarme en una pelea. Demonios, estaría bien yendo solo, pero no tengo idea de qué tipo de mierda loca está acechando ahora. Por lo que sé, el primer árbol en el que meo podría abrir su boca y morderme la polla.}
 {341}{}{Bien, puedes viajar conmigo, pero te vigilaré de cerca. En el momento en que pienses en salirte de la línea, te desanimaré.}
@@ -156,8 +156,8 @@ profundamente y limpia las lágrimas.] De todos modos, gracias a ti.}
  Quiero decir, este lugar se ha vuelto una mierda, y parece que has salido de algún tipo de historia de aventuras de ciencia ficción.}
 {580}{}{Muy bien, ¿realmente necesitas saberlo? Bien. Básicamente, estos locos doctores estaban haciendo algún tipo de prueba sobre la "naturaleza del mal humano" o alguna basura. Me inyectaron los recuerdos de un maníaco para ver cómo afectaría la personalidad de un tipo decente y respetuoso de la ley como yo. Al menos, eso es lo mejor que pude entender.}
 {581}{}{Ya veo. Entonces, ¿cómo *te* afectó?}
-{582}{}{No sé, me dio algunas pesadillas, ¿de acuerdo? Mira cariño, he pasado por muchas cosas y no estoy de humor para un jodido interrogatorio en este momento.
- Respondí tus preguntas, ahora, ¿qué tal si me informas sobre lo que pasó desde que me pusieron en hielo? Quiero decir, este lugar se ha vuelto una mierda, y parece que has salido de algún tipo de historia de aventuras de ciencia ficción.}
+{582}{}{I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.
+ I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale.}
 {600}{}{[Cuando te acercas a la cámara criogénica, ves a un atractivo hombre desnudo tirado en el suelo. Él estira las rodillas
  se levanta y lo abrazas contra su pecho. Se sienta allí por varios momentos, mirando fijamente al frente mientras su cuerpo tiembla y su
  castañeteo de dientes Gradualmente, parece calmarse.]}

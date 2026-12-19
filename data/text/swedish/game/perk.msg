@@ -15,7 +15,7 @@
 {115}{}{Sharpshooter}
 {116}{}{Silent Running}
 {117}{}{Survivalist}
-{118}{}{Master Trader}
+{118}{perk}{Master Trader}
 {119}{}{Educated}
 {120}{}{Healer}
 {121}{}{Fortune Finder}
@@ -44,7 +44,7 @@
 {144}{}{Pathfinder}
 {145}{}{Animal Friend}
 {146}{}{Scout}
-{147}{}{Mysterious Stranger}
+{147}{perk}{Mysterious Stranger}
 {148}{}{Ranger}
 {149}{}{Quick Pockets}
 {150}{}{Smooth Talker}
@@ -229,11 +229,11 @@
 {1208}{}{You have received the Vault City medical training.}
 {1209}{}{Your hit points have been enhanced a little by repeated drunkeness.}
 {1210}{}{Your hit points have been enhanced a little more by repeated drunkeness.}
-{1211}{}{Your hit points have been lowered slightly by repeated drunkeness.}
+{1211}{rank_one}{Your hit points have been lowered slightly by repeated drunkeness.}
 {1212}{}{Your hit points have been lowered slightly by repeated drunkeness.}
 {1213}{}{Your hit points have been enhanced a little by repeated use of the Auto-Doc.}
 {1214}{}{Your hit points have been enhanced a little more by repeated use of the Auto-Doc.}
-{1215}{}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}
+{1215}{rank_one}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}
 {1216}{}{Your hit points have been lowered slightly by repeated use of the Auto-Doc.}
 {1217}{}{You can sling bull with the best of them.}
 {1218}{}{Weapon Enhanced Knockout}

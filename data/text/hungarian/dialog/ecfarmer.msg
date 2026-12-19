@@ -1,5 +1,5 @@
 {100}{}{Egy szikár, napbarnított embert látsz.}
-{101}{}{Egy farmert látsz.}
+{101}{male_npc}{Egy farmert látsz.}
 {102}{}{A farmerekre jellemző napcserzett bőre van.}
 {103}{}{Épp a legjobbkor érkeztél. Ha később jöttél volna... szóval, hálát adok az égnek, hogy időben érkeztél. Nincs túl sok értékünk, de szeretném, ha elfogadnád ezt jutalmul, amiért segítettél nekünk. [Átad neked valamit.]}
 {104}{}{Köszönöm.}

@@ -42,7 +42,7 @@
 {327}{}{Bender}
 {328}{}{Il Droghiere}
 {329}{}{Occhi di Serpe}
-{330}{}{Lupo}
+{330}{nickname}{Lupo}
 {331}{}{L'Accettaro}
 {332}{}{Smiley}
 {333}{}{Ciccio}
@@ -82,7 +82,7 @@
 {367}{}{Fortunato}
 {368}{}{Saint}
 {369}{}{Numeri}
-{370}{}{Mantide}
+{370}{nickname}{Mantide}
 {371}{}{Scorpione}
 {372}{}{Grassone}
 {373}{}{Sam}
@@ -101,7 +101,7 @@
 {386}{}{Mickey}
 {387}{}{Vagabondo}
 {388}{}{Giuseppe}
-{389}{}{Macellaio}
+{389}{nickname}{Macellaio}
 {390}{}{Red}
 {391}{}{Ruby}
 {392}{}{X}
@@ -123,13 +123,13 @@
 {414}{}{Duke}
 {415}{}{Machoman}
 {416}{}{Iron Maiden}
-{417}{}{Sventratore}
+{417}{nickname}{Sventratore}
 {418}{}{Valkyrie}
 {419}{}{Hook}
 {420}{}{Serpente a Sonagli}
 {421}{}{Ragazza Cattiva}
 {422}{}{Mandibola di Roccia}
-{423}{}{Muro di Pietra}
+{423}{nickname}{Muro di Pietra}
 {424}{}{Motosega}
 {425}{}{Helen Ruote}
 {426}{}{Tommy il Cannone}
@@ -172,9 +172,9 @@
 {463}{}{Gatto Randagio}
 {464}{}{Bad Mojo}
 {465}{made_man_name}{Tank}
-{466}{}{Picchiatore}
+{466}{nickname}{Picchiatore}
 {467}{}{Mynx}
-{468}{}{Scorpione}
+{468}{nickname}{Scorpione}
 {469}{}{Pugno Facile}
 {470}{}{Cheetah}
 {471}{}{Il Verdetto}
@@ -292,7 +292,7 @@
 {702}{}{"Acciaio" Mark Torrance}
 {703}{}{Xander "la Cosa Sicura" Holyland}
 {704}{}{Ragno}
-{705}{}{Slim}
+{705}{nickname}{Slim}
 {706}{}{Dolce Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

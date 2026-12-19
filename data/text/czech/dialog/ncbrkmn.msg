@@ -12,7 +12,7 @@
 {253}{}{Vrrrrrrrrrr!}
 {254}{}{Odbelhat se.}
 {255}{}{Vrrrrrrrrr! Vrrr! Haf!}
-{256}{}{(Muž zakňučí a odpeláší pryč.)}
+{256}{}{(The man whimpers and scurries away.)}
 {257}{}{Hehe. Hodný pejsek...}
 {258}{}{Hehe. Já maxipes...}
 {300}{}{HAF?}

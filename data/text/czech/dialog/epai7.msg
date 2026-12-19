@@ -1,4 +1,4 @@
-{100}{}{Zaznamenán nepovolený přístup. Zamykám dveře.}
+{100}{}{Unauthorized Access Requested. Locking door.}
 {101}{}{Přístup povolen. Odemykám dveře.}
 {102}{}{Dveře jsou již odemčeny.}
 {103}{}{Vidíš dveře do bezpečnostního křídla.}

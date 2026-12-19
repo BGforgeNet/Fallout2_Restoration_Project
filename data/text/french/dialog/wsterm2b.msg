@@ -66,5 +66,5 @@
 {165}{}{[A force de tes manipulations intempestives, l'ordinateur t'explose à la figure.]}
 {166}{}{[Quitter]}
 {200}{}{[Ce terminal n'est plus opérationnel.]}
-{300}{}{Tu as désactivé le champ de force.}
+{300}{}{Tu désactives les plaques électrifiées.}
 {400}{}{L'ordinateur est en mode diagnostic. Veuillez patienter jusqu'à la fin de la routine de diagnostic.}

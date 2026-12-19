@@ -1,5 +1,5 @@
-{100}{}{Você vê um dos cidadãos de Klamath.}
-{101}{}{Você vê um dos cidadãos de Klamath.}
+{100}{male_npc}{Você vê um dos cidadãos de Klamath.}
+{101}{}{Você vê uma das cidadãs de Klamath.}
 {150}{}{Por que você não volta para sua tribo?}
 {151}{}{Te dou umas miçangas bonitas se você me deixar em paz.}
 {152}{}{Bom tribal, bom tribal, não me machuque.}

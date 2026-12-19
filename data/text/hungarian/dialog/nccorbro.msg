@@ -46,7 +46,7 @@
 {292}{}{Egyszer már forgattunk egy mutánssal. Felfalta az összes színésznőt, de sajnos nem a szemével.}
 {300}{}{Jesszus! Azonnal vidd ki innen azt a ghoult, mielőtt a szaga beeszi ide magát.}
 {301}{}{Ghoulos filmet nem csinálunk! Vidd ki innen azonnal!}
-{302}{}{Atyám, ez a ghoul úgy bűzlik, mint a pöcegödör! Hozzatok egy légfrissítőt, mert rögtön beájulok!}
+{302}{}{*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out.}
 {310}{}{A fények kihúnytak...}
 {311}{}{Érdekel itt valakit egyáltalán, hogy az elsülés rajta lesz-e a felvett anyagon?}
 {312}{}{Koncentrálhatnánk esetleg a csajszira?}

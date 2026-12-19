@@ -137,8 +137,10 @@
 {1159}{}{Tak a teď patříš do rodiny.}
 {1160}{}{Dobře se o moji neteř starej.}
 {1161}{}{Dobře se o mýho synovce starej.}
-{1228}{}{Hele, ani se mi to nepokoušej vysvětlit. Nechci to slyšet. Seženu kněze, uděláme z toho právoplatnej svazek a ty odejdeš i s mým synovcem.}
-{1229}{}{Nemůžu říct, že mě to ani trochu nepotěšilo, ale musím udělat to, co by si Grisham přál... musíte se vzít a odejít odsud.}
+{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
+ this all lawful like, and you will leave and take my nephew with you when you go.}
+{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
+ wanted. You two are going to have to get hitched and leave.}
 {1230}{}{Nechceš mi vysvětlit, co tu děláš s mojí neteří?}
 {1231}{}{Nechceš mi vysvětlit, co tu děláš s mým synovcem?}
 {1232}{}{Vysvětlím vám to, strýčku Biffe. Víte, jsou ptáčkové, včeličky...}

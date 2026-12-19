@@ -1,4 +1,4 @@
-{100}{}{Widzisz bywalca baru.}
+{100}{female_npc}{Widzisz bywalczynię baru.}
 {101}{}{Widzisz Leanne.}
 {102}{}{Jest bardzo piękna, ale zdaje się być całkowicie pogrążona w myślach.}
 {103}{}{Przestań!}

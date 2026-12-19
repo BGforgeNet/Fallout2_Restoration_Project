@@ -119,7 +119,7 @@
 {1042}{}{Not interested. Bye.}
 {1045}{}{Go forth and wreak havoc my child.}
 {1046}{}{Begone!}
-{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
+{1050}{}{Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)}
 {1051}{}{So.... basically carry on as I've been doing. No problem. Bye!}
 {1052}{}{I will not fail you, my master.}
 {1053}{}{Kill everything? you mean ... even the children?}

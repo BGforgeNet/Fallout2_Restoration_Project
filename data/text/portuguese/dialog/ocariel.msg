@@ -26,13 +26,13 @@
 {125}{}{}
 {126}{}{Tudo certo.}
 {127}{}{O que você quer saber?}
-{128}{}{Seu prisioneiro?}
+{128}{female_addressee}{Você prisioneira?}
 {129}{}{Deathclaws tratam bem?}
 {130}{}{Quer sair?}
 {131}{}{Por que esta triste?}
 {132}{}{Como você veio aqui?}
 {133}{}{Tenho que ir agora.}
-{134}{}{Você é prisioneira aqui?}
+{134}{female_addressee}{Você é prisioneira aqui?}
 {135}{}{Os deathclaws te tratam bem?}
 {136}{}{Gostaria de sair da vault?}
 {137}{}{Então me diga, Ariel: Por que você está tão triste?}

@@ -10,7 +10,7 @@
 {109}{}{Esse espectômetro tá todo fodido.}
 {110}{}{Onde está o pessoal da manutenção quando se precisa deles?}
 {111}{}{Eu acabei de calibrar o espectômetro-IR.}
-{112}{}{Como foi a recristalização?}
+{112}{}{How did the recrystallization go?}
 {113}{}{A síntese está completa, doutor.}
 {114}{}{Excelente trabalho.}
 {115}{}{O Projeto está prosseguindo de acordo com os planos.}

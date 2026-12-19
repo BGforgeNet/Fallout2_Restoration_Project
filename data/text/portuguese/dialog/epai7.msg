@@ -1,4 +1,4 @@
-{100}{}{Acesso não autorizado solicitado. Bloqueando Porta.}
+{100}{}{Unauthorized Access Requested. Locking door.}
 {101}{}{Autorização Concedida. Desbloquear a porta.}
 {102}{}{A porta já está desbloqueada.}
 {103}{}{Você vê uma porta para a Ala de Segurança.}

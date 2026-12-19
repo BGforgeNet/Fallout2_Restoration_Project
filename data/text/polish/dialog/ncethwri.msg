@@ -17,7 +17,7 @@
 {214}{}{Ty nie mama... Mama? Maaama...?! Mama! Moja poszuka mama.}
 {215}{}{Kim jesteś?}
 {216}{}{Mam nadzieję, że pani nie przeszkadzam. Piękną mamy dziś pogodę, prawda?}
-{217}{}{Przepraszam. Wydawało mi się, że to inna osoba.}
+{217}{female_addressee}{Przepraszam. Wydawało mi się, że to inna osoba.}
 {220}{}{(Przygląda ci się ze zdziwieniem) }
 {222}{}{(Przez moment przeszukuje kieszenie, poczym wyciąga z nich kilka drobiazgów i podaje ci je.) Proszę bardzo, skarbie. Weź je sobie. }
 {223}{}{Dzienks.}

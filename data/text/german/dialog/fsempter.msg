@@ -200,9 +200,10 @@ Achtung! Verbindung zum CGN Zentralserver Peking nicht verfügbar. Rufe Archivda
                                       Die fortdauernden Unruhen in Tibet und angrenzenden Provinzen bedrohten den Bau des
  "Eastern Dragon" SatCom Komplexes. Präsident Xin befiehlt militärische Intervention gegen die Bevölkerung. Nach erheblichen Verlusten der Aufständischen, ist die chinesische Kontrolle in der Provinz wiederhergestellt, die verbliebenen Aufständischen wurden umgesiedelt.}
 {346}{}{::zurück::}
-{350}{}{Von: Abteilung für Biochemische Waffen
-                          Der Ausbruch einer Epidemie in der Sowjetunion bedroht die nördlichen Protektorate der Volksrepublik.
- Die Abteilung empfiehlt Quarantäne und Isolierung der gefährdeten Gebiete. Potentielles Umsiedlungsgebiet für Aufständische, Terroristen und Unerwünschte, und fruchtbarer Bereich für neue Stämme von biologischen Waffen. Der Plan wurde der Partei zur Genehmigung vorgelegt.}
+{350}{}{From: Biochemical Warfare Division
+                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
+ WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
+ and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
 {351}{}{::zurück::}
 {360}{}{Von: Frontkommandeur General Jingwei - Alaska
                 Stamm #23-110 wurde gegen die amerikanischen Truppen eingesetzt, demoralisierte und schwächte ihre operative Stärke.

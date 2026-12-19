@@ -206,10 +206,10 @@ Advertencia! Ascendente a CIN el centro de Pekín servidor no esté disponible. 
  El presidente Xin ordena una intervención militar contra la población. Tras importantes bajas insurgentes,
  la provincia queda devuelta al control chino y los insurgentes restantes son reasentados.}
 {346}{}{::volver::}
-{350}{}{De: Bioquímica De Guerra De La División De
- Brote de la epidemia en la Unión Soviética amenaza norte de protectorados de la república popular china. BioChem
- WD asesora de cuarentena andisolation en peligro de extinción territorios. Potencial lugar de la reubicación de los insurgentes, terroristas
- y a los indeseables y área de aprovechamiento de nuevas cepas de armas biológicas. Plan presentado a las Partes para su aprobación.}
+{350}{}{From: Biochemical Warfare Division
+                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem
+ WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists
+ and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval.}
 {351}{}{::volver::}
 {360}{}{De: Alaska Frente A Comandante, El General De Urdimbre
  La cepa #23-110 desplegado contra las tropas Estadounidenses, desmoralizar y debilitar su operativa

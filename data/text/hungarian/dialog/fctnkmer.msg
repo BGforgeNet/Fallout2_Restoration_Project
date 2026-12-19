@@ -1,4 +1,4 @@
-{100}{}{Kereskedő.}
+{100}{female_npc}{Kereskedő.}
 {101}{}{Ő Jenna, a kereskedő.}
 {102}{}{Egy csinos eladó-nőt látsz.}
 {103}{}{Szia! Jenna vagyok. Segíthetek?}

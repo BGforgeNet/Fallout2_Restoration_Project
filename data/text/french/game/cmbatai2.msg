@@ -115,7 +115,7 @@
 {1336}{}{Arhhh !}
 {1360}{}{Tous ces os qui craquent... J'adore !}
 {1361}{}{}
-{1362}{}{Tu m'as cassé un bras mais je vais te tordre le cou !}
+{1362}{}{Tu m'as cassé une jambe, mais je vais te tordre le cou !}
 {1370}{}{Tous ces os qui craquent... J'adore !}
 {1371}{}{}
 {1372}{}{Tu m'as cassé un bras mais je vais te tordre le cou !}

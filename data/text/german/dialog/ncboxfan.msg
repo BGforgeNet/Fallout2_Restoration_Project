@@ -25,7 +25,7 @@
 {252}{}{}
 {253}{}{Ich höre }
 {254}{}{Oh mein Gott! }
-{255}{}{Schlag mich! Schlag mich! Ich will meinen Kindern sagen können, dass du mich geschlagen hast!}
+{255}{male_speaker}{Schlag mich! Schlag mich! Ich will meinen Kindern sagen können, dass du mich geschlagen hast!}
 {256}{}{Du bist die Beste, }
 {257}{}{töte ihn, }
 {258}{}{Du bist die Beste, }
@@ -79,7 +79,7 @@
 {350}{}{}
 {351}{}{Ich habe etwas Schweiß von dir in einem Glas zu Hause.}
 {352}{}{Oh mein Gott! }
-{353}{}{Schlag mich! Schlag mich! Ich will meinen Kindern sagen können, dass du mich geschlagen hast!}
+{353}{male_speaker}{Schlag mich! Schlag mich! Ich will meinen Kindern sagen können, dass du mich geschlagen hast!}
 {354}{}{Du bist der Beste }
 {355}{}{Du bist die Beste, }
 {356}{}{Geh und hol ihn dir, }

@@ -12,7 +12,7 @@
 {253}{}{Grrrrrrrrrr!}
 {254}{}{[Verschwinde]}
 {255}{}{Grrrrrrrrr! Grrr! Wau!}
-{256}{}{(Der Mann wimmert und wendet sich ab.)}
+{256}{}{(The man whimpers and scurries away.)}
 {257}{}{Hehe. Guter Hund...}
 {258}{}{Hehe. Ich super Hundi...}
 {300}{}{Wuff?}

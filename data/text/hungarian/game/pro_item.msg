@@ -100,11 +100,11 @@
 {5001}{}{Ez egy későbbi célokra fenntartott tárgy. NE HASZNÁLD!}
 {5100}{}{Dinamit}
 {5101}{}{A high explosive, consisting of nitroglycerin mixed with the absorbent substance kieselguhr. Includes a timer.}
-{5200}{}{Geiger-számláló}
+{5200}{inactive_item}{Geiger-számláló}
 {5201}{}{Wattz Electronics gyártmányú "C-Radz" Geiger-Müller számláló. Jelzi a radioaktivitást, és annak erősségét.}
 {5300}{}{Mentát}
 {5301}{}{A pillbox of mind-altering chems. Increases memory related functions, and speeds other mental processes. Highly addictive.}
-{5400}{}{Stealth Boy}
+{5400}{inactive_item}{Stealth Boy}
 {5401}{}{"RobCo Stealth Boy 3001" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja.}
 {5500}{}{Víztisztító chip}
 {5501}{}{Menedék-Tek gyártmányú víztisztító chip. Általában 5-ös kiszerelésben szállították.}
@@ -114,7 +114,7 @@
 {5701}{}{Miniatűr hangfelveő és továbbító készülék.}
 {5800}{}{Hololemez}
 {5801}{}{Wattz Electronics gyártmányú hololemez. Ez a példány nagyon rossz állapotban van.}
-{5900}{}{Mozgásérzékelő}
+{5900}{inactive_item}{Mozgásérzékelő}
 {5901}{}{Wattz Electronics gyártmányú C-U típusú mozgásérzékelő. Radarjával szerves létformák mozgását érzékeli egy bizonyos hatótávolságig. Ha utazásaid során nálad van, segít elkerülni a nem kívánt találkozásokat (+20% a Túléléshez).}
 {6000}{}{Könyvespolc}
 {6001}{}{Fából készült könyvespolc.}
@@ -154,7 +154,7 @@
 {7701}{}{Wattz Electronics gyártmányú "Micromanipulator FingerStuff" típusú zárnyitó, elektromos zárak, és biztonsági berendezések feltörésére.}
 {7800}{}{Festmény}
 {7801}{}{Kép egy énekesről. Már nagyon régi, de a kép borításának köszönhetően még mindig jó állapotban van.}
-{7900}{}{Fáklya}
+{7900}{inactive_item}{Fáklya}
 {7901}{}{Jelzőfény, mely egy rövid ideig fényt bocsát ki. A papír kicsit elnyűtt, de amúgy jó állapotban van. Ha aktiválni akarod, csavard el a tetejét!}
 {8000}{}{Elsősegély könyv}
 {8001}{}{Ez a tankönyv az elsősegélynyújtás elméleti és gyakorlati lépéseit mutatja be.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Packets of seeds, used to grow plants. These are labeled as genetically modified corn seeds immune to both disease and insect infestation.}
 {56200}{}{Plant Spray}
 {56201}{}{A spray can full of a substance that kills various types of plants.}
-{56300}{}{Trigger activated dynamite}
+{56300}{inactive_item}{Trigger activated dynamite}
 {56301}{}{Unlike normal dynamite which is set by a timer, this dynamite is activated by a trigger.}
 {56400}{}{Trigger switch}
 {56401}{}{Trigger for dynamite.}

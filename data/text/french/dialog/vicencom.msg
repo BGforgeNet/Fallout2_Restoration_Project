@@ -68,7 +68,7 @@
 {167}{}{[Tu te connectes à l'ordinateur central de la Cité de l'Abri. L'interface semble relativement simple à comprendre ; tout semble divisé en archives.]}
 {168}{}{Ou-hou ? y'a quelqu'un ?}
 {169}{}{[Essayer d'ouvrir la boîte pour laisser sortir la femme]}
-{170}{}{Dégage !}
+{170}{}{[S'en aller en traînant les pieds]}
 {171}{}{[Faire une recherche dans les archives pour trouver l'emplacement de l'Abri 13]}
 {172}{}{[Chercher dans les archives pour trouver une allusion au Jardin d'Eden en Kit]}
 {173}{}{[Insérer le disque de la centrale de Gecko dans l'ordinateur]}
@@ -78,13 +78,13 @@
 {177}{}{[Se déconnecter du terminal]}
 {178}{}{[La boîte métallique ne répond pas.]}
 {179}{}{[Essayer d'ouvrir la boîte pour laisser sortir la femme]}
-{180}{}{Dégage !}
+{180}{}{[S'en aller en traînant les pieds]}
 {181}{}{[Tu t'agenouilles sous la boîte métallique. Tu insères tes doigts dans l'une des planches situées sous la boîte et tu l'arraches d'un coup. Il n'y a pas de femme, là-dedans ! Tout juste une bande de serpents morts et des lampions.]}
 {182}{}{[Aller] jusqu'aux serpents, tâtonner tout autour]}
-{183}{}{Dégage !}
+{183}{}{[S'en aller en traînant les pieds]}
 {184}{}{On entend un DZZZZZIIIIINNGGGG et puis...}
 {185}{}{...tu te réveilles.}
-{186}{}{Dégage !}
+{186}{}{[S'en aller en traînant les pieds]}
 {187}{}{[Tu ouvres le panneau situé sous la machine et tu cherches un module de reconnaissance vocale. Tu n'en vois pas... Les cartes de circuit de cet ordinateur ont l'air très différent de celles de l'ordinateur de l'Abri 13.]}
 {188}{}{[Replacer le panneau et consulter les archives informatiques]}
 {189}{}{Eh bien, ça valait le coup. Vaudrait mieux aller voir ailleurs.}

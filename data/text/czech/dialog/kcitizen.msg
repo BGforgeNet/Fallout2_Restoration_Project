@@ -1,5 +1,5 @@
-{100}{}{Vidíš jednoho z obyvatelů Klamathu.}
-{101}{}{Vidíš jednoho z obyvatelů Klamathu.}
+{100}{male_npc}{Vidíš jednoho z obyvatelů Klamathu.}
+{101}{}{Vidíš jednu z obyvatelek Klamathu.}
 {150}{}{Proč se nevrátíš zpět ke svému kmeni?}
 {151}{}{Dám ti hezký korálky, když mě necháš být.}
 {152}{}{Hodnej divoch, dobrej divoch. Neublížíš mi, že ne?}

@@ -11,14 +11,14 @@
 {110}{}{Bonjour citoyen. Que puis-je faire pour toi ?}
 {111}{}{Bonjour. Bienvenue à la Cité de l'Abri. Que puis-je faire pour toi ?}
 {112}{}{Frazz-urb-luuw !}
-{113}{}{Dégage !}
+{113}{}{[S'en aller en traînant les pieds]}
 {114}{}{Qui es-tu ?}
 {115}{}{Quel est cet endroit ?}
 {116}{}{Je pense que ton assistant, Skeev, est impliqué dans des affaires illégales.}
 {117}{}{Rien pour aujourd'hui, merci.}
 {118}{}{Eh bien, je vais devoir dire deux mots aux gardes à l'entrée. Il semblerait qu'ils laissent entrer N'IMPORTE QUI dans la Cité de l'Abri ces jours-ci !}
 {119}{}{M'man. Môman ? Mammmman.}
-{120}{}{Dégage !}
+{120}{}{[S'en aller en traînant les pieds]}
 {121}{}{Imbécile.}
 {122}{}{*Maman*, tu dis ? Comme c'est fascinant. Pourquoi ne retournes-tu pas à l'entrée raconter tout ça à tes amis les étrangers ?}
 {123}{}{D'accoooord !}
@@ -35,20 +35,20 @@
 {134}{}{Que veux-tu ?}
 {135}{}{Citééé ? Moi entrer ?}
 {136}{}{Hewooo ?}
-{137}{}{Dégage !}
+{137}{}{[S'en aller en traînant les pieds]}
 {138}{}{J'aimerais retourner dans la cité.}
 {139}{}{Je voulais te poser quelques questions...}
 {140}{}{Ca ne fait rien.}
 {141}{}{Arrête de m'embêter, andouille.}
 {142}{}{Moi pas ANDOUILLE. Toi ANDOUILLE.}
-{143}{}{Dégage !}
+{143}{}{[S'en aller en traînant les pieds]}
 {144}{}{Ecoute. Ca peut peut-être s'arranger...}
 {145}{}{Heu, au revoir, alors.}
 {146}{}{On t'a mis à la porte de la Cité de l'Abri pour une bonne raison. Pas de deuxième chance.}
 {147}{}{Un autre ? Qu'est-il arrivé au premier ?}
 {148}{}{MOI ENTRER. MAINTENANT.}
 {149}{}{S'iou plaît ?}
-{150}{}{Dégage !}
+{150}{}{[S'en aller en traînant les pieds]}
 {151}{}{Ecoute, tout ça n'était qu'un malentendu.}
 {152}{}{C'est que je ne l'ai pas sur moi. Tu ne peux pas m'en délivrer un autre ?}
 {153}{}{Laisse tomber alors.}
@@ -106,7 +106,7 @@
 {205}{}{Ne me fais pas perdre plus de temps. Du balai.}
 {206}{}{Je te conseille de partir maintenant ou j'appelle les gardes.}
 {207}{}{NON pas PARTIR ou moi FRAPPER TOI.}
-{208}{}{Dégage !}
+{208}{}{[S'en aller en traînant les pieds]}
 {209}{}{Je n'irai nulle part. Essaie un peu de me faire bouger, allez vas-y.}
 {210}{}{Très bien, très bien.}
 {211}{}{Puis-je te demander où tu t'es procuré ces faux papiers de citoyenneté ? Ces numéros de série sont les mêmes que ceux des papiers volés le mois dernier.}
@@ -146,7 +146,7 @@
 {245}{}{Bien sûr, citoyen. Que voulais-tu savoir d'autre ?}
 {246}{}{Que voulais-tu savoir d'autre ?}
 {247}{}{Frazz-urb-luuw !}
-{248}{}{Dégage !}
+{248}{}{[S'en aller en traînant les pieds]}
 {249}{}{Quel est cet endroit ?}
 {250}{}{Quel genre de cargaisons recevez-vous ici ?}
 {251}{}{Ton assistant, Skeev, est impliqué dans des trafics illégaux.}

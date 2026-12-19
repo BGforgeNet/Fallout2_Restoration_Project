@@ -30,11 +30,11 @@
  El resto de la información parece ser diferentes tablas, gráficos e imágenes de secciones transversales de las plantas.}
 {231}{}{Información de descarga a un holodisk.}
 {232}{}{Atrás.}
-{240}{}{Este centro ha sido el sitio de varios experimentos de varios animales y vegetales formas de vida. Numerosas pruebas han sido
- hecho en la planta como forma de vida conocida como una de esporas de plantas y algunos animales-como las criaturas conocidas como los Centauros, los Volantes, y Radscorpions.}
+{240}{}{This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been
+ done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions.}
 {241}{}{Leer acerca de los planta de experimentos.}
 {242}{}{Leer acerca de las Esporas de las Plantas.}
-{243}{}{Leer acerca de Centuars y los Flotadores.}
+{243}{}{Read about Centaurs and Floaters.}
 {244}{}{Leer acerca de Radscorpions.}
 {250}{}{Varios experimentos se han realizado a crecer la nueva vida de la planta. Varios de estos intentos han tenido éxito
  y ahora puede ser visto crecer en un estado saludable en el arboretum. Los tanques de almacenamiento en la actualidad indican que las muestras de semillas están todavía disponibles para realizar más pruebas.}

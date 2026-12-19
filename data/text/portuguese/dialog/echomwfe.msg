@@ -1,5 +1,5 @@
 {100}{}{Você vê uma mulher magra e bronzeada.}
-{101}{}{Você vê um agricultor.}
+{101}{}{Você vê uma agricultora.}
 {102}{}{Você percebe que ela tem um bronzeado de fazendeira.}
 {200}{}{Esta é a minha casa.}
 {201}{}{Porra bandidos.}

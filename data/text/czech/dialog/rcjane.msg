@@ -150,7 +150,7 @@
 {318}{}{Ben}
 {320}{}{Tlusťoch}
 {321}{}{Trhač}
-{322}{}{Trhač}
+{322}{nickname}{Trhač}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

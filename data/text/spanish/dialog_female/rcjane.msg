@@ -150,7 +150,7 @@
 {318}{}{Ben}
 {320}{}{Retaco}
 {321}{}{Trituradora}
-{322}{}{Destripador}
+{322}{nickname}{Destripador}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

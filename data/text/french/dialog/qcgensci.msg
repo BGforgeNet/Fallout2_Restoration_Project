@@ -10,7 +10,7 @@
 {109}{}{Ce spectromètre déconne.}
 {110}{}{Où est passée l'équipe de maintenance ? Jamais là quand on en a besoin d'eux !}
 {111}{}{Je viens de calibrer le spectromètre à infrarouges.}
-{112}{}{Comment s'est passée la recristallisation ?}
+{112}{}{How did the recrystallization go?}
 {113}{}{La synthèse est complète, Docteur.}
 {114}{}{Excellent travail.}
 {115}{}{Le Projet progresse comme prévu.}

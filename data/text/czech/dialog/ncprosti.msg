@@ -137,7 +137,7 @@
 {311}{}{Chceš si zaskotačit?}
 {312}{}{Dokud se nepomiluješ v New Renu, nevíš, co je to láska, otrokáři.}
 {313}{}{Ale jistěže budu tvoje "společnice"... za pár babek.}
-{314}{}{Zdá se, že do města přišel cizinec...}
+{314}{}{Zdá se, že máme ve městě dalšího cizince...}
 {315}{}{Chceš si zalítat, otrokáři?}
 {316}{}{Chceš si zahrát na otrokáře a otrokyni?}
 {317}{}{Pěknej klacek.}
@@ -318,7 +318,7 @@
 {492}{}{Sháníš rande?}
 {493}{}{Slyšela jsem, že se něco stalo v Obchodní čtvrti...}
 {494}{}{Hledáš společnost?}
-{495}{}{V poslední době je v Renu nejoblíbenějším sportem kdo dál dostříkne...}
+{495}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {496}{}{Chceš si zaskotačit?}
 {497}{}{Zapomeň na automaty. Já ti nabídnu MNOHEM víc.}
 {498}{}{Nemůžu uvěřit, kolik bylo striptérek na Feargusově loučení se svobodou.}
@@ -490,7 +490,7 @@
 {664}{}{Sháníš rande?}
 {665}{}{Slyšela jsem, že se něco stalo v Obchodní čtvrti...}
 {666}{}{Hledáš společnost?}
-{667}{}{V poslední době je v Renu nejoblíbenějším sportem kdo dál dostříkne...}
+{667}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {668}{}{Chceš si zaskotačit?}
 {669}{}{Zapomeň na automaty. Já ti nabídnu MNOHEM víc.}
 {670}{}{Nemůžu uvěřit, kolik bylo striptérek na Feargusově loučení se svobodou.}
@@ -718,7 +718,7 @@
 {892}{}{Hele, u mně se žádný ochutnávky zdarma nevedou.}
 {893}{}{Slyšela jsem, že se něco stalo v Obchodní čtvrti...}
 {894}{}{Hledáš společnost?}
-{895}{}{V poslední době je v Renu nejoblíbenějším sportem kdo dál dostříkne...}
+{895}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {896}{}{Chceš si zaskotačit, otrokáři?}
 {897}{}{Dokud se nepomiluješ v New Renu, nevíš, co je to láska, otrokáři.}
 {898}{}{Nemůžu uvěřit, kolik bylo striptérek na Feargusově loučení se svobodou.}
@@ -891,7 +891,7 @@
 {1065}{}{Hele, u mně se žádný ochutnávky zdarma nevedou.}
 {1066}{}{Slyšela jsem, že se něco stalo v Obchodní čtvrti...}
 {1067}{}{Hledáš společnost?}
-{1068}{}{V poslední době je v Renu nejoblíbenějším sportem kdo dál dostříkne...}
+{1068}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1069}{}{Chceš si zaskotačit?}
 {1070}{}{Dokud se nepomiluješ v New Renu, nevíš, co je to láska.}
 {1071}{}{Moje práce? Dělám z chlapců chlapy.}
@@ -1064,7 +1064,7 @@
 {1238}{}{Hele, u mě se ochutnávky zdarma nevedou.}
 {1239}{}{Prý se něco semlelo v Obchodní čtvrti...}
 {1240}{}{Hledáš společnost?}
-{1241}{}{V poslední době je v Renu nejoblíbenějším sportem kdo dál dostříkne...}
+{1241}{}{Only sports going on in Reno nowadays is tonsil hockey...}
 {1242}{}{Chceš si zaskotačit?}
 {1243}{}{Dokud se nepomiluješ v New Renu, nevíš, co je to láska.}
 {1244}{}{Moje práce? Dělám z chlapců chlapy.}

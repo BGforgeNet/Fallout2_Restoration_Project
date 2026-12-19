@@ -1,4 +1,4 @@
-{100}{}{Próba nieautoryzowanego otwarcia. Blokuję drzwi.}
+{100}{}{Unauthorized Access Requested. Locking door.}
 {101}{}{Autoryzacja potwierdzona. Otwieram drzwi.}
 {102}{}{Drzwi są już otwarte.}
 {103}{}{Widzisz drzwi do skrzydła ochrony.}

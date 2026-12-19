@@ -59,7 +59,7 @@
 {313}{}{Vous ne pourrez pas nous échapper cette fois !}
 {314}{}{Protégez l'être Elu des idioties des camelots !}
 {315}{}{être Elu ! Rejoins-nous !}
-{316}{}{VENGEANCE DES MAL LAVES !}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{Tu ne seras jamais un 'Mal Lavé', imbécile heureux !}
 {318}{}{Pas la moindre chance !}
 {319}{}{Nous n'avons pas encore fini !}

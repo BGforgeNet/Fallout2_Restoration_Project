@@ -240,7 +240,8 @@
 {910}{}{Ha! John Bishop? Da gibt's nicht viel zu sagen: Bishop ist ein ganz schlauer, hart ist er auch und er will ALLES haben.}
 {911}{}{Naja, gut und schön, aber da wird er mit mir kämpfen müssen. Wo ist denn das Revier von diesem Kacker?}
 {912}{}{Wo ist denn sein Revier?}
-{925}{}{Er ist öfters im Shark Club oben auf der 2nd Street. Er ist immer von Bodyguards umgeben, also geh da nicht hin, wenn du nicht WIRKLICH was mit ihm besprechen musst. (Grinst böse.) Und pass auf, dass du nichts mit seiner Frau anfängst. AUCH NICHT mit seiner Tochter.}
+{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
+ business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
 {926}{}{Äh, wie meinst du das?}
 {927}{}{Da besteht keine Gefahr.}
 {935}{}{Du weißt genau, was ich meine. Halt dich einfach von den beiden fern, es sei denn, du möchtest gern beim alten Bishop auf der Liste stehen.}

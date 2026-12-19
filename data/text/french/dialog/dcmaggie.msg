@@ -46,7 +46,7 @@
 {193}{}{Je dois y aller.}
 {194}{}{Voici la boisson. Autre chose ?}
 {195}{}{Une question ?}
-{196}{}{Yeha, que dirais-tu de toi et moi...}
+{196}{}{Yeah, how about you and I...}
 {197}{}{Non.}
 {198}{}{Hé, tu n'as pas assez d'argent pour cette boisson. Tu es plus pauvre que ces soporifiques !}
 {199}{}{Pardon.}

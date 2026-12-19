@@ -1,4 +1,4 @@
-{100}{}{Egy földfoglalót látsz.}
+{100}{female_npc}{Egy földfoglalót látsz.}
 {101}{}{Ő Sara, a földfoglalók egyike.}
 {102}{}{Egy középkorú nőt látsz viseletes ruhában.}
 {103}{}{Kérlek, ne zavarj, elég elfoglalt vagyok most!}

@@ -35,7 +35,7 @@
 {241}{}{Damn hot, innit,}
 {242}{}{Howdy, }
 {245}{}{It's one of the }
-{250}{}{It's one of the }
+{250}{female_pc}{It's one of the }
 {255}{}{It's one of the }
 {260}{}{Get outta here, 'fore we fill you full of holes!}
 {261}{}{Get outta here! You n' yer family ain't welcome here!}

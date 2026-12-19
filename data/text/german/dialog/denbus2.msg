@@ -1,1 +1,1 @@
-{100}{}{*** Hier sollte sich die Stadt-Eingangs-Nachricht befinden ***.}
+{100}{}{*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***.}

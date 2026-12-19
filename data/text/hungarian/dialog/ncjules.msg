@@ -224,7 +224,8 @@
 {910}{}{Na, hiszen! John Bishopról nem sokmindent lehet elmondani. Eszes fickó egyébként, és mindent magának akar.}
 {911}{}{Hát ehhez nekem is lesz egy-két keresetlen szavam. Hol van ennek a farokverőnek a vadászterülete?}
 {912}{}{Hol van a vadászterülete?}
-{925}{}{A 2. utcában lévő Shark klubban szokta elütni az időt. Egy rakás őr veszi körül, szóval ha nincs igazi üzleti ügyed vele, ne nagyon szaglássz náluk. (Gonosz módon vigyorog.) És az üzleti dolgokat tartsd távol a feleségétől... na meg a lányától.}
+{925}{}{He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL
+ business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter.}
 {926}{}{Hű... miféle üzlet?}
 {927}{}{Nem veszélyes az.}
 {935}{}{Tudod te, hogy mire gondolok, tesó. Tartsd magad távol mindkettőtől, hacsak valami különös oknál fogva nem szeretnél Bishop listájára kerülni.}

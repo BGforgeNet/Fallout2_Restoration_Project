@@ -137,8 +137,10 @@
 {1159}{}{Opiekuj się dobrze moją córką.}
 {1160}{}{Dobrze się opiekuj moją bratanicą.}
 {1161}{}{Dobrze się opiekuj moim bratankiem.}
-{1228}{}{Chłopcze, nawet nie próbuj tego wyjaśnić. Nie chcę tego słyszeć. Idę po kaznodzieję, załatwimy to zgodnie z prawem, a potem wyjedziesz i zabierzesz ze sobą mojego bratanka.}
-{1229}{}{Nie mogę powiedzieć, że nie jestem tym wkurzony, ale muszę zrobić to co zrobiłby Grisham. Musicie się hajtnąć i wyjechać.}
+{1228}{}{Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make
+ this all lawful like, and you will leave and take my nephew with you when you go.}
+{1229}{}{I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've
+ wanted. You two are going to have to get hitched and leave.}
 {1230}{}{Możesz mi wyjaśnić, co robisz z moją bratanicą?}
 {1231}{}{Możesz mi wyjaśnić, co robisz z moim bratankiem?}
 {1232}{}{Pozwól wyjaśnić mi to delikatnie, wuju Biffie. Są ptaszki i pszczółki i widzisz one }

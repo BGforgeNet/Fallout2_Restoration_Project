@@ -17,7 +17,7 @@
 {500}{}{A fejfán ez áll: "Itt nyugszik a legostobább fasz, aki valaha betette a lábát New Renóba."}
 {550}{}{A sírgödörből szörnyű szag árad.}
 {600}{}{Hé!}
-{601}{}{Hallok valamit odakinntről!}
+{601}{}{I ken hear someone movin' round out there!}
 {602}{}{Ne lépjé' a sírra! Hullik a főd a fejemre!}
 {603}{}{Gyorsan, SZEREZZ EGY ÁSÓT!}
 {604}{}{Kiásna már végre valaki? Inni akarok!}

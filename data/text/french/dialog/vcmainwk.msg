@@ -25,7 +25,7 @@
 {124}{}{Ouais ?!!}
 {125}{}{Bon, tu VOULAIS quelque chose, ou tu vas juste rester là à faire la potiche ?}
 {126}{}{Pooo-tich ?!}
-{127}{}{Dégage !}
+{127}{}{[S'en aller en traînant les pieds]}
 {128}{}{Oh, là, calmos. Je passais juste pour voir de quoi cet endroit avait l'air.}
 {129}{}{Fais gaffe. J'suis pas d'humeur à me laisser emmerder aujourd'hui.}
 {130}{}{Je cherchais l'Abri. Peux-tu me dire où il se trouve ?}
@@ -36,7 +36,7 @@
 {135}{}{Merci. Salut.}
 {136}{}{Comme si la Cité de l'Abri n'avait pas assez de Brahmines humaines... Ecoute, tu NE PEUX PAS RESTER LA, COMPRIS ? Tu pourrais te faire MAL ! ALLEZ, DEGAGE ! ALLEZ !}
 {137}{}{[Sniff...] Toi pas yenti... [Sniff...] Moi va partir et pis faire la fête avec des clowns... [Sniff...] ... et pis la glassse... et le ggâteau... et pis moi invite pas michants côme TOI !}
-{138}{}{Dégage !}
+{138}{}{[S'en aller en traînant les pieds]}
 {139}{}{Fiche le camp d'ici, ou j'appelle les gardes pour te FAIRE dégager !}
 {140}{}{Essaie un peu. Ca va me plaire.}
 {141}{}{Bon, je m'en vais.}
@@ -246,12 +246,12 @@
 {345}{}{Tu reviens ici te mettre un peu au vert, M le Héros ?}
 {346}{}{Tu reviens ici te mettre un peu au vert, Mlle l'Héroïne ?}
 {347}{}{Hé-rro ? Yi-hi ! Ouais !}
-{348}{}{Dégage !}
+{348}{}{[S'en aller en traînant les pieds]}
 {349}{}{J'ai pensé que j'allais revenir et poser un peu mes valises à la Cité de l'Abri. Un peu de calme, c'est pas mal, non plus. Mais, d'abord, il me faut un truc...}
 {350}{}{Rien aujourd'hui, merci. Porte-toi bien.}
 {351}{}{Bien, tu vas faire un peu attention ici, hein ? Si tu peux éviter de faire sauter la Cité de l'Abri, ce sera pas plus mal. Et... hé, merci de nous avoir tous sauvés !}
 {352}{}{Bien chuure ! Saaluut !}
-{353}{}{Dégage !}
+{353}{}{[S'en aller en traînant les pieds]}
 {354}{}{Tant pis. Je te parlerai plus tard.}
 {355}{}{Tu as aidé Valérie à trouver de nouveaux outils.}
 {356}{}{Tu as convaincu Val de laisser une chance à son père.}

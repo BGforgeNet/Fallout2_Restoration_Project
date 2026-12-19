@@ -42,7 +42,7 @@
 {327}{}{Ohýbač}
 {328}{}{Hokynář}
 {329}{}{Hadí Oči}
-{330}{}{Vlk}
+{330}{nickname}{Vlk}
 {331}{}{Sekerkář}
 {332}{}{Vysmátej}
 {333}{}{Tlouštík}
@@ -82,7 +82,7 @@
 {367}{}{Šťastlivec}
 {368}{}{Svatoušek}
 {369}{}{Čísla}
-{370}{}{Kudlanka}
+{370}{nickname}{Kudlanka}
 {371}{}{Škorpion}
 {372}{}{Tlusťoch}
 {373}{}{Sam}
@@ -101,7 +101,7 @@
 {386}{}{Mickey}
 {387}{}{Flákač}
 {388}{}{Giuseppe}
-{389}{}{Řezník}
+{389}{nickname}{Řezník}
 {390}{}{Rudoch}
 {391}{}{Rubín}
 {392}{}{X}
@@ -123,13 +123,13 @@
 {414}{}{Vévoda}
 {415}{}{Chlapák}
 {416}{}{Železná Panna}
-{417}{}{Trhač}
+{417}{nickname}{Trhač}
 {418}{}{Valkýra}
 {419}{}{Hák}
 {420}{}{Gorila}
 {421}{}{Zlá Holka}
 {422}{}{Rocky}
-{423}{}{Kamenná Stěna}
+{423}{nickname}{Kamenná Stěna}
 {424}{}{Motorová Pila}
 {425}{}{Xena}
 {426}{}{Tommy Kvér}
@@ -171,10 +171,10 @@
 {462}{}{Butch Coolidge}
 {463}{}{Zatoulaná Kočka}
 {464}{}{Bad Mojo}
-{465}{made_man_name}{Nádrž}
-{466}{}{Mlátička}
+{465}{made_man_name}{Tank}
+{466}{nickname}{Mlátička}
 {467}{}{Mynx}
-{468}{}{Škorpion}
+{468}{nickname}{Škorpion}
 {469}{}{Bouchač}
 {470}{}{Gepard}
 {471}{}{Verdikt}
@@ -292,7 +292,7 @@
 {702}{}{"Ocel" Mark Torrance}
 {703}{}{Xander "Jasná Rána" Holyland}
 {704}{}{Pavouk}
-{705}{}{Hubeňour}
+{705}{nickname}{Hubeňour}
 {706}{}{Sladkej Jones}
 {707}{}{Il Roche}
 {708}{}{Tito}

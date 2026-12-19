@@ -17,7 +17,7 @@
 {500}{}{Na kříži stojí: "Tady leží ten nejblbější zkurvysyn, který kdy vstoupil do New Rena."}
 {550}{}{Z hrobu se dere příšerný zápach.}
 {600}{}{Hej!}
-{601}{}{Já vím, že tam někdo nahoře je!}
+{601}{}{I ken hear someone movin' round out there!}
 {602}{}{Nešlapej mi po hrobu! Tlačíš na mě hlínu!}
 {603}{}{Rychle, DONES LOPATU!}
 {604}{}{Tak vyhrabe mě už někdo? Mám strašnou žízeň!}

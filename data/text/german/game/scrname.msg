@@ -987,7 +987,7 @@
 {1087}{}{Dr. Wong}
 {1088}{}{Tisch}
 {1089}{}{Tür}
-{1090}{}{Penner}
+{1090}{female_npc}{Penner}
 {1091}{}{Penner}
 {1092}{}{Ryan}
 {1093}{}{Kiste}

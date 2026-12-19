@@ -13,7 +13,7 @@
 {253}{}{Grrrrrrrrrr!}
 {254}{}{[Se afasta]}
 {255}{}{Grrrrrrrrr! Grrr! Woof!}
-{256}{}{(O homem choraminga e sai correndo.)}
+{256}{}{(The man whimpers and scurries away.)}
 {257}{}{Hehe. Lindo filhote...}
 {258}{}{Hehe. Eu super catioro...}
 {300}{}{Au?}

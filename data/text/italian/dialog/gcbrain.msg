@@ -66,7 +66,9 @@
 {280}{}{Beh, lo faranno se tu mostrerai loro i possibili benefici. Abbiamo un rapporto economico che dimostra che l'ottimizzazione della centrale atomica di Gecko portera' vantaggi diretti a Vault City. Informero' i nostri compagni qui a Gecko della tua missione.}
 {281}{}{Ti consegneranno il Regolatore Idroelettrico di Magnetosfera se dimostrerai loro che fare cio' portera' dei benefici a Vault City. Ho preparato un rapporto economico che espone dettagliatamente i vantaggi per Vault City conseguenti alla riparazione della nostra centrale. Informero' i nostri compagni qui a Gecko della tua missione.}
 {282}{}{Ottimo, ma a quale Cittadino di Vault City potrebbe mai venire in mente di leggere una cosa del genere?}
-{283}{}{Perche' non parli con quel vecchio brontolone, quel pigrone puzzolente di Festus, nella centrale energetica, e vedi se riesci a fargli recuperare qualche informazione utile dal suo cranio marcescente? Potrebbe conoscere un modo per ottimizzare la centrale. Informero' i nostri compagni qui a Gecko della tua missione.}
+{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
+ see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
+ I'll let our comrades here in Gecko know of your mission.}
 {284}{}{Sembra una buona idea. A presto.}
 {290}{}{Credo che McClure sia l'unico membro del Consiglio di Vault City con abbastanza cervello da riuscire a superare i suoi pregiudizi. Fara' si' che tu ottenga quello che ti serve.}
 {291}{}{Per nessuna ragione al mondo ti faro' da messaggero.}

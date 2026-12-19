@@ -59,7 +59,7 @@
 {313}{}{Tym razem nam nie uciekniesz!}
 {314}{}{Chrońcie Dziecko Przeznaczenia przed kretyństwem Spamera!}
 {315}{}{Dziecko Przeznaczenia! Dołącz do nas!}
-{316}{}{NIEDOMYTA ŚMIERĆ!}
+{316}{}{UNWASHED VENGEANCE!}
 {317}{}{Nigdy nie będziesz 'Niedomyty', dziecinny głupcze!}
 {318}{}{Nie masz szans!}
 {319}{}{To jeszcze nie koniec!}

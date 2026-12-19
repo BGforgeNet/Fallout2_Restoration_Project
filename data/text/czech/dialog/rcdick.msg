@@ -105,7 +105,7 @@
 {204}{}{Ascorti je starostou Reddingu. Ale upřímně nevím, kde je. Už jsem ho docela dlouho neviděla.}
 {205}{}{Chci se ještě na něco zeptat.}
 {206}{}{Aha, dobře. No, tak pokračuj v tom příběhu.}
-{207}{}{Už to nebudu poslouchat. Sbohem.}
+{207}{male_addressee}{Už to nebudu poslouchat. Sbohem.}
 {208}{}{Jet je takový potěšeníčko z New Rena. Beru ho jen občas, na zlepšení nálady.}
 {209}{}{Chci se ještě na něco zeptat.}
 {210}{}{Zajímavé. Díky a sbohem.}

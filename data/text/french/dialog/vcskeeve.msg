@@ -13,7 +13,7 @@
 {112}{}{On est fermé pour la nuit. Reviens demain matin.}
 {113}{}{Ecoute, si tu as des choses à faire à la douane, Wallace est là-bas, Ok ? Il te donnera tous les formulaires dont tu as besoin.}
 {114}{}{Forme-uhlère ?}
-{115}{}{Dégage !}
+{115}{}{[S'en aller en traînant les pieds]}
 {116}{}{Heu... Quel est cet endroit ?}
 {117}{}{D'accord. Merci.}
 {118}{}{Ici, c'est le bureau des DOUANES. Comme le panneau l'indique. Si tu n'as rien à déclarer, que fais-tu ici ?}
@@ -93,7 +93,7 @@
 {192}{}{Tu as changé d'avis ?}
 {193}{}{Toi encore. Que veux-tu ?}
 {194}{}{Weu ? Weu !}
-{195}{}{Dégage !}
+{195}{}{[S'en aller en traînant les pieds]}
 {196}{}{Quel est cet endroit ?}
 {197}{}{Je veux entrer dans la Cité.}
 {198}{}{J'aimerais acheter ces faux papiers de citoyenneté dont tu parlais.}
@@ -103,7 +103,7 @@
 {202}{}{Ecoute, andouille, va-t'en d'ici ou j'appelle les gardes.}
 {203}{}{Ecoute, andouille, va-t'en d'ici ou - Humm. Attends une minute. Peut-être que...}
 {204}{}{Heurnh ?}
-{205}{}{Dégage !}
+{205}{}{[S'en aller en traînant les pieds]}
 {206}{}{Viens avec moi une seconde, andouille. Il y a quelqu'un que j'aimerais te présenter.}
 {207}{}{D'ac.}
 {208}{}{Oui, oui MOI RESTER.}
@@ -128,7 +128,7 @@
 {227}{}{Ho ! Comment as-tu fait pour t'échapper ?}
 {228}{}{Ho ! Comment as-tu fait pour t'échapper ? Tu ferais mieux de retourner à l'intérieur avant que Barkus ne se mette en colère. Allez...}
 {229}{}{D'aaaaccord.}
-{230}{}{Dégage !}
+{230}{}{[S'en aller en traînant les pieds]}
 {231}{}{Comme je te l'ai déjà dit, je peux t'accorder la citoyenneté pour $200. Tu pourras franchir librement la porte, sans embêtements. Je peux faire les papiers, enregistrer ton numéro d'identification, et te laisser repartir en cinq minutes.}
 {232}{}{Que doit-on faire pour devenir un vrai citoyen ?}
 {233}{}{Et que se passera-t-il sinon ? Je peux aller tout de suite lui dire que tu vends des faux papiers de citoyenneté.}

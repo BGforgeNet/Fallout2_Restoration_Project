@@ -66,7 +66,9 @@
 {280}{}{No, pomůžou ti, když jim ukážeš, jak velký přínos to pro ně bude. Máme ekonomickou zprávu, která dokazuje, že optimalizace výkonu elektrárny Gecka bude přímo prospěšné pro Vault City. Seznámím naše druhy v Gecku s tvojí misí.}
 {281}{}{Dají ti ji, když prokážeš, že to Vault City přinese užitek. Připravil jsem ekonomickou zprávu, která detailně popisuje, jak velkým přínosem bude oprava našeho reaktoru pro Vault City. Seznámím naše druhy v Gecku s tvojí misí.}
 {282}{}{To je skvělé, ale je ve Vault City vůbec někdo, kdo si to bude chtít přečíst?}
-{283}{}{Jdi si promluvit se starým smradlavým kecalem Festusem v jaderné elektrárně a třeba se ti podaří dostat z jeho prohnilé lebky nějaké užitečné informace. Možná ví o nějakém způsobu, jak optimalizovat elektrárnu. Seznámím naše druhy v Gecku s tvojí misí.}
+{283}{}{Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and
+ see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.
+ I'll let our comrades here in Gecko know of your mission.}
 {284}{}{To zní jako dobrý nápad. Sbohem.}
 {290}{}{Myslím, že McClure je jediný člen rady ve Vault City, který je dostatečně chytrý na to, aby se zachoval nezaujatě. On ti poskytne vše potřebné.}
 {291}{}{V žádném případě ti nebudu dělat poslíčka.}

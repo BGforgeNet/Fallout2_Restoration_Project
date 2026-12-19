@@ -60,7 +60,7 @@
 {211}{}{Vissza.}
 {212}{}{Letöltés.}
 {213}{}{Kilépés.}
-{220}{}{Kapcsolódás a PoseidoNetre... Kérem, adja meg az elsődleges biztonsági kódsort: 70Y644, 008Z21, 9X7299, A46123.}
+{220}{}{Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123.}
 {221}{}{70Y644}
 {222}{}{008Z21}
 {223}{}{9X7299}

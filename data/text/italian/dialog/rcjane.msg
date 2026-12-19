@@ -150,7 +150,7 @@
 {318}{}{Ben}
 {320}{}{Tarchiato}
 {321}{}{Trituratore}
-{322}{}{Sventratore}
+{322}{nickname}{Sventratore}
 {323}{}{Skree}
 {324}{}{Buban}
 {325}{}{Bongo}

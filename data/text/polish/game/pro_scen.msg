@@ -1249,7 +1249,7 @@
 {65500}{}{rury}
 {65600}{}{generator}
 {65601}{}{Generator energii firmy Wattz. Szeroko wykorzystywany przed wojną.}
-{65700}{}{Czołg}
+{65700}{}{Zbiornik}
 {65701}{}{Duży zbiornik na wodę. Ktoś najwyraźniej o niego dba - to chyba dobrze.}
 {65800}{}{skrzynka policyjna}
 {65801}{}{Brytyjska skrzynka policyjna, rocznik 1960.}
@@ -2036,10 +2036,10 @@
 {117000}{}{drzwi}
 {117100}{}{rury}
 {117101}{}{Zestaw rur wychodzących z reaktora.}
-{117200}{}{Czołg}
-{117300}{}{Dzięki.}
-{117400}{}{Dzięki.}
-{117500}{}{Dzięki.}
+{117200}{}{Zbiornik}
+{117300}{}{Zbiorniki}
+{117400}{}{Zbiorniki}
+{117500}{}{Zbiorniki}
 {117600}{}{otwór wentylacyjny}
 {117700}{}{otwór wentylacyjny}
 {117800}{}{znak harfy}
@@ -2055,7 +2055,7 @@
 {118800}{}{para}
 {118900}{}{maszyna}
 {118901}{}{Mniej ważny element wyposażenia elektrowni.}
-{119000}{}{Czołg}
+{119000}{}{Zbiornik}
 {119100}{}{ogień}
 {119200}{}{woda}
 {119300}{}{oznaczenie Osady Traperów}

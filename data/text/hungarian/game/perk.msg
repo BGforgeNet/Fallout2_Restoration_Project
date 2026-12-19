@@ -15,7 +15,7 @@
 {115}{}{Céllövő}
 {116}{}{Csendes futás}
 {117}{}{Túlélő}
-{118}{}{Ügyes kereskedő}
+{118}{perk}{Ügyes kereskedő}
 {119}{}{Művelt}
 {120}{}{Gyógyító}
 {121}{}{Kincskereső}
@@ -44,7 +44,7 @@
 {144}{}{Nyomkereső}
 {145}{}{Állatbarát}
 {146}{}{Felderítő}
-{147}{}{Titokzatos idegen}
+{147}{perk}{Titokzatos idegen}
 {148}{}{Cserkész}
 {149}{}{Gyors zsebek}
 {150}{}{Jó társalgó}
@@ -229,12 +229,12 @@
 {1208}{}{Te is részesültél a Menedékváros által nyújtott orvosi képzésben.}
 {1209}{}{Your hit points have been enhanced a little by repeated drunkeness.}
 {1210}{}{Your hit points have been enhanced a little more by repeated drunkeness.}
-{1211}{}{Your hit points have been lowered slightly by repeated drunkeness.}
+{1211}{rank_one}{Your hit points have been lowered slightly by repeated drunkeness.}
 {1212}{}{Your hit points have been lowered slightly by repeated drunkeness.}
 {1213}{}{Az autodoki rendszeres használata kevéssel növelte az életpontjaidat.}
 {1214}{}{Az autodoki rendszeres használata kicsivel tovább növelte az életpontjaidat.}
-{1215}{}{Az autodoki rendszeres haszálata kevéssel csökkentette az életpontjaidat.}
-{1216}{}{Az autodoki rendszeres haszálata kevéssel csökkentette az életpontjaidat.}
+{1215}{rank_one}{Az autodoki rendszeres használata kevéssel csökkentette az életpontjaidat.}
+{1216}{}{Az autodoki rendszeres használata tovább csökkentette az életpontjaidat.}
 {1217}{}{Ez a képesség talán még a nyelvezeteden is meglátszik majd!}
 {1218}{}{Fegyver általi kiütés}
 {1219}{}{A jó hír az, hogy körülötted mindenki többször vét kritikus hibát csatában, a rossz hír az, hogy te is!}

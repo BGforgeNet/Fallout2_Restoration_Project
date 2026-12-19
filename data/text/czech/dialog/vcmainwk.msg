@@ -165,11 +165,11 @@
 {264}{}{Valerie?! Zlato, jsi to ty?}
 {265}{}{2 vteřiny}
 {266}{}{Kde jsi sakra byl?! Pořád se couráš pustinou a prodáváš lesklý cetky divochům?}
-{267}{}{-- 2 vteřiny --}
+{267}{}{-- 4 vteřiny --}
 {268}{}{Eh, hehe... neber ji vážně, šéfe, ona neví, co mluví... Val, zlato... víš, zapletl jsem se s otrokáři a...}
-{269}{}{-- 2 vteřiny --}
+{269}{}{-- 4 vteřiny --}
 {270}{}{Nech těch keců, tati. Ještě POŘÁD všem říkáš "šéfe?" To jsem na tobě vždycky nesnášela.}
-{271}{}{-- 2 vteřiny --}
+{271}{}{-- 4 vteřiny --}
 {272}{}{Valerie, zlato, prosím... vysvětlím ti to... víš...}
 {273}{}{-- 2 sekundy a hovor se ztrácí...}
 {274}{}{... a tak jsme opustili Den.}
@@ -191,7 +191,7 @@
 {290}{}{Co...?!}
 {291}{}{2 vteřiny}
 {292}{}{Ve skutečnosti zemřela na otravu radiací. Lokla si pár doušků nepřefiltrovaný vody ze studny na Předměstí.}
-{293}{}{-- 2 vteřiny --}
+{293}{}{-- 4 vteřiny --}
 {294}{}{Co... cože?!}
 {295}{}{2 vteřiny}
 {296}{}{Ty za to nemůžeš. Měla v sobě moc radiace, takže jí doktor Troy už nedokázal zachránit. Zářila jako lampička.}
@@ -209,7 +209,7 @@
 {308}{}{Proč ne? Byla to pravda. Byla to pěkná děvka, když chtěla.}
 {309}{}{-- 3 vteřiny --}
 {310}{}{Eh... vidím, že se máš celkem dobře. Zdá se, že jsi podědila otcovu schopnost opravovat různé věci.}
-{311}{}{-- 2 vteřiny --}
+{311}{}{-- 4 vteřiny --}
 {312}{}{Tati... ty si sotva zavážeš tkaničky, natož abys opravil něco, co má pohyblivý součástky.}
 {313}{}{-- 3 vteřiny --}
 {314}{}{C...?! Co to k sakru povídáš!}

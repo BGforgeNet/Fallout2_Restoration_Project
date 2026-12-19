@@ -98,7 +98,7 @@
 {177}{}{Es ist schon spät und wir haben geschlossen. Komm morgen früh wieder.}
 {200}{}{Gute Arbeit. Noch was, du bist doch Sklavenhändler, oder nicht? Wie wäre es, wenn du mir etwas zur Hand gehst und wir diese Ranger-Stützpunkte platt machen?
  Ich zahl auch was, sagen wir $1000.}
-{201}{}{Gute Arbeit. Noch was, Du siehst nach einem verdammt hartem Hurensohn aus. Wie wäre es, wenn du diese Ranger-Stützpunkte platt machst? Für dich springt natürlich auch was bei der Sache raus, sagen wir $1000.}
+{201}{}{Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000.}
 {202}{}{Sicher.}
 {203}{}{Kein Interesse.}
 {204}{}{Sehr gut. Ich zeige dir auf deinem Karten-Dingsbums wo du hin musst. Sag Bescheid, wenn die Sache geregelt ist.}

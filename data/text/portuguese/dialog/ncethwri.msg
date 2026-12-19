@@ -17,7 +17,7 @@
 {214}{}{Você não é mãe... Mãe? Mmmmm...?! Mãe! Eu vou procurar pela mamãe.}
 {215}{}{Quem é você?}
 {216}{}{Percebi você cantarolando um pouco e pensei em parar e falar com a senhora um momento. Que belo dia hoje, não é?}
-{217}{}{Desculpe. Achei que você fosse outra pessoa.}
+{217}{female_addressee}{Desculpe. Achei que você fosse outra pessoa.}
 {220}{}{(Parece perplexa, depois olha para você.) }
 {222}{}{(Ela procura em suas roupas por um momento, tira alguns objetos e os coloca em suas mãos.) Aqui está você,
  querida. Toma isto.}

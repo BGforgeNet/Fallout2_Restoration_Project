@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-24-17:41+0000\n"
+"POT-Creation-Date: 2026-12-19-11:31+0000\n"
 "PO-Revision-Date: 2026-08-22 14:46+0000\n"
 "Last-Translator: alium <info@aloisnespor.info>\n"
 "Language-Team: Czech <https://hive.bgforge.net/projects/fallout/rp/cs/>\n"
@@ -4991,11 +4991,6 @@ msgstr "Já umět číst deset slova. Ale mám rači knížka s obrázkama. To b
 msgid "You see a merchant."
 msgstr "Vidíš kupce."
 
-#: dialog/fctnkmer.msg:100
-msgctxt "female_npc"
-msgid "You see a merchant."
-msgstr "Vidíš obchodnici."
-
 #: dialog/abmerch1.msg:102
 msgid "You see a merchant who is trying to fix the waterpump."
 msgstr "Vidíš obchodníka, který se snaží opravit vodní pumpu."
@@ -7964,7 +7959,9 @@ msgid "[You have nothing to add.] Back."
 msgstr "(Nemáš co přidat.) Zpět."
 
 #: dialog/acompu.msg:132
-msgid "Input Botony information."
+#, fuzzy
+#| msgid "Input Botony information."
+msgid "Input Botany information."
 msgstr "Vložit informace o botanice."
 
 #: dialog/acompu.msg:133
@@ -11163,11 +11160,6 @@ msgstr "Nedotýkej se mých věcí!"
 msgid "You see a squatter."
 msgstr "Vidíš bezdomovce."
 
-#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
-msgctxt "female_npc"
-msgid "You see a squatter."
-msgstr "Vidíš bezdomovkyni."
-
 #: dialog/bcbill.msg:101
 msgid "You see Bill, the squatter."
 msgstr "Vidíš bezdomovce Billa."
@@ -11599,11 +11591,6 @@ msgstr "Tak konečně jsi tady. Spasitel utiskovaných, ochránce práva a symbo
 #: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bcphil.msg:100
 msgid "You see a Khan raider."
 msgstr "Vidíš člena Khanů."
-
-#: dialog/bckarla.msg:100
-msgctxt "female_npc"
-msgid "You see a Khan raider."
-msgstr "Vidíš členku Khanů."
 
 #: dialog/bcgengrd.msg:102
 msgid "You see a tough looking person with armor, weapons, and a bad attitude. It must be a Khan."
@@ -12195,6 +12182,11 @@ msgstr "Ještě jednou díky za všechno."
 #: dialog/bcjones.msg:251
 msgid "It feels good to be helping civilized people again."
 msgstr "Je to dobrý pocit zase pomáhat civilizovaným lidem."
+
+#: dialog/bckarla.msg:100
+msgctxt "female_npc"
+msgid "You see a Khan raider."
+msgstr "Vidíš členku Khanů."
 
 #: dialog/bckarla.msg:101
 msgid "You see Karla, a Khan."
@@ -12834,6 +12826,11 @@ msgid ""
 " with the vault. He's afraid that someone will take it all away from us if they find out. So, we're told\n"
 " to drive off anyone who shows up here -- especially the NCR."
 msgstr "Víš, je docela legrační, že ve Vaultu už prý opravili kdeco, ale ne světla. To zatracené místo je pořád ještě osvětleno pochodněmi. A Darion nechce, aby někdo věděl, co se tam dole děje. Bojí se, že kdyby na to někdo přišel, tak nám všechno seberou. A tak nám řekl, abychom se nebavili s nikým novým, kdo se tu objeví... hlavně ne s nikým z NCR."
+
+#: dialog/bcrobert.msg:100 dialog/bcsara.msg:100
+msgctxt "female_npc"
+msgid "You see a squatter."
+msgstr "Vidíš bezdomovkyni."
 
 #: dialog/bcrobert.msg:101
 msgid "You see Roberta, a squatter."
@@ -19658,8 +19655,7 @@ msgstr "Podařilo se ti vypáčit zámek kontejneru."
 
 #: dialog/containr.msg:177 dialog/door.msg:177
 msgid "You strain your back while trying to bust the lock off and take a point of damage."
-msgstr ""
-"Při pokusu o vylomení zámku si poraníš záda a utrpíš jeden bod poškození."
+msgstr "Při pokusu o vylomení zámku si poraníš záda a utrpíš jeden bod poškození."
 
 #: dialog/containr.msg:178
 msgid ""
@@ -26312,7 +26308,9 @@ msgid "Question?"
 msgstr "Otázku?"
 
 #: dialog/dcmaggie.msg:196
-msgid "Yeha, how about you and I..."
+#, fuzzy
+#| msgid "Yeha, how about you and I..."
+msgid "Yeah, how about you and I..."
 msgstr "Jo, co takhle ty a já..."
 
 #: dialog/dcmaggie.msg:198
@@ -31488,10 +31486,6 @@ msgstr "Neboj se."
 msgid "Uggg-K"
 msgstr "Ehhh"
 
-#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
-msgid "You see a bar patron."
-msgstr "Vidíš návštěvníka baru."
-
 #: dialog/dcstory1.msg:100
 msgctxt "female_npc"
 msgid "You see a bar patron."
@@ -34522,7 +34516,9 @@ msgid "You have gotten permission for Lara's gang to attack."
 msgstr "Metzger souhlasil s útokem Lařina gangu na Tylera."
 
 #: dialog/denbus2.msg:100
-msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
+#, fuzzy
+#| msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
+msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
 msgstr "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
 
 #: dialog/denres1.msg:100
@@ -35307,7 +35303,9 @@ msgid "Begone!"
 msgstr "Zmiz!"
 
 #: dialog/eastereg.msg:1050
-msgid "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
+#, fuzzy
+#| msgid "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
+msgid "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgstr "Výýýýýborně. Vezmi si tedy tuto Java zbraň. Používej ji. Zabíjej bezmyšlenkovitě. POUŽIJ SVOJE AGRESIVNÍ POCITY, DÍTĚ! (Podává ti červený světelný meč.)"
 
 #: dialog/eastereg.msg:1051
@@ -37628,10 +37626,6 @@ msgctxt "male_npc"
 msgid "You see a farmer."
 msgstr "Vidíš farmáře."
 
-#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
-msgid "You see a farmer."
-msgstr "Vidíš farmářku."
-
 #: dialog/ecfarmer.msg:102 dialog/echomest.msg:102
 msgid "You notice he has a farmer's tan."
 msgstr "Všimneš si, že je opálený jako farmář."
@@ -37742,6 +37736,10 @@ msgstr "Vezměte si moji ženu... prosím..."
 #: dialog/ecfarmer.msg:200
 msgid "You see a lean, tanned woman."
 msgstr "Vidíš štíhlou opálenou ženu."
+
+#: dialog/ecfarmer.msg:201 dialog/echomwfe.msg:101
+msgid "You see a farmer."
+msgstr "Vidíš farmářku."
 
 #: dialog/ecfarmer.msg:202 dialog/echomwfe.msg:102
 msgid "You notice she has a farmer's tan."
@@ -41301,7 +41299,9 @@ msgid "Chosen One! Join us!"
 msgstr "Vyvolený! Připoj se k nám!"
 
 #: dialog/ecwash.msg:316
-msgid "UNWASHED VENGENCE!"
+#, fuzzy
+#| msgid "UNWASHED VENGENCE!"
+msgid "UNWASHED VENGEANCE!"
 msgstr "ODPLATA HUMUSÁKŮ!"
 
 #: dialog/ecwash.msg:317
@@ -41901,10 +41901,6 @@ msgctxt "male_pc"
 msgid "Huh. Well, I'm glad I could help... I think."
 msgstr "No, jsem rád, že jsem pomohl... snad."
 
-#: dialog/epac10.msg:542
-msgid "Huh. Well, I'm glad I could help... I think."
-msgstr "No, jsem ráda, že jsem pomohla... snad."
-
 #: dialog/epac10.msg:332 dialog/epac10.msg:543
 msgid "Actually, asshole, your nightmare's just begun, because I'm not buying a word of this."
 msgstr "Tvoje noční můry teprve začnou, kreténe, protože tohle ti nežeru."
@@ -42170,6 +42166,10 @@ msgstr "Hehe, v tom je právě ten vtip. Ve skutečnosti jsem *já* přišel za 
 msgid ", I'm finally free of that nightmare."
 msgstr ", jsem se tý noční můry konečně zbavil."
 
+#: dialog/epac10.msg:542
+msgid "Huh. Well, I'm glad I could help... I think."
+msgstr "No, jsem ráda, že jsem pomohla... snad."
+
 #: dialog/epac10.msg:550
 msgid ""
 "So how 'bout it, babe? Can we partner up? Not only do I bring my striking good looks to the table, but I can\n"
@@ -42217,9 +42217,13 @@ msgid "I see. So, how *did* it affect you?"
 msgstr "Aha. Takže *jak* tě to ovlivnilo? "
 
 #: dialog/epac10.msg:582
+#, fuzzy
+#| msgid ""
+#| "I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.\n"
+#| " I answered your questions, now how 'bout you you fill me on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale."
 msgid ""
 "I don't know, it gave me some nightmares, alright? Look honey, I've been through a lot and I'm not in the mood for a fucking interrogation right now.\n"
-" I answered your questions, now how 'bout you you fill me on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale."
+" I answered your questions, now how 'bout you fill me in on what the hell happened since they put me on ice. I mean, this place has gone to shit, and you look like you've walked out of some kind of sci-fi adventure tale."
 msgstr "Já nevím, mám z toho noční můry, jasný? Podívej, zlato, neměl jsem to lehký a nemám náladu na nějakej zasranej výslech. Odpověděl jsem na ty tvoje otázky, takže co kdybys mi teď řekla, co se sakra stalo potom, co mě zmrazili? Víš, tady to šlo do sraček a ty vypadáš, jako kdybys přišla z nějaký dobrodružný sci-fi pohádky."
 
 #: dialog/epac10.msg:600 dialog/epac10.msg:800
@@ -46469,11 +46473,15 @@ msgid "I doubt it. Bye."
 msgstr "Pochybuju. Nashle."
 
 #: dialog/epac3.msg:300
-msgid "I knew you you'd be back. They always are. So, do you want any toast now?"
+#, fuzzy
+#| msgid "I knew you you'd be back. They always are. So, do you want any toast now?"
+msgid "I knew you'd be back. They always are. So, do you want any toast now?"
 msgstr "Já věděl, že se vrátíš. Každý se nakonec vrátí. Nedáš si toust?"
 
 #: dialog/epac3.msg:301
-msgid "I knew you you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?"
+#, fuzzy
+#| msgid "I knew you you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?"
+msgid "I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?"
 msgstr "Já věděl, že se vrátíš. Každý se nakonec vrátí. A teď když jsem opravený, udělám ještě lepší toust než předtím. Nedáš si?"
 
 #: dialog/epac3.msg:302
@@ -46533,7 +46541,9 @@ msgid " fails to repair the toaster."
 msgstr " selhává při opravě toustovače."
 
 #: dialog/epac4.msg:101
-msgid "You see the The Director of Security."
+#, fuzzy
+#| msgid "You see the The Director of Security."
+msgid "You see the Director of Security."
 msgstr "Vidíš šéfa ostrahy."
 
 #: dialog/epac4.msg:102
@@ -48265,9 +48275,13 @@ msgid "Download information to a holodisk."
 msgstr "Stáhnout informace na holodisk."
 
 #: dialog/epai32.msg:240
+#, fuzzy
+#| msgid ""
+#| "This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been\n"
+#| " done on the a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions."
 msgid ""
 "This facility has been the site of various experiments on various animal and plant life forms. Extensive testing has been\n"
-" done on the a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions."
+" done on a plant-like life form known as a spore plant and some animal-like creatures known as Centaurs, Floaters, and Radscorpions."
 msgstr "Toto zařízení bylo místem pro různé pokusy na rozmanitých živočišných a rostlinných formách. Probíhalo zde intenzivní testování na rostlinných formách známých jako masožravá rostlina a některých živočišných tvorech známých jako kentauři, floateři a radškorpioni."
 
 #: dialog/epai32.msg:241
@@ -48279,7 +48293,9 @@ msgid "Read about Spore Plants."
 msgstr "Číst o masožravých rostlinách."
 
 #: dialog/epai32.msg:243
-msgid "Read about Centuars and Floaters."
+#, fuzzy
+#| msgid "Read about Centuars and Floaters."
+msgid "Read about Centaurs and Floaters."
 msgstr "Číst o kentaurech a floaterech."
 
 #: dialog/epai32.msg:244
@@ -48914,7 +48930,9 @@ msgid "Generator for the Holograms. DO NOT TAMPER WITH THIS!"
 msgstr "Generátor sloužící k napájení hologramů. NEDOTÝKAT SE!"
 
 #: dialog/epai7.msg:100
-msgid "Unauthrorized Access Requested. Locking door."
+#, fuzzy
+#| msgid "Unauthrorized Access Requested. Locking door."
+msgid "Unauthorized Access Requested. Locking door."
 msgstr "Zaznamenán nepovolený přístup. Zamykám dveře."
 
 #: dialog/epai7.msg:101
@@ -59700,6 +59718,11 @@ msgstr "Tobě nic neprodám. Vypadni z mýho obchodu!"
 msgid "I hope that shipment comes in soon."
 msgstr "Doufám, že brzy přijde další zboží."
 
+#: dialog/fctnkmer.msg:100
+msgctxt "female_npc"
+msgid "You see a merchant."
+msgstr "Vidíš obchodnici."
+
 #: dialog/fctnkmer.msg:101
 msgid "You see Jenna, the merchant."
 msgstr "Vidíš Jennu, obchodníka."
@@ -60648,10 +60671,16 @@ msgstr ""
 " výrazných ztrát na straně povstalců je obnovena Čínská kontrola nad provincií a zbytek zbývajících povstalců je přesídlen."
 
 #: dialog/fsempter.msg:350
+#, fuzzy
+#| msgid ""
+#| "From: Biochemical Warfare Division\n"
+#| "                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem\n"
+#| " WD advises quarantine andisolation of endangered territories. Potential resettlement location for insurgents, terrorists\n"
+#| " and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval."
 msgid ""
 "From: Biochemical Warfare Division\n"
 "                          Outbreak of epidemic in the Soviet Union threatens northern protectorates of the PRC. BioChem\n"
-" WD advises quarantine andisolation of endangered territories. Potential resettlement location for insurgents, terrorists\n"
+" WD advises quarantine and isolation of endangered territories. Potential resettlement location for insurgents, terrorists\n"
 " and undesirables and harvesting area for new strains of biological weapons. Plan submitted to Party for approval."
 msgstr ""
 "Od: Divize biochemických zbraní\n"
@@ -61773,9 +61802,14 @@ msgid "That's great, but who in Vault City would even think of reading such a th
 msgstr "To je skvělé, ale je ve Vault City vůbec někdo, kdo si to bude chtít přečíst?"
 
 #: dialog/gcbrain.msg:283
+#, fuzzy
+#| msgid ""
+#| "Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and\n"
+#| " see if he can dredge some useful information out of his rotting skull. He may know of a means of optimzing the power plant.\n"
+#| " I'll let our comrades here in Gecko know of your mission."
 msgid ""
 "Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and\n"
-" see if he can dredge some useful information out of his rotting skull. He may know of a means of optimzing the power plant.\n"
+" see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.\n"
 " I'll let our comrades here in Gecko know of your mission."
 msgstr "Jdi si promluvit se starým smradlavým kecalem Festusem v jaderné elektrárně a třeba se ti podaří dostat z jeho prohnilé lebky nějaké užitečné informace. Možná ví o nějakém způsobu, jak optimalizovat elektrárnu. Seznámím naše druhy v Gecku s tvojí misí."
 
@@ -71124,7 +71158,9 @@ msgid "Download."
 msgstr "Stáhnout servisní proceduru ze sítě."
 
 #: dialog/gsterm.msg:220
-msgid "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
+#, fuzzy
+#| msgid "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
+msgid "Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgstr "Připojení k sítí PoseidoNet zahájeno. Zadejte primární sekvenci bezpečnostního přístupového kódu: 70Y644, 008Z21, 9X7299, A46123."
 
 #: dialog/gsterm.msg:221 dialog/gsterm.msg:311 dialog/gsterm.msg:321
@@ -87169,6 +87205,10 @@ msgstr "Vidíš místního štamgasta pojídajícího nějaké jídlo."
 msgid "You see a bar patron drinking a mug of beer."
 msgstr "Vidíš místního štamgasta popíjejícího džbánek piva."
 
+#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+msgid "You see a bar patron."
+msgstr "Vidíš návštěvníka baru."
+
 #: dialog/kcggcust.msg:104
 msgid "You see a scruffy looking bar patron. Possibly a trapper."
 msgstr "Vidíš špinavého místního štamgasta. Nejspíš je to lovec kožešin."
@@ -94837,10 +94877,6 @@ msgctxt "male_speaker"
 msgid "I'm completely healed and ready to go."
 msgstr "Už jsem úplně vyléčený a připravený vyrazit."
 
-#: dialog/mcmiria.msg:1100
-msgid "I'm completely healed and ready to go."
-msgstr "Už jsem úplně vyléčená a připravená vyrazit."
-
 #: dialog/mcdavin.msg:1200 dialog/mcmiria.msg:1200
 msgid "Hardly more than a scratch left on me now."
 msgstr "Už mám jen pár škrábanců."
@@ -95807,14 +95843,22 @@ msgid "You take good care of my nephew."
 msgstr "Dobře se o mýho synovce starej."
 
 #: dialog/mcgrisha.msg:1228
+#, fuzzy
+#| msgid ""
+#| "Boy, dont even try to explain this. I dont want to hear it. I'm gonna get the preacher, make\n"
+#| " this all lawful like, and you will leave and take my nephew with you when you go."
 msgid ""
-"Boy, dont even try to explain this. I dont want to hear it. I'm gonna get the preacher, make\n"
+"Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make\n"
 " this all lawful like, and you will leave and take my nephew with you when you go."
 msgstr "Hele, ani se mi to nepokoušej vysvětlit. Nechci to slyšet. Seženu kněze, uděláme z toho právoplatnej svazek a ty odejdeš i s mým synovcem."
 
 #: dialog/mcgrisha.msg:1229
+#, fuzzy
+#| msgid ""
+#| "I can't say Im not just a little turned on by this, but I've got to do what Grisham would've\n"
+#| " wanted. You two are going to have to get hitched and leave."
 msgid ""
-"I can't say Im not just a little turned on by this, but I've got to do what Grisham would've\n"
+"I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
 msgstr "Nemůžu říct, že mě to ani trochu nepotěšilo, ale musím udělat to, co by si Grisham přál... musíte se vzít a odejít odsud."
 
@@ -97934,6 +97978,10 @@ msgid ""
 "Sharp weapons like knives get me excited although I can use weapons like an SMG in\n"
 " a pinch if I need to. Just don't expect me to actually hit anything."
 msgstr "Ostré zbraně jako třeba nože mě vzrušují, ačkoliv v nouzi dokážu použít i samopal. Ale nečekej, že se do něčeho trefím."
+
+#: dialog/mcmiria.msg:1100
+msgid "I'm completely healed and ready to go."
+msgstr "Už jsem úplně vyléčená a připravená vyrazit."
 
 #: dialog/mcmiria.msg:1300
 msgid "Well, I'm mostly healed -- but I could use more healing when we get a chance."
@@ -106038,10 +106086,6 @@ msgctxt "male_speaker"
 msgid "Punch me! Punch me! I want to tell my kids you punched me!"
 msgstr "Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!"
 
-#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
-msgid "Punch me! Punch me! I want to tell my kids you punched me!"
-msgstr "Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!"
-
 #: dialog/ncboxfan.msg:267 dialog/ncboxfan.msg:300 dialog/ncboxfan.msg:365
 #: dialog/ncboxfan.msg:399
 msgid "You're tougher than Robbin' Givens!"
@@ -106050,6 +106094,10 @@ msgstr "Jseš drsnější než Mike Tyson!"
 #: dialog/ncboxfan.msg:280 dialog/ncboxfan.msg:380
 msgid "Kiss for luck?"
 msgstr "Nechceš polibek pro štěstí?"
+
+#: dialog/ncboxfan.msg:288 dialog/ncboxfan.msg:386
+msgid "Punch me! Punch me! I want to tell my kids you punched me!"
+msgstr "Dej mi ránu! Dej mi ránu! Budu vykládat svým dětem, že jsi mi dal ránu!"
 
 #: dialog/ncboxfan.msg:289 dialog/ncboxfan.msg:354 dialog/ncboxfan.msg:387
 msgid "You're the best "
@@ -106249,7 +106297,9 @@ msgid "Grrrrrrrrr! Grrr! Woof!"
 msgstr "Vrrrrrrrrr! Vrrr! Haf!"
 
 #: dialog/ncbrkmn.msg:256
-msgid "(The man wimpers and scurries away.)"
+#, fuzzy
+#| msgid "(The man wimpers and scurries away.)"
+msgid "(The man whimpers and scurries away.)"
 msgstr "(Muž zakňučí a odpeláší pryč.)"
 
 #: dialog/ncbrkmn.msg:257
@@ -108984,7 +109034,9 @@ msgid "We ain't interested in ghoul pictures. Get him outta here."
 msgstr "O filmy s ghoulama nemáme zájem. Odveď ho pryč."
 
 #: dialog/nccorbro.msg:302
-msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here before I pass out."
+#, fuzzy
+#| msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here before I pass out."
+msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out."
 msgstr "*Fíha* Ten ghoul smrdí až do nebe! Rychle přineste osvěžovač, než tady chcípnu."
 
 #: dialog/nccorbro.msg:310
@@ -111027,10 +111079,6 @@ msgstr "Koukám, že si tu tak broukáte, madam, tak si říkám, že se zastav�
 
 #: dialog/ncethwri.msg:217
 msgctxt "female_addressee"
-msgid "Sorry. I thought you were someone else."
-msgstr "Promiň. Hledám někoho jiného."
-
-#: dialog/ncliljes.msg:513
 msgid "Sorry. I thought you were someone else."
 msgstr "Promiň. Hledám někoho jiného."
 
@@ -115558,9 +115606,13 @@ msgid "Where's his territory?"
 msgstr "Kde je jeho území?"
 
 #: dialog/ncjules.msg:925
+#, fuzzy
+#| msgid ""
+#| "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL\n"
+#| " business with him. (Smiles evily.) And keep yer business away from his wife. AND his daughter."
 msgid ""
 "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL\n"
-" business with him. (Smiles evily.) And keep yer business away from his wife. AND his daughter."
+" business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter."
 msgstr "Většinou je v klubu Shark na Druhý ulici. Je kolem něj spousta stráží, takže na návštěvu zapomeň, pokud s ním nemáš OPRAVDOVEJ byznys. (Šibalsky se usměje.) A drž se dál od jeho ženy. A jeho DCERY."
 
 #: dialog/ncjules.msg:926
@@ -120007,6 +120059,10 @@ msgstr "Chceš něco, chica?"
 msgid "Hoo ooh?"
 msgstr "Cooo?"
 
+#: dialog/ncliljes.msg:513
+msgid "Sorry. I thought you were someone else."
+msgstr "Promiň. Hledám někoho jiného."
+
 #: dialog/ncliljes.msg:522
 msgid "Eh...? You again? What do you want now?"
 msgstr "Eh...? Zase ty? Co zase chceš?"
@@ -121263,9 +121319,13 @@ msgid "I don't think I can help you, Lloyd. I think we better just forget we met
 msgstr "Myslím, že ti nepomůžu, Lloyde. Asi bude lepší, když zapomeneme na to, že jsme se někdy potkali. Sbohem."
 
 #: dialog/nclloyd.msg:405
+#, fuzzy
+#| msgid ""
+#| "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me\n"
+#| " to the Gologtha plain to the south, and I can pay you some chips for your trouble."
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me\n"
-" to the Gologtha plain to the south, and I can pay you some chips for your trouble."
+" to the Golgotha plain to the south, and I can pay you some chips for your trouble."
 msgstr "Hmmmm... zdá se, že máš dost dobré vybavení na bodyguarda. Pomoz mi dostat se ven z města. Doprovoď mě na jih do Golgoty a já ti za to zaplatím."
 
 #: dialog/nclloyd.msg:407
@@ -121656,7 +121716,9 @@ msgid "Uh... Thanks for letting me live."
 msgstr "Eh... díky za to, že mě necháš žít."
 
 #: dialog/nclloyd.msg:1053
-msgid "When you reemerge from the grave Llyod is nowhere to be seen."
+#, fuzzy
+#| msgid "When you reemerge from the grave Llyod is nowhere to be seen."
+msgid "When you reemerge from the grave Lloyd is nowhere to be seen."
 msgstr "Jakmile vylezeš z hrobu, po Lloydovi jako by se slehla zem."
 
 #: dialog/nclloyd.msg:1054
@@ -123457,11 +123519,6 @@ msgstr "Nechoď moc daleko, Myrone."
 #: dialog/ncmyrgrd.msg:230 dialog/ncwritee.msg:245 dialog/ncwritee.msg:255
 msgid "It's one of the "
 msgstr "To je člen rodiny "
-
-#: dialog/ncwritee.msg:250
-msgctxt "female_pc"
-msgid "It's one of the "
-msgstr "To je jedna z rodiny "
 
 #: dialog/ncmyrgrd.msg:236 dialog/ncmyrgrd.msg:241
 msgid "You look like a "
@@ -127280,9 +127337,9 @@ msgstr "Chceš si zaskotačit?"
 msgid "Sure, I'll be one of your 'companions' for a few chips."
 msgstr "Ale jistěže budu tvoje \"společnice\"... za pár babek."
 
-#: dialog/ncprosti.msg:314
-msgid "New stranger in towm, looks like..."
-msgstr "Zdá se, že do města přišel cizinec..."
+#: dialog/ncprosti.msg:314 dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
+msgid "New stranger in town, looks like..."
+msgstr "Zdá se, že máme ve městě dalšího cizince..."
 
 #: dialog/ncprosti.msg:315
 msgid "Wanna fly, slaver?"
@@ -128018,7 +128075,9 @@ msgstr "Dokud se nepomiluješ v New Renu, nevíš, co je to láska."
 
 #: dialog/ncprosti.msg:495 dialog/ncprosti.msg:667 dialog/ncprosti.msg:895
 #: dialog/ncprosti.msg:1068 dialog/ncprosti.msg:1241
-msgid "Only sports going on in Reno nowdays in tonsil hockey..."
+#, fuzzy
+#| msgid "Only sports going on in Reno nowdays in tonsil hockey..."
+msgid "Only sports going on in Reno nowadays is tonsil hockey..."
 msgstr "V poslední době je v Renu nejoblíbenějším sportem kdo dál dostříkne..."
 
 #: dialog/ncprosti.msg:497 dialog/ncprosti.msg:669 dialog/ncprosti.msg:923
@@ -128031,10 +128090,6 @@ msgstr "Zapomeň na automaty. Já ti nabídnu MNOHEM víc."
 #: dialog/ncprosti.msg:1123 dialog/ncprosti.msg:1296
 msgid "I can't believe how many strippers were at Feargus' bachelor party."
 msgstr "Nemůžu uvěřit, kolik bylo striptérek na Feargusově loučení se svobodou."
-
-#: dialog/ncprosti.msg:499 dialog/ncprosti.msg:671
-msgid "New stranger in town, looks like..."
-msgstr "Zdá se, že máme ve městě dalšího cizince..."
 
 #: dialog/ncprosti.msg:501 dialog/ncprosti.msg:673 dialog/ncprosti.msg:903
 #: dialog/ncprosti.msg:1075 dialog/ncprosti.msg:1248
@@ -128102,8 +128157,8 @@ msgstr "Občas mě uráží, k čemu jsou ženy v tomhle městě navržené."
 msgid "That man makes my Geiger counter tick."
 msgstr "Když vidím toho chlapa, začne mi pípat můj Geigerův přístroj."
 
-#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:916 dialog/ncprosti.msg:1090
-#: dialog/ncprosti.msg:1263
+#: dialog/ncprosti.msg:521 dialog/ncprosti.msg:693 dialog/ncprosti.msg:916
+#: dialog/ncprosti.msg:1090 dialog/ncprosti.msg:1263
 msgid "If I have to talk to you afterwards, that's extra."
 msgstr "Jestli chceš, abych si s tebou potom povídala, tak si musíš připlatit."
 
@@ -128377,10 +128432,6 @@ msgstr "Nepotřebuješ průvodce městem, zlato?"
 #: dialog/ncprosti.msg:690
 msgid "Mmmmm-mmmmm."
 msgstr "Mmmmm-mmmmm."
-
-#: dialog/ncprosti.msg:693
-msgid "If I have to talk to you aftewards, that's extra."
-msgstr "Jestli chceš, abych si s tebou potom povídala, tak si musíš připlatit."
 
 #: dialog/ncprosti.msg:734 dialog/ncprosti.msg:965 dialog/ncprosti.msg:1140
 msgid "Helloooo, stranger."
@@ -130607,7 +130658,9 @@ msgid "I... SUPPOSE... your thrice damned pills are a small price to pay. And if
 msgstr "tak... MYSLÍM... že za to ty tvý třikrát zatracený pilulky stojí. Ale jestli JEŠTĚ NĚKDY od tebe uslyším slovo, který se byť jen RÝMUJE s \"dlužit\", tak si sem dám nový koberec ze šimpanze. Sedni si, zavři hubu a zkus o tom trochu popřemýšlet, zatímco já to tu smíchám. (Renesco se dá do práce.)"
 
 #: dialog/ncrenesc.msg:6120
-msgid "(Renesco gazes around wide-eyed at the rest of the shop's chemically stupefied patrons before leaning in and rounding on you in a lowered voice, sibilant with rage) You. IGNORANT. Toad-licking, tumleweed worshipping ass. I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that one of the talking brahmin turds on his payroll had been dropping his name while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
+#, fuzzy
+#| msgid "(Renesco gazes around wide-eyed at the rest of the shop's chemically stupefied patrons before leaning in and rounding on you in a lowered voice, sibilant with rage) You. IGNORANT. Toad-licking, tumleweed worshipping ass. I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that one of the talking brahmin turds on his payroll had been dropping his name while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
+msgid "(Renesco gazes around wide-eyed at the rest of the shop's chemically stupefied patrons before leaning in and rounding on you in a lowered voice, sibilant with rage) You. IGNORANT. Toad-licking, tumbleweed worshipping ass. I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that one of the talking brahmin turds on his payroll had been dropping his name while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
 msgstr "(Renesco upřeně zírá na zbytek chemicky omámených zákazníků a poté se k tobě náhle přikloní a promluví na tebe ztišeným hlasem s potlačeným vztekem.) Ty. IGNORANTSKEJ, žabolízající uctívači kořínků! Myslím, že by *pan Bishop* nebyl VŮBEC nadšenej, kdyby se dozvěděl, že jeden z jeho mluvících brahmíních sráčů na výplatnici zmínil jeho jméno při nakupování VYSOCE SPECIALIZOVANEJCH VRAŽEDNEJCH ZBRANÍ."
 
 #: dialog/ncrenesc.msg:6121
@@ -130886,8 +130939,12 @@ msgid "I'm going...::mumble::...you bald-headed bitch."
 msgstr "Už jdu... ::mumlat:: ...ty plešatá děvko."
 
 #: dialog/ncresear.msg:345
+#, fuzzy
+#| msgid ""
+#| "Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a metamphetamine\n"
+#| " called Jet."
 msgid ""
-"Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a metamphetamine\n"
+"Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine\n"
 " called Jet."
 msgstr "Hmmmm. Dobře. Takže k naší práci: testujeme účinky a sílu metamfetaminu zvaného Jet."
 
@@ -131028,7 +131085,9 @@ msgid ""
 msgstr "No, TOLIK práce zase nemám... hehe... chci říct, vlastně mám. Asi takhle, většinou jde jen o rutinní testy drog... i když občas nějaký otrok spáchá sebevraždu..."
 
 #: dialog/ncresear.msg:446
-msgid "Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?"
+#, fuzzy
+#| msgid "Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?"
+msgid "Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?"
 msgstr "Co říká na vstřikování experimentálních metamfetaminů do zotročených lidí váš smysl pro humanitu?"
 
 #: dialog/ncresear.msg:447
@@ -135401,7 +135460,9 @@ msgid "There's a horrible odor flowing from the grave."
 msgstr "Z hrobu se dere příšerný zápach."
 
 #: dialog/ncwillie.msg:601
-msgid "I ken hear someome movin' round out there!"
+#, fuzzy
+#| msgid "I ken hear someome movin' round out there!"
+msgid "I ken hear someone movin' round out there!"
 msgstr "Já vím, že tam někdo nahoře je!"
 
 #: dialog/ncwillie.msg:602
@@ -137140,6 +137201,11 @@ msgstr "Hej! Přestaň si hrát na stín... někdo se splete a pošle ti kulku d
 msgid "Damn hot, innit,"
 msgstr "To je ale hic, co,"
 
+#: dialog/ncwritee.msg:250
+msgctxt "female_pc"
+msgid "It's one of the "
+msgstr "To je jedna z rodiny "
+
 #: dialog/ncwritee.msg:260
 msgid "Get outta here, 'fore we fill you full of holes!"
 msgstr "Vypadni odsud, než z tebe uděláme cedník!"
@@ -137653,10 +137719,6 @@ msgctxt "nickname"
 msgid "Wolf"
 msgstr "Vlk"
 
-#: game/scrname.msg:443
-msgid "Wolf"
-msgstr "Vlk"
-
 #: dialog/newr1.msg:331
 msgid "Hatchetman"
 msgstr "Sekerkář"
@@ -137814,10 +137876,6 @@ msgctxt "nickname"
 msgid "Mantis"
 msgstr "Kudlanka"
 
-#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
-msgid "Mantis"
-msgstr "Kudlanka"
-
 #: dialog/newr1.msg:371
 msgid "Scorpio"
 msgstr "Škorpion"
@@ -137892,10 +137950,6 @@ msgstr "Giuseppe"
 
 #: dialog/newr1.msg:389
 msgctxt "nickname"
-msgid "Butcher"
-msgstr "Řezník"
-
-#: game/pro_crit.msg:20000 game/scrname.msg:654
 msgid "Butcher"
 msgstr "Řezník"
 
@@ -137976,10 +138030,6 @@ msgctxt "nickname"
 msgid "Ripper"
 msgstr "Trhač"
 
-#: game/pro_item.msg:11600
-msgid "Ripper"
-msgstr "Trhač"
-
 #: dialog/newr1.msg:418
 msgid "Valkyrie"
 msgstr "Valkýra"
@@ -138002,10 +138052,6 @@ msgstr "Rocky"
 
 #: dialog/newr1.msg:423
 msgctxt "nickname"
-msgid "Stonewall"
-msgstr "Kamenná Stěna"
-
-#: game/perk.msg:205
 msgid "Stonewall"
 msgstr "Kamenná Stěna"
 
@@ -138183,20 +138229,12 @@ msgctxt "nickname"
 msgid "Bruiser"
 msgstr "Mlátička"
 
-#: game/trait.msg:101
-msgid "Bruiser"
-msgstr "Mlátička"
-
 #: dialog/newr1.msg:467 dialog/newr1.msg:595
 msgid "Mynx"
 msgstr "Mynx"
 
 #: dialog/newr1.msg:468
 msgctxt "nickname"
-msgid "Scorpion"
-msgstr "Škorpion"
-
-#: game/scrname.msg:402 game/scrname.msg:1300
 msgid "Scorpion"
 msgstr "Škorpion"
 
@@ -138562,10 +138600,6 @@ msgstr "Xander \"Jasná Rána\" Holyland"
 
 #: dialog/newr1.msg:705
 msgctxt "nickname"
-msgid "Slim"
-msgstr "Hubeňour"
-
-#: game/scrname.msg:185 game/scrname.msg:1203
 msgid "Slim"
 msgstr "Hubeňour"
 
@@ -142166,10 +142200,6 @@ msgstr "Každý má problémy, ženská. Nauč se s nimi vypořádat."
 msgid "Forgive me, but I don't have the time for someone with your attitude. Good-day."
 msgstr "Odpusť, ale nemám čas na někoho, jako jsi ty. Přeji hezký den."
 
-#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
-msgid "You prisoner?"
-msgstr "Ty vězeň?"
-
 #: dialog/ocariel.msg:128
 msgctxt "female_addressee"
 msgid "You prisoner?"
@@ -142195,10 +142225,6 @@ msgstr "Jak ty sem dostala?"
 msgctxt "female_addressee"
 msgid "Are you a prisoner here?"
 msgstr "Jsi tu vězeňkyně?"
-
-#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
-msgid "Are you a prisoner here?"
-msgstr "Jsi tu vězeň?"
 
 #: dialog/ocariel.msg:135
 msgid "Are you treated all right by the deathclaws?"
@@ -143276,6 +143302,10 @@ msgstr "Platí! Rád si poslechnu vše, co mi řekneš."
 #: dialog/ocgoris.msg:121
 msgid "Besides, I couldn't refuse a friend of Gruthar."
 msgstr "A navíc, nemůžu přeci odmítnout Grutharova přítele."
+
+#: dialog/ocgoris.msg:124 dialog/ocjoseph.msg:129 dialog/ocmatt.msg:113
+msgid "Are you a prisoner here?"
+msgstr "Jsi tu vězeň?"
 
 #: dialog/ocgoris.msg:126
 msgid "What can you tell me about the deathclaws here?"
@@ -144676,6 +144706,10 @@ msgid ""
 " go to one of the bigger cities and see a surgeon. Try the New California Republic. It's east of here."
 msgstr "Promiň, ale nejsem klasický doktor, takže neumím provádět chirurgické zákroky. Doporučoval bych ti zajít si do jednoho z velkých měst a tam vyhledat chirurga. Zkus třeba New California Republic. Je to na východ odsud."
 
+#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+msgid "You prisoner?"
+msgstr "Ty vězeň?"
+
 #: dialog/ocjoseph.msg:126
 msgid "What you know about D'claws?"
 msgstr "Co vědět o párači?"
@@ -145999,9 +146033,7 @@ msgstr "Vypadá to jako počítač ovládající nedaleké dveře."
 
 #: dialog/patchinf.msg:100 dialog/patchinf.msg:101
 msgid "You are running RPU v2.x.x, based on killap's F2 Restoration Project. Thanks for installing!"
-msgstr ""
-"Používáte RPU v2.x.x, založenou na projektu F2 Restoration Project od "
-"killapa. Děkujeme za instalaci!"
+msgstr "Používáte RPU v2.x.x, založenou na projektu F2 Restoration Project od killapa. Děkujeme za instalaci!"
 
 #: dialog/pi8ball.msg:200 dialog/zi8ball.msg:200
 msgid "Outlook good."
@@ -147983,7 +148015,9 @@ msgid "I just calibrated the IR-spectrometer."
 msgstr "Zrovna jsem provedl kalibraci infračerveného spektrometru."
 
 #: dialog/qcgensci.msg:112
-msgid "How did the recrystalization go?"
+#, fuzzy
+#| msgid "How did the recrystalization go?"
+msgid "How did the recrystallization go?"
 msgstr "Jak dopadla ta rekrystalizace?"
 
 #: dialog/qcgensci.msg:113
@@ -152365,8 +152399,8 @@ msgid ""
 " with New Reno, direct like. I heard that Ascorti might be workin' on that."
 msgstr "Ať pracuju sebevíc, nemůžu si vydělat dost na to, abych měl tolik Jetu, kolik potřebuju. Možná by se dalo nějak dohodnout s New Renem. Slyšel jsem, že na tom Ascorti pracuje."
 
-#: dialog/rcdick.msg:118
-msgid "Asctorti? Who's that?"
+#: dialog/rcdick.msg:118 dialog/rcrooney.msg:128
+msgid "Ascorti? Who's that?"
 msgstr "Ascorti? Kdo je to?"
 
 #: dialog/rcdick.msg:121
@@ -152732,10 +152766,6 @@ msgstr "Aha, dobře. No, tak pokračuj v tom příběhu."
 
 #: dialog/rcdick.msg:207
 msgctxt "male_addressee"
-msgid "I think I've listened to you long enough. Goodbye."
-msgstr "Už to nebudu poslouchat. Sbohem."
-
-#: dialog/rcmodjes.msg:213
 msgid "I think I've listened to you long enough. Goodbye."
 msgstr "Už to nebudu poslouchat. Sbohem."
 
@@ -154594,10 +154624,6 @@ msgctxt "male_npc"
 msgid "You see a tippler."
 msgstr "Vidíš násosku."
 
-#: dialog/rcgenpes.msg:131
-msgid "You see a tippler."
-msgstr "Vidíš násosku."
-
 #: dialog/rcgenpes.msg:127
 msgid "This gentleman looks very happy."
 msgstr "Tento chlapík vypadá velice šťastně."
@@ -154613,6 +154639,10 @@ msgstr "Vidíš ženu, která si objednává pivo."
 #: dialog/rcgenpes.msg:130
 msgid "This gal's already had too much to drink."
 msgstr "Tato žena toho moc vypila."
+
+#: dialog/rcgenpes.msg:131
+msgid "You see a tippler."
+msgstr "Vidíš násosku."
 
 #: dialog/rcgenpes.msg:132
 msgid "This woman looks intoxicated."
@@ -159152,7 +159182,9 @@ msgid ""
 msgstr "Poslední dobou je Jet pěkně drahý. Je to na zabití. Což mi připomíná... slyšela jsem, že náš vychvalovaný starosta Ascorti se pro nás chystá obstarat víc Jetu. Proto je mezi lidmi tak oblíbený."
 
 #: dialog/rcmodjes.msg:117
-msgid "Mayor Asctorti? Who is that exactly?"
+#, fuzzy
+#| msgid "Mayor Asctorti? Who is that exactly?"
+msgid "Mayor Ascorti? Who is that exactly?"
 msgstr "Starosta Asctorti? Kdo to vlastně je?"
 
 #: dialog/rcmodjes.msg:120
@@ -159423,6 +159455,10 @@ msgid ""
 "Ascorti's the Mayor. He runs Ascorti's Ace downtown. He takes care of buying and selling a lot\n"
 " of stuff. He's right in the middle of all kinds o' thangs."
 msgstr "Ascorti je starosta a majitelem Ascortiho Esa v Centru. Stará se o prodej a nákup spousty různých věcí. Je součástí veškerého dění ve městě."
+
+#: dialog/rcmodjes.msg:213
+msgid "I think I've listened to you long enough. Goodbye."
+msgstr "Už to nebudu poslouchat. Sbohem."
 
 #: dialog/rcmodjes.msg:214
 msgid "Jet is a wonderful drug that helps me to take the edge of this miserable existence, darling."
@@ -159856,10 +159892,6 @@ msgstr "Aha, takže ty děláš teď za Ascortiho špinavou práci, jo? Co chce�
 #: dialog/rcrooney.msg:127
 msgid "I hope that eases what serves you for a conscience."
 msgstr "Doufám, že budeš mít klidné spaní."
-
-#: dialog/rcrooney.msg:128
-msgid "Ascorti? Who's that?"
-msgstr "Ascorti? Kdo je to?"
 
 #: dialog/rcrooney.msg:129
 msgid "The outside air will be good for you. Move it, granny, if you know what's good for you."
@@ -167926,7 +167958,9 @@ msgid ""
 msgstr "Dobrá práce, ale je tu ještě jedna věc. Ty jseš otrokář, že jo? Nechceš mi pomoct a zničit pro mě ty úkryty? Zaplatím ti za to... řekněme $1000."
 
 #: dialog/scvortis.msg:201
-msgid "Good work. One more thing though. You look like a mean sonuvabith. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000."
+#, fuzzy
+#| msgid "Good work. One more thing though. You look like a mean sonuvabith. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000."
+msgid "Good work. One more thing though. You look like a mean sonuvabitch. How 'bout you wipe out those safe houses for me. There's a reward for it - say $1000."
 msgstr "Dobrá práce, ale je tu ještě jedna věc. Vypadáš jako pěknej hajzl. Nechceš mi pomoct a zničit pro mě ty úkryty? Byla by za to i odměna... řekněme $1000."
 
 #: dialog/scvortis.msg:204
@@ -191625,8 +191659,12 @@ msgid "How did what go? Oh, the merchant. Actually, I lost interest with him and
 msgstr "Co jak šlo? Jóó, to s tím obchodníkem. Vlastně jsem se na něj vykašlal a vypadnul odtamtud."
 
 #: dialog/vilann.msg:430
+#, fuzzy
+#| msgid ""
+#| "What!? You realize this was our last chance to make arragements with him. We look like fools now standing him up.\n"
+#| " You've doomed us."
 msgid ""
-"What!? You realize this was our last chance to make arragements with him. We look like fools now standing him up.\n"
+"What!? You realize this was our last chance to make arrangements with him. We look like fools now standing him up.\n"
 " You've doomed us."
 msgstr "Cože!? Uvědomuješ si, že to byla naše poslední šance, jak se s ním domluvit? Jsme teď za úplné hlupáky. Odsoudil jsi nás k záhubě."
 
@@ -192664,11 +192702,15 @@ msgid "The firing mechanism is fused. You're now looking at a 2-ton paperweight.
 msgstr "Tak a odpalovací mechanismus je zničený. Nyní před tebou stojí dvoutunové těžítko."
 
 #: dialog/wihowitz.msg:200
-msgid "The howizter is already loaded."
+#, fuzzy
+#| msgid "The howizter is already loaded."
+msgid "The howitzer is already loaded."
 msgstr "Houfnice je už nabitá."
 
 #: dialog/wihowitz.msg:201
-msgid "You load the shell into the howizter."
+#, fuzzy
+#| msgid "You load the shell into the howizter."
+msgid "You load the shell into the howitzer."
 msgstr "Nabíjíš houfnici nábojem."
 
 #: dialog/wihowitz.msg:210
@@ -194585,9 +194627,14 @@ msgid " sets off the trip wire."
 msgstr " zakopává o nástražný drát a spouští past."
 
 #: dialog/zcbrahmn.msg:101
+#, fuzzy
+#| msgid ""
+#| "The reason for brahmin having two heads is due to\n"
+#| " early exposure of radation to what used to be called a\n"
+#| " cow."
 msgid ""
 "The reason for brahmin having two heads is due to\n"
-" early exposure of radation to what used to be called a\n"
+" early exposure of radiation to what used to be called a\n"
 " cow."
 msgstr "Důvod, proč má brahmína dvě hlavy, je ten, že kdysi dávno byl tvor, kterému říkali kráva, vystaven radiaci."
 
@@ -202065,18 +202112,10 @@ msgstr "Pro správné použití této zbraně nemáš dost síly."
 msgid " and "
 msgstr " a "
 
-#: game/combat.msg:300
-msgid "knocked out"
-msgstr "byl knokautován"
-
 #: game/combat.msg:200
 msgctxt "male_pc"
 msgid "knocked out"
 msgstr "byl jsi knokautován"
-
-#: game/combat.msg:301
-msgid "knocked down"
-msgstr "byl sražen k zemi"
 
 #: game/combat.msg:201
 msgctxt "male_pc"
@@ -202099,10 +202138,6 @@ msgstr "tvá levá ruka byla zmrzačena"
 msgid "crippled your right arm"
 msgstr "tvá pravá ruka byla zmrzačena"
 
-#: game/combat.msg:306
-msgid "blinded"
-msgstr "byl oslepen"
-
 #: game/combat.msg:206
 msgctxt "male_pc"
 msgid "blinded"
@@ -202111,10 +202146,6 @@ msgstr "byl jsi oslepen"
 #: game/combat.msg:207
 msgid "were killed"
 msgstr "byl jsi zabit"
-
-#: game/combat.msg:308
-msgid "hit"
-msgstr "byl zasažen"
 
 #: game/combat.msg:208
 msgctxt "male_pc"
@@ -202125,20 +202156,6 @@ msgstr "byl jsi zasažen"
 #: game/combat.msg:409
 msgid "critical"
 msgstr "kriticky"
-
-#: game/combat.msg:310
-msgid "on fire"
-msgstr "v palbě"
-
-#: game/combat.msg:410
-msgctxt "female_npc"
-msgid "on fire"
-msgstr "v palbě"
-
-#: game/combat.msg:260
-msgctxt "female_pc"
-msgid "on fire"
-msgstr "v palbě"
 
 #: game/combat.msg:210
 msgctxt "male_pc"
@@ -202178,17 +202195,9 @@ msgctxt "male_pc"
 msgid "fired a dud shot"
 msgstr "vystřelil jsi naprázdno"
 
-#: game/combat.msg:318
-msgid "fired a dud shot"
-msgstr "vystřelil naprázdno"
-
 #: game/combat.msg:219
 msgid "hurt yourself"
 msgstr "zranil jsi sám sebe"
-
-#: game/combat.msg:320
-msgid "hit randomly"
-msgstr "náhodně zasáhl"
 
 #: game/combat.msg:220
 msgctxt "male_pc"
@@ -202199,14 +202208,6 @@ msgstr "náhodně jsi zasáhl"
 msgctxt "male_pc"
 msgid "crippled a random limb"
 msgstr "jedna z tvých končetin byla zmrzačena"
-
-#: game/combat.msg:321
-msgid "crippled a random limb"
-msgstr "jedna z jeho končetin byla zmrzačena"
-
-#: game/combat.msg:322
-msgid "peppered with fragments"
-msgstr "byl zasypán střepinami"
 
 #: game/combat.msg:222
 msgctxt "male_pc"
@@ -202257,6 +202258,11 @@ msgstr "byla zabita"
 msgctxt "female_pc"
 msgid "hit"
 msgstr "byla zasažena"
+
+#: game/combat.msg:260
+msgctxt "female_pc"
+msgid "on fire"
+msgstr "v palbě"
 
 #: game/combat.msg:261
 msgctxt "female_pc"
@@ -202318,6 +202324,14 @@ msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr "byla zasypána střepinami"
 
+#: game/combat.msg:300
+msgid "knocked out"
+msgstr "byl knokautován"
+
+#: game/combat.msg:301
+msgid "knocked down"
+msgstr "byl sražen k zemi"
+
 #: game/combat.msg:302
 msgid "crippled his left leg"
 msgstr "jeho levá noha byla zmrzačena"
@@ -202334,9 +202348,21 @@ msgstr "jeho levá ruka byla zmrzačena"
 msgid "crippled his right arm"
 msgstr "jeho pravá ruka byla zmrzačena"
 
+#: game/combat.msg:306
+msgid "blinded"
+msgstr "byl oslepen"
+
 #: game/combat.msg:307
 msgid "was killed"
 msgstr "byl zabit"
+
+#: game/combat.msg:308
+msgid "hit"
+msgstr "byl zasažen"
+
+#: game/combat.msg:310
+msgid "on fire"
+msgstr "v palbě"
 
 #: game/combat.msg:311
 msgid "had his armor bypassed"
@@ -202366,9 +202392,25 @@ msgstr "zasáhl sám sebe"
 msgid "lost the rest of his ammo"
 msgstr "ztratil zbytek munice"
 
+#: game/combat.msg:318
+msgid "fired a dud shot"
+msgstr "vystřelil naprázdno"
+
 #: game/combat.msg:319
 msgid "hurt himself"
 msgstr "zranil sám sebe"
+
+#: game/combat.msg:320
+msgid "hit randomly"
+msgstr "náhodně zasáhl"
+
+#: game/combat.msg:321
+msgid "crippled a random limb"
+msgstr "jedna z jeho končetin byla zmrzačena"
+
+#: game/combat.msg:322
+msgid "peppered with fragments"
+msgstr "byl zasypán střepinami"
 
 #: game/combat.msg:400
 msgctxt "female_npc"
@@ -202410,6 +202452,11 @@ msgstr "byla zabita"
 msgctxt "female_npc"
 msgid "hit"
 msgstr "byla zasažena"
+
+#: game/combat.msg:410
+msgctxt "female_npc"
+msgid "on fire"
+msgstr "v palbě"
 
 #: game/combat.msg:411
 msgid "had her armor bypassed"
@@ -202488,18 +202535,10 @@ msgctxt "male_pc"
 msgid "%s critically missed"
 msgstr "%s jsi kriticky minul"
 
-#: game/combat.msg:614
-msgid "%s critically missed"
-msgstr "%s kriticky minul"
-
 #: game/combat.msg:515
 msgctxt "male_pc"
 msgid "%s missed"
 msgstr "%s jsi minul"
-
-#: game/combat.msg:615
-msgid "%s missed"
-msgstr "%s minul"
 
 #: game/combat.msg:520
 msgid "%s were critically hit for %d hit points"
@@ -202542,18 +202581,10 @@ msgctxt "male_pc"
 msgid "%s critically missed and took 1 hit point"
 msgstr "%s jsi kriticky minul a ztratil 1 bod zdraví"
 
-#: game/combat.msg:633
-msgid "%s critically missed and took 1 hit point"
-msgstr "%s kriticky minul a ztratil 1 bod zdraví"
-
 #: game/combat.msg:534
 msgctxt "male_pc"
 msgid "%s critically missed and took %d hit points"
 msgstr "%s jsi kriticky minul a ztratil %d bodů zdraví"
-
-#: game/combat.msg:634
-msgid "%s critically missed and took %d hit points"
-msgstr "%s kriticky minul a ztratil %d bodů zdraví"
 
 #: game/combat.msg:559
 msgctxt "female_pc"
@@ -202660,6 +202691,14 @@ msgstr "Zásah do: %s. Trefeno: %s. Ztráta %d hit bodů"
 msgid "%s was hit for %d hit points"
 msgstr "Zásah do: %s se ztrátou %d hit bodů"
 
+#: game/combat.msg:614
+msgid "%s critically missed"
+msgstr "%s kriticky minul"
+
+#: game/combat.msg:615
+msgid "%s missed"
+msgstr "%s minul"
+
 #: game/combat.msg:620
 msgid "%s was critically hit for %d hit points"
 msgstr "Kritický zásah do: %s se ztrátou %d hit bodů"
@@ -202695,6 +202734,14 @@ msgstr "Zásah do: %s. Útok nezpůsobil žádné zranění"
 #: game/combat.msg:628
 msgid "%s was critically hit for no damage"
 msgstr "Kritický zásah do: %s. Útok nezpůsobil žádné zranění."
+
+#: game/combat.msg:633
+msgid "%s critically missed and took 1 hit point"
+msgstr "%s kriticky minul a ztratil 1 bod zdraví"
+
+#: game/combat.msg:634
+msgid "%s critically missed and took %d hit points"
+msgstr "%s kriticky minul a ztratil %d bodů zdraví"
 
 #: game/combat.msg:708
 msgctxt "female_npc"
@@ -202828,31 +202875,11 @@ msgstr "do hrudníku"
 msgid "the right leg"
 msgstr "do pravý nohy"
 
-#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
-msgctxt "hind_leg"
-msgid "the right leg"
-msgstr "do pravé zadní tlapy"
-
-#: game/combat.msg:1254
-msgctxt "creature_leg"
-msgid "the right leg"
-msgstr "do pravý nohy"
-
 #: game/combat.msg:1115 game/combat.msg:1185 game/combat.msg:1215
 #: game/combat.msg:1275 game/combat.msg:1465 game/combat.msg:1495
 #: game/combat.msg:1515 game/combat.msg:1605 game/combat.msg:1665
 #: game/combat.msg:1675 game/combat.msg:1685 game/combat.msg:1855
 #: game/combat.msg:1995 game/combat.msg:2005
-msgid "the left leg"
-msgstr "do levý nohy"
-
-#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
-msgctxt "hind_leg"
-msgid "the left leg"
-msgstr "do levé zadní tlapy"
-
-#: game/combat.msg:1255
-msgctxt "creature_leg"
 msgid "the left leg"
 msgstr "do levý nohy"
 
@@ -202964,6 +202991,16 @@ msgstr "do levý tlapy"
 msgid "the right paw"
 msgstr "do pravý tlapy"
 
+#: game/combat.msg:1194 game/combat.msg:1244 game/combat.msg:1554
+msgctxt "hind_leg"
+msgid "the right leg"
+msgstr "do pravé zadní tlapy"
+
+#: game/combat.msg:1195 game/combat.msg:1245 game/combat.msg:1555
+msgctxt "hind_leg"
+msgid "the left leg"
+msgstr "do levé zadní tlapy"
+
 #: game/combat.msg:1221 game/combat.msg:1235 game/combat.msg:1591
 msgid "the tail"
 msgstr "do ocasu"
@@ -203007,6 +203044,16 @@ msgstr "uzlina"
 #: game/combat.msg:1237
 msgid "the ovipositor"
 msgstr "kladélko"
+
+#: game/combat.msg:1254
+msgctxt "creature_leg"
+msgid "the right leg"
+msgstr "do pravý nohy"
+
+#: game/combat.msg:1255
+msgctxt "creature_leg"
+msgid "the left leg"
+msgstr "do levý nohy"
 
 #: game/combat.msg:1501 game/combat.msg:1502 game/combat.msg:1504
 #: game/combat.msg:1505
@@ -204050,11 +204097,6 @@ msgctxt "spore_plant"
 msgid ", almost tipping it over"
 msgstr ". Rána ji téměř převrátila"
 
-#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
-#: game/combat.msg:7005
-msgid ", almost tipping it over"
-msgstr ". Rána ho téměř odhodila dozadu"
-
 #: game/combat.msg:6406
 msgid ", damaging some of its branches"
 msgstr ". Rána poškodila několik větviček"
@@ -204186,6 +204228,11 @@ msgstr ". Rána ještěrce vyrazila dech"
 #: game/combat.msg:6704
 msgid ", knocking the stuffing out of it"
 msgstr ". Rána geckona odhodila nazpět"
+
+#: game/combat.msg:6705 game/combat.msg:6805 game/combat.msg:6905
+#: game/combat.msg:7005
+msgid ", almost tipping it over"
+msgstr ". Rána ho téměř odhodila dozadu"
 
 #: game/combat.msg:6706
 msgid ", damaging some of its limbs"
@@ -211748,19 +211795,10 @@ msgstr "DOVEDNOSTI"
 msgid "You must use all character points"
 msgstr "Před začátkem hry musíš využít"
 
-#: game/editor.msg:158
-msgid "before starting the game!"
-msgstr "vlastnosti v rozmezí 1 až 10!"
-
 #: game/editor.msg:119
 msgctxt "character_points"
 msgid "before starting the game!"
 msgstr "všechny charakterové body!"
-
-#: game/editor.msg:143
-msgctxt "tag_skills"
-msgid "before starting the game!"
-msgstr "všechny tři talenty!"
 
 #: game/editor.msg:120
 msgid "Character Points"
@@ -211847,10 +211885,6 @@ msgctxt "tag_skills"
 msgid "You already have the maximum of"
 msgstr "Tvá postava může mít maximálně"
 
-#: game/editor.msg:148
-msgid "You already have the maximum of"
-msgstr "Tvá postava může mít maximálně"
-
 #: game/editor.msg:141
 msgid "three tag skills!"
 msgstr "tři talenty!"
@@ -211858,6 +211892,11 @@ msgstr "tři talenty!"
 #: game/editor.msg:142
 msgid "You must select all tag skills"
 msgstr "Před začátkem hry si musíš vybrat"
+
+#: game/editor.msg:143
+msgctxt "tag_skills"
+msgid "before starting the game!"
+msgstr "všechny tři talenty!"
 
 #: game/editor.msg:144
 msgid "Tag Skills"
@@ -211874,6 +211913,10 @@ msgstr "Charakterové rysy"
 #: game/editor.msg:147
 msgid "Optional traits describe your character in more detail.  All traits will have positive and negative effects.  You may choose up to two traits during creation."
 msgstr "Charakterové rysy popisují tvou postavu do větších podrobností. Každý z nich má pozitivní i negativní efekty. Během tvorby postavy si můžeš zvolit dva."
+
+#: game/editor.msg:148
+msgid "You already have the maximum of"
+msgstr "Tvá postava může mít maximálně"
 
 #: game/editor.msg:149
 msgid "two traits!"
@@ -211910,6 +211953,10 @@ msgstr "RYSY"
 #: game/editor.msg:157
 msgid "All stats must be between 1 and 10"
 msgstr "Před začátkem hry musí být všechny"
+
+#: game/editor.msg:158
+msgid "before starting the game!"
+msgstr "vlastnosti v rozmezí 1 až 10!"
 
 #: game/editor.msg:160
 msgid "Warning: You haven't changed your player"
@@ -212425,11 +212472,6 @@ msgstr "Pornohvězda"
 msgid "Slaver"
 msgstr "Otrokář"
 
-#: game/pro_crit.msg:21800
-msgctxt "female_npc"
-msgid "Slaver"
-msgstr "Otrokářka"
-
 #: game/editor.msg:1021
 msgid "Virgin of the Wastes"
 msgstr "Pouštní panic"
@@ -212933,9 +212975,7 @@ msgstr "Dlouhá"
 
 #: game/k_alcohl.msg:1
 msgid "You have become addicted to alcohol. The thirst for alcohol will soon consume you. You lost 1 Agility and 1 Charisma"
-msgstr ""
-"Vypěstoval sis závislost na alkoholu. Žízeň po něm tě brzy pohltí. Ztratil "
-"jsi 1 bod hbitosti a 1 bod charismy."
+msgstr "Vypěstoval sis závislost na alkoholu. Žízeň po něm tě brzy pohltí. Ztratil jsi 1 bod hbitosti a 1 bod charismy."
 
 #: game/k_alcohl.msg:2
 msgid "The cravings are getting worse."
@@ -212947,9 +212987,7 @@ msgstr "Třeseš se. Máš silnou touhu vypít něco alkoholického."
 
 #: game/k_alcohl.msg:4
 msgid "You feel as if a great burden has been lifted from your mind. No longer do you feel the need to drink alcohol. You regained 1 Agility and 1 Charisma"
-msgstr ""
-"Cítíš se, jako by z tebe spadl velký kámen. Už nemáš touhu pít alkohol. "
-"Získal jsi zpět 1 bod hbitosti a 1 bod charizmy"
+msgstr "Cítíš se, jako by z tebe spadl velký kámen. Už nemáš touhu pít alkohol. Získal jsi zpět 1 bod hbitosti a 1 bod charizmy"
 
 #: game/k_tragic.msg:1000
 msgid "You cannot think straight. You feel a burning desire to open another box of Tragic cards."
@@ -214648,15 +214686,6 @@ msgctxt "perk"
 msgid "Master Trader"
 msgstr "Mistr kupec"
 
-#: game/pro_crit.msg:6000
-msgctxt "male_npc"
-msgid "Master Trader"
-msgstr "Mistr kupec"
-
-#: game/pro_crit.msg:6100
-msgid "Master Trader"
-msgstr "Mistryně obchodu"
-
 #: game/perk.msg:119
 msgid "Educated"
 msgstr "Vzdělanec"
@@ -214771,17 +214800,6 @@ msgstr "Pozorovatel"
 
 #: game/perk.msg:147
 msgctxt "perk"
-msgid "Mysterious Stranger"
-msgstr "Záhadný cizinec"
-
-#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
-#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
-msgctxt "male_npc"
-msgid "Mysterious Stranger"
-msgstr "Záhadný cizinec"
-
-#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
-#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
 msgid "Mysterious Stranger"
 msgstr "Záhadný cizinec"
 
@@ -215012,6 +215030,10 @@ msgstr "Vstaváček"
 #: game/perk.msg:204
 msgid "Salesman"
 msgstr "Obchodní cestující"
+
+#: game/perk.msg:205
+msgid "Stonewall"
+msgstr "Kamenná Stěna"
 
 #: game/perk.msg:206
 msgid "Thief"
@@ -215464,15 +215486,11 @@ msgstr "Častou a pravidelnou konzumací kvalitního alkoholu se ti ještě o tr
 #: game/perk.msg:1211
 msgctxt "rank_one"
 msgid "Your hit points have been lowered slightly by repeated drunkeness."
-msgstr ""
-"Opakovanou opilostí se ti o trochu snížilo celkové množství tvých Hit bodů. "
-"No, pěkně to vedeš!"
+msgstr "Opakovanou opilostí se ti o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!"
 
 #: game/perk.msg:1212
 msgid "Your hit points have been lowered slightly by repeated drunkeness."
-msgstr ""
-"Opakovanou opilostí se ti ještě o trochu snížilo celkové množství tvých Hit "
-"bodů. No, pěkně to vedeš!"
+msgstr "Opakovanou opilostí se ti ještě o trochu snížilo celkové množství tvých Hit bodů. No, pěkně to vedeš!"
 
 #: game/perk.msg:1213
 msgid "Your hit points have been enhanced a little by repeated use of the Auto-Doc."
@@ -215484,18 +215502,12 @@ msgstr "Opakovaným používáním AutoDoku se ti ještě o trochu zvýšilo cel
 
 #: game/perk.msg:1215
 msgctxt "rank_one"
-msgid ""
-"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
-msgstr ""
-"Opakovaným používáním AutoDoku se ti o trochu snížilo celkové množství tvých "
-"Hit bodů."
+msgid "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgstr "Opakovaným používáním AutoDoku se ti o trochu snížilo celkové množství tvých Hit bodů."
 
 #: game/perk.msg:1216
-msgid ""
-"Your hit points have been lowered slightly by repeated use of the Auto-Doc."
-msgstr ""
-"Opakovaným používáním AutoDoku se ti ještě o trochu snížilo celkové množství "
-"tvých Hit bodů."
+msgid "Your hit points have been lowered slightly by repeated use of the Auto-Doc."
+msgstr "Opakovaným používáním AutoDoku se ti ještě o trochu snížilo celkové množství tvých Hit bodů."
 
 #: game/perk.msg:1217
 msgid "You can sling bull with the best of them."
@@ -215574,6 +215586,10 @@ msgstr "Krysa"
 msgid "A typical large rat."
 msgstr "Obyčejná obří krysa."
 
+#: game/pro_crit.msg:1200 game/pro_crit.msg:21600 game/scrname.msg:730
+msgid "Mantis"
+msgstr "Kudlanka"
+
 #: game/pro_crit.msg:1201
 msgid "A mutated Mantis."
 msgstr "Zmutovaná verze kudlanky nábožné."
@@ -215603,23 +215619,23 @@ msgstr "Zdravá otrokyně"
 msgid "Healthy Slave"
 msgstr "Zdravý otrok"
 
-#: game/pro_crit.msg:2200
-msgid "Strong Slave"
-msgstr "Silný otrok"
-
 #: game/pro_crit.msg:2100
 msgctxt "female_npc"
 msgid "Strong Slave"
 msgstr "Silná otrokyně"
 
-#: game/pro_crit.msg:2400
-msgid "Combat Slave"
-msgstr "Bojovný otrok"
+#: game/pro_crit.msg:2200
+msgid "Strong Slave"
+msgstr "Silný otrok"
 
 #: game/pro_crit.msg:2300
 msgctxt "female_npc"
 msgid "Combat Slave"
 msgstr "Bojovná otrokyně"
+
+#: game/pro_crit.msg:2400
+msgid "Combat Slave"
+msgstr "Bojovný otrok"
 
 #: game/pro_crit.msg:2500
 msgctxt "female_npc"
@@ -215630,14 +215646,14 @@ msgstr "Chytrá otrokyně"
 msgid "Clever Slave"
 msgstr "Chytrý otrok"
 
-#: game/pro_crit.msg:2800
-msgid "Generic Slave"
-msgstr "Otrok"
-
 #: game/pro_crit.msg:2700
 msgctxt "female_npc"
 msgid "Generic Slave"
 msgstr "Otrokyně"
+
+#: game/pro_crit.msg:2800
+msgid "Generic Slave"
+msgstr "Otrok"
 
 #: game/pro_crit.msg:2900 game/scrname.msg:149
 msgid "Anna"
@@ -215775,6 +215791,15 @@ msgstr "Průměrný kupec"
 #: game/pro_crit.msg:5900
 msgid "Average Merchant"
 msgstr "Průměrná obchodnice"
+
+#: game/pro_crit.msg:6000
+msgctxt "male_npc"
+msgid "Master Trader"
+msgstr "Mistr kupec"
+
+#: game/pro_crit.msg:6100
+msgid "Master Trader"
+msgstr "Mistryně obchodu"
 
 #: game/pro_crit.msg:6300
 msgctxt "male_npc"
@@ -216241,6 +216266,10 @@ msgstr "Jo"
 msgid "Zeke"
 msgstr "Zeke"
 
+#: game/pro_crit.msg:20000 game/scrname.msg:654
+msgid "Butcher"
+msgstr "Řezník"
+
 #: game/pro_crit.msg:20100 game/scrname.msg:144
 msgid "Petey"
 msgstr "Petey"
@@ -216271,14 +216300,14 @@ msgstr "Svatá žena"
 msgid "Nomad- Low"
 msgstr "Kočovník"
 
+#: game/pro_crit.msg:20900 game/pro_crit.msg:21100
+msgid "Nomad- Med"
+msgstr "Nomád"
+
 #: game/pro_crit.msg:21000
 msgctxt "female_npc"
 msgid "Nomad- Low"
 msgstr "Kočovnice"
-
-#: game/pro_crit.msg:20900 game/pro_crit.msg:21100
-msgid "Nomad- Med"
-msgstr "Nomád"
 
 #: game/pro_crit.msg:21200 game/pro_crit.msg:21300 game/scrname.msg:724
 msgid "Bandit"
@@ -216292,6 +216321,11 @@ msgstr "Farmář"
 #: game/pro_crit.msg:21500 game/scrname.msg:593
 msgid "Farmer"
 msgstr "Farmářka"
+
+#: game/pro_crit.msg:21800
+msgctxt "female_npc"
+msgid "Slaver"
+msgstr "Otrokářka"
 
 #: game/pro_crit.msg:21900
 msgid "Wild Brahmin"
@@ -216506,6 +216540,17 @@ msgstr "Obyvatelka Vaultu 13"
 #: game/pro_crit.msg:26900
 msgid "Bridge Guardian"
 msgstr "Strážce mostu"
+
+#: game/pro_crit.msg:27000 game/pro_crit.msg:28000 game/pro_crit.msg:28200
+#: game/pro_crit.msg:28400 game/pro_crit.msg:28600
+msgctxt "male_npc"
+msgid "Mysterious Stranger"
+msgstr "Záhadný cizinec"
+
+#: game/pro_crit.msg:27100 game/pro_crit.msg:28100 game/pro_crit.msg:28300
+#: game/pro_crit.msg:28500 game/pro_crit.msg:28700 game/scrname.msg:832
+msgid "Mysterious Stranger"
+msgstr "Záhadný cizinec"
 
 #: game/pro_crit.msg:27200 game/scrname.msg:778
 msgid "Hakeswill"
@@ -216824,14 +216869,14 @@ msgstr "Kapitán žoldáků"
 msgid "Shadow-Who-Walks"
 msgstr "Stín-Který-Kráčí"
 
-#: game/pro_crit.msg:36300 game/scrname.msg:1091
-msgid "Punk"
-msgstr "Pankáč"
-
 #: game/pro_crit.msg:36200 game/scrname.msg:1090
 msgctxt "female_npc"
 msgid "Punk"
 msgstr "Punkerka"
+
+#: game/pro_crit.msg:36300 game/scrname.msg:1091
+msgid "Punk"
+msgstr "Pankáč"
 
 #: game/pro_crit.msg:36400 game/scrname.msg:1012 game/scrname.msg:1077
 msgid "Marc"
@@ -217989,10 +218034,6 @@ msgctxt "inactive_item"
 msgid "Geiger Counter"
 msgstr "Geigerův počítač"
 
-#: game/pro_item.msg:20700
-msgid "Geiger Counter"
-msgstr "Geigerův počítač"
-
 #: game/pro_item.msg:5201
 msgid "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields."
 msgstr "Geiger-Müllerův detektor radioaktivních částic. Model Wattz Electronics C-Radz. Detekuje přítomnost a množství radioaktivních částic."
@@ -218003,10 +218044,6 @@ msgstr "Krabička s drogou pozměňujících mozkové procesy. Zlepšuje paměť
 
 #: game/pro_item.msg:5400
 msgctxt "inactive_item"
-msgid "Stealth Boy"
-msgstr "Mizík"
-
-#: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Mizík"
 
@@ -218048,10 +218085,6 @@ msgstr "Páska Wattz Electronics Holodisc. Je v opravdu špatném stavu."
 
 #: game/pro_item.msg:5900
 msgctxt "inactive_item"
-msgid "Motion Sensor"
-msgstr "Detektor pohybu"
-
-#: game/pro_item.msg:20800
 msgid "Motion Sensor"
 msgstr "Detektor pohybu"
 
@@ -218157,10 +218190,6 @@ msgstr "Očividně velmi starý obraz nějakého zpěváka. Rám je stále v dob
 
 #: game/pro_item.msg:7900
 msgctxt "inactive_item"
-msgid "Flare"
-msgstr "Světlice"
-
-#: game/pro_item.msg:20500 game/pro_misc.msg:2400
 msgid "Flare"
 msgstr "Světlice"
 
@@ -218423,6 +218452,10 @@ msgstr "Robotický manipulátor ve tvaru a podobě ruky. Byl poškozen při neod
 #: game/pro_item.msg:11501
 msgid "A Super Sledgehammer, manufactured by the Brotherhood of Steel, using the finest weapons technology available. Includes a kinetic energy storage device, to increase knockback. Min ST: 5."
 msgstr "Mohutný perlík vyrobený v dílnách Bratrstva Oceli za použití nejmodernější dostupné technologie. Obsahuje zásobník kinetické energie, který umocňuje úder. Min. SÍ: 5."
+
+#: game/pro_item.msg:11600
+msgid "Ripper"
+msgstr "Trhač"
 
 #: game/pro_item.msg:11601
 msgid "A Ripper(tm) vibroblade. Powered by a small energy cell, the chainblade rips and tears into it's target. Min ST: 4."
@@ -218817,6 +218850,10 @@ msgstr "Tato holopáska byla nejspíše nastavena tak, aby nahrávala zvuk z rad
 msgid "Box"
 msgstr "Bedna"
 
+#: game/pro_item.msg:20500 game/pro_misc.msg:2400
+msgid "Flare"
+msgstr "Světlice"
+
 #: game/pro_item.msg:20501
 msgid "A flare. Creates light for a short period of time. The paper is a little worn, but otherwise it is in good condition. It is lit."
 msgstr "Světlice. Na krátkou dobu vytvoří intenzivního světlo. Papír je trochu opotřebovaný, ale jinak je v dobrém stavu. Aktivuje se pootočením horní části. Svítí."
@@ -218825,9 +218862,17 @@ msgstr "Světlice. Na krátkou dobu vytvoří intenzivního světlo. Papír je t
 msgid "A high explosive, consisting of nitroglycerin mixed with the absorbent substance kieselguhr. Includes a timer, which is ticking."
 msgstr "Vysoce výbušný mix nitroglycerinu s hlinkou. Včetně časovače, který tiká."
 
+#: game/pro_item.msg:20700
+msgid "Geiger Counter"
+msgstr "Geigerův počítač"
+
 #: game/pro_item.msg:20701
 msgid "A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields. It is on."
 msgstr "Geiger-Müllerův detektor radioaktivních částic. Model Wattz Electronics C-Radz. Detekuje přítomnost a množství radioaktivních částic. Je zapnutý."
+
+#: game/pro_item.msg:20800
+msgid "Motion Sensor"
+msgstr "Detektor pohybu"
 
 #: game/pro_item.msg:20801
 msgid "A Wattz Electronics C-U model motion sensor. Detects the movement of biological material over a distance of meters using a tuned radar device. It is on."
@@ -218836,6 +218881,10 @@ msgstr "Detektor pohybu model Wattz Electronics C-U. Detekuje jakýkoliv pohyb b
 #: game/pro_item.msg:20901
 msgid "A chunk of Cordex, a military brand of plastic explosives. Highly stable, very destructive. Includes a timer, which is ticking."
 msgstr "Kostka Cordexu, vojenské značky plastických trhavin. Velmi ničivá a přitom vysoce stabilní. Včetně časovače, který tiká."
+
+#: game/pro_item.msg:21000
+msgid "Stealth Boy"
+msgstr "Mizík"
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -221316,10 +221365,6 @@ msgctxt "inactive_item"
 msgid "Trigger activated dynamite"
 msgstr "Dálkově řízený dynamit"
 
-#: game/pro_item.msg:56800
-msgid "Trigger activated dynamite"
-msgstr "Dálkově řízený dynamit"
-
 #: game/pro_item.msg:56301
 msgid "Unlike normal dynamite which is set by a timer, this dynamite is activated by a trigger."
 msgstr "Na rozdíl od dynamitů s časovačem lze tento odpálit na dálku."
@@ -221355,6 +221400,10 @@ msgstr "Vrtačka"
 #: game/pro_item.msg:56701
 msgid "An electric powered drill."
 msgstr "Elektrická vrtačka."
+
+#: game/pro_item.msg:56800
+msgid "Trigger activated dynamite"
+msgstr "Dálkově řízený dynamit"
 
 #: game/pro_item.msg:56801
 msgid "Unlike normal dynamite which is set by a timer, this dynamite is activated by a trigger. This one is armed and ready to be triggered."
@@ -229135,6 +229184,10 @@ msgstr "Sally"
 msgid "Jenny"
 msgstr "Jenny"
 
+#: game/scrname.msg:185 game/scrname.msg:1203
+msgid "Slim"
+msgstr "Hubeňour"
+
 #: game/scrname.msg:187
 msgid "Dunton"
 msgstr "Dunton"
@@ -229466,6 +229519,10 @@ msgstr "Obsluha lázní"
 msgid "Slaves"
 msgstr "Otroci"
 
+#: game/scrname.msg:402 game/scrname.msg:1300
+msgid "Scorpion"
+msgstr "Škorpion"
+
 #: game/scrname.msg:410
 msgid "Corvega"
 msgstr "Corvega"
@@ -229517,6 +229574,10 @@ msgstr "Pornoherečka"
 #: game/scrname.msg:441
 msgid "Fluffer"
 msgstr "Nabíječka"
+
+#: game/scrname.msg:443
+msgid "Wolf"
+msgstr "Vlk"
 
 #: game/scrname.msg:444 game/scrname.msg:1233 game/scrname.msg:1301
 msgid "Generator"
@@ -232036,6 +232097,10 @@ msgstr "Postupuješ na další úroveň."
 msgid "Fast Metabolism"
 msgstr "Rychlý metabolismus"
 
+#: game/trait.msg:101
+msgid "Bruiser"
+msgstr "Mlátička"
+
 #: game/trait.msg:102
 msgid "Small Frame"
 msgstr "Mrňous"
@@ -233932,6 +233997,15 @@ msgstr "Pevnost"
 #: game/worldmp.msg:311
 msgid "Interior"
 msgstr "Vnitřek"
+
+#~ msgid "New stranger in towm, looks like..."
+#~ msgstr "Zdá se, že do města přišel cizinec..."
+
+#~ msgid "If I have to talk to you aftewards, that's extra."
+#~ msgstr "Jestli chceš, abych si s tebou potom povídala, tak si musíš připlatit."
+
+#~ msgid "Asctorti? Who's that?"
+#~ msgstr "Ascorti? Kdo je to?"
 
 #~ msgid "You see a safe set securely into the wall. It is closed."
 #~ msgstr "Vidíš sejf ve zdi. Je zavřený."

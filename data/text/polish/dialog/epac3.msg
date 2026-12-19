@@ -27,8 +27,8 @@
 {281}{}{Rozumiem. No, dzięki za poświęcony czas.}
 {290}{}{Nie ma sprawy. Wpadnij znów. Może wtedy będzie ci się chciało jeść... tosty.}
 {291}{}{Wątpię. Cześć.}
-{300}{}{Wiedziałem, że wrócisz. Wszyscy wracają. Więc chcesz teraz tosta?}
-{301}{}{Wiedziałem, że wrócisz. Wszyscy wracają. A teraz, kiedy jestem znów w pełni funkcjonalny, Mogę robić tosty lepsze niż kiedykolwiek! Więc chcesz teraz tosta?}
+{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
+{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
 {302}{}{Nie tym razem. Muszę Cię o coś spytać.}
 {303}{}{Nie. Muszę lecieć.}
 {310}{}{Jasne, co chcesz wiedzieć? Mam nadzieję, że coś o tostach.}

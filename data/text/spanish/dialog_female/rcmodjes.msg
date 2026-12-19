@@ -17,7 +17,7 @@
 {115}{}{El Jet es muy caro últimamente. Es algo criminal. Hablando de eso… he oído que nuestro querido
  alcalde Ascorti está trabajando para conseguirnos más Jet. Siempre un campeón de las masas, el hombre.}
 {116}{}{Déjame hacerte otra pregunta.}
-{117}{}{¿Alcalde Ascorti? ¿Quién es exactamente?}
+{117}{}{Mayor Ascorti? Who is that exactly?}
 {118}{}{¿Jet? ¿Qué es el Jet?}
 {119}{}{Ya veo. Adiós.}
 {120}{}{Parece que todo el mundo esté enfermo. Ese último lote de Jet hizo que todo el mundo dejara esa mierda. Pero

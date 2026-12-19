@@ -15,7 +15,7 @@
 {114}{}{Aha. Sbohem.}
 {115}{}{Poslední dobou je Jet pěkně drahý. Je to na zabití. Což mi připomíná... slyšela jsem, že náš vychvalovaný starosta Ascorti se pro nás chystá obstarat víc Jetu. Proto je mezi lidmi tak oblíbený.}
 {116}{}{Chci se ještě na něco zeptat.}
-{117}{}{Starosta Asctorti? Kdo to vlastně je?}
+{117}{}{Mayor Ascorti? Who is that exactly?}
 {118}{}{Jet? Co je to Jet?}
 {119}{}{Aha. Sbohem.}
 {120}{}{Vypadá to, že je všem špatně. Po poslední dávce Jetu se všichni zapřísáhli, že už ho nebudou brát, ale podle mě se k němu brzy vrátí.}

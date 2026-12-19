@@ -33,8 +33,8 @@
 {281}{}{Capisco. Beh, grazie di tutto.}
 {290}{}{Nessun problema. Ripassa quando vuoi, magari allora avrai fame.}
 {291}{}{Ne dubito. Ciao.}
-{300}{}{Sapevo che saresti tornato. Tornano sempre. Allora, vuoi del toast adesso?}
-{301}{}{Sapevo che saresti tornato. Tornano sempre. E ora che sono di nuovo completamente funzionante, posso fare toast meglio che mai. Allora, vuoi del toast adesso?}
+{300}{}{I knew you'd be back. They always are. So, do you want any toast now?}
+{301}{}{I knew you'd be back. They always are. And now that I'm fully functional again, I can make toast better than ever. So, do you want any toast now?}
 {302}{}{Non ora. Devo chiederti una cosa.}
 {303}{}{No, devo andare.}
 {310}{}{Certo, cosa vuoi sapere? Spero riguardi il toast.}

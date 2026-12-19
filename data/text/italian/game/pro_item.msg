@@ -100,11 +100,11 @@
 {5001}{}{Questo e' un elemento riservato. NON USARE.}
 {5100}{}{Dinamite}
 {5101}{}{Un potente esplosivo, a base di nitroglicerina mischiata con del kieselgur, una sostanza assorbente. E' provvista di un timer.}
-{5200}{}{Contatore Geiger}
+{5200}{inactive_item}{Contatore Geiger}
 {5201}{}{Un contatore Geiger Wattz Electronics modello C-Radz. Rileva la presenza e l'intensita' di campi di radioattivita'.}
 {5300}{}{Mentat}
 {5301}{}{Una confezione di droghe alteranti la mente. Aumenta le funzioni legate alla memoria, e velocizza gli altri processi mentali. Alto rischio di dipendenza.}
-{5400}{}{Mimetizzatore}
+{5400}{inactive_item}{Mimetizzatore}
 {5401}{}{Un meccanismo di occultamento personale RobCo Stealth Boy 3001. Genera un campo modulante che trasmette la luce riflessa da un lato all'altro di un oggetto.}
 {5500}{}{Chip di depurazione dell'acqua}
 {5501}{}{Questo e' un chip dell'acqua della Vault-Tec. Di solito ogni scatola ne contiene cinque.}
@@ -114,7 +114,7 @@
 {5701}{}{Un microfono in miniatura e un dispositivo trasmittente.}
 {5800}{}{Nastro}
 {5801}{}{Un Olodisco Wattz Electronics. Questo nastro in particolare sembra essere davvero in cattive condizioni.}
-{5900}{}{Sensore di Movimento}
+{5900}{inactive_item}{Sensore di Movimento}
 {5901}{}{Un sensore di movimento Wattz Electronics modello C-U. Rileva il movimento di materiale biologico su una distanza di metri usando un dispositivo radar. Averne uno nel tuo inventario ti aiutera' anche ad evitare incontri fuori dei centri abitati (+20% nell'abilita' Escursionista).}
 {6000}{}{Libreria}
 {6001}{}{Una libreria in legno.}
@@ -154,7 +154,7 @@
 {7701}{}{Un grimaldello elettronico Wattz Electronics Micromanipolatore DitaVellutate. Per superare lucchetti elettronici e dispositivi di sicurezza.}
 {7800}{}{Dipinto Rovinato}
 {7801}{}{L'immagine di un cantante. Ovviamente, molto vecchia. L'immagine ha un rivestimento in feltro ancora in buone condizioni.}
-{7900}{}{Torcia Chimica}
+{7900}{inactive_item}{Torcia Chimica}
 {7901}{}{Una torcia chimica. Fornisce luce per brevi periodi di tempo. La carta e' un po' rovinata, ma per il resto e' in buone condizioni. Gira la punta per accenderla.}
 {8000}{}{Manuale di Pronto Soccorso}
 {8001}{}{Un libro per studenti che descrive i concetti base e l'uso pratico delle abilita' di Pronto Soccorso.}
@@ -1087,7 +1087,7 @@
 {56101}{}{Buste di semi, usate per coltivare piante. Questi sono etichettati come semi di mais geneticamente modificati, immuni sia alle malattie che alle infestazioni di insetti.}
 {56200}{}{Spray per piante}
 {56201}{}{Una bomboletta spray piena di una sostanza che uccide vari tipi di piante.}
-{56300}{}{Dinamite con innesco}
+{56300}{inactive_item}{Dinamite con innesco}
 {56301}{}{A differenza della dinamite normale, che viene impostata con un timer, questa dinamite viene attivata da un detonatore.}
 {56400}{}{Interruttore di innesco}
 {56401}{}{Innesco per dinamite.}

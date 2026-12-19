@@ -987,7 +987,7 @@
 {1087}{}{Doctor Wong}
 {1088}{}{Mesa}
 {1089}{}{Puerta}
-{1090}{}{Vagabundo}
+{1090}{female_npc}{Vagabundo}
 {1091}{}{Vagabundo}
 {1092}{}{Ryan}
 {1093}{}{Caja}

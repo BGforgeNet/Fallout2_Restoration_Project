@@ -1,5 +1,7 @@
 {100}{}{Widzisz zwyczajną, udomowioną braminę.}
-{101}{}{Powodem posiadania przez brahminę dwóch głów jest wcześniejsze wystawienie na promieniowanie tego, co kiedyś nazywano krową.}
+{101}{}{The reason for brahmin having two heads is due to
+ early exposure of radiation to what used to be called a
+ cow.}
 {102}{}{Nie zauważyłeś nic niezwykłego w brahminie.}
 {103}{}{Braminy są znane z małomówności...}
 {104}{}{Nie masz czegoś lepszego do roboty od siedzenia na tyłku i gadania z dwugłową krową?}

@@ -1,4 +1,4 @@
-{100}{}{Widzisz kelnera.}
+{100}{}{Widzisz barmana.}
 {101}{}{Widzisz Chudego, jest tutaj barmanem.}
 {102}{}{Widizsz barmana. Ma na sobie przepisowy fartuch i bez przerwy czyści szklankę plując do niej i przecierając brudną ścierką. Nie wygląda na kogoś, z kim można pożartować.}
 {103}{}{Jestem Chudy. Czego chcesz?}
