@@ -15,7 +15,7 @@
 {114}{}{Il y a un visage hideux qui te regarde dans les yeux. Oh, attends, ce terminal est éteint.}
 {115}{}{Cette fenêtre scrute dans une dimension sombre au-delà de l'espace et du temps.}
 {116}{}{Ce terminal affiche un message ; "Chargement Lucarnes '98." Ce terminal est couvert par une épaisse couche de poussière.}
-{117}{}{Ce terminal semble être de la marque Apricot. Un truc appelé Fallout 2 tourne dessus. Wouh, on dirait qu'il est en multijoueurs et en 3D.}
+{117}{}{Ce terminal semble être de la marque Apricot. Un truc appelé Fallout 3 tourne dessus. Wouh, on dirait qu'il est en multijoueurs et en 3D.}
 {118}{}{Entrez Identification Utilisateur :}
 {119}{}{[J'vais essayer ça.] Liste utilisateurs.}
 {120}{}{[Est-ce que ça va marcher ?] Smith, J.}

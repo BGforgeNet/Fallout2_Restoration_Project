@@ -6279,7 +6279,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Vậy nên giờ đây, các bạn của ta, hãy để tâm hồn được nâng đỡ;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr ""
 "Với tư cách người bảo vệ kiến thức, mỗi người trong chúng ta, đều được ban "
 "phước."
@@ -264451,6 +264451,10 @@ msgid ""
 "What? Well, okay, if you insist. Thank you so very much. Take good care of "
 "yourself."
 msgstr "Sao? Ồ, okay nếu cô nhất định thế. Cám ơn nhiều lắm. Bảo trọng đấy."
+
+msgctxt "female"
+msgid "You have defeated me. You are worthy, Chosen One."
+msgstr "Cô đã đánh thắng tôi. Cô xứng đáng, Cứu tinh ạ."
 
 #~ msgid "All right. Thanks"
 #~ msgstr "Được rồi. Cám ơn."

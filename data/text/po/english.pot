@@ -5371,7 +5371,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr ""
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr ""
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224

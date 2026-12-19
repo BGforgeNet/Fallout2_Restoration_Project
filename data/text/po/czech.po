@@ -4774,7 +4774,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "A nyní jděte, přátelé, ať duch váš je povznesen;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Neb strážci vědění, každý z nás byl obdařen."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
@@ -234064,6 +234064,53 @@ msgstr "Pevnost"
 #: game/worldmp.msg:311
 msgid "Interior"
 msgstr "Vnitřek"
+
+msgctxt "female"
+msgid ""
+"Congratulations, Chosen One, you have survived the Temple of Trials. Are\n"
+" you ready for your quest?"
+msgstr ""
+"Blahopřeji, Vyvolená. Máš za sebou cestu Chrámem Zkoušek. Chceš tedy znát "
+"svůj úkol?"
+
+msgctxt "female"
+msgid ""
+"You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
+" prepared for your quest?"
+msgstr ""
+"Podařilo se ti přežít. Vyvolená nesmí být slabá, jinak jsme všichni "
+"odsouzeni k záhubě. Chceš se tedy vydat na cestu?"
+
+msgctxt "female"
+msgid "Chosen One! How did you get here?"
+msgstr "Vyvolená! Kde se tu bereš?"
+
+msgctxt "female"
+msgid ""
+"Welcome home, Chosen One! Did you find the vault? Have you returned with the "
+"GECK?"
+msgstr "Vítej doma, Vyvolená! Našla jsi svatý Vault? Máš pro nás GECK?"
+
+msgctxt "female"
+msgid ""
+"Chosen One! Please tell me that you have completed your quest. Our village "
+"is dying, and so\n"
+" are our people. "
+msgstr ""
+"Vyvolená! Prosím řekni mi, že už jsi dokončila své poslání. Naše vesnice "
+"umírá a lidé jsou na tom moc špatně."
+
+msgctxt "female"
+msgid "Actually, I think I'm ready to go. See you around."
+msgstr "Vlastně myslím, že jsem připravena vyrazit. Ještě se uvidíme."
+
+msgctxt "female"
+msgid "It is good to see you again, Chosen One. How may I help you?"
+msgstr "Rád tě zase vidím, Vyvolená. Můžu ti nějak pomoct?"
+
+msgctxt "female"
+msgid "You have defeated me. You are worthy, Chosen One."
+msgstr "Jsem poražen. Opravdu si zasloužíš nosit své jméno, Vyvolená."
 
 #~ msgid "New stranger in towm, looks like..."
 #~ msgstr "Zdá se, že do města přišel cizinec..."

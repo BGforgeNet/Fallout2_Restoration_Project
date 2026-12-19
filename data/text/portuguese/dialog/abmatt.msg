@@ -6,7 +6,7 @@
 {202}{}{Queimada pela Chama do Dilúvio, no escuro, fomos lançados. }
 {203}{}{Um Memorial que devemos fazer, para preservar a sabedoria dos antigos.}
 {204}{}{Devemos cuidar e cuidar disso, embora a chama tenha esfriado;}
-{205}{}{Poderia inflamar mais uma vez, se a sabedoria fosse utilizada.}
+{205}{}{Poderia inflamar mais uma vez, se a sabedoria fosse usada para o mal.}
 {206}{}{Assim, ninguém deve aprender, por medo de outro Dilúvio de Chamas.}
 {207}{}{Mas um dia, os homens devem subir acima de seu desejo por destruição.}
 {208}{}{E a Recordação vai estar lá, à espera de re-introdução.}

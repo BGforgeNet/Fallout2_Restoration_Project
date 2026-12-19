@@ -4999,7 +4999,7 @@ msgstr "Men en dag ska människor resa sig över sin vilja till förstörelse."
 
 #: dialog/abmatt.msg:208
 msgid "And the Memorabilia will be there, awaiting re-introduction."
-msgstr "Och Minnesmärket ska finnas där, väntande på botgörelse."
+msgstr "Och Minnesmärket ska finnas kvar, i väntan på att tas fram igen."
 
 #: dialog/abmatt.msg:209
 msgid "So we tend to our holy task, lest all that wisdom, we lose."
@@ -5014,8 +5014,8 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Så nu mina vänner, res iväg med huvudet högt;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
-msgstr "För ni har alla visdomens väktare mött."
+msgid "For the guardians of knowledge, we have each been gifted."
+msgstr "För åt oss alla, visdomens väktare, har kunskapen givits."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
 msgid "Now, please take a moment and reflect on what I have said."

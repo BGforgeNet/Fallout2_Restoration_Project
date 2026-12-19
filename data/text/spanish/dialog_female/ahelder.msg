@@ -1,7 +1,7 @@
 {100}{}{Ves a la Anciana de tu tribu.}
 {101}{}{Es la Anciana.}
 {102}{}{La Anciana es eso: anciana, más vieja de lo que puedas recordar. A pesar de todo, todavía tiene fuerza y dirige a tu tribu en estos tiempos difíciles.}
-{103}{aeld1}{Felicidades, Elegido, has sobrevivido al Templo de las Pruebas. ¿Estás preparado para tu misión?}
+{103}{aeld1}{Felicidades, Elegida, has sobrevivido al Templo de las Pruebas. ¿Estás preparada para tu misión?}
 {104}{}{¿Qué estabas haciendo? ¿Intentar que me mataran en el templo?}
 {105}{}{Por supuesto.}
 {106}{}{Me gustaría pensármelo un poco más.}
@@ -24,8 +24,8 @@
 {124}{aeld5}{Esas son buenas noticias, pero no es suficiente para salvarnos. Debes volver pronto con el GECK o ¡nuestro pueblo morirá!}
 {125}{}{Necesito algo más de información.}
 {126}{}{Bien, me marcho ahora.}
-{127}{aeld6}{Has sobrevivido. El Elegido no puede ser débil o todos estaremos condenados. ¿Estás preparado para tu misión?}
-{128}{}{He pasado la prueba. Por supuesto, estoy listo.}
+{127}{aeld6}{Has sobrevivido. La Elegida no puede ser débil o todos estaremos condenados. ¿Estás preparada para tu misión?}
+{128}{}{He pasado la prueba. Por supuesto, estoy lista.}
 {129}{}{Debo pensarlo antes.}
 {130}{}{¡No voy a hacer que me maten!}
 {131}{aeld7}{Presta atención. Encuentra el sagrado Refugio 13 y tráenos el GECK. Vic, el mercader de Klamath, nos trajo esta cantimplora del sagrado 13. Comienza tu búsqueda con él. Este disco te recordará tu misión. Que los Dioses del Refugio te protejan.}

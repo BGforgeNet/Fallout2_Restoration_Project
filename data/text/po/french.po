@@ -6322,7 +6322,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Donc, mes frères, partez maintenant, et laissez vos esprits s'élever;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Par les gardiens de la connaissance, nous avons chacun, été doté."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
@@ -192350,7 +192350,7 @@ msgid ""
 "This terminal seems to be an Apricot-brand terminal. It's running something "
 "called Fallout 3. Wow, it looks like it's multiplayer and 3D."
 msgstr ""
-"Ce terminal semble être de la marque Apricot. Un truc appelé Fallout 2 "
+"Ce terminal semble être de la marque Apricot. Un truc appelé Fallout 3 "
 "tourne dessus. Wouh, on dirait qu'il est en multijoueurs et en 3D."
 
 #: dialog/qiturtrm.msg:118
@@ -249843,7 +249843,7 @@ msgstr "Quitter le programme de diagnostics."
 
 #: dialog/wsterm2a.msg:300
 msgid " - ID Confirmed: "
-msgstr " - IDENTITE confirmée"
+msgstr " - IDENTITÉ confirmée : "
 
 #: dialog/wsterm2a.msg:301
 msgid ""
@@ -249863,7 +249863,7 @@ msgstr "Général Clifton"
 
 #: dialog/wsterm2a.msg:305
 msgid "August 5, 2077"
-msgstr "5 décembre 2120"
+msgstr "5 août 2077"
 
 #: dialog/wsterm2a.msg:306
 msgid " days ago."
@@ -294822,6 +294822,26 @@ msgstr "a été tuée"
 msgctxt "female"
 msgid "were killed"
 msgstr "as été tuée"
+
+msgctxt "female"
+msgid ""
+"You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
+" prepared for your quest?"
+msgstr ""
+"Tu as survécu. L'Etre Elu ne doit pas faillir ou nous serons tous condamnés. "
+"Es-tu prête pour cette quête ?"
+
+msgctxt "female"
+msgid "Chosen One! How did you get here?"
+msgstr "Etre Elu ! Comment es-tu arrivée ici ?"
+
+msgctxt "female"
+msgid "I've come to rescue you."
+msgstr "Je suis venue te sauver."
+
+msgctxt "female"
+msgid "Me ready. "
+msgstr "Moi prête. "
 
 #~ msgid "New stranger in towm, looks like..."
 #~ msgstr "Il y a un nouvel étranger en ville, on dirait..."

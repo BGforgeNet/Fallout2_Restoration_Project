@@ -4900,7 +4900,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "So geht jetzt meine Freunde und läutert euren Geist;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Zu den Hütern des Wissens, ihr alle berufen seid."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224

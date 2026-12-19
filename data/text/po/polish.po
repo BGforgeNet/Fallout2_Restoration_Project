@@ -6200,11 +6200,11 @@ msgstr "Musimy jej strzec i dbać o nią. Mimo, że ogień zgasł;"
 
 #: dialog/abmatt.msg:205
 msgid "It could ignite once again, should the wisdom be misused."
-msgstr "Może zapłonąć ponownie, czy pozwolimy aby ta wiedza została zmarnowana."
+msgstr "Ogień może zapłonąć na nowo, jeśli zrobimy z tej wiedzy zły użytek."
 
 #: dialog/abmatt.msg:206
 msgid "Thus, no one shall learn, for fear of another, Flame Deluge."
-msgstr "By nikt nie poznał strachu przed następnym, Potopem Ognia."
+msgstr "Niech więc nikt jej nie zgłębia, z obawy przed kolejnym Potopem Ognia."
 
 #: dialog/abmatt.msg:207
 msgid "But one day, men shall rise above their desire for destruction."
@@ -6221,14 +6221,14 @@ msgstr ""
 
 #: dialog/abmatt.msg:210
 msgid "We must preserve and protect it, but never shall we use."
-msgstr "Musimy przetrwać i ją chronić, ale nigdy z niej nie korzystać."
+msgstr "Musimy ją zachować i chronić, lecz nigdy z niej nie korzystać."
 
 #: dialog/abmatt.msg:211
 msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Więc idźcie moi przyjaciele i nie wasze dusze będą pełne nadziei;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Gdyż jako strażnicy wiedzy, wszyscy zostaliśmy, nagrodzeni."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224

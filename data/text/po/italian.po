@@ -6328,7 +6328,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Ora andate, amici miei, e lasciate che il vostro spirito si sollevi;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Perche' ognuno di noi ha ricevuto il dono di custodire la conoscenza."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
@@ -315385,6 +315385,26 @@ msgstr ""
 msgctxt "female"
 msgid "s! Waste 'em!"
 msgstr "! Facciamola secca!"
+
+msgctxt "female"
+msgid ""
+"Congratulations, Chosen One, you have survived the Temple of Trials. Are\n"
+" you ready for your quest?"
+msgstr ""
+"Congratulazioni, Prescelta, sei sopravvissuta al Tempio delle Prove. Sei "
+"pronta per la tua missione?"
+
+msgctxt "female"
+msgid ""
+"You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
+" prepared for your quest?"
+msgstr ""
+"Sei sopravvissuta. La Prescelta non puo' essere debole o tutti noi saremmo "
+"spacciati. Sei pronta per la tua missione?"
+
+msgctxt "female"
+msgid "Chosen One! How did you get here?"
+msgstr "Prescelta! Come sei arrivata qui?"
 
 #~ msgid "New stranger in towm, looks like..."
 #~ msgstr "Un nuovo straniero in citta', cosi' sembra..."

@@ -69,7 +69,7 @@ phục hồi!}
 {158}{}{Đi đây chào, Cameron.}
 {159}{}{Ha! Chúc anh một ngày tốt lành, Cameron.}
 {160}{}{Cứu tinh cái đầu bòi. Bố sẽ cho mày một trận!}
-{161}{}{Anh đã đánh thắng tôi. Anh xứng đáng, Cứu tinh ạ.}
+{161}{}{Cô đã đánh thắng tôi. Cô xứng đáng, Cứu tinh ạ.}
 {165}{}{Tôi không nghĩ vậy. Tôi nghĩ vấn đề nào cũng có thể giải quyết trong hòa bình.}
 {166}{}{Có thể cô đúng, }
 {167}{}{, nhưng không phải lúc này. Cô cần phải đánh bại tôi để hoàn thành thử thách.}
