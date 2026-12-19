@@ -10342,10 +10342,8 @@ msgid "[You have nothing to add.] Back."
 msgstr "[Bạn không có gì để thêm]. Trở về."
 
 #: dialog/acompu.msg:132
-#, fuzzy
-#| msgid "Input Botony information."
 msgid "Input Botany information."
-msgstr "Thêm thông tin về Cây trồng."
+msgstr "Nhập thông tin về thực vật học."
 
 #: dialog/acompu.msg:133
 msgid "Input [Blah] information."
@@ -54423,10 +54421,8 @@ msgid " fails to repair the toaster."
 msgstr ""
 
 #: dialog/epac4.msg:101
-#, fuzzy
-#| msgid "You see the Elder of your village."
 msgid "You see the Director of Security."
-msgstr "Bạn thấy Trưởng lão của làng."
+msgstr "Bạn thấy giám đốc an ninh."
 
 #: dialog/epac4.msg:102
 msgid "Hologram 10001. He oversees the EPA's security."
@@ -56546,10 +56542,8 @@ msgid "Read about Spore Plants."
 msgstr ""
 
 #: dialog/epai32.msg:243
-#, fuzzy
-#| msgid "You encounter centaurs and floaters."
 msgid "Read about Centaurs and Floaters."
-msgstr "Bạn bắt gặp bầy centaur và floater."
+msgstr "Đọc về centaur và floater."
 
 #: dialog/epai32.msg:244
 msgid "Read about Radscorpions."
@@ -218670,10 +218664,8 @@ msgid "The howitzer is already loaded."
 msgstr ""
 
 #: dialog/wihowitz.msg:201
-#, fuzzy
-#| msgid "You can tell the Shi."
 msgid "You load the shell into the howitzer."
-msgstr "Ông có thể nói cho đám người Shi."
+msgstr "Bạn nạp quả đạn vào lựu pháo."
 
 #: dialog/wihowitz.msg:210
 msgid "You fire the howitzer at the door, blowing it open."

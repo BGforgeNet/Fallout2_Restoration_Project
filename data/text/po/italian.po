@@ -10406,8 +10406,6 @@ msgid "[You have nothing to add.] Back."
 msgstr "[Non hai nulla da aggiungere.] Indietro."
 
 #: dialog/acompu.msg:132
-#, fuzzy
-#| msgid "Input Botony information."
 msgid "Input Botany information."
 msgstr "Inserisci informazioni di Botanica."
 
@@ -32737,8 +32735,6 @@ msgid "Question?"
 msgstr "Domanda?"
 
 #: dialog/dcmaggie.msg:196
-#, fuzzy
-#| msgid "Yeha, how about you and I..."
 msgid "Yeah, how about you and I..."
 msgstr "Gia', che ne dici di noi due..."
 
@@ -42188,8 +42184,6 @@ msgid "You have gotten permission for Lara's gang to attack."
 msgstr "Hai ottenuto l'autorizzazione all'attacco per la banda di Lara."
 
 #: dialog/denbus2.msg:100
-#, fuzzy
-#| msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
 msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
 msgstr "*** QUI VA IL MESSAGGIO DI INGRESSO IN CITTA' ***."
 
@@ -43258,10 +43252,6 @@ msgid "Begone!"
 msgstr "Vattene!"
 
 #: dialog/eastereg.msg:1050
-#, fuzzy
-#| msgid ""
-#| "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
-#| "USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgid ""
 "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
 "USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
@@ -50112,8 +50102,6 @@ msgid "Chosen One! Join us!"
 msgstr "Prescelto! Unisciti a noi!"
 
 #: dialog/ecwash.msg:316
-#, fuzzy
-#| msgid "UNWASHED VENGENCE!"
 msgid "UNWASHED VENGEANCE!"
 msgstr "UNWASHED VENDETTA!"
 
@@ -51592,14 +51580,6 @@ msgid "I see. So, how *did* it affect you?"
 msgstr "Capisco. Quindi, come *ti* ha influenzato?"
 
 #: dialog/epac10.msg:582
-#, fuzzy
-#| msgid ""
-#| "I don't know, it gave me some nightmares, alright? Look honey, I've been "
-#| "through a lot and I'm not in the mood for a fucking interrogation right now."
-#| "\n"
-#| " I answered your questions, now how 'bout you you fill me on what the hell "
-#| "happened since they put me on ice. I mean, this place has gone to shit, and "
-#| "you look like you've walked out of some kind of sci-fi adventure tale."
 msgid ""
 "I don't know, it gave me some nightmares, alright? Look honey, I've been "
 "through a lot and I'm not in the mood for a fucking interrogation right now."
@@ -57800,18 +57780,11 @@ msgid "I doubt it. Bye."
 msgstr "Ne dubito. Ciao."
 
 #: dialog/epac3.msg:300
-#, fuzzy
-#| msgid ""
-#| "I knew you you'd be back. They always are. So, do you want any toast now?"
 msgid "I knew you'd be back. They always are. So, do you want any toast now?"
 msgstr ""
 "Sapevo che saresti tornato. Tornano sempre. Allora, vuoi del toast adesso?"
 
 #: dialog/epac3.msg:301
-#, fuzzy
-#| msgid ""
-#| "I knew you you'd be back. They always are. And now that I'm fully functional "
-#| "again, I can make toast better than ever. So, do you want any toast now?"
 msgid ""
 "I knew you'd be back. They always are. And now that I'm fully functional "
 "again, I can make toast better than ever. So, do you want any toast now?"
@@ -57896,8 +57869,6 @@ msgid " fails to repair the toaster."
 msgstr " non riesce a riparare il tostapane."
 
 #: dialog/epac4.msg:101
-#, fuzzy
-#| msgid "You see the The Director of Security."
 msgid "You see the Director of Security."
 msgstr "Vedi il Direttore della Sicurezza."
 
@@ -60522,12 +60493,6 @@ msgid "Download information to a holodisk."
 msgstr "Scarica le informazioni su un olodisco."
 
 #: dialog/epai32.msg:240
-#, fuzzy
-#| msgid ""
-#| "This facility has been the site of various experiments on various animal and "
-#| "plant life forms. Extensive testing has been\n"
-#| " done on the a plant-like life form known as a spore plant and some animal-"
-#| "like creatures known as Centaurs, Floaters, and Radscorpions."
 msgid ""
 "This facility has been the site of various experiments on various animal and "
 "plant life forms. Extensive testing has been\n"
@@ -60549,8 +60514,6 @@ msgid "Read about Spore Plants."
 msgstr "Leggi sulle Piante Sporigene."
 
 #: dialog/epai32.msg:243
-#, fuzzy
-#| msgid "Read about Centuars and Floaters."
 msgid "Read about Centaurs and Floaters."
 msgstr "Leggi sui Centauri e i Fluttuanti."
 
@@ -61514,8 +61477,6 @@ msgid "Generator for the Holograms. DO NOT TAMPER WITH THIS!"
 msgstr "Generatore per gli Ologrammi. NON MANOMETTERE!"
 
 #: dialog/epai7.msg:100
-#, fuzzy
-#| msgid "Unauthrorized Access Requested. Locking door."
 msgid "Unauthorized Access Requested. Locking door."
 msgstr "Richiesto accesso non autorizzato. Blocco della porta in corso."
 
@@ -77110,15 +77071,6 @@ msgstr ""
 "sotto il controllo cinese e i rimanenti insorti vengono reinsediati."
 
 #: dialog/fsempter.msg:350
-#, fuzzy
-#| msgid ""
-#| "From: Biochemical Warfare Division\n"
-#| "                          Outbreak of epidemic in the Soviet Union threatens "
-#| "northern protectorates of the PRC. BioChem\n"
-#| " WD advises quarantine andisolation of endangered territories. Potential "
-#| "resettlement location for insurgents, terrorists\n"
-#| " and undesirables and harvesting area for new strains of biological weapons. "
-#| "Plan submitted to Party for approval."
 msgid ""
 "From: Biochemical Warfare Division\n"
 "                          Outbreak of epidemic in the Soviet Union threatens "
@@ -78724,13 +78676,6 @@ msgstr ""
 "leggere una cosa del genere?"
 
 #: dialog/gcbrain.msg:283
-#, fuzzy
-#| msgid ""
-#| "Why don't you talk to that old windbag, that stinking sack Festus, in the "
-#| "power plant and\n"
-#| " see if he can dredge some useful information out of his rotting skull. He "
-#| "may know of a means of optimzing the power plant.\n"
-#| " I'll let our comrades here in Gecko know of your mission."
 msgid ""
 "Why don't you talk to that old windbag, that stinking sack Festus, in the "
 "power plant and\n"
@@ -90968,10 +90913,6 @@ msgid "Download."
 msgstr "Download."
 
 #: dialog/gsterm.msg:220
-#, fuzzy
-#| msgid ""
-#| "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code "
-#| "Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgid ""
 "Uplink with central PoseidoNet initiated. Enter Primary Security Access Code "
 "Sequence: 70Y644, 008Z21, 9X7299, A46123."
@@ -122801,12 +122742,6 @@ msgid "You take good care of my nephew."
 msgstr "Prenditi cura di mio nipote."
 
 #: dialog/mcgrisha.msg:1228
-#, fuzzy
-#| msgid ""
-#| "Boy, dont even try to explain this. I dont want to hear it. I'm gonna get "
-#| "the preacher, make\n"
-#| " this all lawful like, and you will leave and take my nephew with you when "
-#| "you go."
 msgid ""
 "Boy, don't even try to explain this. I don't want to hear it. I'm gonna get "
 "the preacher, make\n"
@@ -122818,11 +122753,6 @@ msgstr ""
 "legale a questa storia e poi tu e mio nipote ve ne andate da qui."
 
 #: dialog/mcgrisha.msg:1229
-#, fuzzy
-#| msgid ""
-#| "I can't say Im not just a little turned on by this, but I've got to do what "
-#| "Grisham would've\n"
-#| " wanted. You two are going to have to get hitched and leave."
 msgid ""
 "I can't say I'm not just a little turned on by this, but I've got to do what "
 "Grisham would've\n"
@@ -136217,8 +136147,6 @@ msgid "Grrrrrrrrr! Grrr! Woof!"
 msgstr "Grrrrrr! Grrr! Woof!"
 
 #: dialog/ncbrkmn.msg:256
-#, fuzzy
-#| msgid "(The man wimpers and scurries away.)"
 msgid "(The man whimpers and scurries away.)"
 msgstr "(L'uomo mugola e se la squaglia.)"
 
@@ -139577,10 +139505,6 @@ msgstr ""
 "Non ci interessano film con ghoul come protagonisti. Portalo fuori di qui."
 
 #: dialog/nccorbro.msg:302
-#, fuzzy
-#| msgid ""
-#| "*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here "
-#| "before I pass out."
 msgid ""
 "*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here "
 "before I pass out."
@@ -148392,12 +148316,6 @@ msgid "Where's his territory?"
 msgstr "Dov'e' il suo territorio?"
 
 #: dialog/ncjules.msg:925
-#, fuzzy
-#| msgid ""
-#| "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, "
-#| "so don't go paying a visit unless you got REAL\n"
-#| " business with him. (Smiles evily.) And keep yer business away from his "
-#| "wife. AND his daughter."
 msgid ""
 "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, "
 "so don't go paying a visit unless you got REAL\n"
@@ -155852,12 +155770,6 @@ msgstr ""
 "incontro. Addio."
 
 #: dialog/nclloyd.msg:405
-#, fuzzy
-#| msgid ""
-#| "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
-#| "town. Escort me\n"
-#| " to the Gologtha plain to the south, and I can pay you some chips for your "
-#| "trouble."
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
 "town. Escort me\n"
@@ -156412,8 +156324,6 @@ msgid "Uh... Thanks for letting me live."
 msgstr "Uh... Grazie per non avermi ucciso."
 
 #: dialog/nclloyd.msg:1053
-#, fuzzy
-#| msgid "When you reemerge from the grave Llyod is nowhere to be seen."
 msgid "When you reemerge from the grave Lloyd is nowhere to be seen."
 msgstr "Quando riemergi dalla tomba, Lloyd e' sparito."
 
@@ -164333,8 +164243,6 @@ msgstr ""
 
 #: dialog/ncprosti.msg:495 dialog/ncprosti.msg:667 dialog/ncprosti.msg:895
 #: dialog/ncprosti.msg:1068 dialog/ncprosti.msg:1241
-#, fuzzy
-#| msgid "Only sports going on in Reno nowdays in tonsil hockey..."
 msgid "Only sports going on in Reno nowadays is tonsil hockey..."
 msgstr ""
 "L'unico sport che si vede a Reno ultimamente e' l'hockey sulle tonsille..."
@@ -167749,14 +167657,6 @@ msgstr ""
 "opponibili mentre preparo questo composto. (Renesco si mette al lavoro.)"
 
 #: dialog/ncrenesc.msg:6120
-#, fuzzy
-#| msgid ""
-#| "(Renesco gazes around wide-eyed at the rest of the shop's chemically "
-#| "stupefied patrons before leaning in and rounding on you in a lowered voice, "
-#| "sibilant with rage) You. IGNORANT. Toad-licking, tumleweed worshipping ass. "
-#| "I don't think *Mr Bishop* would be very happy AT ALL if he were to hear that "
-#| "one of the talking brahmin turds on his payroll had been dropping his name "
-#| "while purchasing HIGHLY SPECIALIZED MURDER WEAPONS."
 msgid ""
 "(Renesco gazes around wide-eyed at the rest of the shop's chemically "
 "stupefied patrons before leaning in and rounding on you in a lowered voice, "
@@ -168201,11 +168101,6 @@ msgid "I'm going...::mumble::...you bald-headed bitch."
 msgstr "Me ne vado... ::borbotta:: ...troia pelata."
 
 #: dialog/ncresear.msg:345
-#, fuzzy
-#| msgid ""
-#| "Hmmmm. All right then. Let me give you a run-down on what we do here: we "
-#| "test the effects and potency of a metamphetamine\n"
-#| " called Jet."
 msgid ""
 "Hmmmm. All right then. Let me give you a run-down on what we do here: we "
 "test the effects and potency of a methamphetamine\n"
@@ -168417,10 +168312,6 @@ msgstr ""
 "schiavo che da' fuori di matto..."
 
 #: dialog/ncresear.msg:446
-#, fuzzy
-#| msgid ""
-#| "Doesn't purposely injecting experimental metamphetamines into enslaved "
-#| "humans make you question your basic humanity?"
 msgid ""
 "Doesn't purposely injecting experimental methamphetamines into enslaved "
 "humans make you question your basic humanity?"
@@ -174248,8 +174139,6 @@ msgid "There's a horrible odor flowing from the grave."
 msgstr "C'e' una puzza orribile che proviene da questa tomba."
 
 #: dialog/ncwillie.msg:601
-#, fuzzy
-#| msgid "I ken hear someome movin' round out there!"
 msgid "I ken hear someone movin' round out there!"
 msgstr "S'nto che c'e' qualcuno lassu'!"
 
@@ -190372,8 +190261,6 @@ msgid "I just calibrated the IR-spectrometer."
 msgstr "Ho appena tarato lo spettrometro a raggi infrarossi."
 
 #: dialog/qcgensci.msg:112
-#, fuzzy
-#| msgid "How did the recrystalization go?"
 msgid "How did the recrystallization go?"
 msgstr "Com'e' andata la ricristallizzazione?"
 
@@ -205339,10 +205226,8 @@ msgstr ""
 "popolo..."
 
 #: dialog/rcmodjes.msg:117
-#, fuzzy
-#| msgid "Mayor Asctorti? Who is that exactly?"
 msgid "Mayor Ascorti? Who is that exactly?"
-msgstr "Il sindaco Asc-torti? Di chi si tratta, esattamente?"
+msgstr "Il sindaco Ascorti? Di chi si tratta, esattamente?"
 
 #: dialog/rcmodjes.msg:120
 msgid ""
@@ -217128,10 +217013,6 @@ msgstr ""
 " pagarti -- diciamo 1000$."
 
 #: dialog/scvortis.msg:201
-#, fuzzy
-#| msgid ""
-#| "Good work. One more thing though. You look like a mean sonuvabith. How 'bout "
-#| "you wipe out those safe houses for me. There's a reward for it - say $1000."
 msgid ""
 "Good work. One more thing though. You look like a mean sonuvabitch. How "
 "'bout you wipe out those safe houses for me. There's a reward for it - say "
@@ -249552,11 +249433,6 @@ msgstr ""
 "ho lasciato perdere."
 
 #: dialog/vilann.msg:430
-#, fuzzy
-#| msgid ""
-#| "What!? You realize this was our last chance to make arragements with him. We "
-#| "look like fools now standing him up.\n"
-#| " You've doomed us."
 msgid ""
 "What!? You realize this was our last chance to make arrangements with him. "
 "We look like fools now standing him up.\n"
@@ -250831,14 +250707,10 @@ msgstr ""
 "fermacarte da 2 tonnellate."
 
 #: dialog/wihowitz.msg:200
-#, fuzzy
-#| msgid "The howizter is already loaded."
 msgid "The howitzer is already loaded."
 msgstr "L'obice e' gia' carico."
 
 #: dialog/wihowitz.msg:201
-#, fuzzy
-#| msgid "You load the shell into the howizter."
 msgid "You load the shell into the howitzer."
 msgstr "Inserisci il proiettile nell'obice."
 
@@ -253208,11 +253080,6 @@ msgid " sets off the trip wire."
 msgstr " fa scattare il filo d'inciampo."
 
 #: dialog/zcbrahmn.msg:101
-#, fuzzy
-#| msgid ""
-#| "The reason for brahmin having two heads is due to\n"
-#| " early exposure of radation to what used to be called a\n"
-#| " cow."
 msgid ""
 "The reason for brahmin having two heads is due to\n"
 " early exposure of radiation to what used to be called a\n"

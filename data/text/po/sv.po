@@ -8405,10 +8405,8 @@ msgid "[You have nothing to add.] Back."
 msgstr "[Du har inget att tillägga.] Tillbaka."
 
 #: dialog/acompu.msg:132
-#, fuzzy
-#| msgid "Input Botony information."
 msgid "Input Botany information."
-msgstr "Ange information om Botani."
+msgstr "Ange information om botanik."
 
 #: dialog/acompu.msg:133
 msgid "Input [Blah] information."
@@ -35243,8 +35241,6 @@ msgid "You have gotten permission for Lara's gang to attack."
 msgstr ""
 
 #: dialog/denbus2.msg:100
-#, fuzzy
-#| msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
 msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
 msgstr "*** HÄR SKA MEDDELANDET FÖR INFARTEN TILL STADEN STÅ ***."
 
@@ -47244,10 +47240,8 @@ msgid " fails to repair the toaster."
 msgstr ""
 
 #: dialog/epac4.msg:101
-#, fuzzy
-#| msgid "You see the Elder of your village."
 msgid "You see the Director of Security."
-msgstr "Du ser din bys Äldste."
+msgstr "Du ser säkerhetschefen."
 
 #: dialog/epac4.msg:102
 msgid "Hologram 10001. He oversees the EPA's security."
@@ -48986,10 +48980,8 @@ msgid "Read about Spore Plants."
 msgstr ""
 
 #: dialog/epai32.msg:243
-#, fuzzy
-#| msgid "You encounter centaurs and floaters."
 msgid "Read about Centaurs and Floaters."
-msgstr "Man möter kentaurer och svävare."
+msgstr "Läs om kentaurer och svävare."
 
 #: dialog/epai32.msg:244
 msgid "Read about Radscorpions."
@@ -193200,10 +193192,8 @@ msgid "The howitzer is already loaded."
 msgstr ""
 
 #: dialog/wihowitz.msg:201
-#, fuzzy
-#| msgid "You be careful out there in the wastes."
 msgid "You load the shell into the howitzer."
-msgstr "Var försiktig där ute i ödemarken."
+msgstr "Du laddar haubitsen med granaten."
 
 #: dialog/wihowitz.msg:210
 msgid "You fire the howitzer at the door, blowing it open."

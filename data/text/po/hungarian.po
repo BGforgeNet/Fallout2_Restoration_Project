@@ -8628,10 +8628,8 @@ msgid "[You have nothing to add.] Back."
 msgstr "Nincs semmid, amihez hozzáerősíthetnéd."
 
 #: dialog/acompu.msg:132
-#, fuzzy
-#| msgid "I want some information."
 msgid "Input Botany information."
-msgstr "Információt szeretnék."
+msgstr "Botanikai adatok bevitele."
 
 #: dialog/acompu.msg:133
 #, fuzzy
@@ -27367,8 +27365,6 @@ msgid "Question?"
 msgstr "Kérdést?"
 
 #: dialog/dcmaggie.msg:196
-#, fuzzy
-#| msgid "Yeha, how about you and I..."
 msgid "Yeah, how about you and I..."
 msgstr "Mi lenne, ha te és én..."
 
@@ -35626,8 +35622,6 @@ msgid "You have gotten permission for Lara's gang to attack."
 msgstr "Engedélyt szereztél Lara bandájának a támadásra."
 
 #: dialog/denbus2.msg:100
-#, fuzzy
-#| msgid "*** THIS IS WHERE THE TOWN ENTERANCE MESSAGE SHOULD BE ***."
 msgid "*** THIS IS WHERE THE TOWN ENTRANCE MESSAGE SHOULD BE ***."
 msgstr "*** ITT KELLENE A \"VÁROS BEJÁRATA\" FELIRATNAK LENNIE ***"
 
@@ -42618,8 +42612,6 @@ msgid "Chosen One! Join us!"
 msgstr "Kiválasztott! Csatlakozz hozzánk!"
 
 #: dialog/ecwash.msg:316
-#, fuzzy
-#| msgid "UNWASHED VENGENCE!"
 msgid "UNWASHED VENGEANCE!"
 msgstr "MOSDATLAN BOSSZÚ!"
 
@@ -48707,10 +48699,8 @@ msgid " fails to repair the toaster."
 msgstr " elügyetlenkedte a csapda felszerelését a széfre."
 
 #: dialog/epac4.msg:101
-#, fuzzy
-#| msgid "You see the shop owner."
 msgid "You see the Director of Security."
-msgstr "Ő a bolt tulajdonosa."
+msgstr "A biztonsági igazgatót látod."
 
 #: dialog/epac4.msg:102
 msgid "Hologram 10001. He oversees the EPA's security."
@@ -50779,10 +50769,8 @@ msgid "Read about Spore Plants."
 msgstr "Húsevő növény"
 
 #: dialog/epai32.msg:243
-#, fuzzy
-#| msgid "You encounter centaurs and floaters."
 msgid "Read about Centaurs and Floaters."
-msgstr "Kentaurokkal és lebegőkkel találkozol."
+msgstr "Olvasás a kentaurokról és a lebegőkről."
 
 #: dialog/epai32.msg:244
 #, fuzzy
@@ -64729,11 +64717,6 @@ msgid "That's great, but who in Vault City would even think of reading such a th
 msgstr "Ez remek, de ki az a személy Menedékvárosban, aki egyáltalán kezébe venné ezt a dokumentumot?"
 
 #: dialog/gcbrain.msg:283
-#, fuzzy
-#| msgid ""
-#| "Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and\n"
-#| " see if he can dredge some useful information out of his rotting skull. He may know of a means of optimzing the power plant.\n"
-#| " I'll let our comrades here in Gecko know of your mission."
 msgid ""
 "Why don't you talk to that old windbag, that stinking sack Festus, in the power plant and\n"
 " see if he can dredge some useful information out of his rotting skull. He may know of a means of optimizing the power plant.\n"
@@ -74180,8 +74163,6 @@ msgid "Download."
 msgstr "Letöltés."
 
 #: dialog/gsterm.msg:220
-#, fuzzy
-#| msgid "Uplink with central PosiedoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgid "Uplink with central PoseidoNet initiated. Enter Primary Security Access Code Sequence: 70Y644, 008Z21, 9X7299, A46123."
 msgstr "Kapcsolódás a PoseidoNetre... Kérem, adja meg az elsődleges biztonsági kódsort: 70Y644, 008Z21, 9X7299, A46123."
 
@@ -99557,24 +99538,21 @@ msgid "You take good care of my nephew."
 msgstr "Bánjon jól a gyermekemmel."
 
 #: dialog/mcgrisha.msg:1228
-#, fuzzy
-#| msgid ""
-#| "Boy, don’t even try to explain this. I don’t want to hear it. I’m gonna get the preacher, make\n"
-#| " this all lawful like, and you will leave and take my son with you when you go."
 msgid ""
 "Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make\n"
 " this all lawful like, and you will leave and take my nephew with you when you go."
-msgstr "Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed a fiamat."
+msgstr ""
+"Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, "
+"törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az "
+"unokaöcsémet."
 
 #: dialog/mcgrisha.msg:1229
-#, fuzzy
-#| msgid ""
-#| "I can’t say I’m not just a little turned on by this, but I can’t have her living in this house\n"
-#| " now that I’ve seen it. You two are going to have to get hitched and leave."
 msgid ""
 "I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
-msgstr "Nem mondanám, hogy nem izgatott fel a dolog, de most hogy láttam ezt meg azt, nem tudnék vele egy házban élni. Ti ketten szépen összeházasodtok, aztán távoztok az életemből."
+msgstr ""
+"Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, amit "
+"Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek."
 
 #: dialog/mcgrisha.msg:1230
 #, fuzzy
@@ -113202,8 +113180,6 @@ msgid "We ain't interested in ghoul pictures. Get him outta here."
 msgstr "Ghoulos filmet nem csinálunk! Vidd ki innen azonnal!"
 
 #: dialog/nccorbro.msg:302
-#, fuzzy
-#| msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshner in here before I pass out."
 msgid "*Phewww* That ghoul stinks ta high heaven! Get an air freshener in here before I pass out."
 msgstr "Atyám, ez a ghoul úgy bűzlik, mint a pöcegödör! Hozzatok egy légfrissítőt, mert rögtön beájulok!"
 
@@ -119886,10 +119862,6 @@ msgid "Where's his territory?"
 msgstr "Hol van a vadászterülete?"
 
 #: dialog/ncjules.msg:925
-#, fuzzy
-#| msgid ""
-#| "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL\n"
-#| " business with him. (Smiles evily.) And keep yer business away from his wife. AND his daughter."
 msgid ""
 "He hangs out at the Shark Club up on 2nd Street. He's surrounded by guards, so don't go paying a visit unless you got REAL\n"
 " business with him. (Smiles evilly.) And keep yer business away from his wife. AND his daughter."
@@ -125681,10 +125653,6 @@ msgid "I don't think I can help you, Lloyd. I think we better just forget we met
 msgstr "Nem hinném, hogy tudnék segíteni, Lloyd. Szerintem felejtsük el, hogy valaha találkoztunk. Légy jó."
 
 #: dialog/nclloyd.msg:405
-#, fuzzy
-#| msgid ""
-#| "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me\n"
-#| " to the Gologtha plain to the south, and I can pay you some chips for your trouble."
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of town. Escort me\n"
 " to the Golgotha plain to the south, and I can pay you some chips for your trouble."
@@ -132655,8 +132623,6 @@ msgstr "Addig fogalmad nem lesz a szerelemről, amíg a renói szerelmet ki nem 
 
 #: dialog/ncprosti.msg:495 dialog/ncprosti.msg:667 dialog/ncprosti.msg:895
 #: dialog/ncprosti.msg:1068 dialog/ncprosti.msg:1241
-#, fuzzy
-#| msgid "Only sports going on in Reno nowdays in tonsil hockey..."
 msgid "Only sports going on in Reno nowadays is tonsil hockey..."
 msgstr "Az egyetlen sport manapság Renóban a fedettpályás szájtépés."
 
@@ -135563,10 +135529,6 @@ msgid "I'm going...::mumble::...you bald-headed bitch."
 msgstr "Megyek... ::aztán magadban hozzáteszed:: kopasz kurva."
 
 #: dialog/ncresear.msg:345
-#, fuzzy
-#| msgid ""
-#| "Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a metamphetamine\n"
-#| " called Jet."
 msgid ""
 "Hmmmm. All right then. Let me give you a run-down on what we do here: we test the effects and potency of a methamphetamine\n"
 " called Jet."
@@ -135715,8 +135677,6 @@ msgid ""
 msgstr "Ó, annyira azért nem vagyok elfoglalt... heh... mindegy, épp eléggé elfoglalt vagyok. Úgy értem, főleg drogteszteket végzünk és néhanapján van egy-két megkergült rabszolgánk..."
 
 #: dialog/ncresear.msg:446
-#, fuzzy
-#| msgid "Doesn't purposely injecting experimental metamphetamines into enslaved humans make you question your basic humanity?"
 msgid "Doesn't purposely injecting experimental methamphetamines into enslaved humans make you question your basic humanity?"
 msgstr "A kísérleti metamfetamin rabszolgasorba hajtott emberi lényekbe való szándékos injektálása nem kérdőjelezi meg az alapvető emberiességét?"
 
@@ -140210,8 +140170,6 @@ msgid "There's a horrible odor flowing from the grave."
 msgstr "A sírgödörből szörnyű szag árad."
 
 #: dialog/ncwillie.msg:601
-#, fuzzy
-#| msgid "I ken hear someome movin' round out there!"
 msgid "I ken hear someone movin' round out there!"
 msgstr "Hallok valamit odakinntről!"
 
@@ -153008,10 +152966,8 @@ msgid "I just calibrated the IR-spectrometer."
 msgstr "Éppen most kalibráltam az Infravörös-spektrométert."
 
 #: dialog/qcgensci.msg:112
-#, fuzzy
-#| msgid "How did the recrystalization go?"
 msgid "How did the recrystallization go?"
-msgstr "Hogy halad a kristályosítás?"
+msgstr "Hogy ment az átkristályosítás?"
 
 #: dialog/qcgensci.msg:113
 msgid "The synthesis is complete, doctor."
@@ -164535,8 +164491,6 @@ msgid ""
 msgstr "A Jet ára nagyon felment mostanában. Bár azt hallottam, hogy a népszerűségnek örvendő Ascorti polgármester már dolgozik az ellátás javításán. Mindig is a népet szolgálta. "
 
 #: dialog/rcmodjes.msg:117
-#, fuzzy
-#| msgid "Mayor Asctorti? Who is that exactly?"
 msgid "Mayor Ascorti? Who is that exactly?"
 msgstr "Ascorti polgármester? Ki ő pontosan?"
 
@@ -199815,14 +199769,10 @@ msgid "The firing mechanism is fused. You're now looking at a 2-ton paperweight.
 msgstr "A tüzelő mechanizmus összeolvadt. Mostantól maximum egy két tonnás levélnehezéknek lehetne használni."
 
 #: dialog/wihowitz.msg:200
-#, fuzzy
-#| msgid "The howizter is already loaded."
 msgid "The howitzer is already loaded."
 msgstr "A tarack már meg van töltve."
 
 #: dialog/wihowitz.msg:201
-#, fuzzy
-#| msgid "You load the shell into the howizter."
 msgid "You load the shell into the howitzer."
 msgstr "Behelyezted a lövedéket a tarackba."
 
@@ -202024,11 +201974,6 @@ msgid " sets off the trip wire."
 msgstr " aktivált egy csapdát, és "
 
 #: dialog/zcbrahmn.msg:101
-#, fuzzy
-#| msgid ""
-#| "The reason for brahmin having two heads is due to\n"
-#| " early exposure of radation to what used to be called a\n"
-#| " cow."
 msgid ""
 "The reason for brahmin having two heads is due to\n"
 " early exposure of radiation to what used to be called a\n"
