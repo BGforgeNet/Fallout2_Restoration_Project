@@ -26,7 +26,7 @@
 {125}{}{}
 {126}{}{All right.}
 {127}{}{What do you want to know?}
-{128}{}{You prisoner?}
+{128}{female_addressee}{You prisoner?}
 {129}{}{D'claws treat you ok?}
 {130}{}{Want leave?}
 {131}{}{So why sad?}

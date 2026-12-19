@@ -15191,10 +15191,14 @@ msgstr ""
 "dica che non mi interessa un cazzo quello che hai da dirmi. Andiamo al sodo "
 "e facciamola finita una volta per tutte. Baddog, attacca!"
 
-#: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bckarla.msg:100
-#: dialog/bcphil.msg:100
+#: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bcphil.msg:100
 msgid "You see a Khan raider."
 msgstr "Vedi un predone Khan."
+
+#: dialog/bckarla.msg:100
+msgctxt "female_npc"
+msgid "You see a Khan raider."
+msgstr "Vedi una predona Khan."
 
 #: dialog/bcgengrd.msg:102
 msgid ""
@@ -38691,9 +38695,14 @@ msgstr "Non succedera'."
 msgid "Uggg-K"
 msgstr "Uggg-K"
 
-#: dialog/dcstory1.msg:100 dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
 msgid "You see a bar patron."
 msgstr "Vedi un cliente del bar."
+
+#: dialog/dcstory1.msg:100
+msgctxt "female_npc"
+msgid "You see a bar patron."
+msgstr "Vedi una cliente del bar."
 
 #: dialog/dcstory1.msg:101
 msgid "You see Leanne."
@@ -182493,9 +182502,14 @@ msgstr ""
 "Perdonami, ma non ho tempo da perdere con chi si comporta come te. Buona "
 "giornata."
 
-#: dialog/ocariel.msg:128 dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
 msgid "You prisoner?"
 msgstr "Tu prigioniero?"
+
+#: dialog/ocariel.msg:128
+msgctxt "female_addressee"
+msgid "You prisoner?"
+msgstr "Tu prigioniera?"
 
 #: dialog/ocariel.msg:129
 msgid "D'claws treat you ok?"
@@ -260999,11 +261013,21 @@ msgstr "Non sei abbastanza forte da poter usare bene quest'arma."
 msgid " and "
 msgstr " e "
 
-#: game/combat.msg:200 game/combat.msg:300
+#: game/combat.msg:300
 msgid "knocked out"
 msgstr "svenuto"
 
-#: game/combat.msg:201 game/combat.msg:301
+#: game/combat.msg:200
+msgctxt "male_pc"
+msgid "knocked out"
+msgstr "svenuto"
+
+#: game/combat.msg:301
+msgid "knocked down"
+msgstr "abbattuto"
+
+#: game/combat.msg:201
+msgctxt "male_pc"
 msgid "knocked down"
 msgstr "abbattuto"
 
@@ -261023,7 +261047,12 @@ msgstr "il tuo braccio sx e' ferito"
 msgid "crippled your right arm"
 msgstr "il tuo braccio dx e' ferito"
 
-#: game/combat.msg:206 game/combat.msg:306
+#: game/combat.msg:306
+msgid "blinded"
+msgstr "accecato"
+
+#: game/combat.msg:206
+msgctxt "male_pc"
 msgid "blinded"
 msgstr "accecato"
 
@@ -261031,7 +261060,12 @@ msgstr "accecato"
 msgid "were killed"
 msgstr "sei stato ucciso"
 
-#: game/combat.msg:208 game/combat.msg:308
+#: game/combat.msg:308
+msgid "hit"
+msgstr "colpito"
+
+#: game/combat.msg:208
+msgctxt "male_pc"
 msgid "hit"
 msgstr "colpito"
 
@@ -261040,8 +261074,22 @@ msgstr "colpito"
 msgid "critical"
 msgstr "critica"
 
-#: game/combat.msg:210 game/combat.msg:260 game/combat.msg:310
+#: game/combat.msg:310
+msgid "on fire"
+msgstr "incendiato"
+
 #: game/combat.msg:410
+msgctxt "female_npc"
+msgid "on fire"
+msgstr "incendiata"
+
+#: game/combat.msg:260
+msgctxt "female_pc"
+msgid "on fire"
+msgstr "incendiata"
+
+#: game/combat.msg:210
+msgctxt "male_pc"
 msgid "on fire"
 msgstr "incendiato"
 
@@ -261086,9 +261134,14 @@ msgstr "ha fatto cilecca"
 msgid "hurt yourself"
 msgstr "ti sei fatto male da solo"
 
-#: game/combat.msg:220 game/combat.msg:320
+#: game/combat.msg:320
 msgid "hit randomly"
 msgstr "ha colpito alla cieca"
+
+#: game/combat.msg:220
+msgctxt "male_pc"
+msgid "hit randomly"
+msgstr "hai colpito alla cieca"
 
 #: game/combat.msg:221
 msgctxt "male_pc"
@@ -261099,9 +261152,14 @@ msgstr "hai ferito un arto a caso"
 msgid "crippled a random limb"
 msgstr "ha ferito un arto a caso"
 
-#: game/combat.msg:222 game/combat.msg:322
+#: game/combat.msg:322
 msgid "peppered with fragments"
 msgstr "e' stato colpito dai frammenti"
+
+#: game/combat.msg:222
+msgctxt "male_pc"
+msgid "peppered with fragments"
+msgstr "sei stato colpito dai frammenti"
 
 #: game/combat.msg:250
 msgctxt "female_pc"
@@ -270944,7 +271002,17 @@ msgstr "ABILITA'"
 msgid "You must use all character points"
 msgstr "Devi usare tutti i punti personaggio"
 
-#: game/editor.msg:119 game/editor.msg:143 game/editor.msg:158
+#: game/editor.msg:158
+msgid "before starting the game!"
+msgstr "prima di iniziare il gioco!"
+
+#: game/editor.msg:119
+msgctxt "character_points"
+msgid "before starting the game!"
+msgstr "prima di iniziare il gioco!"
+
+#: game/editor.msg:143
+msgctxt "tag_skills"
 msgid "before starting the game!"
 msgstr "prima di iniziare il gioco!"
 
@@ -271667,11 +271735,15 @@ msgstr "Sposato"
 msgid "Porn Star"
 msgstr "Pornostar"
 
-#: game/editor.msg:1020 game/pro_crit.msg:21700 game/pro_crit.msg:21800
-#: game/scrname.msg:147 game/scrname.msg:608 game/scrname.msg:727
-#: game/scrname.msg:1009 game/scrname.msg:1014 game/scrname.msg:1015
-#: game/scrname.msg:1034 game/scrname.msg:1463 game/scrname.msg:1466
-#: game/scrname.msg:1581
+#: game/editor.msg:1020 game/pro_crit.msg:21700 game/scrname.msg:147
+#: game/scrname.msg:608 game/scrname.msg:727 game/scrname.msg:1009
+#: game/scrname.msg:1014 game/scrname.msg:1015 game/scrname.msg:1034
+#: game/scrname.msg:1463 game/scrname.msg:1466 game/scrname.msg:1581
+msgid "Slaver"
+msgstr "Schiavista"
+
+#: game/pro_crit.msg:21800
+msgctxt "female_npc"
 msgid "Slaver"
 msgstr "Schiavista"
 
@@ -275434,13 +275506,23 @@ msgstr "Schiava in salute"
 msgid "Healthy Slave"
 msgstr "Schiavo in salute"
 
-#: game/pro_crit.msg:2100 game/pro_crit.msg:2200
+#: game/pro_crit.msg:2200
 msgid "Strong Slave"
 msgstr "Schiavo forte"
 
-#: game/pro_crit.msg:2300 game/pro_crit.msg:2400
+#: game/pro_crit.msg:2100
+msgctxt "female_npc"
+msgid "Strong Slave"
+msgstr "Schiava forte"
+
+#: game/pro_crit.msg:2400
 msgid "Combat Slave"
 msgstr "Schiavo da combattimento"
+
+#: game/pro_crit.msg:2300
+msgctxt "female_npc"
+msgid "Combat Slave"
+msgstr "Schiava da combattimento"
 
 #: game/pro_crit.msg:2500
 msgctxt "female_npc"
@@ -275451,9 +275533,14 @@ msgstr "Schiava intelligente"
 msgid "Clever Slave"
 msgstr "Schiavo intelligente"
 
-#: game/pro_crit.msg:2700 game/pro_crit.msg:2800
+#: game/pro_crit.msg:2800
 msgid "Generic Slave"
 msgstr "Schiavo generico"
+
+#: game/pro_crit.msg:2700
+msgctxt "female_npc"
+msgid "Generic Slave"
+msgstr "Schiava generica"
 
 #: game/pro_crit.msg:2900 game/scrname.msg:149
 msgid "Anna"
@@ -275513,11 +275600,21 @@ msgstr "Guardia robusta"
 msgid "Tough Guard"
 msgstr "Guardia robusta"
 
-#: game/pro_crit.msg:4200 game/pro_crit.msg:4300
+#: game/pro_crit.msg:4200
 msgid "Melee Guard"
 msgstr "Guardia da mischia"
 
-#: game/pro_crit.msg:4400 game/pro_crit.msg:4500
+#: game/pro_crit.msg:4300
+msgctxt "female_npc"
+msgid "Melee Guard"
+msgstr "Guardia da mischia"
+
+#: game/pro_crit.msg:4400
+msgid "Agile Guard"
+msgstr "Guardia agile"
+
+#: game/pro_crit.msg:4500
+msgctxt "female_npc"
 msgid "Agile Guard"
 msgstr "Guardia agile"
 
@@ -275609,7 +275706,12 @@ msgstr "Contadino Forte"
 msgid "Strong Peasant"
 msgstr "Contadina Forte"
 
-#: game/pro_crit.msg:6900 game/pro_crit.msg:7000
+#: game/pro_crit.msg:6900
+msgid "Weak Melee Guard"
+msgstr "Debole Guardia da Mischia"
+
+#: game/pro_crit.msg:7000
+msgctxt "female_npc"
 msgid "Weak Melee Guard"
 msgstr "Debole Guardia da Mischia"
 
@@ -275707,8 +275809,12 @@ msgstr "Cittadina di Classe"
 msgid "Up Class Citizen (M)"
 msgstr "Cittadino di Classe"
 
-#: game/pro_crit.msg:9500 game/pro_crit.msg:9600 game/scrname.msg:214
-#: game/scrname.msg:609
+#: game/pro_crit.msg:9500 game/scrname.msg:214 game/scrname.msg:609
+msgid "Trapper"
+msgstr "Trapper"
+
+#: game/pro_crit.msg:9600
+msgctxt "female_npc"
 msgid "Trapper"
 msgstr "Trapper"
 
@@ -275980,17 +276086,27 @@ msgstr "Cacciatore di taglie (1-6)"
 msgid "B. Hunter Lead (7-12)"
 msgstr "Capo dei Cacciat. di taglie (7-12)"
 
-#: game/pro_crit.msg:18400 game/pro_crit.msg:18500
+#: game/pro_crit.msg:18400
 msgid "Bounty Hunter (7-12)"
 msgstr "Cacciatore di taglie (7-12)"
+
+#: game/pro_crit.msg:18500
+msgctxt "female_npc"
+msgid "Bounty Hunter (7-12)"
+msgstr "Cacciatrice di taglie (7-12)"
 
 #: game/pro_crit.msg:18600
 msgid "B. Hunter Lead (13-18)"
 msgstr "Capo dei Cacciat. di taglie (13-18)"
 
-#: game/pro_crit.msg:18700 game/pro_crit.msg:18800
+#: game/pro_crit.msg:18700
 msgid "Bounty Hunter (13-18)"
 msgstr "Cacciatore di taglie (13-18)"
+
+#: game/pro_crit.msg:18800
+msgctxt "female_npc"
+msgid "Bounty Hunter (13-18)"
+msgstr "Cacciatrice di taglie (13-18)"
 
 #: game/pro_crit.msg:18900
 msgid "B. Hunter Lead (19-?)"
@@ -276032,9 +276148,14 @@ msgstr "Zeke"
 msgid "Petey"
 msgstr "Petey"
 
-#: game/pro_crit.msg:20200 game/pro_crit.msg:20300
+#: game/pro_crit.msg:20200
 msgid "Primitive Hunter"
 msgstr "Cacciatore Primitivo"
+
+#: game/pro_crit.msg:20300
+msgctxt "female_npc"
+msgid "Primitive Hunter"
+msgstr "Cacciatrice Primitiva"
 
 #: game/pro_crit.msg:20400 game/pro_crit.msg:20500 game/scrname.msg:719
 #: game/scrname.msg:869
@@ -276049,7 +276170,12 @@ msgstr "Uomo di Chiesa"
 msgid "Holy Woman"
 msgstr "Donna di Chiesa"
 
-#: game/pro_crit.msg:20800 game/pro_crit.msg:21000
+#: game/pro_crit.msg:20800
+msgid "Nomad- Low"
+msgstr "Nomade- Bas"
+
+#: game/pro_crit.msg:21000
+msgctxt "female_npc"
 msgid "Nomad- Low"
 msgstr "Nomade- Bas"
 
@@ -276074,15 +276200,30 @@ msgstr "Contadino"
 msgid "Wild Brahmin"
 msgstr "Brahmin Selvatico"
 
-#: game/pro_crit.msg:22000 game/pro_crit.msg:22100 game/scrname.msg:886
+#: game/pro_crit.msg:22000 game/scrname.msg:886
 msgid "Homesteader"
 msgstr "Colono"
 
-#: game/pro_crit.msg:22200 game/pro_crit.msg:22300
+#: game/pro_crit.msg:22100
+msgctxt "female_npc"
+msgid "Homesteader"
+msgstr "Colona"
+
+#: game/pro_crit.msg:22200
 msgid "Vault City Patrol"
 msgstr "Guardia di Pattuglia di Vault City"
 
-#: game/pro_crit.msg:22400 game/pro_crit.msg:22500
+#: game/pro_crit.msg:22300
+msgctxt "female_npc"
+msgid "Vault City Patrol"
+msgstr "Guardia di Pattuglia di Vault City"
+
+#: game/pro_crit.msg:22400
+msgid "Strong Slaver"
+msgstr "Schiavista Forte"
+
+#: game/pro_crit.msg:22500
+msgctxt "female_npc"
 msgid "Strong Slaver"
 msgstr "Schiavista Forte"
 
@@ -276110,14 +276251,23 @@ msgstr "Pescatore"
 msgid "Fisherwoman"
 msgstr "Pescatrice"
 
-#: game/pro_crit.msg:23200 game/pro_crit.msg:23300 game/scrname.msg:835
+#: game/pro_crit.msg:23200 game/scrname.msg:835
 msgid "Wilder"
 msgstr "Selvaggio"
 
-#: game/pro_crit.msg:23400 game/pro_crit.msg:23500 game/scrname.msg:605
-#: game/scrname.msg:1394
+#: game/pro_crit.msg:23300
+msgctxt "female_npc"
+msgid "Wilder"
+msgstr "Selvaggia"
+
+#: game/pro_crit.msg:23400 game/scrname.msg:605 game/scrname.msg:1394
 msgid "Bootlegger"
 msgstr "Contrabbandiere"
+
+#: game/pro_crit.msg:23500
+msgctxt "female_npc"
+msgid "Bootlegger"
+msgstr "Contrabbandiera"
 
 #: game/pro_crit.msg:23600
 msgctxt "male_npc"
@@ -276128,8 +276278,13 @@ msgstr "Cercatore"
 msgid "Prospector"
 msgstr "Cercatore"
 
-#: game/pro_crit.msg:23800 game/pro_crit.msg:23900 game/scrname.msg:356
-#: game/scrname.msg:581 game/scrname.msg:588
+#: game/pro_crit.msg:23800 game/scrname.msg:356 game/scrname.msg:581
+#: game/scrname.msg:588
+msgid "Raider"
+msgstr "Predone"
+
+#: game/pro_crit.msg:23900
+msgctxt "female_npc"
 msgid "Raider"
 msgstr "Predone"
 
@@ -276173,7 +276328,12 @@ msgstr "Centauro"
 msgid "Mean Centaur"
 msgstr "Centauro Maligno"
 
-#: game/pro_crit.msg:25000 game/pro_crit.msg:25100
+#: game/pro_crit.msg:25000
+msgid "Enclave Patrol"
+msgstr "Guardia di Pattuglia dell'Enclave"
+
+#: game/pro_crit.msg:25100
+msgctxt "female_npc"
 msgid "Enclave Patrol"
 msgstr "Guardia di Pattuglia dell'Enclave"
 
@@ -276186,10 +276346,15 @@ msgstr "Membro della Squadra di Arruolamento"
 msgid "Press Gang"
 msgstr "Membro della Squadra di Arruolamento"
 
-#: game/pro_crit.msg:25400 game/pro_crit.msg:25500 game/pro_crit.msg:35900
-#: game/pro_crit.msg:36000 game/scrname.msg:586 game/scrname.msg:587
+#: game/pro_crit.msg:25400 game/pro_crit.msg:35900 game/pro_crit.msg:36000
+#: game/scrname.msg:586 game/scrname.msg:587
 msgid "Mercenary"
 msgstr "Mercenario"
+
+#: game/pro_crit.msg:25500
+msgctxt "female_npc"
+msgid "Mercenary"
+msgstr "Mercenaria"
 
 #: game/pro_crit.msg:25600
 msgid "Nightkin"
@@ -276216,9 +276381,14 @@ msgstr "Yakuza"
 msgid "NCR Ranger"
 msgstr "Ranger di NCR"
 
-#: game/pro_crit.msg:26300 game/pro_crit.msg:26400 game/scrname.msg:871
+#: game/pro_crit.msg:26300 game/scrname.msg:871
 msgid "Marauder"
 msgstr "Razziatore"
+
+#: game/pro_crit.msg:26400
+msgctxt "female_npc"
+msgid "Marauder"
+msgstr "Razziatrice"
 
 #: game/pro_crit.msg:26500 game/scrname.msg:534
 msgid "Pretty Boy Lloyd"
@@ -276264,8 +276434,13 @@ msgstr "Dragon"
 msgid "Lo Pan"
 msgstr "Lo Pan"
 
-#: game/pro_crit.msg:27800 game/pro_crit.msg:27900 game/scrname.msg:866
-#: game/scrname.msg:1121 game/scrname.msg:1483
+#: game/pro_crit.msg:27800 game/scrname.msg:866 game/scrname.msg:1121
+#: game/scrname.msg:1483
+msgid "Hubologist"
+msgstr "Hubologista"
+
+#: game/pro_crit.msg:27900
+msgctxt "female_npc"
 msgid "Hubologist"
 msgstr "Hubologista"
 
@@ -276309,9 +276484,14 @@ msgstr "Tasso"
 msgid "Dr. Fung"
 msgstr "Dr. Fung"
 
-#: game/pro_crit.msg:29800 game/pro_crit.msg:29900
+#: game/pro_crit.msg:29800
 msgid "Kid"
 msgstr "Bambino"
+
+#: game/pro_crit.msg:29900
+msgctxt "female_npc"
+msgid "Kid"
+msgstr "Bambina"
 
 #: game/pro_crit.msg:30000
 msgid "Gun Merchant"
@@ -276325,13 +276505,23 @@ msgstr "Tecnico del Lab. Shi"
 msgid "Shi Guard"
 msgstr "Guardia Shi"
 
-#: game/pro_crit.msg:30300 game/pro_crit.msg:30400
+#: game/pro_crit.msg:30300
 msgid "Shi Peasant"
 msgstr "Contadino Shi"
 
-#: game/pro_crit.msg:30500 game/pro_crit.msg:30600
+#: game/pro_crit.msg:30400
+msgctxt "female_npc"
+msgid "Shi Peasant"
+msgstr "Contadina Shi"
+
+#: game/pro_crit.msg:30500
 msgid "Lo Pan Peasant"
 msgstr "Contadino di Lo Pan"
+
+#: game/pro_crit.msg:30600
+msgctxt "female_npc"
+msgid "Lo Pan Peasant"
+msgstr "Contadina di Lo Pan"
 
 #: game/pro_crit.msg:30700 game/scrname.msg:846 game/scrname.msg:1636
 msgid "Dock Worker"
@@ -276537,8 +276727,12 @@ msgstr "Capitano dei Mercenari"
 msgid "Shadow-Who-Walks"
 msgstr "Ombra-che-cammina"
 
-#: game/pro_crit.msg:36200 game/pro_crit.msg:36300 game/scrname.msg:1090
-#: game/scrname.msg:1091
+#: game/pro_crit.msg:36300 game/scrname.msg:1091
+msgid "Punk"
+msgstr "Punk"
+
+#: game/pro_crit.msg:36200 game/scrname.msg:1090
+msgctxt "female_npc"
 msgid "Punk"
 msgstr "Punk"
 

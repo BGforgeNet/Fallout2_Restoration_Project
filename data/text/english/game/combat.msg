@@ -16,17 +16,17 @@
 #
 # Combat Flag Strings (all of these happen to you, the MALE player)
 #
-{200}{}{knocked out}
-{201}{}{knocked down}
+{200}{male_pc}{knocked out}
+{201}{male_pc}{knocked down}
 {202}{}{crippled your left leg}
 {203}{}{crippled your right leg}
 {204}{}{crippled your left arm}
 {205}{}{crippled your right arm}
-{206}{}{blinded}
+{206}{male_pc}{blinded}
 {207}{}{were killed}
-{208}{}{hit}
+{208}{male_pc}{hit}
 {209}{}{critical}
-{210}{}{on fire}
+{210}{male_pc}{on fire}
 {211}{}{had your armor bypassed}
 {212}{}{your weapon exploded}
 {213}{}{destroyed your weapon}
@@ -36,9 +36,9 @@
 {217}{}{lost the rest of your ammo}
 {218}{male_pc}{fired a dud shot}
 {219}{}{hurt yourself}
-{220}{}{hit randomly}
+{220}{male_pc}{hit randomly}
 {221}{male_pc}{crippled a random limb}
-{222}{}{peppered with fragments}
+{222}{male_pc}{peppered with fragments}
 #
 # Combat Flag Strings (all of these happen to you, the FEMALE player)
 #
@@ -52,7 +52,7 @@
 {257}{female_pc}{were killed}
 {258}{female_pc}{hit}
 {259}{}{critical}
-{260}{}{on fire}
+{260}{female_pc}{on fire}
 {261}{female_pc}{had your armor bypassed}
 {262}{female_pc}{your weapon exploded}
 {263}{female_pc}{destroyed your weapon}
@@ -104,7 +104,7 @@
 {407}{female_npc}{was killed}
 {408}{female_npc}{hit}
 {409}{}{critical}
-{410}{}{on fire}
+{410}{female_npc}{on fire}
 {411}{}{had her armor bypassed}
 {412}{}{her weapon exploded}
 {413}{}{destroyed her weapon}

@@ -1005,7 +1005,7 @@
 {1087}{}{Dr. Wong}                      # FCDrWong.int    ; Dr. Wong in San Fran area
 {1088}{}{Table}                         # FIlaotbl.int    ; Lao Cho's stock tables in san Fran
 {1089}{}{Door}                          # WILv1Dor.int    ; Locked Door on Level 1 Entrance         # local_vars=8
-{1090}{}{Punk}                          # FCFemPnk.int    ; San Fran Female punk
+{1090}{female_npc}{Punk}                          # FCFemPnk.int    ; San Fran Female punk
 {1091}{}{Punk}                          # FCMalPnk.int    ; San Fran Male Punk
 {1092}{}{Ryan}                          # FCRyan.int      ; San Fran Punk Ryan
 {1093}{}{Box}                           # HIBh1Box.int    ; Broken Hills Temp Inventory Box

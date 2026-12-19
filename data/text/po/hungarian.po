@@ -12497,8 +12497,12 @@ msgid ""
 " that I'm not fucking interested. Let's just cut to the chase and get this over with. Baddog, kill!"
 msgstr "Á, végre, hogy itt vagy. A lecsúszottak védelmezője, a rosszak megregulázója, az emberiség reményének zászlója. Micsoda egy seggfej! Mielőtt bármiféle unalmas szónoklatba belekezdenél, csak annyit szeretnék mondani, hogy kibaszottul nem érdekel! Fogjuk rövidre a dolgot! Rosszkutya, öld meg!"
 
-#: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bckarla.msg:100
-#: dialog/bcphil.msg:100
+#: dialog/bcgengrd.msg:100 dialog/bcgengrd.msg:101 dialog/bcphil.msg:100
+msgid "You see a Khan raider."
+msgstr "Khan rabló."
+
+#: dialog/bckarla.msg:100
+msgctxt "female_npc"
 msgid "You see a Khan raider."
 msgstr "Khan rabló."
 
@@ -32616,7 +32620,12 @@ msgstr "Nem fog!"
 msgid "Uggg-K"
 msgstr ""
 
-#: dialog/dcstory1.msg:100 dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+#: dialog/kcggcust.msg:103 dialog/vcbarpat.msg:101
+msgid "You see a bar patron."
+msgstr "Egy bárvendéget látsz."
+
+#: dialog/dcstory1.msg:100
+msgctxt "female_npc"
 msgid "You see a bar patron."
 msgstr "Egy bárvendéget látsz."
 
@@ -142994,11 +143003,9 @@ msgid "Bad Mojo"
 msgstr "Rossz Mojó"
 
 #: dialog/newr1.msg:465
-#, fuzzy
-#| msgid "Tank"
 msgctxt "made_man_name"
 msgid "Tank"
-msgstr "Tartály"
+msgstr "Tank"
 
 #: dialog/newr1.msg:466
 msgctxt "nickname"
@@ -147071,7 +147078,12 @@ msgstr "Mindenkinek vannak problémái. Oldd meg őket!"
 msgid "Forgive me, but I don't have the time for someone with your attitude. Good-day."
 msgstr "Bocsáss meg, de nincs időm az ilyen modorú emberekre. Viszlát!"
 
-#: dialog/ocariel.msg:128 dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+#: dialog/ocjoseph.msg:124 dialog/ocmatt.msg:110
+msgid "You prisoner?"
+msgstr "Te lenni rab?"
+
+#: dialog/ocariel.msg:128
+msgctxt "female_addressee"
 msgid "You prisoner?"
 msgstr "Te lenni rab?"
 
@@ -190544,7 +190556,7 @@ msgstr "Hmmm... szia... apa."
 
 #: dialog/vcmainwk.msg:105 dialog/vcmainwk.msg:108 dialog/vcskeeve.msg:225
 msgid "1 Second"
-msgstr "2 Second"
+msgstr "1 másodperc"
 
 #: dialog/vcmainwk.msg:106
 msgid "Valerie. Good to see you again."
@@ -191066,7 +191078,7 @@ msgstr "Hol a bús francban voltál?! Még mindig a pusztában csavarogsz és a 
 #: dialog/vcmainwk.msg:267 dialog/vcmainwk.msg:269 dialog/vcmainwk.msg:271
 #: dialog/vcmainwk.msg:293 dialog/vcmainwk.msg:311
 msgid "4 Seconds"
-msgstr "5 Seconds"
+msgstr "4 másodperc"
 
 #: dialog/vcmainwk.msg:268
 msgid "Uh, heh-heh... ignore her, Boss, she doesn't know what she's saying... Val, honey... you see, there were slavers and..."
@@ -191082,7 +191094,7 @@ msgstr "Valerie, drágám, kérlek... hadd magyarázzam meg. Az úgy volt, hogy.
 
 #: dialog/vcmainwk.msg:273
 msgid "2 Seconds, then Fade Out"
-msgstr "4 Seconds, then Fade Out"
+msgstr "2 másodperc, majd elsötétülés"
 
 #: dialog/vcmainwk.msg:274
 msgid "... and that's how we got out of the Den."
@@ -194156,11 +194168,9 @@ msgid "Well, if you had access to our Vault Central Computer, you might be able 
 msgstr "Én a helyedben a Menedék Központi Számítógépében keresném, az majd talán kiadja a koordinátákat. Sajnos oda csak Polgárok léphetnek be."
 
 #: dialog/vcrandal.msg:146
-#, fuzzy
-#| msgid "Tanks"
 msgctxt "low_iq_thank_you"
 msgid "Tanks"
-msgstr "Tartályok"
+msgstr "Kösz."
 
 #: dialog/vcrandal.msg:149
 msgid "Hey there, welcome back. Anything I can do for you?"
@@ -209891,11 +209901,21 @@ msgstr "Nem vagy elég erős ahhoz, hogy pontosan kezeld ezt a fegyvert."
 msgid " and "
 msgstr " és "
 
-#: game/combat.msg:200 game/combat.msg:300
+#: game/combat.msg:300
+msgid "knocked out"
+msgstr "kiütötték"
+
+#: game/combat.msg:200
+msgctxt "male_pc"
 msgid "knocked out"
 msgstr "kiütött"
 
-#: game/combat.msg:201 game/combat.msg:301
+#: game/combat.msg:301
+msgid "knocked down"
+msgstr "padlóra küldték"
+
+#: game/combat.msg:201
+msgctxt "male_pc"
 msgid "knocked down"
 msgstr "padlóra küldött"
 
@@ -209915,7 +209935,12 @@ msgstr "szétroncsolta a bal kezed"
 msgid "crippled your right arm"
 msgstr "szétroncsolta a jobb kezed"
 
-#: game/combat.msg:206 game/combat.msg:306
+#: game/combat.msg:306
+msgid "blinded"
+msgstr "megvakította"
+
+#: game/combat.msg:206
+msgctxt "male_pc"
 msgid "blinded"
 msgstr "megvakított"
 
@@ -209923,7 +209948,12 @@ msgstr "megvakított"
 msgid "were killed"
 msgstr "végzett veled"
 
-#: game/combat.msg:208 game/combat.msg:308
+#: game/combat.msg:308
+msgid "hit"
+msgstr "eltalálta"
+
+#: game/combat.msg:208
+msgctxt "male_pc"
 msgid "hit"
 msgstr "eltalált"
 
@@ -209932,8 +209962,22 @@ msgstr "eltalált"
 msgid "critical"
 msgstr "súlyos"
 
-#: game/combat.msg:210 game/combat.msg:260 game/combat.msg:310
+#: game/combat.msg:310
+msgid "on fire"
+msgstr "ég"
+
 #: game/combat.msg:410
+msgctxt "female_npc"
+msgid "on fire"
+msgstr "ég"
+
+#: game/combat.msg:260
+msgctxt "female_pc"
+msgid "on fire"
+msgstr "égsz"
+
+#: game/combat.msg:210
+msgctxt "male_pc"
 msgid "on fire"
 msgstr "égsz"
 
@@ -209982,7 +210026,12 @@ msgstr "csütörtököt mondott a fegyvere"
 msgid "hurt yourself"
 msgstr "megsebezted magad"
 
-#: game/combat.msg:220 game/combat.msg:320
+#: game/combat.msg:320
+msgid "hit randomly"
+msgstr "véletlenszerűen találta el"
+
+#: game/combat.msg:220
+msgctxt "male_pc"
 msgid "hit randomly"
 msgstr "véletlenszerűen talált el"
 
@@ -209995,83 +210044,66 @@ msgstr "véletlenszerűen roncsolta szét egy végtagod"
 msgid "crippled a random limb"
 msgstr "megsérült az egyik végtagja"
 
-#: game/combat.msg:222 game/combat.msg:322
+#: game/combat.msg:322
+msgid "peppered with fragments"
+msgstr "beterítették a repeszek"
+
+#: game/combat.msg:222
+msgctxt "male_pc"
 msgid "peppered with fragments"
 msgstr "beterítettek a repeszek"
 
 #: game/combat.msg:250
-#, fuzzy
-#| msgid "knocked out"
 msgctxt "female_pc"
 msgid "knocked out"
 msgstr "kiütött"
 
 #: game/combat.msg:251
-#, fuzzy
-#| msgid "knocked down"
 msgctxt "female_pc"
 msgid "knocked down"
 msgstr "padlóra küldött"
 
 #: game/combat.msg:252
-#, fuzzy
-#| msgid "crippled your left leg"
 msgctxt "female_pc"
 msgid "crippled your left leg"
 msgstr "szétroncsolta a bal lábad"
 
 #: game/combat.msg:253
-#, fuzzy
-#| msgid "crippled your right leg"
 msgctxt "female_pc"
 msgid "crippled your right leg"
 msgstr "szétroncsolta a jobb lábad"
 
 #: game/combat.msg:254
-#, fuzzy
-#| msgid "crippled your left arm"
 msgctxt "female_pc"
 msgid "crippled your left arm"
 msgstr "szétroncsolta a bal kezed"
 
 #: game/combat.msg:255
-#, fuzzy
-#| msgid "crippled your right arm"
 msgctxt "female_pc"
 msgid "crippled your right arm"
 msgstr "szétroncsolta a jobb kezed"
 
 #: game/combat.msg:256
-#, fuzzy
-#| msgid "blinded"
 msgctxt "female_pc"
 msgid "blinded"
 msgstr "megvakított"
 
 #: game/combat.msg:257
-#, fuzzy
-#| msgid "were killed"
 msgctxt "female_pc"
 msgid "were killed"
 msgstr "végzett veled"
 
 #: game/combat.msg:258
-#, fuzzy
-#| msgid "hit"
 msgctxt "female_pc"
 msgid "hit"
 msgstr "eltalált"
 
 #: game/combat.msg:261
-#, fuzzy
-#| msgid "had your armor bypassed"
 msgctxt "female_pc"
 msgid "had your armor bypassed"
 msgstr "átütötte a páncélzatodat"
 
 #: game/combat.msg:262
-#, fuzzy
-#| msgid "your weapon exploded"
 msgctxt "female_pc"
 msgid "your weapon exploded"
 msgstr "felrobbant a fegyvered"
@@ -210091,57 +210123,41 @@ msgid "dropped your weapon"
 msgstr "Használd a legjobb fegyvered!"
 
 #: game/combat.msg:265
-#, fuzzy
-#| msgid "lost your next turn"
 msgctxt "female_pc"
 msgid "lost your next turn"
 msgstr "kimaradsz a következő körből"
 
 #: game/combat.msg:266
-#, fuzzy
-#| msgid "hit yourself"
 msgctxt "female_pc"
 msgid "hit yourself"
 msgstr "eltaláltad magad"
 
 #: game/combat.msg:267
-#, fuzzy
-#| msgid "lost the rest of your ammo"
 msgctxt "female_pc"
 msgid "lost the rest of your ammo"
 msgstr "elvesztetted a maradék muníciód"
 
 #: game/combat.msg:268
-#, fuzzy
-#| msgid "fired a dud shot"
 msgctxt "female_pc"
 msgid "fired a dud shot"
 msgstr "csütörtököt mondott a fegyvered"
 
 #: game/combat.msg:269
-#, fuzzy
-#| msgid "hurt yourself"
 msgctxt "female_pc"
 msgid "hurt yourself"
 msgstr "megsebezted magad"
 
 #: game/combat.msg:270
-#, fuzzy
-#| msgid "hit randomly"
 msgctxt "female_pc"
 msgid "hit randomly"
 msgstr "véletlenszerűen talált el"
 
 #: game/combat.msg:271
-#, fuzzy
-#| msgid "crippled a random limb"
 msgctxt "female_pc"
 msgid "crippled a random limb"
 msgstr "véletlenszerűen roncsolta szét egy végtagod"
 
 #: game/combat.msg:272
-#, fuzzy
-#| msgid "peppered with fragments"
 msgctxt "female_pc"
 msgid "peppered with fragments"
 msgstr "beterítettek a repeszek"
@@ -210203,18 +210219,14 @@ msgid "hurt himself"
 msgstr "megsebezte magát"
 
 #: game/combat.msg:400
-#, fuzzy
-#| msgid "knocked out"
 msgctxt "female_npc"
 msgid "knocked out"
-msgstr "kiütött"
+msgstr "kiütötték"
 
 #: game/combat.msg:401
-#, fuzzy
-#| msgid "knocked down"
 msgctxt "female_npc"
 msgid "knocked down"
-msgstr "padlóra küldött"
+msgstr "padlóra küldték"
 
 #: game/combat.msg:402
 msgid "crippled her left leg"
@@ -210233,25 +210245,19 @@ msgid "crippled her right arm"
 msgstr "szétroncsolta a jobb kezét"
 
 #: game/combat.msg:406
-#, fuzzy
-#| msgid "blinded"
 msgctxt "female_npc"
 msgid "blinded"
-msgstr "megvakított"
+msgstr "megvakította"
 
 #: game/combat.msg:407
-#, fuzzy
-#| msgid "was killed"
 msgctxt "female_npc"
 msgid "was killed"
 msgstr "meghalt"
 
 #: game/combat.msg:408
-#, fuzzy
-#| msgid "hit"
 msgctxt "female_npc"
 msgid "hit"
-msgstr "eltalált"
+msgstr "eltalálta"
 
 #: game/combat.msg:411
 msgid "had her armor bypassed"
@@ -210284,36 +210290,28 @@ msgid "lost the rest of her ammo"
 msgstr "elveszette a maradék munícióját"
 
 #: game/combat.msg:418
-#, fuzzy
-#| msgid "fired a dud shot"
 msgctxt "female_npc"
 msgid "fired a dud shot"
-msgstr "csütörtököt mondott a fegyvered"
+msgstr "csütörtököt mondott a fegyvere"
 
 #: game/combat.msg:419
 msgid "hurt herself"
 msgstr "megsebezte magát"
 
 #: game/combat.msg:420
-#, fuzzy
-#| msgid "hit randomly"
 msgctxt "female_npc"
 msgid "hit randomly"
-msgstr "véletlenszerűen talált el"
+msgstr "véletlenszerűen találta el"
 
 #: game/combat.msg:421
-#, fuzzy
-#| msgid "crippled a random limb"
 msgctxt "female_npc"
 msgid "crippled a random limb"
-msgstr "véletlenszerűen roncsolta szét egy végtagod"
+msgstr "megsérült az egyik végtagja"
 
 #: game/combat.msg:422
-#, fuzzy
-#| msgid "peppered with fragments"
 msgctxt "female_npc"
 msgid "peppered with fragments"
-msgstr "beterítettek a repeszek"
+msgstr "beterítették a repeszek"
 
 #: game/combat.msg:506 game/combat.msg:556
 msgid "You"
@@ -210584,8 +210582,6 @@ msgid "%s was critically hit for no damage"
 msgstr "%s megúszta egy karcolással"
 
 #: game/combat.msg:708
-#, fuzzy
-#| msgid "Oops! %s was hit instead of you!"
 msgctxt "female_npc"
 msgid "Oops! %s was hit instead of you!"
 msgstr "Hehe... %s kapta az áldást!"
@@ -210598,116 +210594,84 @@ msgid "Oops! %s was hit instead of %s!"
 msgstr "Hoppszla! A szerencsés %s helyett a kevésbé szerencsés %s szívta meg!"
 
 #: game/combat.msg:711
-#, fuzzy
-#| msgid "%s was critically hit in %s for %d hit points"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for %d hit points"
 msgstr "%s csúnyán megsérült %s, %d ÉP-t vesztett"
 
 #: game/combat.msg:712
-#, fuzzy
-#| msgid "%s was hit in %s for %d hit points"
 msgctxt "female_npc"
 msgid "%s was hit in %s for %d hit points"
 msgstr "%s megsérült %s, %d ÉP-t vesztett"
 
 #: game/combat.msg:713
-#, fuzzy
-#| msgid "%s was hit for %d hit points"
 msgctxt "female_npc"
 msgid "%s was hit for %d hit points"
 msgstr "%s megsérült, %d ÉP-t vesztett"
 
 #: game/combat.msg:714
-#, fuzzy
-#| msgid "%s critically missed"
 msgctxt "female_npc"
 msgid "%s critically missed"
-msgstr "%s Béna voltál"
+msgstr "%s kritikusan elhibázta a lövést"
 
 #: game/combat.msg:715
-#, fuzzy
-#| msgid "%s missed"
 msgctxt "female_npc"
 msgid "%s missed"
-msgstr "%s Elvétetted"
+msgstr "%s elvétette a célt"
 
 #: game/combat.msg:720
-#, fuzzy
-#| msgid "%s was critically hit for %d hit points"
 msgctxt "female_npc"
 msgid "%s was critically hit for %d hit points"
 msgstr "%s súlyosan megsérült, %d ÉP-t vesztett"
 
 #: game/combat.msg:721
-#, fuzzy
-#| msgid "%s was critically hit in %s for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for 1 hit point"
 msgstr "%s apró sebet kapott %s, és 1 ÉP-t vesztett"
 
 #: game/combat.msg:722
-#, fuzzy
-#| msgid "%s was hit in %s for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was hit in %s for 1 hit point"
 msgstr "%s könnyebben megsebesült %s, és 1 ÉP-t vesztett"
 
 #: game/combat.msg:723
-#, fuzzy
-#| msgid "%s was hit for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was hit for 1 hit point"
 msgstr "%s 1 ÉP-t vesztett"
 
 #: game/combat.msg:724
-#, fuzzy
-#| msgid "%s was critically hit for 1 hit point"
 msgctxt "female_npc"
 msgid "%s was critically hit for 1 hit point"
 msgstr "%s ezt szinte meg se érezte. 1 ÉP-t vesztett"
 
 #: game/combat.msg:725
-#, fuzzy
-#| msgid "%s was critically hit in %s for no damage"
 msgctxt "female_npc"
 msgid "%s was critically hit in %s for no damage"
 msgstr "%s jelentéktelen sebet kapott %s. Meg sem érezte"
 
 #: game/combat.msg:726
-#, fuzzy
-#| msgid "%s was hit in %s for no damage"
 msgctxt "female_npc"
 msgid "%s was hit in %s for no damage"
 msgstr "%s könnyebben megsebesült %s. Apró karcolás az egész"
 
 #: game/combat.msg:727
-#, fuzzy
-#| msgid "%s was hit for no damage"
 msgctxt "female_npc"
 msgid "%s was hit for no damage"
 msgstr "%s ezt meg sem érezte"
 
 #: game/combat.msg:728
-#, fuzzy
-#| msgid "%s was critically hit for no damage"
 msgctxt "female_npc"
 msgid "%s was critically hit for no damage"
 msgstr "%s megúszta egy karcolással"
 
 #: game/combat.msg:733
-#, fuzzy
-#| msgid "%s critically missed and took 1 hit point"
 msgctxt "female_npc"
 msgid "%s critically missed and took 1 hit point"
-msgstr "%s Hát ezt elcseszted, és megsebesítetted magad. Vesztettél 1 ÉP-t"
+msgstr "%s kritikusan elhibázta a lövést és 1 ÉP-t vesztett"
 
 #: game/combat.msg:734
-#, fuzzy
-#| msgid "%s critically missed and took %d hit points"
 msgctxt "female_npc"
 msgid "%s critically missed and took %d hit points"
-msgstr "%s Nagyon melléfogtál, és csúnyán megsebesítetted magad. %d ÉP-t vesztettél"
+msgstr "%s kritikusan elhibázta a lövést és %d ÉP-t vesztett"
 
 #: game/combat.msg:1110 game/combat.msg:1150 game/combat.msg:1160
 #: game/combat.msg:1180 game/combat.msg:1190 game/combat.msg:1210
@@ -220433,9 +220397,19 @@ msgstr "KÉPZETTSÉGEK"
 msgid "You must use all character points"
 msgstr "Mielőtt elkezdenéd a játékot,"
 
-#: game/editor.msg:119 game/editor.msg:143 game/editor.msg:158
+#: game/editor.msg:158
+msgid "before starting the game!"
+msgstr "mielőtt elkezded a játékot!"
+
+#: game/editor.msg:119
+msgctxt "character_points"
 msgid "before starting the game!"
 msgstr "az összes karakter pontot használd fel!"
+
+#: game/editor.msg:143
+msgctxt "tag_skills"
+msgid "before starting the game!"
+msgstr "válassz három spec. képzettséget!"
 
 #: game/editor.msg:120
 msgid "Character Points"
@@ -221095,11 +221069,15 @@ msgstr "Házas"
 msgid "Porn Star"
 msgstr "Pornósztár"
 
-#: game/editor.msg:1020 game/pro_crit.msg:21700 game/pro_crit.msg:21800
-#: game/scrname.msg:147 game/scrname.msg:608 game/scrname.msg:727
-#: game/scrname.msg:1009 game/scrname.msg:1014 game/scrname.msg:1015
-#: game/scrname.msg:1034 game/scrname.msg:1463 game/scrname.msg:1466
-#: game/scrname.msg:1581
+#: game/editor.msg:1020 game/pro_crit.msg:21700 game/scrname.msg:147
+#: game/scrname.msg:608 game/scrname.msg:727 game/scrname.msg:1009
+#: game/scrname.msg:1014 game/scrname.msg:1015 game/scrname.msg:1034
+#: game/scrname.msg:1463 game/scrname.msg:1466 game/scrname.msg:1581
+msgid "Slaver"
+msgstr "Rabszolga-kereskedő"
+
+#: game/pro_crit.msg:21800
+msgctxt "female_npc"
 msgid "Slaver"
 msgstr "Rabszolga-kereskedő"
 
@@ -224388,11 +224366,21 @@ msgstr "Egészséges rabszolga"
 msgid "Healthy Slave"
 msgstr "Egészséges rabszolga"
 
-#: game/pro_crit.msg:2100 game/pro_crit.msg:2200
+#: game/pro_crit.msg:2200
 msgid "Strong Slave"
 msgstr "Erős rabszolga"
 
-#: game/pro_crit.msg:2300 game/pro_crit.msg:2400
+#: game/pro_crit.msg:2100
+msgctxt "female_npc"
+msgid "Strong Slave"
+msgstr "Erős rabszolga"
+
+#: game/pro_crit.msg:2400
+msgid "Combat Slave"
+msgstr "Harci rabszolga"
+
+#: game/pro_crit.msg:2300
+msgctxt "female_npc"
 msgid "Combat Slave"
 msgstr "Harci rabszolga"
 
@@ -224405,7 +224393,12 @@ msgstr "Ügyes rabszolga"
 msgid "Clever Slave"
 msgstr "Ügyes rabszolga"
 
-#: game/pro_crit.msg:2700 game/pro_crit.msg:2800
+#: game/pro_crit.msg:2800
+msgid "Generic Slave"
+msgstr "Sima rabszolga"
+
+#: game/pro_crit.msg:2700
+msgctxt "female_npc"
 msgid "Generic Slave"
 msgstr "Sima rabszolga"
 
@@ -224467,11 +224460,21 @@ msgstr "Kemény őr"
 msgid "Tough Guard"
 msgstr "Kemény őr"
 
-#: game/pro_crit.msg:4200 game/pro_crit.msg:4300
+#: game/pro_crit.msg:4200
 msgid "Melee Guard"
 msgstr "Közelharci őr"
 
-#: game/pro_crit.msg:4400 game/pro_crit.msg:4500
+#: game/pro_crit.msg:4300
+msgctxt "female_npc"
+msgid "Melee Guard"
+msgstr "Közelharci őr"
+
+#: game/pro_crit.msg:4400
+msgid "Agile Guard"
+msgstr "Fürge őr"
+
+#: game/pro_crit.msg:4500
+msgctxt "female_npc"
 msgid "Agile Guard"
 msgstr "Fürge őr"
 
@@ -224563,7 +224566,12 @@ msgstr "Erős paraszt"
 msgid "Strong Peasant"
 msgstr "Erős paraszt"
 
-#: game/pro_crit.msg:6900 game/pro_crit.msg:7000
+#: game/pro_crit.msg:6900
+msgid "Weak Melee Guard"
+msgstr "Gyenge közelharci őr"
+
+#: game/pro_crit.msg:7000
+msgctxt "female_npc"
 msgid "Weak Melee Guard"
 msgstr "Gyenge közelharci őr"
 
@@ -224661,8 +224669,12 @@ msgstr "Felsőbb rangú Polgár (n)"
 msgid "Up Class Citizen (M)"
 msgstr "Felsőbb rangú Polgár (f)"
 
-#: game/pro_crit.msg:9500 game/pro_crit.msg:9600 game/scrname.msg:214
-#: game/scrname.msg:609
+#: game/pro_crit.msg:9500 game/scrname.msg:214 game/scrname.msg:609
+msgid "Trapper"
+msgstr "Prémvadász"
+
+#: game/pro_crit.msg:9600
+msgctxt "female_npc"
 msgid "Trapper"
 msgstr "Prémvadász"
 
@@ -224934,7 +224946,12 @@ msgstr "Fejvadász (1-6)"
 msgid "B. Hunter Lead (7-12)"
 msgstr "fejvadász vezető(7-12)"
 
-#: game/pro_crit.msg:18400 game/pro_crit.msg:18500
+#: game/pro_crit.msg:18400
+msgid "Bounty Hunter (7-12)"
+msgstr "Fejvadász (7-12)"
+
+#: game/pro_crit.msg:18500
+msgctxt "female_npc"
 msgid "Bounty Hunter (7-12)"
 msgstr "Fejvadász (7-12)"
 
@@ -224942,7 +224959,12 @@ msgstr "Fejvadász (7-12)"
 msgid "B. Hunter Lead (13-18)"
 msgstr "Fejvadász Vezető (13-18)"
 
-#: game/pro_crit.msg:18700 game/pro_crit.msg:18800
+#: game/pro_crit.msg:18700
+msgid "Bounty Hunter (13-18)"
+msgstr "Fejvadász (13-18)"
+
+#: game/pro_crit.msg:18800
+msgctxt "female_npc"
 msgid "Bounty Hunter (13-18)"
 msgstr "Fejvadász (13-18)"
 
@@ -224986,7 +225008,12 @@ msgstr ""
 msgid "Petey"
 msgstr ""
 
-#: game/pro_crit.msg:20200 game/pro_crit.msg:20300
+#: game/pro_crit.msg:20200
+msgid "Primitive Hunter"
+msgstr "Törzsbéli vadász"
+
+#: game/pro_crit.msg:20300
+msgctxt "female_npc"
 msgid "Primitive Hunter"
 msgstr "Törzsbéli vadász"
 
@@ -225003,7 +225030,12 @@ msgstr "Szent Férfi"
 msgid "Holy Woman"
 msgstr "Szent Nő"
 
-#: game/pro_crit.msg:20800 game/pro_crit.msg:21000
+#: game/pro_crit.msg:20800
+msgid "Nomad- Low"
+msgstr "Nomád- kis"
+
+#: game/pro_crit.msg:21000
+msgctxt "female_npc"
 msgid "Nomad- Low"
 msgstr "Nomád- kis"
 
@@ -225028,15 +225060,30 @@ msgstr ""
 msgid "Wild Brahmin"
 msgstr "Vad brahmin"
 
-#: game/pro_crit.msg:22000 game/pro_crit.msg:22100 game/scrname.msg:886
+#: game/pro_crit.msg:22000 game/scrname.msg:886
 msgid "Homesteader"
 msgstr "Telepes"
 
-#: game/pro_crit.msg:22200 game/pro_crit.msg:22300
+#: game/pro_crit.msg:22100
+msgctxt "female_npc"
+msgid "Homesteader"
+msgstr "Telepes"
+
+#: game/pro_crit.msg:22200
 msgid "Vault City Patrol"
 msgstr "Menedékvárosi őrjárat"
 
-#: game/pro_crit.msg:22400 game/pro_crit.msg:22500
+#: game/pro_crit.msg:22300
+msgctxt "female_npc"
+msgid "Vault City Patrol"
+msgstr "Menedékvárosi őrjárat"
+
+#: game/pro_crit.msg:22400
+msgid "Strong Slaver"
+msgstr "Erős hajcsár"
+
+#: game/pro_crit.msg:22500
+msgctxt "female_npc"
 msgid "Strong Slaver"
 msgstr "Erős hajcsár"
 
@@ -225064,12 +225111,21 @@ msgstr "Halász"
 msgid "Fisherwoman"
 msgstr "Halászasszony"
 
-#: game/pro_crit.msg:23200 game/pro_crit.msg:23300 game/scrname.msg:835
+#: game/pro_crit.msg:23200 game/scrname.msg:835
 msgid "Wilder"
 msgstr "Vadonlakó"
 
-#: game/pro_crit.msg:23400 game/pro_crit.msg:23500 game/scrname.msg:605
-#: game/scrname.msg:1394
+#: game/pro_crit.msg:23300
+msgctxt "female_npc"
+msgid "Wilder"
+msgstr "Vadonlakó"
+
+#: game/pro_crit.msg:23400 game/scrname.msg:605 game/scrname.msg:1394
+msgid "Bootlegger"
+msgstr "Szeszcsempész"
+
+#: game/pro_crit.msg:23500
+msgctxt "female_npc"
 msgid "Bootlegger"
 msgstr "Szeszcsempész"
 
@@ -225082,8 +225138,13 @@ msgstr "Földmérő"
 msgid "Prospector"
 msgstr "Földmérő"
 
-#: game/pro_crit.msg:23800 game/pro_crit.msg:23900 game/scrname.msg:356
-#: game/scrname.msg:581 game/scrname.msg:588
+#: game/pro_crit.msg:23800 game/scrname.msg:356 game/scrname.msg:581
+#: game/scrname.msg:588
+msgid "Raider"
+msgstr "Fosztogató"
+
+#: game/pro_crit.msg:23900
+msgctxt "female_npc"
 msgid "Raider"
 msgstr "Fosztogató"
 
@@ -225127,7 +225188,12 @@ msgstr "Kentaur"
 msgid "Mean Centaur"
 msgstr "Aljas kentaur"
 
-#: game/pro_crit.msg:25000 game/pro_crit.msg:25100
+#: game/pro_crit.msg:25000
+msgid "Enclave Patrol"
+msgstr "Enklávé őrjárat"
+
+#: game/pro_crit.msg:25100
+msgctxt "female_npc"
 msgid "Enclave Patrol"
 msgstr "Enklávé őrjárat"
 
@@ -225140,8 +225206,13 @@ msgstr "Toborzók"
 msgid "Press Gang"
 msgstr "Toborzók"
 
-#: game/pro_crit.msg:25400 game/pro_crit.msg:25500 game/pro_crit.msg:35900
-#: game/pro_crit.msg:36000 game/scrname.msg:586 game/scrname.msg:587
+#: game/pro_crit.msg:25400 game/pro_crit.msg:35900 game/pro_crit.msg:36000
+#: game/scrname.msg:586 game/scrname.msg:587
+msgid "Mercenary"
+msgstr "Zsoldos"
+
+#: game/pro_crit.msg:25500
+msgctxt "female_npc"
 msgid "Mercenary"
 msgstr "Zsoldos"
 
@@ -225170,7 +225241,12 @@ msgstr "Jakuza"
 msgid "NCR Ranger"
 msgstr "ÚKK-s Felderítő"
 
-#: game/pro_crit.msg:26300 game/pro_crit.msg:26400 game/scrname.msg:871
+#: game/pro_crit.msg:26300 game/scrname.msg:871
+msgid "Marauder"
+msgstr "Martalóc"
+
+#: game/pro_crit.msg:26400
+msgctxt "female_npc"
 msgid "Marauder"
 msgstr "Martalóc"
 
@@ -225218,8 +225294,13 @@ msgstr "A Sárkány"
 msgid "Lo Pan"
 msgstr ""
 
-#: game/pro_crit.msg:27800 game/pro_crit.msg:27900 game/scrname.msg:866
-#: game/scrname.msg:1121 game/scrname.msg:1483
+#: game/pro_crit.msg:27800 game/scrname.msg:866 game/scrname.msg:1121
+#: game/scrname.msg:1483
+msgid "Hubologist"
+msgstr "Hubologista"
+
+#: game/pro_crit.msg:27900
+msgctxt "female_npc"
 msgid "Hubologist"
 msgstr "Hubologista"
 
@@ -225267,7 +225348,12 @@ msgstr "A Borz"
 msgid "Dr. Fung"
 msgstr ""
 
-#: game/pro_crit.msg:29800 game/pro_crit.msg:29900
+#: game/pro_crit.msg:29800
+msgid "Kid"
+msgstr "Kölyök"
+
+#: game/pro_crit.msg:29900
+msgctxt "female_npc"
 msgid "Kid"
 msgstr "Kölyök"
 
@@ -225283,11 +225369,21 @@ msgstr "Shi labortechnikus"
 msgid "Shi Guard"
 msgstr "Shi őr"
 
-#: game/pro_crit.msg:30300 game/pro_crit.msg:30400
+#: game/pro_crit.msg:30300
 msgid "Shi Peasant"
 msgstr "Shi közember"
 
-#: game/pro_crit.msg:30500 game/pro_crit.msg:30600
+#: game/pro_crit.msg:30400
+msgctxt "female_npc"
+msgid "Shi Peasant"
+msgstr "Shi közember"
+
+#: game/pro_crit.msg:30500
+msgid "Lo Pan Peasant"
+msgstr "Lo Pan követője"
+
+#: game/pro_crit.msg:30600
+msgctxt "female_npc"
 msgid "Lo Pan Peasant"
 msgstr "Lo Pan követője"
 
@@ -225495,8 +225591,12 @@ msgstr "Zsoldoskapitány"
 msgid "Shadow-Who-Walks"
 msgstr "Árnyék-Aki-Jár"
 
-#: game/pro_crit.msg:36200 game/pro_crit.msg:36300 game/scrname.msg:1090
-#: game/scrname.msg:1091
+#: game/pro_crit.msg:36300 game/scrname.msg:1091
+msgid "Punk"
+msgstr "Punk!"
+
+#: game/pro_crit.msg:36200 game/scrname.msg:1090
+msgctxt "female_npc"
 msgid "Punk"
 msgstr "Punk!"
 
