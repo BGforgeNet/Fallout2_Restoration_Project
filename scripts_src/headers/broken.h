@@ -7,6 +7,8 @@
 
  // Defines specific for Broken Hills
 
+#define SGVAR_CHAD_DRAW "rp_chdrw"
+
  // Comments
 
 #define CARAVAN_FALSE                           0    //default value of mvar_caravan

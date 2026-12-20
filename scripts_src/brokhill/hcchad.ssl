@@ -290,7 +290,7 @@ procedure critter_p_proc begin
          if (cur < (max/4)) then begin
             terminate_combat;
             set_local_var(LVAR_Safe_Attack,0);
-            set_map_var(MVAR_Chad_Draw,1);
+            set_sfall_global(SGVAR_CHAD_DRAW, 1);
             call talk_p_proc;
          end
       end
@@ -344,7 +344,7 @@ procedure talk_p_proc begin
          call Node026;
       gSay_End;
       end_dialogue;
-   end else if ((cur_map_index == MAP_BROKEN_HILLS2) AndAlso (map_var(MVAR_Chad_Draw) == 1)) then begin
+   end else if ((cur_map_index == MAP_BROKEN_HILLS2) and (get_sfall_global_int(SGVAR_CHAD_DRAW) == 1)) then begin
       start_gdialog(NAME,self_obj,4,-1,-1);
       gSay_Start;
          call Node033;
