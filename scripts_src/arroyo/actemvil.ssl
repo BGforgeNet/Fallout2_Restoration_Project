@@ -297,7 +297,7 @@ procedure destroy_p_proc begin
 
    set_global_var(GVAR_DUMAR_STATUS,1);
 
-   if (map_var(MVAR_Passed_Fighting) != Fighting_Started) then begin
+   if ((cur_map_index != MAP_ARROYO_CAVES) or (map_var(MVAR_Passed_Fighting) != Fighting_Started)) then begin
        set_global_var(GVAR_ENEMY_ARROYO,1);
    end
 
