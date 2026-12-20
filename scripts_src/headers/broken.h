@@ -7,7 +7,7 @@
 
  // Defines specific for Broken Hills
 
-#define SGVAR_CHAD_DRAW "rp_chdrw"
+#define SGVAR_CHAD_DRAW "k_chdrw"
 
  // Comments
 
