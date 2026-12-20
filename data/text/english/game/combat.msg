@@ -231,8 +231,8 @@
 # regular humans
 #
 {1110}{}{the head}
-{1111}{}{the left arm}
-{1112}{}{the right arm}
+{1111}{human_hit_location}{the left arm}
+{1112}{human_hit_location}{the right arm}
 {1113}{}{the torso}
 {1114}{}{the right leg}
 {1115}{}{the left leg}

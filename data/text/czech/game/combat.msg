@@ -102,8 +102,8 @@
 {506}{}{Ty}
 {509}{}{Jejda! %s jsi byl zasažen namísto cíle %s!}
 {511}{}{%s jsi byl kriticky zasažen %s a ztratil %d bodů zdraví}
-{512}{}{Zásah do: %s. Zasaženo: %s. Ztráta %d bodů zdraví}
-{513}{}{Cíl %s byl zasažen a ztratil %d bodů zdraví}
+{512}{}{%s jsi byl zasažen %s a ztratil %d bodů zdraví}
+{513}{}{%s jsi byl zasažen a ztratil %d bodů zdraví}
 {514}{male_pc}{%s jsi kriticky minul}
 {515}{male_pc}{%s jsi minul}
 {520}{}{%s jsi byl kriticky zasažen a ztratil %d hit bodů}
@@ -172,8 +172,8 @@
 {733}{female_npc}{%s kriticky minula a ztratila 1 bod zdraví}
 {734}{female_npc}{%s kriticky minula a ztratila %d bodů zdraví}
 {1110}{}{do hlavy}
-{1111}{}{do levý ruky}
-{1112}{}{do pravý ruky}
+{1111}{human_hit_location}{do levý ruky}
+{1112}{human_hit_location}{do pravý ruky}
 {1113}{}{do hrudníku}
 {1114}{}{do pravý nohy}
 {1115}{}{do levý nohy}

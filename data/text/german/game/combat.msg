@@ -172,8 +172,8 @@
 {733}{female_npc}{%s hat voll danebengetroffen (1 Trefferpunkt weniger)}
 {734}{female_npc}{%s hat voll danebengetroffen (%d Trefferpunkte weniger)}
 {1110}{}{am Kopf}
-{1111}{}{am linken Arm}
-{1112}{}{am rechten Arm}
+{1111}{human_hit_location}{am linken Arm}
+{1112}{human_hit_location}{am rechten Arm}
 {1113}{}{am Torso}
 {1114}{}{am rechten Bein}
 {1115}{}{am linken Bein}

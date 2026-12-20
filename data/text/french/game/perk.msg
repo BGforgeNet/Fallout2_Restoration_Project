@@ -56,21 +56,21 @@
 {156}{}{Dépendance au Mentats}
 {157}{}{Dépendance au Psycho}
 {158}{}{Dépendance à l'Anti-Rad}
-{159}{}{Armes à longue portée}
-{160}{}{Armes de précision}
-{161}{}{Armes pénétrantes}
+{159}{perk_name}{Armes à longue portée}
+{160}{perk_name}{Armes de précision}
+{161}{perk_name}{Armes pénétrantes}
 {162}{}{Armes contondantes (Pousser)}
-{163}{}{SuperArmure}
+{163}{perk_name}{SuperArmure}
 {164}{}{Armure de combat}
-{165}{}{Arme à lunette}
-{166}{}{Arme à recharge rapide}
-{167}{}{Arme avec viseur de nuit}
-{168}{}{Arme lance-flamme (Torche Humaine)}
-{169}{}{Armure avancée I}
-{170}{}{Armure avancée II}
+{165}{perk_name}{Arme à lunette}
+{166}{perk_name}{Arme à recharge rapide}
+{167}{perk_name}{Arme avec viseur de nuit}
+{168}{perk_name}{Arme lance-flamme (Torche Humaine)}
+{169}{perk_name}{Armure avancée I}
+{170}{perk_name}{Armure avancée II}
 {171}{}{Dépendance au Jet}
 {172}{}{Dépendance aux cartes Tragic}
-{173}{}{Charisme d'armure}
+{173}{perk_name}{Charisme d'armure}
 {174}{}{Ecorchage de gecko}
 {175}{}{Armure à impact dermique}
 {176}{}{Meilleure attaque à impact dermique}
@@ -115,7 +115,7 @@
 {215}{}{PI réduits par l'autodoc}
 {216}{}{PI réduits par l'autodoc II}
 {217}{}{Expéditeur d'Excréments Expert}
-{218}{}{Chances de K.O accrues avec l'utilisation d'une arme.}
+{218}{perk_name}{Chances de K.O accrues avec l'utilisation d'une arme.}
 {219}{}{La-Poisse}
 {220}{}{Dépendance à l'alcool}
 {221}{}{Fumeur}
@@ -196,7 +196,7 @@
 {1175}{}{Tu possèdes une protection inhérente contre les attaques physiques.}
 {1176}{}{Tu possèdes une protection inhérente supplémentaire contre les attaques physiques.}
 {1177}{}{Tu possèdes une protection inhérente contre les attaques thermiques.}
-{1178}{}{Tu possèdes une protection inhérente supplémentaire contre les attaques physiques.}
+{1178}{}{Tu possèdes une protection inhérente supplémentaire contre les attaques thermiques.}
 {1179}{}{Tu as acquis une résistance de +10 % au poison et aux radiations.}
 {1180}{}{Avec cette aptitude, tu ajoutes +1 à ta force lorsque tu descends sous la moitié du maximum de tes points d'impact.}
 {1181}{}{Tu es plus alerte à l'extérieur et tes ennemis risquent moins de te surprendre. Avec cette aptitude, tu ajoutes +3 à ta perception pour déterminer le placement (Séquence) lors des rencontres aléatoires.}

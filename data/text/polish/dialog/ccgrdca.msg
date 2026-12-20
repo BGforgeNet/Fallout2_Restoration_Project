@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {101}{}{Widzisz strażniczkę w pancerzu bojowym.}
 {102}{}{Widzisz osobę w pancerzu bojowym. Na napierśniku widnieje jakiś nieznany ci symbol.}
 {103}{}{U mnie wszystko w porządku.}

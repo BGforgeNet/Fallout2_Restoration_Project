@@ -7,8 +7,8 @@
 {106}{}{Impossible d'utiliser une arme à deux mains avec un bras estropié.}
 {107}{}{Tu n'as pas assez de force pour utiliser correctement cette arme.}
 {108}{}{ et }
-{200}{male_pc}{sonné}
-{201}{male_pc}{assommé}
+{200}{male_pc}{assommé}
+{201}{male_pc}{jeté à terre}
 {202}{}{a estropié ta jambe gauche}
 {203}{}{a estropié ta jambe droite}
 {204}{}{a estropié ton bras gauche}
@@ -31,7 +31,7 @@
 {221}{male_pc}{as estropié un membre au hasard}
 {222}{male_pc}{as été criblé d'éclats}
 {250}{female_pc}{assommée}
-{251}{female_pc}{assommée}
+{251}{female_pc}{jetée à terre}
 {252}{female_pc}{as estropié ta jambe gauche}
 {253}{female_pc}{as estropié ta jambe droite}
 {254}{female_pc}{as estropié ton bras gauche}
@@ -53,8 +53,8 @@
 {270}{female_pc}{touchée au hasard}
 {271}{female_pc}{as estropié un membre au hasard}
 {272}{female_pc}{as été criblée d'éclats}
-{300}{}{sonné}
-{301}{}{assommé}
+{300}{}{assommé}
+{301}{}{jeté à terre}
 {302}{}{a estropié sa jambe gauche}
 {303}{}{a estropié sa jambe droite}
 {304}{}{a estropié son bras gauche}
@@ -77,7 +77,7 @@
 {321}{}{a estropié un membre au hasard}
 {322}{}{a été criblé d'éclats}
 {400}{female_npc}{assommée}
-{401}{female_npc}{sonnée}
+{401}{female_npc}{jetée à terre}
 {402}{}{a estropié sa jambe gauche}
 {403}{}{a estropié sa jambe droite}
 {404}{}{a estropié son bras gauche}
@@ -172,8 +172,8 @@
 {733}{female_npc}{%s a complètement raté sa cible et a pris 1 point d'impact}
 {734}{female_npc}{%s a raté sa cible et a pris %d points d'impact}
 {1110}{}{la tête}
-{1111}{}{le bras gauche}
-{1112}{}{le bras droit}
+{1111}{human_hit_location}{le bras gauche}
+{1112}{human_hit_location}{le bras droit}
 {1113}{}{le torse}
 {1114}{}{la jambe droite}
 {1115}{}{la jambe gauche}

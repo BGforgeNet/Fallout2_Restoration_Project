@@ -101,20 +101,15 @@
 {191}{}{Entendo. Você se importa se eu fizer outras perguntas?}
 {192}{}{Acho que vou ver se consigo encontrá-lo.}
 {193}{}{! Bom trabalho! Bravo!}
-{194}{}{Ah, eu vou com certeza! Eu gostaria que houvesse mais pessoas como você neste mundo.
-}
-{195}{}{Eu certamente compartilho do sentimento! Já faz um tempo que não vejo alguém que esteja minimamente interessado. Eu conhecia um comerciante que compartilhava a mesma paixão...
-}
+{194}{}{Ah, eu vou com certeza! Eu gostaria que houvesse mais pessoas como você neste mundo.}
+{195}{}{Eu certamente compartilho do sentimento! Já faz um tempo que não vejo alguém que esteja minimamente interessado. Eu conhecia um comerciante que compartilhava a mesma paixão...}
 {196}{}{Sério? Como?}
 {197}{}{Bem, é bom saber que tem mais de nós. Se importa se eu perguntar sobre outra coisa?}
 {198}{}{Bem, eu espero que haja mais de nós por aí. Muito obrigada e adeus!}
 {199}{}{Sim, ele vinha pelo pátio para trocar bebidas alcóolicas, mas ele vinha para comprar livros de mim. Eu nem cobraria ele, mas ele insistia. Ele dizia que as pessoas em seu lar amavam eles.}
 {200}{}{Uau, isso é um pensamento reconfortante! Onde era a casa dele?}
 {201}{}{Por que você não vem aqui com mais frequência?}
-{202}{}{Ele disse que era um local que chamavam de Abbey, um pouco ao norte daqui. Ele até me mostrou exatamente onde, bem... aqui. Eu adoraria ver, mas a vista do pátio é o suficiente para me causar pânico.
-}
-{203}{}{Bem, suponho que ele possa ter tentado vender álcool dentro da cidade. É ilegal, sabe.
-}
+{202}{}{Ele disse que era um local que chamavam de Abbey, um pouco ao norte daqui. Ele até me mostrou exatamente onde, bem... aqui. Eu adoraria ver, mas a vista do pátio é o suficiente para me causar pânico.}
+{203}{}{Bem, suponho que ele possa ter tentado vender álcool dentro da cidade. É ilegal, sabe.}
 {204}{}{Ah, que azar. Bem, agradeço pela informação. Se importa se eu perguntar algo mais?}
-{205}{}{Ah, forçou a barra. De onde ele disse que era?
-}
+{205}{}{Ah, forçou a barra. De onde ele disse que era?}

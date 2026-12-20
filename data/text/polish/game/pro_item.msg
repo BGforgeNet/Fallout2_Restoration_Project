@@ -76,7 +76,7 @@
 {3801}{}{Niewielka, autonomiczna jednostka służąca do przechowywania energii.}
 {3900}{}{ogniwo termojądrowe}
 {3901}{}{Średniej wielkości ogniwo wytwarzające energię w procesie mikrosyntezy termojądrowej. Autonomiczna elektrownia atomowa.}
-{4000}{}{Stimpaki.}
+{4000}{item_name}{Stimpak}
 {4001}{}{Narkotyk leczniczy. Natychmiast po wstrzyknięciu goi drobne rany.}
 {4100}{}{pieniądze}
 {4101}{}{Legalny środek płatniczy.}
@@ -90,9 +90,9 @@
 {4501}{}{Nóż specjalnie wyważony do rzucania. Wykonany z tytanu, zaostrzony laserowo. Min. SI: 3.}
 {4600}{}{torba}
 {4601}{}{Torba średniej wielkości, wykonana z tkanego owłosienia braminy.}
-{4700}{}{Apteczkę pierwszej pomocy.}
+{4700}{item_name}{Apteczka pierwszej pomocy}
 {4701}{}{Niewielki zestaw zawierający podstawowe środki medyczne. Plastry, bandaże, aerozol antyseptyczny i inne podobne materiały.}
-{4800}{}{AntyRad.}
+{4800}{item_name}{AntyRad}
 {4801}{}{Roztwór chemiczny, który wiąże pierwiastki radioaktywne i wypłukuje je ze sobą z organizmu. Mija nieco czasu, nim zadziała.}
 {4900}{}{antidotum}
 {4901}{}{Butelka zawierająca domowej roboty odtrutkę na jad - przypominający mleko płyn, w którym pływają skrawki mięsa radskorpiona.}
@@ -102,10 +102,10 @@
 {5101}{}{Silny materiał wybuchowy składający się z nitrogliceryny zmieszanej w proporcji 3:1 z substancją chłonną - ziemią okrzemkową. Dołączono do niego zapalnik czasowy.}
 {5200}{inactive_item}{licznik Geigera}
 {5201}{}{Licznik Geigera produkcji Wattz Electronics, model WID-Rad. Wykrywa obecność i siłę promieniowania.}
-{5300}{}{Mentaty.}
+{5300}{item_name}{Mentaty}
 {5301}{}{Tabletki modyfikujące funkcjonowanie mózgu. Poprawiają pracę pamięci i przyspieszają inne procesy umysłowe. Silnie uzależniające.}
 {5400}{inactive_item}{urządzenie maskujące}
-{5401}{}{SkradoBoy 3001 - osobiste urządzenie maskujące produkcji firmy RobCo. Wytwarza pole modulujące, które zakrzywia promienie światła wokół osoby użytkownika.}
+{5401}{inactive_item}{SkradoBoy 3001 - osobiste urządzenie maskujące produkcji firmy RobCo. Wytwarza pole modulujące, które zakrzywia promienie światła wokół osoby użytkownika.}
 {5500}{}{hydroprocesor}
 {5501}{}{Układ elektroniczny sterujący systemem uzdatniania wody produkcji KrypTech. Zwykle pakowane po pięć sztuk w zestawie.}
 {5600}{}{nieśmiertelniki}
@@ -170,7 +170,7 @@
 {8501}{}{Kawał Cordexu, wojskowego materiału wybuchowego o dużej stabilności i sile niszczącej. Dołączono do niego zapalnik czasowy.}
 {8600}{}{Poradnik harcerza}
 {8601}{}{Książka o technikach i ideałach skautingu. Zawiera bardzo praktyczne informacje o życiu z dala od cywilizacji.}
-{8700}{}{Wygrzew.}
+{8700}{item_name}{Wygrzew}
 {8701}{}{Wysoce zaawansowane sterydy. Czasowo zwiększają siłę i poprawiają refleks. Silnie uzależniające.}
 {8800}{}{zegarek}
 {8801}{}{Drogi zegarek. Tak naprawdę nie chodzi, ale nadal ładnie wygląda.}
@@ -178,7 +178,7 @@
 {8901}{}{Silnik elektryczny o mocy 40 KM.}
 {9000}{}{plecak}
 {9001}{}{Prosty plecak z dodatkowymi paskami.}
-{9100}{}{Torbę lekarską.}
+{9100}{item_name}{Torba lekarska}
 {9101}{}{Ta czarna torba zawiera przyżądy i środki farmakologiczne używane przez lekarzy do wykonywania swojego zawodu.}
 {9200}{}{ogon radskorpiona}
 {9201}{}{Oderwany ogon radskorpiona.}
@@ -214,9 +214,9 @@
 {10701}{}{Zbiór dziwnych kości.}
 {10800}{}{kości}
 {10801}{}{Zbiór dziwnych kości.}
-{10900}{}{Rad-X.}
+{10900}{item_name}{Rad-X}
 {10901}{}{Narkotyk antyradiacyjny (uwaga, należy stosować go PRZED wystawieniem się na promieniowanie). Brak znanych efektów ubocznych.}
-{11000}{}{Psycho.}
+{11000}{item_name}{Psycho}
 {11001}{}{Unikalny system wstrzykiwania, napełniony niezidentyfikowanymi specyfikami, prawdopodobnie produkcji wojskowej. Ich zadaniem jest zwiększanie potencjału bojowego użytkownika.}
 {11100}{}{amunicja 0,44 cala Magnum FMJ}
 {11101}{}{Amunicja kalibru 0,44 cala Magnum, pociski pełnopłaszczowe.}
@@ -284,7 +284,7 @@
 {14201}{}{Jest to symbol Dzieci Katedry. Dostrzegasz na nim wybrzuszenie przypominające klucz.}
 {14300}{}{Karabin snajperski}
 {14301}{}{Karabin snajperski DKS-501. Doskonała broń palna dalekiego zasięgu. Pierwotnie kalibru 7,62 mm, ale ten egzemplarz ma lufę o bardziej popularnej średnicy 5,56 mm. Min. SI: 5.}
-{14400}{}{Super Stimpaki.}
+{14400}{item_name}{Superstimpak}
 {14401}{}{Zaawansowany specyfik leczniczy o bardzo silnym działaniu. Z racji na swą moc, po upływie pewnego czasu od momentu użycia wywołuje lekkie obrażenia.}
 {14500}{}{regał na książki}
 {14501}{}{Drewniany regał.}
@@ -654,7 +654,7 @@
 {33201}{}{Ta broń zapełniała arsenały Gwardii Narodowej - z czynnej służby wyparło je nowsze uzbrojenie. Prosta konstrukcja i małe koszty produkcji sprawiają jednak, że w użyciu pozostaje nadal duża liczba jej egzemplarzy. Min. SI: 4.}
 {33300}{}{pigułki na serce}
 {33301}{}{Pigułki zażywane przez osoby z chorobami układu krążenia.}
-{33400}{}{Truciznę.}
+{33400}{item_name}{Trucizna}
 {33401}{}{Strzykawka wypełniona silną trucizną.}
 {33500}{}{walizka Moore'a}
 {33501}{}{Thomas Moore prosił cię o dostarczenie tej walizki ze skóry braminy rodzinie Bishopów z Nowego Reno. Walizka jest zamknięta i nie jesteś w stanie jej otworzyć.}

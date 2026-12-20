@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-18:19+0000\n"
 "PO-Revision-Date: 2026-10-13 15:18+0000\n"
 "Last-Translator: Andrea Bordoni <a.bordoni85@yahoo.it>\n"
 "Language-Team: Italian <https://hive.bgforge.net/projects/fallout/rp/it/>\n"
@@ -6343,7 +6343,7 @@ msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Ora andate, amici miei, e lasciate che il vostro spirito si sollevi;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Perche' ognuno di noi ha ricevuto il dono di custodire la conoscenza."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
@@ -6929,11 +6929,11 @@ msgid "Thanks again for your help."
 msgstr "Ancora grazie per il tuo aiuto."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
 msgstr "Vedi una guardia."
 
@@ -22614,6 +22614,11 @@ msgstr ""
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Droog?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Vedi una guardia."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -58957,15 +58962,15 @@ msgstr "D'accordo, ci provero'."
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Bene! Produciamo farmaci! Cosa vuoi creare?!"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Stimpak"
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "Super Stimpak"
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Veleno"
 
@@ -58973,23 +58978,23 @@ msgstr "Veleno"
 msgid "Poison Antidote"
 msgstr "Antidoto al veleno"
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Kit di Pronto Soccorso"
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Borsa del Dottore"
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr "Buffout"
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Mentat"
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Psycho"
 
@@ -59204,11 +59209,11 @@ msgstr ""
 "nitroglicerina, che controlla un battito cardiaco irregolare e previene gli "
 "attacchi di cuore!"
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr "Rad-X"
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr "RadAway"
 
@@ -261725,17 +261730,13 @@ msgstr ""
 msgid "the head"
 msgstr "alla testa"
 
-#: game/combat.msg:1111 game/combat.msg:1181 game/combat.msg:1211
-#: game/combat.msg:1251 game/combat.msg:1271 game/combat.msg:1461
-#: game/combat.msg:1491 game/combat.msg:1511 game/combat.msg:1601
-#: game/combat.msg:1851 game/combat.msg:1991 game/combat.msg:2001
+#: game/combat.msg:1111
+msgctxt "human_hit_location"
 msgid "the left arm"
 msgstr "al braccio sx"
 
-#: game/combat.msg:1112 game/combat.msg:1182 game/combat.msg:1212
-#: game/combat.msg:1252 game/combat.msg:1272 game/combat.msg:1462
-#: game/combat.msg:1492 game/combat.msg:1512 game/combat.msg:1602
-#: game/combat.msg:1852 game/combat.msg:1992 game/combat.msg:2002
+#: game/combat.msg:1112
+msgctxt "human_hit_location"
 msgid "the right arm"
 msgstr "al braccio dx"
 
@@ -261861,6 +261862,20 @@ msgstr "ai sensori"
 #: game/combat.msg:1907 game/combat.msg:2017
 msgid "the regulator"
 msgstr "al regolatore"
+
+#: game/combat.msg:1181 game/combat.msg:1211 game/combat.msg:1251
+#: game/combat.msg:1271 game/combat.msg:1461 game/combat.msg:1491
+#: game/combat.msg:1511 game/combat.msg:1601 game/combat.msg:1851
+#: game/combat.msg:1991 game/combat.msg:2001
+msgid "the left arm"
+msgstr "al braccio sx"
+
+#: game/combat.msg:1182 game/combat.msg:1212 game/combat.msg:1252
+#: game/combat.msg:1272 game/combat.msg:1462 game/combat.msg:1492
+#: game/combat.msg:1512 game/combat.msg:1602 game/combat.msg:1852
+#: game/combat.msg:1992 game/combat.msg:2002
+msgid "the right arm"
+msgstr "al braccio dx"
 
 #: game/combat.msg:1191 game/combat.msg:1241 game/combat.msg:1551
 msgid "the left paw"
@@ -262105,7 +262120,7 @@ msgstr ". Il colpo gli ha lasciato una grossa abrasione"
 
 #: game/combat.msg:5011 game/combat.msg:5111
 msgid ", crippling the left arm"
-msgstr ". Il braccio e' stato ferito gravemente"
+msgstr ", rendendo inutilizzabile il braccio sinistro"
 
 #: game/combat.msg:5012
 msgid ", leaving the left arm dangling by the skin"
@@ -274247,7 +274262,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Straniero Misterioso"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Ranger"
 
@@ -274291,15 +274306,18 @@ msgstr "Dipendenza da Psycho"
 msgid "RadAway Addiction"
 msgstr "Dipendenza da RadAway"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Arma a lungo raggio"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Arma precisa"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Penetrazione dell'arma"
 
@@ -274307,7 +274325,8 @@ msgstr "Penetrazione dell'arma"
 msgid "Weapon Knockback"
 msgstr "Rinculo dell'arma"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Powered Armor"
 
@@ -274315,27 +274334,33 @@ msgstr "Powered Armor"
 msgid "Combat Armor"
 msgstr "Armatura da Combattimento"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Portata con Mirino"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Ricarica rapida dell'arma"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Puntamento Notturno"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Arma incendiaria"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Armatura avanzata I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Armatura avanzata II"
 
@@ -274347,7 +274372,8 @@ msgstr "Dipendenza da Jet"
 msgid "Tragic Addiction"
 msgstr "Dipendenza da Tragic"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Armatura Carisma"
 
@@ -274527,7 +274553,8 @@ msgstr "Punti Vita Diminuiti dall'Autodoc II"
 msgid "Expert Excrement Expeditor"
 msgstr "Spalatore di Letame Esperto"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Colpo da KO potenziato"
 
@@ -275046,6 +275073,46 @@ msgstr "Ti gira la testa."
 msgid "You feel nauseous."
 msgstr "Ti viene da vomitare."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Arma a lungo raggio"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Arma precisa"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Penetrazione dell'arma"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Powered Armor"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Portata con Mirino"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Ricarica rapida dell'arma"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Puntamento Notturno"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Arma incendiaria"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Armatura avanzata I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Armatura avanzata II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -275055,6 +275122,10 @@ msgstr ""
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Senti l'ardente desiderio di aprire un'altra scatola di carte Tragic."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Armatura Carisma"
 
 #: game/perk.msg:1174
 msgid ""
@@ -275339,6 +275410,10 @@ msgstr ""
 msgid "You can sling bull with the best of them."
 msgstr "La tua abilita' nello spalare merda e' leggendaria."
 
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Colpo da KO potenziato"
+
 #: game/perk.msg:1219
 msgid ""
 "The good thing is that everyone around you has more critical failures in "
@@ -275360,7 +275435,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Abitante del Villaggio"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Abitante del Villaggio"
 
@@ -276235,7 +276310,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Cercatore"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Cercatore"
 
@@ -277903,6 +277978,11 @@ msgstr ""
 "Un'unita' di produzione d'energia di medie dimensioni. Centrale a fusione "
 "autonoma."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Stimpak"
+
 #: game/pro_item.msg:4001
 msgid ""
 "A healing chem. When injected, the chem provides immediate healing of minor "
@@ -277956,6 +278036,11 @@ msgstr "Borsa"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Una borsa di media grandezza. Tessuta con peli di brahmin."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Kit di Pronto Soccorso"
+
 #: game/pro_item.msg:4701
 msgid ""
 "A small kit containing basic medical equipment. Bandages, wraps, antiseptic "
@@ -277963,6 +278048,11 @@ msgid ""
 msgstr ""
 "Un piccolo kit contenente dell'equipaggiamento medico di base. Bende, fasce, "
 "spray antisettico, e altro."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr "RadAway"
 
 #: game/pro_item.msg:4801
 msgid ""
@@ -278017,6 +278107,11 @@ msgstr ""
 "Un contatore Geiger Wattz Electronics modello C-Radz. Rileva la presenza e "
 "l'intensita' di campi di radioattivita'."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Mentat"
+
 #: game/pro_item.msg:5301
 msgid ""
 "A pillbox of mind-altering chems. Increases memory related functions, and "
@@ -278030,7 +278125,8 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr "Mimetizzatore"
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
 msgid ""
 "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
 "field that transmits the reflected light from one side of an object to the "
@@ -278307,6 +278403,11 @@ msgstr ""
 "Un libro sui metodi e gli ideali degli Scout. Informazioni molto utili su "
 "come vivere all'aperto."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr "Buffout"
+
 #: game/pro_item.msg:8701
 msgid ""
 "Highly advanced steroids. While in effect, they increase strength and "
@@ -278338,6 +278439,11 @@ msgstr "Zaino"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Uno zaino normale, con cinghie rimovibili."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Borsa del Dottore"
 
 #: game/pro_item.msg:9101
 msgid ""
@@ -278496,12 +278602,22 @@ msgstr "Ossa"
 msgid "A collection of strange bones."
 msgstr "Un insieme di strane ossa."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr "Rad-X"
+
 #: game/pro_item.msg:10901
 msgid ""
 "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr ""
 "Medicina anti-radiazioni da prendersi prima dell'esposizione. Nessun effetto "
 "collaterale conosciuto."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Psycho"
 
 #: game/pro_item.msg:11001
 msgid ""
@@ -278760,6 +278876,11 @@ msgstr ""
 "Un fucile da cecchino DKS-501. Eccellente arma a proiettili a lunga gittata. "
 "In origine un calibro .308, questo fucile e' stato modificato per utilizzare "
 "il piu' comune calibro .223. Min FZ: 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "Super Stimpak"
 
 #: game/pro_item.msg:14401
 msgid ""
@@ -279105,6 +279226,16 @@ msgstr ""
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Mimetizzatore"
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"Un meccanismo di occultamento personale RobCo Stealth Boy 3001. Genera un "
+"campo modulante che trasmette la luce riflessa da un lato all'altro di un "
+"oggetto."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -280312,6 +280443,11 @@ msgstr "Pillole per il Cuore"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "Queste pillole sono usate da persone con problemi cardiaci."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Veleno"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -291275,6 +291411,11 @@ msgstr "Sheila"
 msgid "Mom"
 msgstr "Mama"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Abitante del Villaggio"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Raid Schiavista"
@@ -292059,6 +292200,11 @@ msgstr "Guardia della Carovana"
 msgid "Hunter"
 msgstr "Cacciatore"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Ranger"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Guardia di Pattuglia"
@@ -292528,6 +292674,11 @@ msgstr "Jul"
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr "Kerith"
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Cercatore"
 
 #: game/scrname.msg:864
 msgid "Gang Member"
@@ -299423,10 +299574,6 @@ msgctxt "female"
 msgid "Eat lead, you "
 msgstr "Assaggia questo piombo, bastarda dei "
 
-#, fuzzy
-#| msgid ""
-#| "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
-#| "USE YOUR AGRRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgctxt "female"
 msgid ""
 "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. "
@@ -299982,10 +300129,6 @@ msgstr ""
 "Che bello rivederti, amica. Se hai un momento, avrei di nuovo bisogno del "
 "tuo aiuto."
 
-#, fuzzy
-#| msgid ""
-#| "Good work. One more thing though. You look like a mean sonuvabith. How 'bout "
-#| "you wipe out those safe houses for me. There's a reward for it - say $1000."
 msgctxt "female"
 msgid ""
 "Good work. One more thing though. You look like a mean sonuvabitch. How "
@@ -301760,12 +301903,6 @@ msgctxt "female"
 msgid "Hmmmm. I'll have to be careful then. I'll take the job."
 msgstr "Hmmmm. Allora dovro' stare attenta. Accetto l'incarico."
 
-#, fuzzy
-#| msgid ""
-#| "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
-#| "town. Escort me\n"
-#| " to the Gologtha plain to the south, and I can pay you some chips for your "
-#| "trouble."
 msgctxt "female"
 msgid ""
 "Hmmmm... you look well-equipped to serve as a bodyguard. Help me get out of "
@@ -303246,10 +303383,6 @@ msgstr ""
 "La prima volta che ti ho visto gia' sospettavo che tu potessi essere una "
 "tipa del genere, ma non ne ero sicuro. Adesso sparisci, maledetta svitata!"
 
-#, fuzzy
-#| msgid ""
-#| "I knew you you'd be back. They always are. And now that I'm fully functional "
-#| "again, I can make toast better than ever. So, do you want any toast now?"
 msgctxt "female"
 msgid ""
 "I knew you'd be back. They always are. And now that I'm fully functional "
@@ -303259,9 +303392,6 @@ msgstr ""
 "completamente funzionante, posso fare toast meglio che mai. Allora, vuoi del "
 "toast adesso?"
 
-#, fuzzy
-#| msgid ""
-#| "I knew you you'd be back. They always are. So, do you want any toast now?"
 msgctxt "female"
 msgid "I knew you'd be back. They always are. So, do you want any toast now?"
 msgstr ""
@@ -315412,6 +315542,26 @@ msgstr ""
 msgctxt "female"
 msgid "s! Waste 'em!"
 msgstr "! Facciamola secca!"
+
+msgctxt "female"
+msgid ""
+"Congratulations, Chosen One, you have survived the Temple of Trials. Are\n"
+" you ready for your quest?"
+msgstr ""
+"Congratulazioni, Prescelta, sei sopravvissuta al Tempio delle Prove. Sei "
+"pronta per la tua missione?"
+
+msgctxt "female"
+msgid ""
+"You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
+" prepared for your quest?"
+msgstr ""
+"Sei sopravvissuta. La Prescelta non puo' essere debole o tutti noi saremmo "
+"spacciati. Sei pronta per la tua missione?"
+
+msgctxt "female"
+msgid "Chosen One! How did you get here?"
+msgstr "Prescelta! Come sei arrivata qui?"
 
 #~ msgid "New stranger in towm, looks like..."
 #~ msgstr "Un nuovo straniero in citta', cosi' sembra..."

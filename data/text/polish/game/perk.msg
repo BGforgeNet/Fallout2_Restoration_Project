@@ -56,21 +56,21 @@
 {156}{}{Uzal. od Mentatów}
 {157}{}{Uzal. od Psycho}
 {158}{}{Uzal. od AntyRadu}
-{159}{}{Zasięg broni}
-{160}{}{Celność broni}
-{161}{}{Zdolność penetracji broni}
+{159}{perk_name}{Zasięg broni}
+{160}{perk_name}{Celność broni}
+{161}{perk_name}{Zdolność penetracji broni}
 {162}{}{Moc broni}
-{163}{}{Pancerz wspomagany}
+{163}{perk_name}{Pancerz wspomagany}
 {164}{}{pancerz bojowy}
-{165}{}{Zasięg broni wspomaganej optyką}
-{166}{}{Szybkie przeładowanie}
-{167}{}{Noktowizor}
-{168}{}{Ognisty podmuch}
-{169}{}{Super Pancerz I}
-{170}{}{Super Pancerz II}
+{165}{perk_name}{Zasięg broni wspomaganej optyką}
+{166}{perk_name}{Szybkie przeładowanie}
+{167}{perk_name}{Noktowizor}
+{168}{perk_name}{Ognisty podmuch}
+{169}{perk_name}{Super Pancerz I}
+{170}{perk_name}{Super Pancerz II}
 {171}{}{Uzal. od Jetu}
 {172}{}{Tragiczne uzależnienie}
-{173}{}{Urok pancerza}
+{173}{perk_name}{Urok pancerza}
 {174}{}{Patroszenie gekonów}
 {175}{}{Podskórny pancerz ochronny}
 {176}{}{Wzmocnienie pancerza podskórnego}
@@ -115,7 +115,7 @@
 {215}{}{Efekty uboczne użycia Doktomatu}
 {216}{}{Efekty uboczne użycia Doktomatu II}
 {217}{}{Wybitny Szambonurek}
-{218}{}{Wzmocniona siła uderzenia}
+{218}{perk_name}{Wzmocniona siła uderzenia}
 {219}{}{Fatum}
 {220}{}{Nie anonimowy alkoholik}
 {221}{}{Palacz}

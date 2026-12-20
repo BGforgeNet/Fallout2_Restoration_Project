@@ -1,4 +1,4 @@
-{100}{}{Egy őrt látsz.}
+{100}{female_npc}{Egy őrt látsz.}
 {101}{}{Egy harci páncélt viselő őr.}
 {102}{}{Ez az ember harci páncélt visel. A mellkasán van egy jel, amit nem tudsz hova tenni.}
 {103}{}{Nincs jelenteni valóm.}

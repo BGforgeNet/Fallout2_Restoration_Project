@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {150}{}{Strażnik pilnuje starego kościoła.}
 {151}{}{[ROZMAWIAJ]}
 {152}{}{Jak śmiesz się tu znowu pokazywać!}

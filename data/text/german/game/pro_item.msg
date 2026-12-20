@@ -76,7 +76,7 @@
 {3801}{}{Kleine in sich geschlossene Energiespeichereinheit.}
 {3900}{}{Fusionszelle}
 {3901}{}{Energieerzeugende Einheit mittlerer Größe. Ein in sich geschlossener Fusionsreaktor.}
-{4000}{}{Stimpak}
+{4000}{item_name}{Stimpak}
 {4001}{}{Heilpräparat. Kleine Wunden heilen unmittelbar nach der Injektion.}
 {4100}{}{Geld}
 {4101}{}{Legales Zahlungsmittel im Ödland.}
@@ -90,9 +90,9 @@
 {4501}{}{Messer, speziell fürs Werfen ausbalanciert. Aus lasergeschärftem Titan. Mindest-ST: 3.}
 {4600}{}{Tasche}
 {4601}{}{Tasche mittlerer Größe. Aus gewebtem Brahminhaar.}
-{4700}{}{Erste Hilfe Kasten}
+{4700}{item_name}{Erste Hilfe Kasten}
 {4701}{}{Kleiner Kasten, der grundlegende medizinische Ausrüstung enthält. Bandagen, Verbände, Desinfektionsspray usw.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{Chemische Lösung, die Strahlungsteilchen bindet und durch deinen Körper schleust. Wirkung erst nach längerer Zeit.}
 {4900}{}{Gegengift}
 {4901}{}{Flasche mit einem hausgemachten Mittel gegen Gift. Milchige Flüssigkeit mit schwebenden Teilchen aus Radskorpionfleisch.}
@@ -102,10 +102,10 @@
 {5101}{}{Hochempfindlicher Sprengstoff aus Nitroglyzerin, vermischt mit Kieselguhr als Absorptionsmittel. Mit Timer.}
 {5200}{inactive_item}{Geigerzähler}
 {5201}{}{Geigerzähler Wattz Electronics C-Radz. Ermittelt Existenz und Stärke von Strahlungsfeldern.}
-{5300}{}{Mentats}
+{5300}{item_name}{Mentats}
 {5301}{}{Pillenschachtel mit be- wusstseinsverändernden Präparaten. Verbessert gedächtnisrelevante Funktionen und beschleunigt andere mentale Vorgänge. Wirkt stark suchterzeugend.}
 {5400}{inactive_item}{Stealth Boy}
-{5401}{}{Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, das reflektiertes Licht von einer Seite auf die andere überträgt.}
+{5401}{inactive_item}{Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, das reflektiertes Licht von einer Seite auf die andere überträgt.}
 {5500}{}{Steuerchip}
 {5501}{}{Steuerchip von Vault-Tec. Steuerchips werden normalerweise in 5er-Kisten verpackt.}
 {5600}{}{Dogtagn}
@@ -170,7 +170,7 @@
 {8501}{}{Ein Klumpen Cordex — eine Sorte militärischer Plastiksprengstoff. Äußerst stabil, große Zerstörungskraft. Mit Timer.}
 {8600}{}{Pfadfinder-Handbuch}
 {8601}{}{Buch über Methoden und Ideale der Pfadfinder. Überaus praktische Informationen zum Leben im Freien.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Hochentwickelte Steroide. Solange die Wirkung anhält, werden Stärke und Reflexe verbessert. Stark suchterzeugend.}
 {8800}{}{Uhr}
 {8801}{}{Eine teure Uhr. Funktioniert zwar nicht, sieht aber immer noch gut aus.}
@@ -178,7 +178,7 @@
 {8901}{}{Elektromotor mit 40 PS.}
 {9000}{}{Rucksack}
 {9001}{}{Normaler Rucksack mit optionalen Tragriemen.}
-{9100}{}{Arzttasche}
+{9100}{item_name}{Arzttasche}
 {9101}{}{Diese braune Tasche enthält Instrumente und Präparate, die Ärzte bei der Ausübung ihres Berufs benötigen.}
 {9200}{}{Skorpionschwanz}
 {9201}{}{Der abgetrennte Schwanz eines Radskorpions.}
@@ -214,9 +214,9 @@
 {10701}{}{Eine Sammlung seltsamer Knochen}
 {10800}{}{Knochen}
 {10801}{}{Eine Sammlung seltsamer Knochen}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Antistrahlenmittel zum Einnehmen vor der Strahlungsaussetzung. Nebenwirkungen sind nicht bekannt.}
-{11000}{}{Psycho}
+{11000}{item_name}{Psycho}
 {11001}{}{Einzigartiges Präparat, das seltsame, unbekannte chemische Substanzen enthält, die vermutlich militärischen Ursprungs sind. Soll die Kampffähigkeiten eines Soldaten verbessern.}
 {11100}{}{.44-VMG}
 {11101}{}{Munition. .44er Magnum, Vollmantelgeschoß.}
@@ -284,7 +284,7 @@
 {14201}{}{Abzeichen in Form des Symbols der Children of the Cathedral. Auf der einen Seite sind Ausbuchtungen und Dellen zu erkennen, fast wie bei einem Schlüssel.}
 {14300}{}{Scharfschützengewehr}
 {14301}{}{Scharfschützengewehr DKS-501. Ausgezeichnete Projektilwaffe mit großer Reichweite. Ursprünglich vom Kaliber 308, wurde jedoch auf das gängigere Kaliber 223 umgearbeitet. Mindest-ST: 5.}
-{14400}{}{Super-Stimpak}
+{14400}{item_name}{Super-Stimpak}
 {14401}{}{Modernes Heilpräparat. Sehr wirksam. Super-Stims verursachen nach einiger Zeit aufgrund der verwendeten starken chemischen Substanzen unerwünschte Nebenwirkungen.}
 {14500}{}{Regal}
 {14501}{}{Holzregal}
@@ -654,7 +654,7 @@
 {33201}{}{Diese Maschinenpistole füllte die Waffenlager der Nationalgarde, nachdem die Armee sie durch neuere Waffen ersetzt hat. Da die "Grease Gun" jedoch einfach und günstig herzustellen war, sind immer noch ziemlich viele in Gebrauch. Mindest-ST: 4.}
 {33300}{}{Herztabletten}
 {33301}{}{Diese Tabletten werden von Menschen mit Herzproblemen eingenommen.}
-{33400}{}{Gift}
+{33400}{item_name}{Gift}
 {33401}{}{Spritze voll mit wirkungsvollem Gift.}
 {33500}{}{Moores Aktentasche}
 {33501}{}{Thomas Moore hat dich gebeten, seine Aktentasche aus Brahminleder zur Familie Bishop in New Reno zu bringen. Sie ist fest verschlossen, und du kannst sie wohl nicht öffnen.}

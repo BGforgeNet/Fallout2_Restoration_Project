@@ -333,7 +333,7 @@
 {3508}{}{s několika lovci odměn.}
 {3509}{}{s několika lovci odměn.}
 {3510}{}{s tlupou darebáků vedených jedním z Mortonových bratrů.}
-{3511}{}{s radškorpiony skrývajícími se mezi masožravými rostlinami.}
+{3511}{}{se stříbrnými geckony skrývajícími se mezi masožravými rostlinami.}
 {3512}{}{s několika geckony.}
 {3513}{}{s radškorpiony skrývajícími se mezi masožravými rostlinami.}
 {3514}{}{s několika masožravými rostlinami.}

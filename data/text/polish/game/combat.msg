@@ -172,8 +172,8 @@
 {733}{female_npc}{%s haniebnie pudłuje i traci 1 pkt. wytrzymałości}
 {734}{female_npc}{%s haniebnie pudłuje i traci %d PW}
 {1110}{}{w głowę}
-{1111}{}{w lewą rękę}
-{1112}{}{w prawą rękę}
+{1111}{human_hit_location}{w lewą rękę}
+{1112}{human_hit_location}{w prawą rękę}
 {1113}{}{w pierś}
 {1114}{}{w prawą nogę}
 {1115}{}{w lewą nogę}

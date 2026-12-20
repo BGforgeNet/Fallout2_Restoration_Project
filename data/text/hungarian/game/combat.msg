@@ -172,8 +172,8 @@
 {733}{female_npc}{%s kritikusan elhibázta a lövést és 1 ÉP-t vesztett}
 {734}{female_npc}{%s kritikusan elhibázta a lövést és %d ÉP-t vesztett}
 {1110}{}{a fején}
-{1111}{}{a bal karján}
-{1112}{}{a jobb karján}
+{1111}{human_hit_location}{a bal karján}
+{1112}{human_hit_location}{a jobb karján}
 {1113}{}{a törzsén}
 {1114}{}{a jobb lábán}
 {1115}{}{a bal lábán}

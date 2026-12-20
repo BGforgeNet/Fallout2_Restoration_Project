@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mamá}
-{156}{}{Aldeano}
+{156}{generic_npc}{Aldeano}
 {157}{}{Corral de esclavos}
 {158}{}{Cargamento de esclavos}
 {159}{}{Zona de negocios de La Guarida}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Sustancia}
 {221}{}{Barkus}
-{222}{}{Aldeano}
+{222}{generic_npc}{Aldeano}
 {223}{}{Stark}
 {224}{}{Guardia de Ciudad Refugio}
 {225}{}{Viejo Joe}
@@ -482,7 +482,7 @@
 {582}{}{Gángster}
 {583}{}{Cazador}
 {584}{}{Cazador}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Mercenario}
 {587}{}{Mercenario}
 {588}{}{Saqueador}
@@ -760,7 +760,7 @@
 {860}{}{Necrófago}
 {861}{}{}
 {862}{}{}
-{863}{}{Explorador}
+{863}{generic_npc}{Explorador}
 {864}{}{Pandillero}
 {865}{}{Jefe Nómada}
 {866}{}{Hubólogo}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Guardia}
-{1215}{}{Explorador}
+{1215}{generic_npc}{Explorador}
 {1216}{}{Contrabandistas}
 {1217}{}{}
 {1218}{}{Dan}

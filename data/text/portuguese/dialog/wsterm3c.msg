@@ -19,17 +19,17 @@
                           Pronto para ativar}
 {114}{}{Favor aguardar...
                                                             Corpo Robótico - OK
-                                                     reservas de Biomed gel - Vazias
+                                                     reservas de Biomed gel - Cheias
                                        Compartimento de Depósito Orgânico - Ausente
                   Ativação não recomendada}
 {115}{}{Favor aguardar...
-                                                           Robot Body - Replace Motivator
+                                                           Corpo Robótico - Substituir o Robot Motivator
                                    reservas de Biomed gel - OK
                                        Compartimento de Depósito Orgânico - Respondendo
                    Ativação não recomendada}
 {116}{}{Favor aguardar...
-                                                            Corpo Robótico - OK
-                                                   reservas de Biomed gel - Vazias
+                                                            Corpo Robótico - Substituir o Robot Motivator
+                                                   reservas de Biomed gel - Cheias
                                       Compartimento de Depósito Orgânico - Ausente
                    Ativação não recomendada}
 {117}{}{Favor aguardar...

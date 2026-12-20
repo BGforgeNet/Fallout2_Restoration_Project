@@ -1,4 +1,4 @@
-{100}{}{Você vê um guarda.}
+{100}{female_npc}{Você vê um guarda.}
 {101}{}{Você verá um guarda em armadura de combate.}
 {102}{}{Você vê alguém vestindo uma armadura de combate. Há uma insígnia no peitoral
   que você não conhece.}

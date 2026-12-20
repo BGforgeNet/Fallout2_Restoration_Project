@@ -1,7 +1,7 @@
 {100}{}{Vedi l'Anziana del tuo villaggio.}
 {101}{}{E' l'Anziana.}
 {102}{}{L'Anziana e' cosi' - vecchia, piu' vecchia di quanto tu possa ricordare. Eppure, ha ancora la forza e la vitalita' necessarie per guidare il villaggio durante questo difficile periodo.}
-{103}{aeld1}{Congratulazioni, Prescelto, sei sopravvissuto al Tempio delle Prove. Sei pronto per la tua missione?}
+{103}{aeld1}{Congratulazioni, Prescelta, sei sopravvissuta al Tempio delle Prove. Sei pronta per la tua missione?}
 {104}{}{Che cosa stavi tentando di fare - volevi farmi ammazzare, in quel tempio?}
 {105}{}{Certamente.}
 {106}{}{Vorrei pensarci ancora un po'.}
@@ -21,7 +21,7 @@
 {124}{aeld5}{Questa e' una buona nuova, ma non e' sufficiente per salvarci. Devi tornare in fretta con il GECK o la nostra gente morira'!}
 {125}{}{Mi servono piu' informazioni.}
 {126}{}{Bene, sto andando.}
-{127}{aeld6}{Sei sopravvissuto. Il Prescelto non puo' essere debole o tutti noi saremmo spacciati. Sei pronto per la tua missione?}
+{127}{aeld6}{Sei sopravvissuta. La Prescelta non puo' essere debole o tutti noi saremmo spacciati. Sei pronta per la tua missione?}
 {128}{}{Ho superato la prova. Certamente: sono pronta.}
 {129}{}{Devo pensarci su.}
 {130}{}{Non ho intenzione di andare a farmi ammazzare!}
@@ -77,7 +77,7 @@
 {181}{}{Sto andando.}
 {182}{}{Perdonatemi, Anziana. Trovero' il GECK al piu' presto.}
 {183}{}{Seh, seh. Inizi a parlare come un disco rotto...}
-{200}{eeld1}{Prescelto! Come sei arrivato qui?}
+{200}{eeld1}{Prescelta! Come sei arrivata qui?}
 {201}{}{Uhh... duh?}
 {202}{}{Sono venuta a salvarvi.}
 {203}{}{Cosa diavolo sta succedendo qui?}

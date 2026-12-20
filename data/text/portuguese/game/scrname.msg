@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mae}
-{156}{}{Aldeao}
+{156}{generic_npc}{Aldeao}
 {157}{}{Curral de escravos}
 {158}{}{Carga de escravos}
 {159}{}{Area de negocios de Den}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Gosma}
 {221}{}{Barkus}
-{222}{}{Aldeao}
+{222}{generic_npc}{Aldeao}
 {223}{}{Stark}
 {224}{}{Guarda do Portão da Vault}
 {225}{}{Velho Joe}
@@ -482,7 +482,7 @@
 {582}{}{Mafioso}
 {583}{}{Cacador}
 {584}{}{Cacador}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Mercenario}
 {587}{}{Mercenario}
 {588}{}{Raider}
@@ -760,7 +760,7 @@
 {860}{}{Ghoul}
 {861}{}{}
 {862}{}{}
-{863}{}{Explorador}
+{863}{generic_npc}{Explorador}
 {864}{}{Membro de Gangue}
 {865}{}{Nomade Chefe}
 {866}{}{Hubologista}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Guarda}
-{1215}{}{Explorador}
+{1215}{generic_npc}{Explorador}
 {1216}{}{Contrabandistas}
 {1217}{}{}
 {1218}{}{Dan}

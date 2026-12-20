@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mama}
-{156}{}{Abitante del Villaggio}
+{156}{generic_npc}{Abitante del Villaggio}
 {157}{}{Raid Schiavista}
 {158}{}{Carro Schiavista}
 {159}{}{Den, Zona Commerciale}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Sostanza Gelatinosa}
 {221}{}{Barkus}
-{222}{}{Abitante del Villaggio}
+{222}{generic_npc}{Abitante del Villaggio}
 {223}{}{Stark}
 {224}{}{Guardia dell'Entrata del Vault}
 {225}{}{Vecchio Joe}
@@ -482,7 +482,7 @@
 {582}{}{Gangster}
 {583}{}{Cacciatore}
 {584}{}{Cacciatore}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Mercenario}
 {587}{}{Mercenario}
 {588}{}{Predone}
@@ -760,7 +760,7 @@
 {860}{}{Ghoul}
 {861}{}{}
 {862}{}{}
-{863}{}{Cercatore}
+{863}{generic_npc}{Cercatore}
 {864}{}{Membro della Gang}
 {865}{}{Capo Nomade}
 {866}{}{Hubologista}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Guardia}
-{1215}{}{Cercatore}
+{1215}{generic_npc}{Cercatore}
 {1216}{}{Contrabbandiere}
 {1217}{}{}
 {1218}{}{Dan}

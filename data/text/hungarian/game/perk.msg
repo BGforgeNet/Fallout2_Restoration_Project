@@ -56,21 +56,21 @@
 {156}{}{Mentats Addiction}
 {157}{}{Psycho Addiction}
 {158}{}{RadAway Addiction}
-{159}{}{Nagy távolságú fegyver}
-{160}{}{Pontos fegyver}
-{161}{}{Páncéltörő fegyver}
+{159}{perk_name}{Nagy távolságú fegyver}
+{160}{perk_name}{Pontos fegyver}
+{161}{perk_name}{Páncéltörő fegyver}
 {162}{}{Fegyver-visszarúgás}
-{163}{}{Erőpáncél}
+{163}{perk_name}{Erőpáncél}
 {164}{}{Harci páncél}
-{165}{}{Távcsöves fegyver}
-{166}{}{Gyorsabb újratöltés}
-{167}{}{Éjjellátós fegyver}
-{168}{}{Tüzes fegyver}
-{169}{}{Fejlesztett páncél I}
-{170}{}{Fejlesztett páncél II}
+{165}{perk_name}{Távcsöves fegyver}
+{166}{perk_name}{Gyorsabb újratöltés}
+{167}{perk_name}{Éjjellátós fegyver}
+{168}{perk_name}{Tüzes fegyver}
+{169}{perk_name}{Fejlesztett páncél I}
+{170}{perk_name}{Fejlesztett páncél II}
 {171}{}{Jet Addiction}
 {172}{}{Tragic Addiction}
-{173}{}{Páncél karizma}
+{173}{perk_name}{Páncél karizma}
 {174}{}{Gekkónyúzó}
 {175}{}{Dermális páncél}
 {176}{}{Dermális páncél II.}
@@ -115,7 +115,7 @@
 {215}{}{Autodoki által lecsökkent életerő}
 {216}{}{Autodoki által lecsökkent életerő II}
 {217}{}{Szakavatott ürülékkutató}
-{218}{}{Fegyver általi kiütés}
+{218}{perk_name}{Fegyver általi kiütés}
 {219}{}{Balszerencse}
 {220}{}{Alcohol Addiction}
 {221}{}{Smoker}

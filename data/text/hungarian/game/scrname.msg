@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mama}
-{156}{}{Falusi ember}
+{156}{generic_npc}{Falusi ember}
 {157}{}{Rabszolga-vadászat}
 {158}{}{Rabszolga-fogat}
 {159}{}{Rejtek, üzleti negyed}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Trutymó}
 {221}{}{Barkus}
-{222}{}{Falusi ember}
+{222}{generic_npc}{Falusi ember}
 {223}{}{Stark}
 {224}{}{Menedék kapuőr}
 {225}{}{Vén Joe}
@@ -482,7 +482,7 @@
 {582}{}{Gengszter}
 {583}{}{Vadász}
 {584}{}{Vadász}
-{585}{}{Cserkész}
+{585}{faction_member}{Felderítő}
 {586}{}{Zsoldos}
 {587}{}{Zsoldos}
 {588}{}{Fosztogató}
@@ -760,7 +760,7 @@
 {860}{}{Ghoul}
 {861}{}{}
 {862}{}{}
-{863}{}{Földmérő}
+{863}{generic_npc}{Földmérő}
 {864}{}{Gang Member}
 {865}{}{Nomád főnök}
 {866}{}{Hubologista}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Őr}
-{1215}{}{Földmérő}
+{1215}{generic_npc}{Földmérő}
 {1216}{}{Szeszcsempész}
 {1217}{}{}
 {1218}{}{Dan}

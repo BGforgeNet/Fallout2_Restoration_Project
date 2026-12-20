@@ -53,7 +53,7 @@
 {153}{}{Billy}
 {154}{}{Sheila}
 {155}{}{Mom}
-{156}{}{Villager}
+{156}{generic_npc}{Villager}
 {157}{}{Slave Run}
 {158}{}{Slave Cart}
 {159}{}{Den Business Area}
@@ -119,7 +119,7 @@
 {219}{}{Randal}
 {220}{}{Goo}
 {221}{}{Barkus}
-{222}{}{Villager}
+{222}{generic_npc}{Villager}
 {223}{}{Stark}
 {224}{}{Vault Gate Guard}
 {225}{}{Old Joe}
@@ -482,7 +482,7 @@
 {582}{}{Mobster}
 {583}{}{Hunter}
 {584}{}{Hunter}
-{585}{}{Ranger}
+{585}{faction_member}{Ranger}
 {586}{}{Mercenary}
 {587}{}{Mercenary}
 {588}{}{Raider}
@@ -760,7 +760,7 @@
 {860}{}{Ghoul}
 {861}{}{}
 {862}{}{}
-{863}{}{Prospector}
+{863}{generic_npc}{Prospector}
 {864}{}{Gang Member}
 {865}{}{Nomad Chief}
 {866}{}{Hubologist}
@@ -1112,7 +1112,7 @@
 {1212}{}{}
 {1213}{}{}
 {1214}{}{Guard}
-{1215}{}{Prospector}
+{1215}{generic_npc}{Prospector}
 {1216}{}{Bootleggers}
 {1217}{}{}
 {1218}{}{Dan}

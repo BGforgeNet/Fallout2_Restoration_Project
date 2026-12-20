@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {101}{}{Widzisz Marka, strażnika.}
 {102}{}{Widzisz Marka, jednego ze strażników Tylera.}
 {150}{}{Hej, Tyler!}

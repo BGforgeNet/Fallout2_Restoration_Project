@@ -6,12 +6,12 @@
 {202}{}{Spaleni Potopem Ognia , w ogniste czeluści, zostaliśmy zrzuceni.}
 {203}{}{Ale by zachować dawną wiedzę, stworzymy Arke Pamięci.}
 {204}{}{Musimy jej strzec i dbać o nią. Mimo, że ogień zgasł;}
-{205}{}{Może zapłonąć ponownie, czy pozwolimy aby ta wiedza została zmarnowana.}
-{206}{}{By nikt nie poznał strachu przed następnym, Potopem Ognia.}
+{205}{}{Ogień może zapłonąć na nowo, jeśli zrobimy z tej wiedzy zły użytek.}
+{206}{}{Niech więc nikt jej nie zgłębia, z obawy przed kolejnym Potopem Ognia.}
 {207}{}{Pewnego dnia, ludzie wzniosą się ponad swą chęć zagłady.}
 {208}{}{A wtedy Arka Pamięci tam będzie, by przywrócić to co utracone.}
 {209}{}{Więc kontujemy naszą świętą misję, aby utrwalić wiedzę, którą straciliśmy.}
-{210}{}{Musimy przetrwać i ją chronić, ale nigdy z niej nie korzystać.}
+{210}{}{Musimy ją zachować i chronić, lecz nigdy z niej nie korzystać.}
 {211}{}{Więc idźcie moi przyjaciele i nie wasze dusze będą pełne nadziei;}
 {212}{}{Gdyż jako strażnicy wiedzy, wszyscy zostaliśmy, nagrodzeni.}
 {213}{}{A teraz, proszę poświęćcie chwilę na przemyślenie tego co tu usłyszeliście.}

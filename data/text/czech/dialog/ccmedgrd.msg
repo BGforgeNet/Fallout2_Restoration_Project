@@ -1,4 +1,4 @@
-{100}{}{Vidíš stráž.}
+{100}{female_npc}{Vidíš stráž.}
 {101}{}{Vidíš stráž v kevlarové zbroji .}
 {102}{}{Vidíš osobu v kevlarové zbroji neobvyklého vzhledu. Na prsou má znak, který nepoznáváš.}
 {103}{}{Po dobu mé služby se nic zvláštního nestalo.}

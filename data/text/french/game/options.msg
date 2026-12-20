@@ -45,7 +45,7 @@
 {216}{}{Maximum}
 {217}{}{Lent}
 {218}{}{Rapide}
-{219}{}{Rapide}
+{219}{}{Toujours}
 {220}{}{Beaucoup}
 {221}{}{Minimum}
 {222}{}{Maximum}

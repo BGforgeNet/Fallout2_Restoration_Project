@@ -54,7 +54,7 @@ sống ngu ngốc này. Vậy đó, cô thấy sao?}
 thì tất cả sẽ bị xóa sạch. Tôi nghĩ việc này sẽ khiến họ sốc đến mức tỉnh ra và chúng tôi cuối cùng cũng có thể từ bỏ lối
 sống ngu ngốc này. Vậy đó, cô thấy sao?}
 {271}{}{Tôi cho rằng đấy là một ý tưởng tệ hại và tôi chẳng còn gì để nói nữa.}
-{272}{}{Xóa sạch toàn bộ công sức nhiều năm của ai đó? Nghe hay đấy. Cứ để tôi.}
+{272}{}{Xóa bỏ hàng trăm năm công sức của người khác? Nghe hay đấy. Cứ để tôi.}
 {273}{}{Sao cậu không tự đi mà định dạng lấy?}
 {274}{}{Nếu cậu ghét nơi này thì sao không rời đi?}
 {280}{}{Cô điên à? Họ sẽ đóng đinh tôi nếu tôi động vào. Nhưng một nhà phiêu lưu giỏi giang như cô thì khác. Mẹ kiếp,

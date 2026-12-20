@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {101}{}{Widzisz jednego ze strażników pomagających ci przy pilnowaniu karawany.}
 {200}{}{Widzisz kierowcę.}
 {201}{}{Widzisz jednego z kierowców wchodzących w skład karawany.}
