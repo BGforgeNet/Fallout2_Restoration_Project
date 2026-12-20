@@ -239,7 +239,7 @@ procedure critter_p_proc begin
    call rustle_status;
 
    /* DUDE_BAD is set if player starts killing the brahmin */
-   if ( (local_var(LVAR_Hostile) == 0) and (cur_map_index == MAP_KLAMATH_GRAZE) and (map_var(MVAR_Dude_Bad) > 0) and (self_visible) ) then begin //dude must've killed brahmin; added (self_visible) by killap
+   if ( (local_var(LVAR_Hostile) == 0) and ((cur_map_index == MAP_KLAMATH_GRAZE) AndAlso (map_var(MVAR_Dude_Bad) > 0)) and (self_visible) ) then begin //dude must've killed brahmin; added (self_visible) by killap
       call Node021;
       set_local_var(LVAR_Hostile,2);
    end
