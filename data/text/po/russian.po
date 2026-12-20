@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-18:19+0000\n"
 "PO-Revision-Date: 2025-08-23 00:48+0000\n"
 "Last-Translator: anonymous <hive@bgforge.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -6126,62 +6126,59 @@ msgstr "Он стоит на подиуме, проповедуя граждан
 #: dialog/abmatt.msg:200
 msgid ""
 "Good people of the Abbey. Take a moment to listen, for I have much to say."
-msgstr ""
-"Добрые люди Аббатства! Найдите минутку, чтобы выслушать меня, потому что мне "
-"есть что сказать."
+msgstr "Добрые люди Аббатства, уделите мне минуту: мне есть что вам сказать."
 
 #: dialog/abmatt.msg:201
 msgid "Here we collect, the holy relics of an age long past."
-msgstr "Здесь собираем мы святые реликвии далекого прошлого."
+msgstr "Мы здесь храним святыни давно минувших лет."
 
 #: dialog/abmatt.msg:202
 msgid "Scorched by the Flame Deluge, into the dark, we were cast."
-msgstr "Опаленные Ядерным Пламенем, во тьму мы были брошены."
+msgstr "Ядерное Пламя ввергло нас туда, где света нет."
 
 #: dialog/abmatt.msg:203
 msgid "A Memorabilia we shall make, to preserve the wisdom of old."
-msgstr "И создадим мы Реликварий, дабы сохранить мудрость Древних."
+msgstr "Наш Реликварий мудрость древних сбережёт,"
 
 #: dialog/abmatt.msg:204
 msgid "We must guard and care for it, though the flame has gone cold;"
-msgstr "Мы должны охранять его и заботиться о нем, хоть Пламя уже и остыло;"
+msgstr "Хранить его должны мы, хоть огонь уже не жжёт."
 
 #: dialog/abmatt.msg:205
 msgid "It could ignite once again, should the wisdom be misused."
-msgstr ""
-"оно может разгореться вновь, если мудрость использовать не по назначению."
+msgstr "Огонь вернётся, если знания обратят во вред."
 
 #: dialog/abmatt.msg:206
 msgid "Thus, no one shall learn, for fear of another, Flame Deluge."
-msgstr "Поэтому никто не должен учиться, опасаясь возвращения Ядерного Пламени."
+msgstr "Пусть их никто не изучает, чтоб не вызвать новых бед."
 
 #: dialog/abmatt.msg:207
 msgid "But one day, men shall rise above their desire for destruction."
-msgstr "Но однажды человек возвысится над своим стремлением к разрушению."
+msgstr "Но день придёт: отбросят люди страсть к разору,"
 
 #: dialog/abmatt.msg:208
 msgid "And the Memorabilia will be there, awaiting re-introduction."
-msgstr "И Реликварий уже будет здесь, ожидающий Возрождения."
+msgstr "И Реликварий наш откроется людскому взору."
 
 #: dialog/abmatt.msg:209
 msgid "So we tend to our holy task, lest all that wisdom, we lose."
-msgstr "Поэтому наша святая миссия хранить всю мудрость, дабы не потерять ее."
+msgstr "Святой наш долг - беречь все знанья, чтоб не стёрся след."
 
 #: dialog/abmatt.msg:210
 msgid "We must preserve and protect it, but never shall we use."
-msgstr "Мы должны беречь и защищать ее, но никогда не использовать."
+msgstr "Хранить и защищать их. Применять их - нет."
 
 #: dialog/abmatt.msg:211
 msgid "So go now my friends, and let your spirits be lifted;"
-msgstr "Так идите же, мои друзья, и пусть ваш дух возвысится;"
+msgstr "Ступайте, други. С бодрым духом вам идти:"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
-msgstr "ведь Хранителем Знаний каждый из нас будет одарен."
+msgid "For the guardians of knowledge, we have each been gifted."
+msgstr "Нам всем дан дар хранителей, чтоб знание спасти."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
 msgid "Now, please take a moment and reflect on what I have said."
-msgstr "Теперь, пожалуйста, уделите минуту обдумыванию того, что я сказал."
+msgstr "Теперь прошу, помедлите и обдумайте мои слова."
 
 #: dialog/abmatt.msg:300
 msgid ""
@@ -6753,11 +6750,11 @@ msgid "Thanks again for your help."
 msgstr "Еще раз спасибо за вашу помощь."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
 msgstr "Вы видите охранника."
 
@@ -11521,7 +11518,7 @@ msgstr ""
 
 #: dialog/ahelder.msg:128
 msgid "I've passed the test. Of course, I'm ready."
-msgstr "Я же прошел испытание. Конечно, хватит."
+msgstr "Испытание я прошёл. Конечно, я готов."
 
 #: dialog/ahelder.msg:129 dialog/bcrebecc.msg:136
 msgid "I need to think about this."
@@ -22091,6 +22088,11 @@ msgstr "Слушай, солдат, обмундирование ты уже п�
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Дру-уг?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Вы видите охранника."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -57919,15 +57921,15 @@ msgstr "Хорошо, давай попробуем."
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Хорошо! Давайте создадим медикаменты! Что вы хотите создать?!"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Стимулятор"
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "Суперстимулятор"
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Яд"
 
@@ -57935,23 +57937,23 @@ msgstr "Яд"
 msgid "Poison Antidote"
 msgstr "Противоядие"
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Аптечку первой помощи"
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Докторский чемоданчик"
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr "Баффаут"
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Ментат"
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Психо"
 
@@ -58171,11 +58173,11 @@ msgstr ""
 "нитроглицерин, который будет контролировать нарушения сердечного ритма и "
 "предотвращать сердечные приступы!"
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr "Рад-X"
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr "Антирадин"
 
@@ -189135,8 +189137,8 @@ msgid ""
 "This terminal seems to be an Apricot-brand terminal. It's running something "
 "called Fallout 3. Wow, it looks like it's multiplayer and 3D."
 msgstr ""
-"Этот терминал, похоже, какой-то фруктовой марки. На нем работает что-то под "
-"названием Fallout 2. Вау, оно для сетевой игры и в 3D."
+"Похоже, это терминал марки Apricot. На нём запущено что-то под названием "
+"Fallout 3. Вот это да! Тут и сетевая игра, и 3D."
 
 #: dialog/qiturtrm.msg:118
 msgid "Enter User ID:"
@@ -245400,7 +245402,7 @@ msgstr "Активизация аварийной системы Уровень 
 
 #: dialog/wsterm1b.msg:114 dialog/wsterm2a.msg:116
 msgid "Run self-diagnostic program."
-msgstr "Запущена программа самодиагностики."
+msgstr "Запустить самодиагностику."
 
 #: dialog/wsterm1b.msg:118
 msgid ""
@@ -245602,8 +245604,9 @@ msgid ""
 "                                                              Searching "
 "Database"
 msgstr ""
-"Системы безопасности Скайнет\n"
-"                                    Внимание! Обнаружен нарушитель, уровень "
+"Сканер сетчатки включён.\n"
+"Сканирование...\n"
+"Поиск в базе данных..."
 
 #: dialog/wsterm2a.msg:115
 msgid "Activate Alarm System Level 2"
@@ -245720,7 +245723,7 @@ msgstr "Выход из программы диагностики."
 
 #: dialog/wsterm2a.msg:300
 msgid " - ID Confirmed: "
-msgstr " - Идентификация подтверждена"
+msgstr " - Личность подтверждена: "
 
 #: dialog/wsterm2a.msg:301
 msgid ""
@@ -245740,7 +245743,7 @@ msgstr "Генерал Клифтон"
 
 #: dialog/wsterm2a.msg:305
 msgid "August 5, 2077"
-msgstr "5 декабря, 2120"
+msgstr "5 августа 2077 г."
 
 #: dialog/wsterm2a.msg:306
 msgid " days ago."
@@ -245753,8 +245756,7 @@ msgid ""
 "Level "
 msgstr ""
 "\n"
-"                                             Внимание! Обнаружен нарушитель, "
-"уровни "
+"Внимание! Обнаружен нарушитель на уровне "
 
 #: dialog/wsterm2a.msg:308
 msgid ""
@@ -246605,15 +246607,11 @@ msgid ""
 "Responding\n"
 "                          Ready to Activate"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                           Тело робота - в "
-"порядке\n"
-"                                                     Резервуары с биогелем - "
-"заполнены\n"
-"                               Органическое запоминающее устройство - "
-"отвечает\n"
-"                                                               Готов к "
-"активации"
+"Подождите...\n"
+"Корпус: исправен\n"
+"Биогель: резервуары полны\n"
+"Органическое ЗУ: отвечает\n"
+"Готов к активации"
 
 #: dialog/wsterm3c.msg:114
 msgid ""
@@ -246624,15 +246622,11 @@ msgid ""
 "                                       Organic Storage Device - Not Present\n"
 "                  Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                           Тело робота - в "
-"порядке\n"
-"                                                      Резервуары с биогелем -"
-" следует заполнить\n"
-"                               Органическое запоминающее устройство - "
-"отсутствует\n"
-"                                                       Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: исправен\n"
+"Биогель: резервуары полны\n"
+"Органическое ЗУ: отсутствует\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:115
 msgid ""
@@ -246643,15 +246637,11 @@ msgid ""
 "                                        Organic Storage Device - Responding\n"
 "                   Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                   Тело робота - заменить "
-"двигатель\n"
-"                                                      Резервуары с биогелем -"
-" заполнены\n"
-"                               Органическое запоминающее устройство - "
-"отвечает\n"
-"                                                       Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: замените двигатель\n"
+"Биогель: резервуары полны\n"
+"Органическое ЗУ: отвечает\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:116
 msgid ""
@@ -246663,15 +246653,11 @@ msgid ""
 "Present\n"
 "                   Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                           Тело робота - в "
-"порядке\n"
-"                                                      Резервуары с биогелем -"
-" следует заполнить\n"
-"                               Органическое запоминающее устройство - "
-"отсутствует\n"
-"                                                        Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: замените двигатель\n"
+"Биогель: резервуары полны\n"
+"Органическое ЗУ: отсутствует\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:117
 msgid ""
@@ -246682,15 +246668,11 @@ msgid ""
 "                                       Organic Storage Device - Responding\n"
 "                    Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                           Тело робота - в "
-"порядке\n"
-"                                                      Резервуары с биогелем -"
-" следует заполнить\n"
-"                               Органическое запоминающее устройство - "
-"отвечает\n"
-"                                                         Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: исправен\n"
+"Биогель: пополните запас\n"
+"Органическое ЗУ: отвечает\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:118
 msgid ""
@@ -246701,15 +246683,11 @@ msgid ""
 "                                       Organic Storage Device - Not Present\n"
 "                    Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                           Тело робота - в "
-"порядке\n"
-"                                                      Резервуары с биогелем -"
-" следует заполнить\n"
-"                               Органическое запоминающее устройство - "
-"отсутствует\n"
-"                                                         Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: исправен\n"
+"Биогель: пополните запас\n"
+"Органическое ЗУ: отсутствует\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:119
 msgid ""
@@ -246720,15 +246698,11 @@ msgid ""
 "                                       Organic Storage Device - Responding\n"
 "                    Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                           Тело робота - "
-"заменить двигатель\n"
-"                                                       Резервуары с биогелем "
-"- следует заполнить\n"
-"                               Органическое запоминающее устройство - "
-"отвечает\n"
-"                                                          Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: замените двигатель\n"
+"Биогель: пополните запас\n"
+"Органическое ЗУ: отвечает\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:120
 msgid ""
@@ -246739,15 +246713,11 @@ msgid ""
 "                                       Organic Storage Device - Not Present\n"
 "                     Activation not recommended"
 msgstr ""
-"Пожалуйста, подождите...\n"
-"                                                            Тело робота - "
-"заменить двигатель\n"
-"                                                       Резервуары с биогелем "
-"- следует заполнить\n"
-"                               Органическое запоминающее устройство - "
-"отсутствует\n"
-"                                                          Активация не "
-"рекомендована"
+"Подождите...\n"
+"Корпус: замените двигатель\n"
+"Биогель: пополните запас\n"
+"Органическое ЗУ: отсутствует\n"
+"Активация не рекомендуется"
 
 #: dialog/wsterm3c.msg:153
 msgid "Begin Start Sequence"
@@ -255993,19 +255963,15 @@ msgstr "%s критически промахнулась, потеряла %d о
 msgid "the head"
 msgstr "в голову"
 
-#: game/combat.msg:1111 game/combat.msg:1181 game/combat.msg:1211
-#: game/combat.msg:1251 game/combat.msg:1271 game/combat.msg:1461
-#: game/combat.msg:1491 game/combat.msg:1511 game/combat.msg:1601
-#: game/combat.msg:1851 game/combat.msg:1991 game/combat.msg:2001
+#: game/combat.msg:1111
+msgctxt "human_hit_location"
 msgid "the left arm"
-msgstr "в левую лапу"
+msgstr "в левую руку"
 
-#: game/combat.msg:1112 game/combat.msg:1182 game/combat.msg:1212
-#: game/combat.msg:1252 game/combat.msg:1272 game/combat.msg:1462
-#: game/combat.msg:1492 game/combat.msg:1512 game/combat.msg:1602
-#: game/combat.msg:1852 game/combat.msg:1992 game/combat.msg:2002
+#: game/combat.msg:1112
+msgctxt "human_hit_location"
 msgid "the right arm"
-msgstr "в правую лапу"
+msgstr "в правую руку"
 
 #: game/combat.msg:1113 game/combat.msg:1153 game/combat.msg:1183
 #: game/combat.msg:1213 game/combat.msg:1273 game/combat.msg:1463
@@ -256129,6 +256095,20 @@ msgstr "в сенсоры"
 #: game/combat.msg:1907 game/combat.msg:2017
 msgid "the regulator"
 msgstr "в регулятор"
+
+#: game/combat.msg:1181 game/combat.msg:1211 game/combat.msg:1251
+#: game/combat.msg:1271 game/combat.msg:1461 game/combat.msg:1491
+#: game/combat.msg:1511 game/combat.msg:1601 game/combat.msg:1851
+#: game/combat.msg:1991 game/combat.msg:2001
+msgid "the left arm"
+msgstr "в левую лапу"
+
+#: game/combat.msg:1182 game/combat.msg:1212 game/combat.msg:1252
+#: game/combat.msg:1272 game/combat.msg:1462 game/combat.msg:1492
+#: game/combat.msg:1512 game/combat.msg:1602 game/combat.msg:1852
+#: game/combat.msg:1992 game/combat.msg:2002
+msgid "the right arm"
+msgstr "в правую лапу"
 
 #: game/combat.msg:1191 game/combat.msg:1241 game/combat.msg:1551
 msgid "the left paw"
@@ -265362,7 +265342,7 @@ msgstr "Урон б/ор."
 #: game/editor.msg:304
 msgctxt "editor"
 msgid "Melee Damage"
-msgstr "Сила удара"
+msgstr "Ближ. урон"
 
 #: game/editor.msg:305
 msgid "Damage Res.  "
@@ -265384,7 +265364,7 @@ msgstr "Реакция"
 #: game/editor.msg:309
 msgctxt "editor"
 msgid "Healing Rate"
-msgstr "Регенерация"
+msgstr "Скор. леч."
 
 #: game/editor.msg:310
 msgctxt "editor"
@@ -265394,7 +265374,7 @@ msgstr "Шанс на крит."
 #: game/editor.msg:311
 msgctxt "editor"
 msgid "Carry Weight"
-msgstr "Носимый вес"
+msgstr "Макс. вес"
 
 #: game/editor.msg:312
 msgid "Poisoned"
@@ -267217,7 +267197,7 @@ msgstr "Док"
 
 #: game/map.msg:588
 msgid "Vertibird Unloading Pad"
-msgstr "Док"
+msgstr "Площадка разгрузки винтокрылов"
 
 #: game/map.msg:590 game/map.msg:591 game/map.msg:592
 msgid "Entry Hall"
@@ -267278,7 +267258,7 @@ msgstr "Храм Ши"
 
 #: game/map.msg:646
 msgid "Brotherhood Base"
-msgstr "Храм Ши"
+msgstr "База Братства"
 
 #: game/map.msg:654
 msgid "Second Floor"
@@ -268363,7 +268343,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Загадочный незнакомец"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Странник"
 
@@ -268407,15 +268387,18 @@ msgstr "Привыкание к Психо"
 msgid "RadAway Addiction"
 msgstr "Привыкание к антирадину"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Снайперский выстрел"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Точный прицел"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Увеличенная бронебойность"
 
@@ -268423,7 +268406,8 @@ msgstr "Увеличенная бронебойность"
 msgid "Weapon Knockback"
 msgstr "Оружие отбрасывает врага"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Усиленная броня"
 
@@ -268431,27 +268415,33 @@ msgstr "Усиленная броня"
 msgid "Combat Armor"
 msgstr "Боевая броня"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Оптический прицел"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Скоростная перезарядка"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Прицел ночного видения"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Горячий парень"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Улучшенная броня I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Улучшенная броня II"
 
@@ -268463,7 +268453,8 @@ msgstr "Привыкание к винту"
 msgid "Tragic Addiction"
 msgstr "Привыкание к Трэджику"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Внушительность брони"
 
@@ -268643,7 +268634,8 @@ msgstr "Авто-док понизил здоровье II"
 msgid "Expert Excrement Expeditor"
 msgstr "Эксперт по разгребанию экскрементов"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Улучшенный нокаут"
 
@@ -269148,6 +269140,46 @@ msgstr "У вас кружится голова."
 msgid "You feel nauseous."
 msgstr "Вас тошнит."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Снайперский выстрел"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Точный прицел"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Увеличенная бронебойность"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Усиленная броня"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Оптический прицел"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Скоростная перезарядка"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Прицел ночного видения"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Горячий парень"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Улучшенная броня I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Улучшенная броня II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -269159,6 +269191,10 @@ msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr ""
 "Вы чувствуете непреодолимое желание вскрыть еще одну колоду карт Tragic The "
 "Garnering."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Внушительность брони"
 
 #: game/perk.msg:1174
 msgid ""
@@ -269438,6 +269474,10 @@ msgstr ""
 "Теперь вы можете с полным правом говорить: \"Учись, студент, а то так всю "
 "жизнь и будешь ключи подавать...\""
 
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Улучшенный нокаут"
+
 #: game/perk.msg:1219
 msgid ""
 "The good thing is that everyone around you has more critical failures in "
@@ -269459,7 +269499,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Житель деревни"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Житель деревни"
 
@@ -270334,7 +270374,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Старатель"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Старатель"
 
@@ -272002,6 +272042,11 @@ msgstr ""
 "Средняя по величине единица производства энергии. Автономный реактор "
 "ядерного синтеза."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Стимулятор"
+
 #: game/pro_item.msg:4001
 msgid ""
 "A healing chem. When injected, the chem provides immediate healing of minor "
@@ -272054,6 +272099,11 @@ msgstr "Сумка"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Сумка средних размеров. Соткана из волоса браминов."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Аптечка первой помощи"
+
 #: game/pro_item.msg:4701
 msgid ""
 "A small kit containing basic medical equipment. Bandages, wraps, antiseptic "
@@ -272061,6 +272111,11 @@ msgid ""
 msgstr ""
 "Небольшой набор основного медицинского оборудования. Бинты, повязки, "
 "антисептический аэрозоль и многое другое."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr "Антирадин"
 
 #: game/pro_item.msg:4801
 msgid ""
@@ -272115,6 +272170,11 @@ msgstr ""
 "Счетчик Гейгера от компании Ватт Электроникс, модель \"Радомер\". Фиксирует "
 "наличие и мощность радиационных полей."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Ментат"
+
 #: game/pro_item.msg:5301
 msgid ""
 "A pillbox of mind-altering chems. Increases memory related functions, and "
@@ -272129,7 +272189,8 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr "Стелс-бой"
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
 msgid ""
 "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
 "field that transmits the reflected light from one side of an object to the "
@@ -272401,6 +272462,11 @@ msgstr ""
 "Книга о методах и идеалах скаутов. Содержит очень полезную информацию о "
 "жизни за пределами города."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr "Баффаут"
+
 #: game/pro_item.msg:8701
 msgid ""
 "Highly advanced steroids. While in effect, they increase strength and "
@@ -272432,6 +272498,11 @@ msgstr "Рюкзак"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Обыкновенный рюкзак с дополнительными ручками."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Докторский чемоданчик"
 
 #: game/pro_item.msg:9101
 msgid ""
@@ -272590,12 +272661,22 @@ msgstr "Кости"
 msgid "A collection of strange bones."
 msgstr "Несколько странных костей."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr "Рад-X"
+
 #: game/pro_item.msg:10901
 msgid ""
 "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr ""
 "Противорадиационный препарат, который необходимо принять до облучения. "
 "Побочных эффектов не вызывает."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Психо"
 
 #: game/pro_item.msg:11001
 msgid ""
@@ -272850,6 +272931,11 @@ msgstr ""
 "Снайперская винтовка DKS-501. Отличное огнестрельное оружие дальнего "
 "действия. В оригинале оно было калибра 0,308, но конкретно этот экземпляр "
 "использует патроны более распространенного калибра 0,223. Мин. сила: 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "Суперстимулятор"
 
 #: game/pro_item.msg:14401
 msgid ""
@@ -273192,6 +273278,16 @@ msgstr ""
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "Стелс-бой"
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"Персональное маскировочное устройство \"Стелс-бой 3001\" от компании РобКо. "
+"Генерирует модулирующее поле, которое передает отраженный свет с одной "
+"стороны объекта на противоположную."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -274381,6 +274477,11 @@ msgstr "Сердечные пилюли"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "Эти пилюли употребляют люди, у которых есть проблемы с сердцем."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Яд"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -285264,6 +285365,11 @@ msgstr "Шейла"
 msgid "Mom"
 msgstr "Мамаша"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Житель деревни"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Рейд за рабами"
@@ -286048,6 +286154,11 @@ msgstr "Охранник каравана"
 msgid "Hunter"
 msgstr "Охотник"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Рейнджер"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Охранник патруля"
@@ -286517,6 +286628,11 @@ msgstr "Джул"
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr "Керит"
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Старатель"
 
 #: game/scrname.msg:864
 msgid "Gang Member"
@@ -290772,6 +290888,457 @@ msgstr "Я ранена. Вы можете мне помочь?"
 msgctxt "female"
 msgid "Feel icky. You fix?"
 msgstr "Моя больная. Твой править?"
+
+msgctxt "female"
+msgid "Hello, Chosen One. Off to find the GECK?"
+msgstr "Привет, Избранная. Отправляешься на поиски ГЭККа?"
+
+msgctxt "female"
+msgid ""
+"Yes. But before I go, I would like to ask you some\n"
+" questions."
+msgstr "Да. Но прежде чем я уйду, я хотела бы спросить тебя кое о чем."
+
+msgctxt "female"
+msgid ""
+"I am the Chosen One -- I \"must\" do only as I\n"
+" please. Goodbye."
+msgstr "Я Избранная -- я никому ничего не должна. До свидания."
+
+msgctxt "female"
+msgid ""
+"Are you still here? You must go find the GECK. Staying here\n"
+" doesn't help us."
+msgstr ""
+"Ты все еще здесь? Ты должна найти ГЭКК. Пока ты торчишь здесь, ты нам ничем "
+"не поможешь."
+
+msgctxt "female"
+msgid ""
+"No? Chosen One, three old ones have died since you left. You must\n"
+" not waste any more time."
+msgstr ""
+"Нет? Избранная, после твоего ухода умерло еще трое стариков. Не теряй время, "
+"его уже совсем нет!"
+
+msgctxt "female"
+msgid "What news of the GECK, Chosen One?"
+msgstr "Какие новости о ГЭККе, Избранная?"
+
+msgctxt "female"
+msgid "I have found the vault!"
+msgstr "Я нашла Убежище!"
+
+msgctxt "female"
+msgid "Well, look, it's the Chosen One."
+msgstr "Смотрите-ка, это Избранная."
+
+msgctxt "female"
+msgid "Wretch! You have failed the village!"
+msgstr "Какая мерзость! Ты предала деревню!"
+
+msgctxt "female"
+msgid "You betray us. For that you'll die!"
+msgstr "Предательница! Ты умрешь за это!"
+
+msgctxt "female"
+msgid ""
+"The Chosen One without a spear? Well, you'll have to take one of\n"
+" mine. Now, let's get to work..."
+msgstr ""
+"Избранная без копья? Что ж, придется отдать тебе одно из моих. Так, а теперь "
+"за работу..."
+
+msgctxt "female"
+msgid ""
+"Yes, but I was wondering about your spear. It looks a little\n"
+" different."
+msgstr "Да, но я тут заметила... Твое копье... Оно не такое, как у других."
+
+msgctxt "female"
+msgid ""
+"Welcome home, Chosen One! Did you find the vault? Have you returned with the "
+"GECK?"
+msgstr "С возвращением, Избранная! Ты нашла Убежище? Ты принесла ГЭКК?"
+
+msgctxt "female"
+msgid ""
+"Things are not going well, Chosen One. The drought is getting worse and our "
+"crops are\n"
+" sure to fail. We are trying to salvage what we can to build up our food "
+"reserves."
+msgstr ""
+"Дела идут неважно, Избранная. Засуха все усиливается, урожая наверняка не "
+"будет. Мы делаем все возможное, чтобы запасти хоть немного еды."
+
+msgctxt "female"
+msgid "You are our only hope, Chosen One. Please do not fail us!"
+msgstr "Ты наша единственная надежда, Избранная. Прошу, не подведи нас!"
+
+msgctxt "female"
+msgid "It is good to see you, Chosen One. How fares your quest?"
+msgstr "Радостно тебя видеть, Избранная. Как идут твои поиски?"
+
+msgctxt "female"
+msgid ""
+"Chosen One! Please tell me that you have completed your quest. Our village "
+"is dying, and so\n"
+" are our people. "
+msgstr ""
+"Избранная! Умоляю, скажи, что нашла, что искала! Деревня умирает, наш народ "
+"умирает. "
+
+msgctxt "female"
+msgid ""
+"I am sorry, Chosen One, but I am beginning to question my faith in you. The "
+"very lives of\n"
+" our people are in your hands. Please find the holy Thirteen and return to "
+"us with the GECK!"
+msgstr ""
+"Прости меня, Избранная, но я начинаю терять веру в тебя. Жизнь нашего народа "
+"в твоих руках. Пожалуйста, найди Священный Тринадцатый и принеси нам ГЭКК!"
+
+msgctxt "female"
+msgid "Once again you return to us, Chosen One. Not empty-handed, I hope?"
+msgstr "Ты снова вернулась к нам, Избранная. Не с пустыми руками, я надеюсь?"
+
+msgctxt "female"
+msgid "Got it. Anything else?"
+msgstr "Поняла. Что еще?"
+
+msgctxt "female"
+msgid ""
+"Do not give your trust freely. Honor means very little out in the wastes. "
+"Stay alert and always question the motives of others."
+msgstr ""
+"Не доверяй всем подряд. Честь значит очень мало в пустошах. Будь внимательна "
+"и всегда ставь под вопрос мотивы других людей."
+
+msgctxt "female"
+msgid ""
+"Are you so drunk with the glory of being the Chosen One that you've "
+"forgotten about... [Mynoc quickly glances around to be sure no one is "
+"listening in, then leans forward and lowers his voice to a whisper.] ... "
+"Kaga?"
+msgstr ""
+"Ты настолько опьянена своей славой Избранной, что забыла о... [Минок быстро "
+"оглядывается вокруг, чтобы убедиться, что никто не подслушивает, а затем "
+"наклоняется вперед и понижает голос до шепота..] ...Каге?"
+
+msgctxt "female"
+msgid "Oh! Yeah, that guy. I'll make sure I don't end up like him. Thanks."
+msgstr ""
+"Ах да, тот парень. Я уверена, что не стану такой, как он. Спасибо за "
+"предостережение."
+
+msgctxt "female"
+msgid ""
+"Oh, that's who I thought you meant. But, uh, why don't you go ahead and tell "
+"me what his deal is again. I really love that story."
+msgstr ""
+"А, я как раз о нем и подумала. А почему бы тебе не рассказать мне его "
+"историю еще раз? Я действительно люблю эту историю."
+
+msgctxt "female"
+msgid "Actually, I think I'm ready to go. See you around."
+msgstr "Пожалуй, я готова идти. До встречи."
+
+msgctxt "female"
+msgid "Me? What'd I do?"
+msgstr "Меня? Что я ему сделала?"
+
+msgctxt "female"
+msgid ""
+"You are the Chosen One, a title he feels is rightfully his. His pride will "
+"not allow you to live."
+msgstr ""
+"Ты Избранная. Это звание, которое, как он считает, по праву принадлежит ему. "
+"Его гордыня не позволяет оставить тебя в живых."
+
+msgctxt "female"
+msgid ""
+"[His eyes go wide and he looks around nervously as if expecting to suddenly "
+"be struck by lightning.] Have you lost your senses out in the wastes?! You "
+"should know better than to speak the name of the outcast! He is to be "
+"referred to only as He-Who-Must-Not-Be-Named.\n"
+" Our village suffers enough without inviting the wrath of the Gods upon us. ["
+"He raises his eyes nervously to the sky.]"
+msgstr ""
+"[Его глаза раскрываются шире, и он нервно оглядывается, как будто ожидая, "
+"что в него внезапно ударит молния.] Ты совсем с ума сошла в пустошах?! "
+"Никогда не произноси имя этого изгоя! Его можно упоминать только как "
+"Тот-Кого-Нельзя-Называть. Только гнева богов нашей деревне и не хватало! [Он "
+"с опаской поднимает глаза к небу.]"
+
+msgctxt "female"
+msgid ""
+"You know, I'd forgotten how stupidly superstitious you people could be. I'll "
+"see you around."
+msgstr ""
+"Ты знаешь, я уже и забыла, как глуп и суеверен может быть наш народ. Еще "
+"увидимся."
+
+msgctxt "female"
+msgid ""
+"I've faced him before, so I'm sure I can handle him if our paths cross again."
+msgstr ""
+"Я встречалась с ним раньше, поэтому я уверена, что смогу справиться с ним, "
+"если встречу."
+
+msgctxt "female"
+msgid ""
+"Actually, he's already dead. I left his corpse out there to rot in the "
+"wastes."
+msgstr "Собственно, он уже помер. Я оставила его труп гнить в пустошах."
+
+msgctxt "female"
+msgid "No, me get ready first."
+msgstr "Нет, моя ещё не готовая."
+
+msgctxt "female"
+msgid "I'm ready."
+msgstr "Я готова."
+
+msgctxt "female"
+msgid "Very well. Return and tell me when you are ready for your challenge."
+msgstr "Ну хорошо. Вернись и скажи мне, когда будешь готова к испытанию."
+
+msgctxt "female"
+msgid "Are you ready for your challenge, "
+msgstr "Ты готова к испытанию, "
+
+msgctxt "female"
+msgid "Me ready. "
+msgstr "Моя готова. "
+
+msgctxt "female"
+msgid "Me not ready yet."
+msgstr "Моя не готова."
+
+msgctxt "female"
+msgid "It is good to see you again, Chosen One. How may I help you?"
+msgstr "Рад снова тебя видеть, Избранная. Чем я могу тебе помочь?"
+
+msgctxt "female"
+msgid ""
+"Take the path to my left, Chosen One. It leads to the temple proper.\n"
+" The cave entrance behind me will return you to the last chamber."
+msgstr ""
+"Держись тропы по левую руку от меня, Избранная. Она ведёт к самому храму. "
+"Через пещеру, что позади меня, ты вернёшься в последний зал храма."
+
+msgctxt "female"
+msgid ""
+"No thank you, Chosen One. I still carry the bruises from our last encounter "
+"and will need\n"
+" years to recover!"
+msgstr ""
+"Нет уж, спасибо, Избранная. У меня ещё не сошли синяки с нашей последней "
+"встречи и понадобится не меньше года, чтобы оправиться!"
+
+msgctxt "female"
+msgid "Chosen One, my ass. I am going to make you the dead one!"
+msgstr "Избранная, как же. Я сделаю тебя избранным трупом!"
+
+msgctxt "female"
+msgid "You may be correct, "
+msgstr "Может, ты и права, "
+
+msgctxt "female"
+msgid ""
+", but not in our current situation. You must defeat me to succeed in your "
+"trial."
+msgstr ""
+", но только не сейчас. Ты должна победить меня, чтобы завершить испытание."
+
+msgctxt "female"
+msgid ""
+"Hmm... I see your point. I wouldn't want to be responsible for\n"
+" killing you when all I meant to do was test your mettle. Very well -- you "
+"may\n"
+" pass, Chosen One."
+msgstr ""
+"Хмм... Мне ясен твой посыл. Я вовсе не хочу отвечать за убийство, когда "
+"всего-то хотел испытать тебя. Ну хорошо — ты можешь пройти, Избранная."
+
+msgctxt "female"
+msgid ""
+"I don't seem to remember our last battle, Chosen One. I will always wonder "
+"how you managed\n"
+" to get past me."
+msgstr ""
+"Что-то я не припомню, чтобы мы дрались, Избранная. Ума не приложу, как тебе "
+"удалось меня обойти."
+
+msgctxt "female"
+msgid ""
+"You have a tongue of purest silver, Chosen One. Your skill with words will "
+"open many doors\n"
+" for you."
+msgstr ""
+"Язык у тебя подвешен как следует, Избранная. Твоё красноречие откроет перед "
+"тобой множество дверей."
+
+msgctxt "female"
+msgid ""
+"And to you as well, Chosen One. May the spirits guide you on your quest."
+msgstr "И тебе того же, Избранная. Пусть духи направляют тебя на твоём задании."
+
+msgctxt "female"
+msgid ""
+"Chosen One, I could not help but notice that you lack strong combat skills. "
+"It has been my experience that you cannot always rely on your wits or words "
+"for protection. With your permission I will teach you a few things that I "
+"think you will find most useful."
+msgstr ""
+"Избранная, я не мог не заметить, что у тебе не слишком развиты боевые "
+"навыки. По моему опыту, не всегда можно положиться на свой ум или "
+"красноречие. С твоего позволения, я научу тебя нескольким приёмам, которые, "
+"думаю, очень тебе пригодятся."
+
+msgctxt "female"
+msgid ""
+"You learn well, Chosen One. I think you will be able to handle yourself in a "
+"fight now. However, remember that even the strongest of warriors must "
+"sometimes retreat. There is no shame in living to fight another day."
+msgstr ""
+"Ты быстро учишься, Избранная. Думаю, теперь ты сможешь постоять за себя в "
+"бою. Однако помни, что даже сильнейшим из воинов иногда приходится "
+"отступать. Нет ничего постыдного в том, чтобы выжить и сразиться в другой "
+"раз."
+
+msgctxt "female"
+msgid ""
+"Congratulations, Chosen One, you have survived the Temple of Trials. Are\n"
+" you ready for your quest?"
+msgstr ""
+"Поздравляю тебя, Избранная, тебе удалось выжить в Храме Испытаний. "
+"Чувствуешь ли ты в себе силы, необходимые для выполнения великой миссии?"
+
+msgctxt "female"
+msgid ""
+"I am proud of you, Chosen. You have overcome much. Now. You must go find "
+"Vault\n"
+" 13. Vault 13. Bring the GECK home. GECK. Here is a shiny bottle. Vic gave "
+"us this. Vic.\n"
+" He is a trader in Klamath. Klamath. Go to Vic. Find Vault 13. Find GECK. "
+"Come home. Do\n"
+" your best, child."
+msgstr ""
+"Я горжусь тобой, Избранная. Тебе пришлось многое преодолеть. А теперь. Тебе "
+"нужно найти Убежище 13. Убежище 13. Принеси домой ГЭКК. ГЭКК. Вот тебе "
+"блестящая бутылочка. Это нам Вик дал. Вик. Он торговец из Кламата. Кламат. "
+"Иди к Вику. Найди Убежище 13. Найди ГЭКК. Возвращайся домой. Постарайся, "
+"дитя."
+
+msgctxt "female"
+msgid "Chosen One, do you wish us all dead? You must find the Vault!"
+msgstr "Избранная, ты хочешь, чтобы мы все погибли? Тебе надо найти Убежище!"
+
+msgctxt "female"
+msgid "Chosen One, why are you here?"
+msgstr "Избранная, зачем ты здесь?"
+
+msgctxt "female"
+msgid "I am ready for the holy quest."
+msgstr "Я готова к моей священной миссии."
+
+msgctxt "female"
+msgid ""
+"You survived. The Chosen One cannot be weak or we are all doomed. Are you\n"
+" prepared for your quest?"
+msgstr ""
+"Тебе удалось остаться в живых. Избранная не может быть слабой, иначе все мы "
+"обречены. Готова ли ты исполнить великую миссию?"
+
+msgctxt "female"
+msgid "I've passed the test. Of course, I'm ready."
+msgstr "Испытание я прошла. Конечно, я готова."
+
+msgctxt "female"
+msgid "I am ready. Goodbye."
+msgstr "Я готова. До свидания."
+
+msgctxt "female"
+msgid ""
+"Once again you return without the GECK. Our crops begin to fail us, Chosen. "
+"Our\n"
+" need becomes greater with the passage of time. Go find the holy Thirteen!"
+msgstr ""
+"Ты снова возвращаешься к нам без ГЭККа. Наши посевы сохнут, Избранная. Чем "
+"больше проходит времени, тем хуже нам. Ступай, найди Священный Тринадцатый!"
+
+msgctxt "female"
+msgid ""
+"Chosen One, things are not well here. We need the GECK if our village is to\n"
+" survive. Our people grow weak with hunger and our food reserves will not "
+"last much\n"
+" longer. Please, find the holy Thirteen and return to us. Go now."
+msgstr ""
+"Избранная, наши дела плохи. Только ГЭКК может спасти нашу деревню. Наши люди "
+"слабеют от голода, а запасов еды надолго не хватит. Прошу тебя, найди "
+"Священный Тринадцатый и вернись к нам. А теперь ступай."
+
+msgctxt "female"
+msgid "Chosen One! How did you get here?"
+msgstr "Избранная! Как ты попала сюда?"
+
+msgctxt "female"
+msgid "No, it's me, the Chosen One!"
+msgstr "Нет, это я, Избранная!"
+
+msgctxt "female"
+msgid "Oh, shut up, you old bitch! It's me, your Chosen One."
+msgstr "Ой, да заткнись ты, дура старая! Это же я, ваша Избранная."
+
+msgctxt "female"
+msgid ""
+"Careful, do not touch the glow wall. I think the machine that feeds it is "
+"beneath us. Destroy it so we may escape. How did you get here?"
+msgstr ""
+"Осторожно, не касайся светящейся стены. Я думаю, что машина, которая питает "
+"ее, находится под нами. Уничтожь ее, и мы сможем бежать. Как ты сюда попала?"
+
+msgctxt "female"
+msgid ""
+"Then they brought us here, to hell. They have killed most of us with "
+"something they call effeevee. They will kill us all before they are through!"
+"\n"
+" Do you know what must be done, Chosen One?"
+msgstr ""
+"Потом они привезли нас сюда, в ад. Многих они убили какой-то дрянью, они ее "
+"называют вэрэе. Они убьют нас всех, если их не остановить! Ты знаешь, как "
+"действовать, Избранная?"
+
+msgctxt "female"
+msgid ""
+"You must destroy the machine and kill the devils in this place. We will meet "
+"you outside! And Chosen One, if you have not found the GECK, seek it here. "
+"Our freedom is nothing if we cannot save our village. Now go!"
+msgstr ""
+"Уничтожь машину и убей всех дьяволов, которые здесь живут. Встретимся "
+"снаружи! И еще, Избранная, если ты еще не нашла ГЭКК, поищи его здесь. Зачем "
+"нам свобода, если наша деревня все равно погибнет... А теперь беги!"
+
+msgctxt "female"
+msgid ""
+"Go away. You are no better than these devils. I weep you were named the "
+"Chosen One."
+msgstr ""
+"Уходи. Ты ничем не лучше этих дьяволов. Я скорблю о том, что назвала тебя "
+"Избранной."
+
+msgctxt "female"
+msgid ""
+"Listen this time! Go to the levels below us. Find the machine that makes "
+"power. Stop it and we can escape. The men here are not true to the Vault "
+"dream. They are evil. Also, if you have not yet found the GECK, seek it "
+"here. Our freedom is nothing if our village cannot be saved. Now go!"
+msgstr ""
+"Хоть сейчас послушай! Иди на уровни под нами. Найди машину, которая делает "
+"ток. Отключи ее, и мы сможем бежать. Эти люди опорочили мечту об убежище. В "
+"них зло. И если ты еще не нашла ГЭКК, поищи его здесь. Зачем нам свобода, "
+"если наша деревня все равно погибнет... А теперь беги!"
 
 #~ msgid "New stranger in towm, looks like..."
 #~ msgstr "В город пришел кто-то новый, похоже..."

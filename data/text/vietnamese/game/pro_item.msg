@@ -76,7 +76,7 @@
 {3801}{}{A small, self-contained energy storage unit.}
 {3900}{}{Micro Fusion Cell}
 {3901}{}{A medium sized energy production unit. Self-contained fusion plant.}
-{4000}{}{Stimpak}
+{4000}{item_name}{Stimpak}
 {4001}{}{A healing chem. When injected, the chem provides immediate healing of minor wounds.}
 {4100}{}{Money}
 {4101}{}{Legal tender for the world of the wastes.}
@@ -90,9 +90,9 @@
 {4501}{}{A knife, balanced specifically for throwing. Made of titanium, and laser sharpened. Min ST: 3.}
 {4600}{}{Bag}
 {4601}{}{An average sized bag. Made from weaved brahmin hairs.}
-{4700}{}{First Aid Kit}
+{4700}{item_name}{First Aid Kit}
 {4701}{}{A small kit containing basic medical equipment. Bandages, wraps, antiseptic spray, and more.}
-{4800}{}{RadAway}
+{4800}{item_name}{RadAway}
 {4801}{}{A chemical solution that bonds with radiation particles and passes them through your system. Takes time to work.}
 {4900}{}{Antidote}
 {4901}{}{A bottle containing a home-brewed antidote for poison. A milky liquid with floating pieces of radscorpion flesh.}
@@ -102,10 +102,10 @@
 {5101}{}{A high explosive, consisting of nitroglycerin mixed with the absorbent substance kieselguhr. Includes a timer.}
 {5200}{inactive_item}{Geiger Counter}
 {5201}{}{A Wattz Electronics C-Radz model Geiger Counter. Detects the presence and strength of radiation fields.}
-{5300}{}{Mentats}
+{5300}{item_name}{Mentats}
 {5301}{}{A pillbox of mind-altering chems. Increases memory related functions, and speeds other mental processes. Highly addictive.}
 {5400}{inactive_item}{Stealth Boy}
-{5401}{}{A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other.}
+{5401}{inactive_item}{A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other.}
 {5500}{}{Water Chip}
 {5501}{}{This is a Vault-Tec water chip. They are typically packaged in groups of five to a box.}
 {5600}{}{Dog Tags}
@@ -170,7 +170,7 @@
 {8501}{}{A chunk of Cordex, a military brand of plastic explosives. Highly stable, very destructive. Includes a timer.}
 {8600}{}{Scout Handbook}
 {8601}{}{A book on the methods and ideals of Scouting. Very practical information regarding outdoor life.}
-{8700}{}{Buffout}
+{8700}{item_name}{Buffout}
 {8701}{}{Highly advanced steroids. While in effect, they increase strength and reflexes. Very addictive.}
 {8800}{}{Watch}
 {8801}{}{An expensive watch. Not really working, but it still looks nice.}
@@ -178,7 +178,7 @@
 {8901}{}{A 40-hp electric motor.}
 {9000}{}{Back Pack}
 {9001}{}{A basic backpack, with optional carrying straps.}
-{9100}{}{Doctor's Bag}
+{9100}{item_name}{Doctor's Bag}
 {9101}{}{This brown bag contains instruments and chems used by doctors in the application of their trade.}
 {9200}{}{Scorpion Tail}
 {9201}{}{The severed tail of a radscorpion.}
@@ -214,9 +214,9 @@
 {10701}{}{A collection of strange bones.}
 {10800}{}{Bones}
 {10801}{}{A collection of strange bones.}
-{10900}{}{Rad-X}
+{10900}{item_name}{Rad-X}
 {10901}{}{Anti-radiation chems to be taken before exposure. No known side effects.}
-{11000}{}{Psycho}
+{11000}{item_name}{Psycho}
 {11001}{}{An unique delivery system filled with strange and unknown chemicals of probably military origin. It is supposed to increase the combat potential of a soldier.}
 {11100}{}{.44 Magnum FMJ}
 {11101}{}{A brick of ammunition, .44 Magnum caliber, full metal jacket.}
@@ -284,7 +284,7 @@
 {14201}{}{A badge in the shape of the Children of the Cathedral symbol. On one side you notice bumps and indentations, almost reminding you of a key.}
 {14300}{}{Sniper Rifle}
 {14301}{}{A DKS-501 Sniper Rifle. Excellent long range projectile weapon. Originally .308, this one is chambered in the more common .223 caliber. Min ST: 5.}
-{14400}{}{Super Stimpak}
+{14400}{item_name}{Super Stimpak}
 {14401}{}{An advanced healing chem. Very powerful. Superstims will cause a small amount of damage after a period of time due to the powerful nature of the chemicals used.}
 {14500}{}{Bookshelf}
 {14501}{}{A wooden bookshelf.}
@@ -654,7 +654,7 @@
 {33201}{}{This submachine gun filled National Guard arsenals after the Army replaced it with newer weapons. However, the "Grease Gun" was simple and cheap to manufacture so there are still quite a few still in use. Min ST: 4.}
 {33300}{}{Heart Pills}
 {33301}{}{These pills are used by people with heart problems.}
-{33400}{}{Poison}
+{33400}{item_name}{Poison}
 {33401}{}{A hypodermic needle full of powerful poison.}
 {33500}{}{Moore's Briefcase}
 {33501}{}{Thomas Moore asked you to take this brahmin hide briefcase to the Bishop family in New Reno. It is securely locked, and you can't seem to open it.}

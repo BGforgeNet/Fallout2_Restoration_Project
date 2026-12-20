@@ -172,8 +172,8 @@
 {733}{female_npc}{%s critically missed and took 1 hit point}
 {734}{female_npc}{%s critically missed and took %d hit points}
 {1110}{}{the head}
-{1111}{}{the left arm}
-{1112}{}{the right arm}
+{1111}{human_hit_location}{the left arm}
+{1112}{human_hit_location}{the right arm}
 {1113}{}{the torso}
 {1114}{}{the right leg}
 {1115}{}{the left leg}

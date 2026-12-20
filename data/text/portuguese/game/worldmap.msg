@@ -217,12 +217,12 @@
 {3312}{}{Um bando de gigolôs liderados por um dos irmãos Morton.}
 {3313}{}{Um grupo de radscorpions.}
 {3314}{}{Um grupo de plantas de esporo.}
-{3315}{}{Um grupo de ratos toupeira.}
+{3315}{}{Um grupo de ratos-porco.}
 {3316}{}{Um grupo de ratos.}
 {3317}{}{Um grupo de caçadores lutando contra canibais.}
 {3318}{}{Um grupo de formigas.}
 {3319}{}{Um grupo de caçadores lutando contra alguns radscorpions.}
-{3320}{}{Um pequeno grupo de ratos toupeira.}
+{3320}{}{Um pequeno grupo de ratos-porco.}
 {3321}{}{Um pequeno grupo de radscorpions.}
 {3322}{}{Um pequeno grupo de formigas.}
 {3323}{}{Um grupo de caçadores.}
@@ -248,12 +248,12 @@
 {3365}{}{Um grupo de geckos prateados.}
 {3366}{}{Um grupo de radscorpions.}
 {3367}{}{Um grupo de plantas de esporo.}
-{3368}{}{Um grupo de ratos toupeira.}
+{3368}{}{Um grupo de ratos-porco.}
 {3369}{}{Um grupo de ratos.}
 {3370}{}{Um grupo de caçadores lutando contra canibais.}
 {3371}{}{Um grupo de formigas.}
 {3372}{}{Um grupo de caçadores lutando contra alguns radscorpions.}
-{3373}{}{Um pequeno grupo de ratos toupeira.}
+{3373}{}{Um pequeno grupo de ratos-porco.}
 {3374}{}{Um pequeno grupo de radscorpions.}
 {3375}{}{Um pequeno grupo de formigas.}
 {3376}{}{Um grupo de caçadores.}
@@ -281,12 +281,12 @@
 {3412}{}{Um bando de gigolôs liderados por um dos irmãos Morton.}
 {3413}{}{Um grupo de radscorpions.}
 {3414}{}{Um grupo de plantas de esporo.}
-{3415}{}{Um grupo de ratos toupeira.}
+{3415}{}{Um grupo de ratos-porco.}
 {3416}{}{Um grupo de ratos.}
 {3417}{}{Um grupo de caçadores lutando contra canibais.}
 {3418}{}{Um grupo de formigas.}
 {3419}{}{Um grupo de caçadores lutando contra alguns radscorpions.}
-{3420}{}{Um pequeno grupo de ratos toupeira.}
+{3420}{}{Um pequeno grupo de ratos-porco.}
 {3421}{}{Um pequeno grupo de radscorpions.}
 {3422}{}{Um pequeno grupo de formigas.}
 {3423}{}{Um grupo de caçadores.}
@@ -373,8 +373,8 @@
 {3576}{}{Alguns bandidos atacando alguns fazendeiros.}
 {3577}{}{Alguns fazendeiros afastando alguns radscorpions.}
 {3578}{}{Alguns caçadores lutando contra alguns radscorpions.}
-{3579}{}{Alguns caçadores atacando alguns ratos toupeira.}
-{3580}{}{Alguns fazendeiros eliminando uma infestação de ratos toupeira.}
+{3579}{}{Alguns caçadores atacando alguns ratos-porco.}
+{3580}{}{Alguns fazendeiros eliminando uma infestação de ratos-porco.}
 {3581}{}{Alguns fazendeiros.}
 {3582}{}{Um grupo de caçadores.}
 {3583}{}{Os restos de uma baleia.}
@@ -410,8 +410,8 @@
 {3623}{}{Alguns bandidos atacando alguns fazendeiros.}
 {3624}{}{Alguns fazendeiros afastando alguns radscorpions.}
 {3625}{}{Alguns caçadores lutando contra alguns radscorpions.}
-{3626}{}{Alguns caçadores atacando alguns ratos toupeira.}
-{3627}{}{Alguns fazendeiros eliminando uma infestação de ratos toupeira.}
+{3626}{}{Alguns caçadores atacando alguns ratos-porco.}
+{3627}{}{Alguns fazendeiros eliminando uma infestação de ratos-porco.}
 {3628}{}{Alguns fazendeiros.}
 {3629}{}{Um grupo de caçadores.}
 {3630}{}{Um homem guardando uma ponte.}
@@ -443,8 +443,8 @@
 {3673}{}{Alguns radscorpions atacando alguns ratos toureira.}
 {3674}{}{Alguns caçadores e um grupo de comerciantes afastando bandidos.}
 {3675}{}{Alguns geckos dourados.}
-{3676}{}{Alguns caçadores lutando contra alguns ratos toupeira.}
-{3677}{}{Um grupo de comerciantes afastando alguns ratos toupeira.}
+{3676}{}{Alguns caçadores lutando contra ratos-toupeira e ratos-porco.}
+{3677}{}{Um grupo de comerciantes se defendendo de ratos-toupeira e ratos-porco.}
 {3678}{}{Os restos de uma baleia.}
 {3679}{}{Uma cabeça gigante de pedra.}
 {3680}{}{Uma nave acidentada.}
@@ -736,15 +736,15 @@
 {4210}{}{Um grupo de caçadores de recompensa.}
 {4211}{}{Um grupo de caçadores de recompensa.}
 {4212}{}{Um bando de gigolôs liderados por um dos irmãos Morton.}
-{4213}{}{Alguns ratos toupeira mutantes.}
+{4213}{}{Alguns ratos-porco mutantes.}
 {4214}{}{Algumas plantas de esporos.}
 {4215}{}{Um eremita e alguns cães lutando contra ratos toupeira mutantes.}
 {4216}{}{Um eremita afastando alguns cães selvagens.}
-{4217}{}{Um eremita afastando alguns ratos toupeira mutantes.}
+{4217}{}{Um eremita afastando alguns ratos-porco mutantes.}
 {4218}{}{Um eremita com alguns cães lutando contra ratos toupeira mutantes.}
-{4219}{}{Alguns ratos toupeira mutantes lutando contra outros ratos toupeira mutantes.}
+{4219}{}{Alguns ratos-toupeira mutantes lutando contra ratos-porco mutantes.}
 {4220}{}{Alguns ratos toupeira mutantes lutando contra algumas plantas esporos.}
-{4221}{}{Alguns ratos toupeira mutantes lutando contra alguns cães selvagens.}
+{4221}{}{Alguns ratos-porco mutantes lutando contra alguns cães selvagens.}
 {4222}{}{Um eremita.}
 {4223}{}{Os restos de uma baleia.}
 {4224}{}{Uma cabeça gigante de pedra.}
@@ -754,7 +754,7 @@
 {4228}{}{O Homem de Lata.}
 {4229}{}{Aldeões cobertos de terra caçando carne.}
 {4250}{}{Alguns ratos toupeira mutantes.}
-{4251}{}{Alguns ratos toupeira mutantes.}
+{4251}{}{Alguns ratos-porco mutantes.}
 {4252}{}{Algumas plantas de esporos.}
 {4253}{}{Um eremita e alguns cães lutando contra ratos toupeira mutantes.}
 {4254}{}{Um grupo de caçadores de recompensa.}
@@ -767,11 +767,11 @@
 {4261}{}{Um grupo de caçadores de recompensa.}
 {4262}{}{Um bando de gigolôs liderados por um dos irmãos Morton.}
 {4263}{}{Um eremita afastando alguns cães selvagens.}
-{4264}{}{Um eremita afastando alguns ratos toupeira mutantes.}
+{4264}{}{Um eremita afastando alguns ratos-porco mutantes.}
 {4265}{}{Um eremita com alguns cães lutando contra ratos toupeira mutantes.}
-{4266}{}{Alguns ratos toupeira mutantes lutando contra outros ratos toupeira mutantes.}
+{4266}{}{Alguns ratos-toupeira mutantes lutando contra ratos-porco mutantes.}
 {4267}{}{Alguns ratos toupeira mutantes lutando contra algumas plantas esporos.}
-{4268}{}{Alguns ratos toupeira mutantes lutando contra alguns cães selvagens.}
+{4268}{}{Alguns ratos-porco mutantes lutando contra alguns cães selvagens.}
 {4269}{}{Um eremita.}
 {4270}{}{Um homem guardando uma ponte.}
 {4271}{}{Os Cavaleiros do Rei Arthur lutando contra um rato.}
@@ -841,7 +841,7 @@
 {4413}{}{Alguns geckos.}
 {4414}{}{Uma matilha de cães selvagens.}
 {4415}{}{Uma familia de radscorpions.}
-{4416}{}{Um monte de ratos toupeira mutantes.}
+{4416}{}{Um monte de ratos-porco mutantes.}
 {4417}{}{Um monte de ratos mutantes.}
 {4418}{}{Alguns catadores lutando contra um bando de malucos.}
 {4419}{}{Alguns ghouls catadores afastando alguns malucos.}
@@ -868,7 +868,7 @@
 {4466}{}{Alguns geckos.}
 {4467}{}{Uma matilha de cães selvagens.}
 {4468}{}{Uma familia de radscorpions.}
-{4469}{}{Um monte de ratos toupeira mutantes.}
+{4469}{}{Um monte de ratos-porco mutantes.}
 {4470}{}{Um monte de ratos mutantes.}
 {4471}{}{Alguns catadores lutando contra um bando de malucos.}
 {4472}{}{Alguns ghouls catadores afastando alguns malucos}

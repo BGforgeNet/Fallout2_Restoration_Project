@@ -12,7 +12,7 @@
 {217}{}{No te metas en problemas, Myron, ¿vale?}
 {218}{}{No te vayas muy lejos, Myron.}
 {225}{}{Oye, }
-{230}{}{¡Es una de los hombres de }
+{230}{}{¡Es de la Familia }
 {235}{}{Demuestras tener cojones viniendo por aquí. Pero te sugiero que te marches.}
 {236}{}{Pareces una }
 {240}{}{¿Por qué no vuelvas a tu }

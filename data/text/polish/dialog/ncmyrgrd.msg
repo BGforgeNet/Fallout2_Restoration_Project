@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {150}{}{Widzisz znudzonego strażnika. Chyba wolałby być w tej chwili daleko stąd.}
 {151}{}{Widzisz jednego ze znudzonych strażników Myrona.}
 {152}{}{Widzisz jednego ze znudzonych strażników Myrona. Chyba wolałby być w tej chwili daleko stąd.}

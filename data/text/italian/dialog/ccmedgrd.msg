@@ -1,4 +1,4 @@
-{100}{}{Vedi una guardia.}
+{100}{female_npc}{Vedi una guardia.}
 {101}{}{Vedi una guardia in armatura da combattimento.}
 {102}{}{Vedi una persona che indossa un'armatura da combattimento. Sul petto c'e' uno stemma che non ti e' familiare.}
 {103}{}{Niente da segnalare.}

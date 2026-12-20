@@ -9,11 +9,11 @@
 {205}{}{Den kan tändas igen, om visdomen missanvänds.}
 {206}{}{Därmed ingen veta skall, vi rädes Eldfloden åter tänds.}
 {207}{}{Men en dag ska människor resa sig över sin vilja till förstörelse.}
-{208}{}{Och Minnesmärket ska finnas där, väntande på botgörelse.}
+{208}{}{Och Minnesmärket ska finnas kvar, i väntan på att tas fram igen.}
 {209}{}{Så vi utför vår heliga uppgift, all visdom i vår hand.}
 {210}{}{Aldrig mer använda, men skydda från tidens tand.}
 {211}{}{Så nu mina vänner, res iväg med huvudet högt;}
-{212}{}{För ni har alla visdomens väktare mött.}
+{212}{}{För åt oss alla, visdomens väktare, har kunskapen givits.}
 {213}{}{Ta nu ett ögonblick och reflektera över det jag sagt.}
 {224}{}{Ta nu ett ögonblick och reflektera över det jag sagt.}
 {300}{}{Var hälsad, min vän. Jag tror inte att jag har sett dig här förut. Mitt namn är broder Matthew och jag hjälper till

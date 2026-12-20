@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-11:31+0000\n"
+"POT-Creation-Date: 2026-12-19-18:19+0000\n"
 "PO-Revision-Date: 2026-05-14 14:55+0000\n"
 "Last-Translator: Marcin Głąb <coodgeneral@gmail.com>\n"
 "Language-Team: Polish <https://hive.bgforge.net/projects/fallout/rp/pl/>\n"
@@ -6215,11 +6215,11 @@ msgstr "Musimy jej strzec i dbać o nią. Mimo, że ogień zgasł;"
 
 #: dialog/abmatt.msg:205
 msgid "It could ignite once again, should the wisdom be misused."
-msgstr "Może zapłonąć ponownie, czy pozwolimy aby ta wiedza została zmarnowana."
+msgstr "Ogień może zapłonąć na nowo, jeśli zrobimy z tej wiedzy zły użytek."
 
 #: dialog/abmatt.msg:206
 msgid "Thus, no one shall learn, for fear of another, Flame Deluge."
-msgstr "By nikt nie poznał strachu przed następnym, Potopem Ognia."
+msgstr "Niech więc nikt jej nie zgłębia, z obawy przed kolejnym Potopem Ognia."
 
 #: dialog/abmatt.msg:207
 msgid "But one day, men shall rise above their desire for destruction."
@@ -6236,14 +6236,14 @@ msgstr ""
 
 #: dialog/abmatt.msg:210
 msgid "We must preserve and protect it, but never shall we use."
-msgstr "Musimy przetrwać i ją chronić, ale nigdy z niej nie korzystać."
+msgstr "Musimy ją zachować i chronić, lecz nigdy z niej nie korzystać."
 
 #: dialog/abmatt.msg:211
 msgid "So go now my friends, and let your spirits be lifted;"
 msgstr "Więc idźcie moi przyjaciele i nie wasze dusze będą pełne nadziei;"
 
 #: dialog/abmatt.msg:212
-msgid "For the guardians of knowledge, we have each, been gifted."
+msgid "For the guardians of knowledge, we have each been gifted."
 msgstr "Gdyż jako strażnicy wiedzy, wszyscy zostaliśmy, nagrodzeni."
 
 #: dialog/abmatt.msg:213 dialog/abmatt.msg:224
@@ -6819,13 +6819,13 @@ msgid "Thanks again for your help."
 msgstr "Jeszcze raz dzięki za pomoc."
 
 #: dialog/abmergrd.msg:100 dialog/bcdargrd.msg:100 dialog/ccggbak.msg:100
-#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/ccmedgrd.msg:100
-#: dialog/dcchcgrd.msg:100 dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100
-#: dialog/dcrebdor.msg:100 dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100
-#: dialog/mcslgext.msg:100 dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101
-#: dialog/scwesgrd.msg:100 dialog/vimergrd.msg:100
+#: dialog/ccgrdca.msg:100 dialog/ccgrdpa.msg:100 dialog/dcchcgrd.msg:100
+#: dialog/dcg1grd.msg:100 dialog/dcmarc.msg:100 dialog/dcrebdor.msg:100
+#: dialog/dcrebgrd.msg:100 dialog/eccvngrd.msg:100 dialog/mcslgext.msg:100
+#: dialog/ncmyrgrd.msg:100 dialog/scbgrd.msg:101 dialog/scwesgrd.msg:100
+#: dialog/vimergrd.msg:100
 msgid "You see a guard."
-msgstr "Widzisz strażniczkę."
+msgstr "Widzisz strażnika."
 
 #: dialog/abmergrd.msg:101
 msgid "He seems to be hired muscle for the merchant."
@@ -22297,6 +22297,11 @@ msgstr ""
 #: dialog/ccmaster.msg:195
 msgid "Droog?"
 msgstr "Druug?"
+
+#: dialog/ccmedgrd.msg:100
+msgctxt "female_npc"
+msgid "You see a guard."
+msgstr "Widzisz strażniczkę."
 
 #: dialog/ccmedgrd.msg:102
 msgid ""
@@ -58083,15 +58088,15 @@ msgstr "W porządku, spróbuję."
 msgid "Alright! Let's make drugs! What do you wish to create?!"
 msgstr "Wspaniale! Zróbmy jakieś leki! Co chcemy zrobić?!"
 
-#: dialog/epac9.msg:221 game/pro_item.msg:4000
+#: dialog/epac9.msg:221
 msgid "Stimpak"
 msgstr "Stimpaki."
 
-#: dialog/epac9.msg:222 game/pro_item.msg:14400
+#: dialog/epac9.msg:222
 msgid "Super Stimpak"
 msgstr "Super Stimpaki."
 
-#: dialog/epac9.msg:223 game/pro_item.msg:33400
+#: dialog/epac9.msg:223
 msgid "Poison"
 msgstr "Truciznę."
 
@@ -58099,23 +58104,23 @@ msgstr "Truciznę."
 msgid "Poison Antidote"
 msgstr "Odtrutkę."
 
-#: dialog/epac9.msg:225 game/pro_item.msg:4700
+#: dialog/epac9.msg:225
 msgid "First Aid Kit"
 msgstr "Apteczkę pierwszej pomocy."
 
-#: dialog/epac9.msg:226 game/pro_item.msg:9100
+#: dialog/epac9.msg:226
 msgid "Doctor's Bag"
 msgstr "Torbę lekarską."
 
-#: dialog/epac9.msg:227 game/pro_item.msg:8700
+#: dialog/epac9.msg:227
 msgid "Buffout"
 msgstr "Wygrzew."
 
-#: dialog/epac9.msg:228 game/pro_item.msg:5300
+#: dialog/epac9.msg:228
 msgid "Mentats"
 msgstr "Mentaty."
 
-#: dialog/epac9.msg:229 game/pro_item.msg:11000
+#: dialog/epac9.msg:229
 msgid "Psycho"
 msgstr "Psycho."
 
@@ -58334,11 +58339,11 @@ msgstr ""
 "nitrogliceryną, która ustabilizuje nieregularną pracę serca i zapobiegnie "
 "zawałowi."
 
-#: dialog/epac9.msg:380 game/pro_item.msg:10900
+#: dialog/epac9.msg:380
 msgid "Rad-X"
 msgstr "Rad-X."
 
-#: dialog/epac9.msg:381 game/pro_item.msg:4800
+#: dialog/epac9.msg:381
 msgid "RadAway"
 msgstr "AntyRad."
 
@@ -256453,17 +256458,13 @@ msgstr "%s haniebnie pudłuje i traci %d PW"
 msgid "the head"
 msgstr "w głowę"
 
-#: game/combat.msg:1111 game/combat.msg:1181 game/combat.msg:1211
-#: game/combat.msg:1251 game/combat.msg:1271 game/combat.msg:1461
-#: game/combat.msg:1491 game/combat.msg:1511 game/combat.msg:1601
-#: game/combat.msg:1851 game/combat.msg:1991 game/combat.msg:2001
+#: game/combat.msg:1111
+msgctxt "human_hit_location"
 msgid "the left arm"
 msgstr "w lewą rękę"
 
-#: game/combat.msg:1112 game/combat.msg:1182 game/combat.msg:1212
-#: game/combat.msg:1252 game/combat.msg:1272 game/combat.msg:1462
-#: game/combat.msg:1492 game/combat.msg:1512 game/combat.msg:1602
-#: game/combat.msg:1852 game/combat.msg:1992 game/combat.msg:2002
+#: game/combat.msg:1112
+msgctxt "human_hit_location"
 msgid "the right arm"
 msgstr "w prawą rękę"
 
@@ -256589,6 +256590,20 @@ msgstr "w czujniki"
 #: game/combat.msg:1907 game/combat.msg:2017
 msgid "the regulator"
 msgstr "w regulator"
+
+#: game/combat.msg:1181 game/combat.msg:1211 game/combat.msg:1251
+#: game/combat.msg:1271 game/combat.msg:1461 game/combat.msg:1491
+#: game/combat.msg:1511 game/combat.msg:1601 game/combat.msg:1851
+#: game/combat.msg:1991 game/combat.msg:2001
+msgid "the left arm"
+msgstr "w lewą rękę"
+
+#: game/combat.msg:1182 game/combat.msg:1212 game/combat.msg:1252
+#: game/combat.msg:1272 game/combat.msg:1462 game/combat.msg:1492
+#: game/combat.msg:1512 game/combat.msg:1602 game/combat.msg:1852
+#: game/combat.msg:1992 game/combat.msg:2002
+msgid "the right arm"
+msgstr "w prawą rękę"
 
 #: game/combat.msg:1191 game/combat.msg:1241 game/combat.msg:1551
 msgid "the left paw"
@@ -268904,7 +268919,7 @@ msgctxt "perk"
 msgid "Mysterious Stranger"
 msgstr "Tajemniczy Wędrowiec"
 
-#: game/perk.msg:148 game/scrname.msg:585
+#: game/perk.msg:148
 msgid "Ranger"
 msgstr "Obieżyświat"
 
@@ -268948,15 +268963,18 @@ msgstr "Uzal. od Psycho"
 msgid "RadAway Addiction"
 msgstr "Uzal. od AntyRadu"
 
-#: game/perk.msg:159 game/perk.msg:1159
+#: game/perk.msg:159
+msgctxt "perk_name"
 msgid "Weapon Long Range"
 msgstr "Zasięg broni"
 
-#: game/perk.msg:160 game/perk.msg:1160
+#: game/perk.msg:160
+msgctxt "perk_name"
 msgid "Weapon Accurate"
 msgstr "Celność broni"
 
-#: game/perk.msg:161 game/perk.msg:1161
+#: game/perk.msg:161
+msgctxt "perk_name"
 msgid "Weapon Penetrate"
 msgstr "Zdolność penetracji broni"
 
@@ -268964,7 +268982,8 @@ msgstr "Zdolność penetracji broni"
 msgid "Weapon Knockback"
 msgstr "Moc broni"
 
-#: game/perk.msg:163 game/perk.msg:1163
+#: game/perk.msg:163
+msgctxt "perk_name"
 msgid "Powered Armor"
 msgstr "Pancerz wspomagany"
 
@@ -268972,27 +268991,33 @@ msgstr "Pancerz wspomagany"
 msgid "Combat Armor"
 msgstr "pancerz bojowy"
 
-#: game/perk.msg:165 game/perk.msg:1165
+#: game/perk.msg:165
+msgctxt "perk_name"
 msgid "Weapon Scope Range"
 msgstr "Zasięg broni wspomaganej optyką"
 
-#: game/perk.msg:166 game/perk.msg:1166
+#: game/perk.msg:166
+msgctxt "perk_name"
 msgid "Weapon Fast Reload"
 msgstr "Szybkie przeładowanie"
 
-#: game/perk.msg:167 game/perk.msg:1167
+#: game/perk.msg:167
+msgctxt "perk_name"
 msgid "Weapon Night Sight"
 msgstr "Noktowizor"
 
-#: game/perk.msg:168 game/perk.msg:1168
+#: game/perk.msg:168
+msgctxt "perk_name"
 msgid "Weapon Flameboy"
 msgstr "Ognisty podmuch"
 
-#: game/perk.msg:169 game/perk.msg:1169
+#: game/perk.msg:169
+msgctxt "perk_name"
 msgid "Armor Advanced I"
 msgstr "Super Pancerz I"
 
-#: game/perk.msg:170 game/perk.msg:1170
+#: game/perk.msg:170
+msgctxt "perk_name"
 msgid "Armor Advanced II"
 msgstr "Super Pancerz II"
 
@@ -269004,7 +269029,8 @@ msgstr "Uzal. od Jetu"
 msgid "Tragic Addiction"
 msgstr "Tragiczne uzależnienie"
 
-#: game/perk.msg:173 game/perk.msg:1173
+#: game/perk.msg:173
+msgctxt "perk_name"
 msgid "Armor Charisma"
 msgstr "Urok pancerza"
 
@@ -269184,7 +269210,8 @@ msgstr "Efekty uboczne użycia Doktomatu II"
 msgid "Expert Excrement Expeditor"
 msgstr "Wybitny Szambonurek"
 
-#: game/perk.msg:218 game/perk.msg:1218
+#: game/perk.msg:218
+msgctxt "perk_name"
 msgid "Weapon Enhanced Knockout"
 msgstr "Wzmocniona siła uderzenia"
 
@@ -269700,6 +269727,46 @@ msgstr "Masz zawroty głowy, a przed oczami latają ci ciemne mroczki."
 msgid "You feel nauseous."
 msgstr "Odczuwasz mdłości."
 
+#: game/perk.msg:1159
+msgid "Weapon Long Range"
+msgstr "Zasięg broni"
+
+#: game/perk.msg:1160
+msgid "Weapon Accurate"
+msgstr "Celność broni"
+
+#: game/perk.msg:1161
+msgid "Weapon Penetrate"
+msgstr "Zdolność penetracji broni"
+
+#: game/perk.msg:1163
+msgid "Powered Armor"
+msgstr "Pancerz wspomagany"
+
+#: game/perk.msg:1165
+msgid "Weapon Scope Range"
+msgstr "Zasięg broni wspomaganej optyką"
+
+#: game/perk.msg:1166
+msgid "Weapon Fast Reload"
+msgstr "Szybkie przeładowanie"
+
+#: game/perk.msg:1167
+msgid "Weapon Night Sight"
+msgstr "Noktowizor"
+
+#: game/perk.msg:1168
+msgid "Weapon Flameboy"
+msgstr "Ognisty podmuch"
+
+#: game/perk.msg:1169
+msgid "Armor Advanced I"
+msgstr "Super Pancerz I"
+
+#: game/perk.msg:1170
+msgid "Armor Advanced II"
+msgstr "Super Pancerz II"
+
 #: game/perk.msg:1171
 msgid ""
 "Everything is moving so slowly... you need to get some more Jet, right NOW!"
@@ -269710,6 +269777,10 @@ msgstr ""
 #: game/perk.msg:1172
 msgid "You feel a burning desire to open another box of Tragic cards."
 msgstr "Czujesz palącą potrzebę otwarcia kolejnego pudełka Tragicznych kart."
+
+#: game/perk.msg:1173
+msgid "Armor Charisma"
+msgstr "Urok pancerza"
 
 #: game/perk.msg:1174
 msgid ""
@@ -270000,6 +270071,10 @@ msgstr ""
 msgid "You can sling bull with the best of them."
 msgstr "Jesteś w tym naprawdę dobry..."
 
+#: game/perk.msg:1218
+msgid "Weapon Enhanced Knockout"
+msgstr "Wzmocniona siła uderzenia"
+
 #: game/perk.msg:1219
 msgid ""
 "The good thing is that everyone around you has more critical failures in "
@@ -270021,7 +270096,7 @@ msgctxt "male_npc"
 msgid "Villager"
 msgstr "Mieszkaniec wioski"
 
-#: game/pro_crit.msg:400 game/scrname.msg:156 game/scrname.msg:222
+#: game/pro_crit.msg:400
 msgid "Villager"
 msgstr "Mieszkaniec wioski"
 
@@ -270896,7 +270971,7 @@ msgctxt "male_npc"
 msgid "Prospector"
 msgstr "Poszukiwacz złota"
 
-#: game/pro_crit.msg:23700 game/scrname.msg:863 game/scrname.msg:1215
+#: game/pro_crit.msg:23700
 msgid "Prospector"
 msgstr "Poszukiwacz złota"
 
@@ -272565,6 +272640,11 @@ msgstr ""
 "Średniej wielkości ogniwo wytwarzające energię w procesie mikrosyntezy "
 "termojądrowej. Autonomiczna elektrownia atomowa."
 
+#: game/pro_item.msg:4000
+msgctxt "item_name"
+msgid "Stimpak"
+msgstr "Stimpak"
+
 #: game/pro_item.msg:4001
 msgid ""
 "A healing chem. When injected, the chem provides immediate healing of minor "
@@ -272615,6 +272695,11 @@ msgstr "torba"
 msgid "An average sized bag. Made from weaved brahmin hairs."
 msgstr "Torba średniej wielkości, wykonana z tkanego owłosienia braminy."
 
+#: game/pro_item.msg:4700
+msgctxt "item_name"
+msgid "First Aid Kit"
+msgstr "Apteczka pierwszej pomocy"
+
 #: game/pro_item.msg:4701
 msgid ""
 "A small kit containing basic medical equipment. Bandages, wraps, antiseptic "
@@ -272622,6 +272707,11 @@ msgid ""
 msgstr ""
 "Niewielki zestaw zawierający podstawowe środki medyczne. Plastry, bandaże, "
 "aerozol antyseptyczny i inne podobne materiały."
+
+#: game/pro_item.msg:4800
+msgctxt "item_name"
+msgid "RadAway"
+msgstr "AntyRad"
 
 #: game/pro_item.msg:4801
 msgid ""
@@ -272677,6 +272767,11 @@ msgstr ""
 "Licznik Geigera produkcji Wattz Electronics, model WID-Rad. Wykrywa obecność "
 "i siłę promieniowania."
 
+#: game/pro_item.msg:5300
+msgctxt "item_name"
+msgid "Mentats"
+msgstr "Mentaty"
+
 #: game/pro_item.msg:5301
 msgid ""
 "A pillbox of mind-altering chems. Increases memory related functions, and "
@@ -272690,7 +272785,8 @@ msgctxt "inactive_item"
 msgid "Stealth Boy"
 msgstr "urządzenie maskujące"
 
-#: game/pro_item.msg:5401 game/pro_item.msg:21001
+#: game/pro_item.msg:5401
+msgctxt "inactive_item"
 msgid ""
 "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
 "field that transmits the reflected light from one side of an object to the "
@@ -272962,6 +273058,11 @@ msgstr ""
 "Książka o technikach i ideałach skautingu. Zawiera bardzo praktyczne "
 "informacje o życiu z dala od cywilizacji."
 
+#: game/pro_item.msg:8700
+msgctxt "item_name"
+msgid "Buffout"
+msgstr "Wygrzew"
+
 #: game/pro_item.msg:8701
 msgid ""
 "Highly advanced steroids. While in effect, they increase strength and "
@@ -272993,6 +273094,11 @@ msgstr "plecak"
 #: game/pro_item.msg:9001
 msgid "A basic backpack, with optional carrying straps."
 msgstr "Prosty plecak z dodatkowymi paskami."
+
+#: game/pro_item.msg:9100
+msgctxt "item_name"
+msgid "Doctor's Bag"
+msgstr "Torba lekarska"
 
 #: game/pro_item.msg:9101
 msgid ""
@@ -273151,12 +273257,22 @@ msgstr "kości"
 msgid "A collection of strange bones."
 msgstr "Zbiór dziwnych kości."
 
+#: game/pro_item.msg:10900
+msgctxt "item_name"
+msgid "Rad-X"
+msgstr "Rad-X"
+
 #: game/pro_item.msg:10901
 msgid ""
 "Anti-radiation chems to be taken before exposure. No known side effects."
 msgstr ""
 "Narkotyk antyradiacyjny (uwaga, należy stosować go PRZED wystawieniem się na "
 "promieniowanie). Brak znanych efektów ubocznych."
+
+#: game/pro_item.msg:11000
+msgctxt "item_name"
+msgid "Psycho"
+msgstr "Psycho"
 
 #: game/pro_item.msg:11001
 msgid ""
@@ -273413,6 +273529,11 @@ msgstr ""
 "Karabin snajperski DKS-501. Doskonała broń palna dalekiego zasięgu. "
 "Pierwotnie kalibru 7,62 mm, ale ten egzemplarz ma lufę o bardziej popularnej "
 "średnicy 5,56 mm. Min. SI: 5."
+
+#: game/pro_item.msg:14400
+msgctxt "item_name"
+msgid "Super Stimpak"
+msgstr "Superstimpak"
 
 #: game/pro_item.msg:14401
 msgid ""
@@ -273754,6 +273875,16 @@ msgstr ""
 #: game/pro_item.msg:21000
 msgid "Stealth Boy"
 msgstr "urządzenie maskujące"
+
+#: game/pro_item.msg:21001
+msgid ""
+"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
+"field that transmits the reflected light from one side of an object to the "
+"other."
+msgstr ""
+"SkradoBoy 3001 - osobiste urządzenie maskujące produkcji firmy RobCo. "
+"Wytwarza pole modulujące, które zakrzywia promienie światła wokół osoby "
+"użytkownika."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
@@ -274936,6 +275067,11 @@ msgstr "pigułki na serce"
 #: game/pro_item.msg:33301
 msgid "These pills are used by people with heart problems."
 msgstr "Pigułki zażywane przez osoby z chorobami układu krążenia."
+
+#: game/pro_item.msg:33400
+msgctxt "item_name"
+msgid "Poison"
+msgstr "Trucizna"
 
 #: game/pro_item.msg:33401
 msgid "A hypodermic needle full of powerful poison."
@@ -285785,6 +285921,11 @@ msgstr "Sheila"
 msgid "Mom"
 msgstr "Mamuśka"
 
+#: game/scrname.msg:156 game/scrname.msg:222
+msgctxt "generic_npc"
+msgid "Villager"
+msgstr "Mieszkaniec wioski"
+
 #: game/scrname.msg:157
 msgid "Slave Run"
 msgstr "Polowanie na niewolników"
@@ -286569,6 +286710,11 @@ msgstr "Strażnik karawany"
 msgid "Hunter"
 msgstr "Łowca"
 
+#: game/scrname.msg:585
+msgctxt "faction_member"
+msgid "Ranger"
+msgstr "Strażnik"
+
 #: game/scrname.msg:591 game/scrname.msg:597 game/scrname.msg:599
 msgid "Patrol Guard"
 msgstr "Patrol"
@@ -287038,6 +287184,11 @@ msgstr "Jul"
 #: game/scrname.msg:858
 msgid "Kerith"
 msgstr "Kerith"
+
+#: game/scrname.msg:863 game/scrname.msg:1215
+msgctxt "generic_npc"
+msgid "Prospector"
+msgstr "Poszukiwacz złota"
 
 #: game/scrname.msg:864
 msgid "Gang Member"

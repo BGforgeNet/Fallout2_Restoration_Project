@@ -84,7 +84,7 @@
 {354}{}{Wenn du Tommy den Ball siehst, gehe im lieber aus dem Weg.}
 {355}{}{Legst du für mich ein gutes Wort bei Bishop ein?}
 {356}{}{Nicht schlecht. Ich wünschte, ich hätte auch einen Fuß in der Tür vom Boss.}
-{357}{}{Soll ich dir irgendwas holen, Boss?}
+{357}{}{Haste 'nen Tipp für einen wie mich?}
 {358}{}{Die Familie Bishop war immer gut zu mir.}
 {359}{}{John Bishop wird diese Stadt regieren.}
 {360}{}{Ist alles ziemlich ruhig heute.}

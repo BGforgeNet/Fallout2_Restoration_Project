@@ -1,4 +1,4 @@
-{100}{}{Widzisz strażniczkę.}
+{100}{}{Widzisz strażnika.}
 {101}{}{Widzisz strażnika Baru z Kasynem Becky.}
 {150}{}{Wygląda, jakby wzrokiem wyszukiwał w tłumie złodziei.}
 {151}{}{Wygląda, jakby miał na oku każdego w tym pomieszczeniu.}

@@ -29,8 +29,7 @@
 {411}{}{Begleite mich! Gemeinsam können wir über die Galaxie herrschen!}
 {412}{}{Wusstest du, dass der große Obi-Wan-Killap MICH um Hilfe gebeten hat?}
 {413}{}{Sag es bitte nicht Obi-Wan-Killap, aber ich glaube, er könnte den Verstand verlieren.}
-{414}{}{Ich half mehrere eklige Käfer zu zerquetschen. Danke mir später.
-}
+{414}{}{Ich half mehrere eklige Käfer zu zerquetschen. Danke mir später.}
 {500}{}{Du siehst Jotisz the Hutt.}
 {501}{}{Dieser Kerl ist groß, fett und grün.}
 {510}{}{Ich bin Jotisz the Hutt. Ich mag wie eine große fette grüne Schnecke aussehen, aber tatsächlich half ich,

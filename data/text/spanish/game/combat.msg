@@ -172,8 +172,8 @@
 {733}{female_npc}{%s falla críticamente y pierde 1 punto de salud}
 {734}{female_npc}{%s falla críticamente y pierde %d puntos de salud}
 {1110}{}{la cabeza}
-{1111}{}{el brazo izquierdo}
-{1112}{}{el brazo derecho}
+{1111}{human_hit_location}{el brazo izquierdo}
+{1112}{human_hit_location}{el brazo derecho}
 {1113}{}{el torso}
 {1114}{}{la pierna derecha}
 {1115}{}{la pierna izquierda}

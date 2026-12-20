@@ -56,21 +56,21 @@
 {156}{}{Dipendenza da Mentat}
 {157}{}{Dipendenza da Psycho}
 {158}{}{Dipendenza da RadAway}
-{159}{}{Arma a lungo raggio}
-{160}{}{Arma precisa}
-{161}{}{Penetrazione dell'arma}
+{159}{perk_name}{Arma a lungo raggio}
+{160}{perk_name}{Arma precisa}
+{161}{perk_name}{Penetrazione dell'arma}
 {162}{}{Rinculo dell'arma}
-{163}{}{Powered Armor}
+{163}{perk_name}{Powered Armor}
 {164}{}{Armatura da Combattimento}
-{165}{}{Portata con Mirino}
-{166}{}{Ricarica rapida dell'arma}
-{167}{}{Puntamento Notturno}
-{168}{}{Arma incendiaria}
-{169}{}{Armatura avanzata I}
-{170}{}{Armatura avanzata II}
+{165}{perk_name}{Portata con Mirino}
+{166}{perk_name}{Ricarica rapida dell'arma}
+{167}{perk_name}{Puntamento Notturno}
+{168}{perk_name}{Arma incendiaria}
+{169}{perk_name}{Armatura avanzata I}
+{170}{perk_name}{Armatura avanzata II}
 {171}{}{Dipendenza da Jet}
 {172}{}{Dipendenza da Tragic}
-{173}{}{Armatura Carisma}
+{173}{perk_name}{Armatura Carisma}
 {174}{}{Scuoiatura Gecki}
 {175}{}{Armatura Dermica Anti-Impatto}
 {176}{}{Pot. Imp. Dermico d'Assalto.}
@@ -115,7 +115,7 @@
 {215}{}{Punti Vita Diminuiti dall'Autodoc}
 {216}{}{Punti Vita Diminuiti dall'Autodoc II}
 {217}{}{Spalatore di Letame Esperto}
-{218}{}{Colpo da KO potenziato}
+{218}{perk_name}{Colpo da KO potenziato}
 {219}{}{Iettatore}
 {220}{}{Dipendenza da Alcol}
 {221}{}{Fumatore}

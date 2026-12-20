@@ -552,7 +552,7 @@
 {1620}{}{Debería haber usado la izquierda.}
 {1621}{}{¡Me has roto el brazo!}
 {1622}{}{¡Lamentarás eso!}
-{1623}{}{Aún me quedan un par de dedos.}
+{1623}{}{¡Que me están matando aquí!}
 {1624}{}{Adiós a Wimbledon.}
 {1625}{}{Sieg h... oh, mejor no.}
 {1626}{}{¡Me has desarmado!}

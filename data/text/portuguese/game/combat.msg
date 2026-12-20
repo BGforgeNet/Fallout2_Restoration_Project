@@ -172,8 +172,8 @@
 {733}{female_npc}{%s erro critico, perdeu 1 ponto de vida}
 {734}{female_npc}{%s erro critico, perdeu %d pontos de vida}
 {1110}{}{na cabeça}
-{1111}{}{no braço esquerdo}
-{1112}{}{no braço direito}
+{1111}{human_hit_location}{no braço esquerdo}
+{1112}{human_hit_location}{no braço direito}
 {1113}{}{no tronco}
 {1114}{}{na perna direita}
 {1115}{}{na perna esquerda}

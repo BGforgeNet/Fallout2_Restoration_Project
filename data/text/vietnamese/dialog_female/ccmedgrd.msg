@@ -1,4 +1,4 @@
-{100}{}{Bạn thấy một lính gác.}
+{100}{female_npc}{Bạn thấy một lính gác.}
 {101}{}{Bạn thấy một lính gác mặc áo giáp chiến đấu.}
 {102}{}{Bạn thấy ai đó mặc áo giáp chiến đấu. Có miếng phù hiệu trên tấm giáp ngực
 mà bạn không nhận ra.}

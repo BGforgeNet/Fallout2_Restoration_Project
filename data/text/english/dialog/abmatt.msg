@@ -16,7 +16,7 @@
 {209}{}{So we tend to our holy task, lest all that wisdom, we lose.}
 {210}{}{We must preserve and protect it, but never shall we use.}
 {211}{}{So go now my friends, and let your spirits be lifted;}
-{212}{}{For the guardians of knowledge, we have each, been gifted.}
+{212}{}{For the guardians of knowledge, we have each been gifted.}
 {213}{}{Now, please take a moment and reflect on what I have said.}
 
 {224}{}{Now, please take a moment and reflect on what I have said.}

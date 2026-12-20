@@ -71,7 +71,7 @@
 {153}{}{Billy}                          # DCBilly.int     ; One-tooth Billy in the Hole in the Den
 {154}{}{Sheila}                         # DCSheila.int    ; Sheila, the prostitute in the Hole in the Den
 {155}{}{Mom}                            # DCMom.int       ; Mom, who run's Mom's in the Den
-{156}{}{Villager}                       # DCSlvRun.int    ; Generic People for Slave Runs
+{156}{generic_npc}{Villager}                       # DCSlvRun.int    ; Generic People for Slave Runs
 {157}{}{Slave Run}                      # DNSlvRun.int    ; Map Script for Den Slave Runs
 {158}{}{Slave Cart}                     # DISlvCrt.int    ; Slave Cart to take the Player to Den
 {159}{}{Den Business Area}              # DenBus1.int     ; Map Script for Den business area 1
@@ -137,7 +137,7 @@
 {219}{}{Randal}                         # VCRandal.int    ; Chief Admenities Officer of Vault City
 {220}{}{Goo}                            # KTGoo.int       ; Toxic Goo in the rat caves (Klamath)
 {221}{}{Barkus}                         # VCBarkus.int    ; Barkus, Vault City Service Coordinator
-{222}{}{Villager}                       # VCGenVil.int    ; Generic Villager around Vault City
+{222}{generic_npc}{Villager}                       # VCGenVil.int    ; Generic Villager around Vault City
 {223}{}{Stark}                          # VCStark.int     ; Vault City Sargent Stark
 {224}{}{Vault Gate Guard}               # VCVltGrd.int    ; Guard for entrance into the Vault of VC
 {225}{}{Old Joe}                        # VCOldJoe.int    ; Crazy Old Joe (Vault City)
@@ -500,7 +500,7 @@
 {582}{}{Mobster}                        # ECMobstr.int    ; Random Encounter Mobster (Outside New Reno)
 {583}{}{Hunter}                         # ECHntLdr.int    ; Random Encoutner Hunting Party Leader
 {584}{}{Hunter}                         # ECHunter.int    ; Random Encounter Hunting Party
-{585}{}{Ranger}                         # ECRanger.int    ; Random Encounter NCR Rangers (Patrol)
+{585}{faction_member}{Ranger}                         # ECRanger.int    ; Random Encounter NCR Rangers (Patrol)
 {586}{}{Mercenary}                      # ECMercs.int     ; Random Encounter Mercenaries
 {587}{}{Mercenary}                      # ECMrcLdr.int    ; Random Encounter Mercenary Leader
 {588}{}{Raider}                         # ECRadGrp.int    ; Random Encounter Raider Party
@@ -778,7 +778,7 @@
 {860}{}{Ghoul}                          # GCRGhul.int     ; Reactor ghoul that doesn't move
 {861}{}{}                               # ECRaiBow.int    ; Random Encounter Gays
 {862}{}{}                               # ECMstAmy.int    ; Random Encounter Master's Army
-{863}{}{Prospector}                     # ECProspe.int    ; Random Encounter Prospector
+{863}{generic_npc}{Prospector}                     # ECProspe.int    ; Random Encounter Prospector
 {864}{}{Gang Member}                    # ECPrsGng.int    ; Random Encounter Press Gang
 {865}{}{Nomad Chief}                    # ECNomChf.int    ; Random Encounter Nomad Chief
 {866}{}{Hubologist}                     # ECElRon.int     ; Hubologist Patrol
@@ -1130,7 +1130,7 @@
 {1212}{}{}                              # csTouch.int     ; Script to signal if dude touches container objects (in Navarro)
 {1213}{}{}                              # csArea.int      ; Script to signal if dude enters an area (in Navarro)
 {1214}{}{Guard}                         # RCAscGrd.int    ; Generic Guard for Ascorti's Bar
-{1215}{}{Prospector}                    # ECLdPros.int    ; Random Encounter Lead Prospector
+{1215}{generic_npc}{Prospector}                    # ECLdPros.int    ; Random Encounter Lead Prospector
 {1216}{}{Bootleggers}                   # ECLdBoot.int    ; Random Encounter Lead Bootlegger
 {1217}{}{}                              # csOpen.int      ; Script to signal if dude uses door w/o permission (in Navarro)
 {1218}{}{Dan}                           # hcDan.int       ; Dan, Spouse of murdered conspirator.

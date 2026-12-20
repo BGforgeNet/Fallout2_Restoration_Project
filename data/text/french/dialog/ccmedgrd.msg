@@ -1,4 +1,4 @@
-{100}{}{Tu vois un garde.}
+{100}{female_npc}{Tu vois un garde.}
 {101}{}{Tu vois un garde en armure de combat.}
 {102}{}{Tu vois quelqu'un en armure de combat. Son plastron porte un insigne que tu n'as jamais vu avant.}
 {103}{}{Rien à signaler.}
