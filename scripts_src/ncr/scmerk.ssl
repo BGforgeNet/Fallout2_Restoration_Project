@@ -144,9 +144,10 @@ procedure checktime;
 #define MERK_TIMER_STAIRS_TOUCHED 6
 #define MERK_TIMER_ENSURE_NO_STUCK_FIGHT 7 //added by killap
 
-// Merk walks between NCR Bazaar (ncrent) and NCR Council (ncr2). Map var 8 is
-// MVAR_Do_Lenny_Fight only on ncrent; on ncr2 it is MVAR_Fergus_Knows. Only read it
-// as the Lenny fight on the Bazaar map.
+/**
+ * True while the Lenny fight is on. Only checked on NCR Bazaar: Merk also lives on
+ * NCR Council (ncr2), where map var 8 is `MVAR_Fergus_Knows`, not `MVAR_Do_Lenny_Fight`.
+ */
 #define lenny_fight_on ((cur_map_index == MAP_NCR_BAZAAR) and (map_var(MVAR_Do_Lenny_Fight) == 1))
 
 #define set_merk_seed_status(x) set_mss(x)
