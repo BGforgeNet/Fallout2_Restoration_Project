@@ -1228,7 +1228,7 @@ procedure Node115 begin
       NOption(192,Node028,004);
    else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and (dude_item_count(PID_BRIEFCASE)) and (global_var(GVAR_CHAD_DEAD) == 1) ) then
       NOption(193002,Node2020,004);
-   else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and (map_var(MVAR_Chad_Draw) == 1) ) then
+   else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and ((get_sfall_global_int(SGVAR_CHAD_DRAW) == 1) or ((cur_map_index == MAP_BROKEN_HILLS1) AndAlso (map_var(MVAR_Chad_Draw) == 1))) ) then
       NOption(193003,Node2021,004);
    else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and (dude_item_count(PID_BRIEFCASE)) ) then
       NOption(193001,Node029,004);
