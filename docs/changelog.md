@@ -58,15 +58,28 @@ All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unoffi
 - High Resolution Patch supplementary files (f2_res v0.7)
 - Russian audio v1.2
 
+### General
+
+- Mono speech and sound effects are no longer marked stereo.
+- Removed clicks from the Zippo lighter sound.
+- `critters.lst` includes `habrbe`, matching the NPC Armor mod.
+- Fixed typos in English dialog.
+
 ### Locations
 
 - Abbey
   - Bill's storage box can no longer end up ["locked open"](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/381).
 - Arroyo
   - Removed a leftover script from the temple map.
+  - Better Hakunin lip sync in two lines.
+- Broken Hills
+  - Chad now surrenders at the caravan center and confesses. The fight outcome is kept across maps.
+  - Reporting Chad's death closes his case. The caravan guard tells his Chad story only while the case is open.
 - EPA
   - Removed broken objects from the main EPA maps.
   - Companions return to their lockers' new positions on the updated maps (2.4 only).
+  - Cat Jules' broken-limb float no longer shows ["Error"](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/413).
+  - Elevators have proper button hotkeys (requires a current sfall or Fallout CE).
 - San Francisco
   - [Fixed](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/378) monsters attacking the wanamingo eggs in the tanker hold, and adjusted Suze's hiding spot.
   - Captain Ron Meyers now talks to a PC he has a good reaction to, not only after the PC has helped his crew.
@@ -74,6 +87,10 @@ All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unoffi
   - The repair bay door can no longer end up ["locked open"](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/381).
 - Vault City
   - [Fixed](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/387) a crash in Happy Harry's dialog when the Vault Village quest was resolved peacefully and no weapons were bought for the village. The first weapon offer now shows the same options as when returning to him.
+- Vault 15
+  - Khan on the 3rd floor is no longer [invisible](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/386) with rifle animations disabled.
+- Random encounters
+  - Fixed a visual glitch on cave walls in one cave map (2.4 only).
 
 ### Localizations
 
