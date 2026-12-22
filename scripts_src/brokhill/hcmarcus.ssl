@@ -40,6 +40,13 @@
 #include "../headers/partybkg.h"
 #include "../headers/newreno.h"
 
+/* Player reports about Chad; chad_report_option returns the one Marcus can act on. */
+#define CHAD_REPORT_NONE                (0)
+#define MSG_CHAD_GECKO_LEAD             (192)
+#define MSG_CHAD_EVIDENCE               (193001)
+#define MSG_CHAD_DEAD_WITH_EVIDENCE     (193002)
+#define MSG_CHAD_SURRENDERED            (193003)
+
 /* Standard Script Procedures */
 procedure start;
 procedure critter_p_proc;
@@ -183,6 +190,7 @@ procedure Node2019;
 procedure Node2020; //added by killap - expansion pack
 procedure Node2021; //added by killap - expansion pack
 procedure Put_Chad_In_Jail; //added by killap - expansion pack
+procedure chad_report_option;
 
 
 procedure Put_Conspiracy_In_Jail;
@@ -861,7 +869,7 @@ procedure Node023 begin
       NOption(410,Node114,004);
 
    // Chad
-   if( ( global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_GECKO ) or ( global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS ) ) then
+   if (chad_report_option() != CHAD_REPORT_NONE) then
       NOption(420,Node115,004);
 
    // Escaped Prisoners
@@ -1220,21 +1228,45 @@ procedure Node114b begin
    call Node026;
 end
 
+/**
+ * The one report about Chad that Marcus can act on here: its MSG_CHAD_* define, or CHAD_REPORT_NONE.
+ * Arresting a living Chad moves him into the caravan center jail, so it needs that map.
+ */
+procedure chad_report_option begin
+   variable chad_state := global_var(GVAR_BH_CHAD);
+
+   if (chad_state == CHAD_CONFIRMED_GECKO) then
+      return MSG_CHAD_GECKO_LEAD;
+   if (chad_state != CHAD_CONFIRMED_BROKENHILLS) then
+      return CHAD_REPORT_NONE;
+   if (global_var(GVAR_CHAD_DEAD) == 1) then begin
+      if (dude_item_count(PID_BRIEFCASE)) then
+         return MSG_CHAD_DEAD_WITH_EVIDENCE;
+      return CHAD_REPORT_NONE;
+   end
+   if (cur_map_index != MAP_BROKEN_HILLS1) then
+      return CHAD_REPORT_NONE;
+   if (map_var(MVAR_Chad_Draw) == 1) then
+      return MSG_CHAD_SURRENDERED;
+   if (dude_item_count(PID_BRIEFCASE)) then
+      return MSG_CHAD_EVIDENCE;
+   return CHAD_REPORT_NONE;
+end
+
 procedure Node115 begin
+   variable report := chad_report_option();
+
    //about Chad
    Reply(185);
 
-   if( global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_GECKO ) then
-      NOption(192,Node028,004);
-   else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and (dude_item_count(PID_BRIEFCASE)) and (global_var(GVAR_CHAD_DEAD) == 1) ) then
-      NOption(193002,Node2020,004);
-   else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and ((get_sfall_global_int(SGVAR_CHAD_DRAW) == 1) or ((cur_map_index == MAP_BROKEN_HILLS1) AndAlso (map_var(MVAR_Chad_Draw) == 1))) ) then
-      NOption(193003,Node2021,004);
-   else if( (global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS) and (dude_item_count(PID_BRIEFCASE)) ) then
-      NOption(193001,Node029,004);
-   //else if( global_var(GVAR_BH_CHAD) == CHAD_CONFIRMED_BROKENHILLS ) then
-   //   NOption(193,Node029,004);
-
+   if (report == MSG_CHAD_GECKO_LEAD) then
+      NOption(MSG_CHAD_GECKO_LEAD,Node028,004);
+   else if (report == MSG_CHAD_DEAD_WITH_EVIDENCE) then
+      NOption(MSG_CHAD_DEAD_WITH_EVIDENCE,Node2020,004);
+   else if (report == MSG_CHAD_SURRENDERED) then
+      NOption(MSG_CHAD_SURRENDERED,Node2021,004);
+   else if (report == MSG_CHAD_EVIDENCE) then
+      NOption(MSG_CHAD_EVIDENCE,Node029,004);
 
    NOption(501,Node001,004);
    NOption(502,Node999,004);
@@ -1555,7 +1587,7 @@ end
 procedure Node2021 begin
    gfade_out(600);
    call Put_Chad_In_Jail;
-   set_global_var( GVAR_BH_CHAD, CHAD_CONFIRMED );
+   set_global_var(GVAR_BH_CHAD, CHAD_ARRESTED);
    display_msg(mstr(40004));
    give_xp(1500);
    inc_general_rep(5);

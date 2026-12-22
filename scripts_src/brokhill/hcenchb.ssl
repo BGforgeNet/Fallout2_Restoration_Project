@@ -336,7 +336,9 @@ end
 //added by killap - expansion
 procedure Node007 begin
    set_local_var(LVAR_Told_About_Chad,1);
-   set_global_var( GVAR_BH_CHAD, CHAD_CONFIRMED_GECKO );
+   // Only a rumor may become the Gecko lead; later states stay.
+   if (global_var(GVAR_BH_CHAD) < CHAD_CONFIRMED_GECKO) then
+      set_global_var(GVAR_BH_CHAD, CHAD_CONFIRMED_GECKO);
 
    Reply(120);
    NOption(121,Node008,004);

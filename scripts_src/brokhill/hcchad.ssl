@@ -49,7 +49,7 @@ procedure description_p_proc;
 procedure use_skill_on_p_proc;
 procedure damage_p_proc;
 procedure map_enter_p_proc;
-procedure combat;
+procedure combat_p_proc;
 procedure timed_event_p_proc;
 procedure map_exit_p_proc;
 procedure map_update_p_proc;
@@ -117,6 +117,17 @@ procedure Node992;
 #define LVAR_Hostile                    (5)
 #define LVAR_Personal_Enemy             (6)
 #define LVAR_Safe_Attack                (7) //added by killap - expansion pack
+
+/** LVAR_Safe_Attack: Chad confronts the player at his house; the fight is to the death. */
+#define CHAD_SAFE_ATTACK_HOUSE          (1)
+/** LVAR_Safe_Attack: Chad was accused (Node021); at the caravan center he can surrender. */
+#define CHAD_SAFE_ATTACK_ARMED          (2)
+/** LVAR_Safe_Attack: Chad yielded in combat and confesses once combat is over. */
+#define CHAD_SURRENDER_PENDING          (3)
+
+/** Chad confessed at the caravan center. MVAR_Chad_Draw exists only on that map. */
+#define chad_confessed \
+   ((cur_map_index == MAP_BROKEN_HILLS1) AndAlso (map_var(MVAR_Chad_Draw) == 1))
 
 #define DELETE_CHAD                      (3) //added by killap - expansion pack
 
@@ -264,8 +275,13 @@ end
 /* Every heartbeat that the critter gets, this procedure will be called. Anything from
    Movement to attacking the player on sight can be placed in here.*/
 procedure critter_p_proc begin
-   variable max; //added by killap - expansion pack
-   variable cur; //added by killap - expansion pack
+   // Combat is over: confess. critter_p_proc does not run during combat or dialog.
+   if (local_var(LVAR_Safe_Attack) == CHAD_SURRENDER_PENDING) then begin
+      if (not(combat_is_initialized)) then
+         call talk_p_proc;
+      return;
+   end
+
 /* If the critter is mad at the player for any reason, it will attack and remember to attack
    the player should the game be saved and loaded repeatedly. Additionally, if any special
    actions need to be taken by the critter based on previous combat, the critter will remember
@@ -282,17 +298,6 @@ procedure critter_p_proc begin
          set_map_var(MVAR_House_Encounter,2);
          add_timer_event( self_obj, game_ticks(0), 4 );
          doTalk := 1;
-      end
-
-      if (local_var(LVAR_Safe_Attack) == 2) then begin
-         max := self_max_hits;
-         cur := self_cur_hits;
-         if (cur < (max/4)) then begin
-            terminate_combat;
-            set_local_var(LVAR_Safe_Attack,0);
-            set_sfall_global(SGVAR_CHAD_DRAW, 1);
-            call talk_p_proc;
-         end
       end
    end
    //end added
@@ -334,20 +339,20 @@ procedure talk_p_proc begin
    //edits by killap - expansion pack
    if (global_var(GVAR_BH_CHAD) == CHAD_ARRESTED) then begin
       floater(400);
+   end else if ((local_var(LVAR_Safe_Attack) == CHAD_SURRENDER_PENDING) or chad_confessed) then begin
+      start_gdialog(NAME,self_obj,4,-1,-1);
+      gSay_Start;
+         call Node033;
+      gSay_End;
+      end_dialogue;
    end else if (local_var(LVAR_Personal_Enemy) == 1) then begin
        call Node998;
    end else if (doTalk == 1) then begin
       doTalk := 0;
-      set_local_var(LVAR_Safe_Attack,1);
+      set_local_var(LVAR_Safe_Attack, CHAD_SAFE_ATTACK_HOUSE);
       start_gdialog(NAME,self_obj,4,-1,-1);
       gSay_Start;
          call Node026;
-      gSay_End;
-      end_dialogue;
-   end else if ((cur_map_index == MAP_BROKEN_HILLS2) and (get_sfall_global_int(SGVAR_CHAD_DRAW) == 1)) then begin
-      start_gdialog(NAME,self_obj,4,-1,-1);
-      gSay_Start;
-         call Node033;
       gSay_End;
       end_dialogue;
    end else if( cur_map_index == MAP_BH_RND_DESERT ) then begin
@@ -436,7 +441,28 @@ end
 procedure use_skill_on_p_proc begin
 end
 
-procedure combat begin
+/** Chad yields below a quarter of his hit points in the caravan center fight (Node021). */
+procedure combat_p_proc begin
+   variable hit_points;
+
+   if ((fixed_param != COMBAT_SUBTYPE_TURN) or (cur_map_index != MAP_BROKEN_HILLS1)) then
+      return;
+
+   // Combat restarted before he could confess: he does not fight back.
+   if (local_var(LVAR_Safe_Attack) == CHAD_SURRENDER_PENDING) then begin
+      script_overrides;
+      return;
+   end
+
+   hit_points := self_cur_hits;
+   if ((local_var(LVAR_Safe_Attack) == CHAD_SAFE_ATTACK_ARMED) and (hit_points > 0) and
+       (hit_points * 4 < self_max_hits)) then begin
+      script_overrides;
+      set_local_var(LVAR_Safe_Attack, CHAD_SURRENDER_PENDING);
+      set_local_var(LVAR_Hostile, 0);
+      set_local_var(LVAR_Personal_Enemy, 0);
+      terminate_combat;
+   end
 end
 
 procedure Node910 begin
@@ -691,7 +717,9 @@ procedure Node032 begin
 end
 
 procedure Node033 begin
-   set_global_var( GVAR_BH_CHAD, CHAD_CONFIRMED_BROKENHILLS );
+   set_local_var(LVAR_Safe_Attack, 0);
+   if (cur_map_index == MAP_BROKEN_HILLS1) then
+      set_map_var(MVAR_Chad_Draw, 1);
    Reply(221);
    NOption(222,Node999,004);
 end
@@ -705,7 +733,7 @@ end
 
 procedure Node992 begin
    set_self_ai(AI_TOUGH_CITIZEN);
-   set_local_var(LVAR_Safe_Attack,2);
+   set_local_var(LVAR_Safe_Attack, CHAD_SAFE_ATTACK_ARMED);
 end
 //end added
 
