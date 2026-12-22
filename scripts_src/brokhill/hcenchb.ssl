@@ -88,6 +88,9 @@ procedure Node012;
 #define LVAR_Personal_Enemy             (6)
 #define LVAR_Told_About_Chad            (7) //added by killap - expansion
 
+/** Chad's case is still open and the player has not heard this guard's story yet. */
+#define can_tell_about_chad             (chad_case_open and (local_var(LVAR_Told_About_Chad) == 0))
+
 
 /* Imported variables from the Map scripts. These should only be
    pointers and variables that need not be saved. If a variable
@@ -298,7 +301,7 @@ procedure Node001 begin
       NOption(105,Node002,002);
    end
    NOption(106,Node003,004);
-   if ( (global_var(GVAR_BH_CHAD) >= CHAD_SUSPICIOUS) and (local_var(LVAR_Told_About_Chad) == 0) ) then
+   if can_tell_about_chad then
       NOption(107,Node004,004);
    NOption(117,Node999,004);
 end
@@ -312,7 +315,7 @@ procedure Node003 begin
    Reply(110);
    //added by killap - expansion
    set_local_var(LVAR_Herebefore,1);
-   if ( (global_var(GVAR_BH_CHAD) >= CHAD_SUSPICIOUS) and local_var(LVAR_Told_About_Chad) == 0 ) then
+   if can_tell_about_chad then
       NOption(111,Node004,004); //edit by killap - expansion (was Node003)
    NOption(112,Node999,004);
 end
@@ -336,7 +339,7 @@ end
 //added by killap - expansion
 procedure Node007 begin
    set_local_var(LVAR_Told_About_Chad,1);
-   set_global_var( GVAR_BH_CHAD, CHAD_CONFIRMED_GECKO );
+   advance_chad_case(CHAD_CONFIRMED_GECKO);
 
    Reply(120);
    NOption(121,Node008,004);
