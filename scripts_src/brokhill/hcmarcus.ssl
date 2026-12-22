@@ -1573,7 +1573,7 @@ end
 
 //added by killap - expansion pack
 procedure Node2020 begin
-   set_global_var( GVAR_BH_CHAD, CHAD_CONFIRMED );
+   set_global_var(GVAR_BH_CHAD, CHAD_KILLED);
    display_msg(mstr(40004));
    give_xp(1500);
    inc_general_rep(5);
