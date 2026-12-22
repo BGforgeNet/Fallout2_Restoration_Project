@@ -18,7 +18,9 @@ compile() {
 	# shellcheck disable=SC2001  # Simple replacement doesn't work, need regex.
 	int="$(echo "$f" | sed 's|\.ssl$|.int|')"
 	gcc -E -x c -P -Werror -Wfatal-errors -o "${f}.tmp" "$f"
-	"$COMPILE" -l -O2 -s -q -n "${f}.tmp" -o "$DST/$int"
+	# No -s: global short-circuit evaluation changes every and/or of the original scripts. Use AndAlso/OrElse where
+	# an expression needs it.
+	"$COMPILE" -l -O2 -q -n "${f}.tmp" -o "$DST/$int"
 }
 export -f compile
 
