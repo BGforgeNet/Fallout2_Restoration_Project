@@ -33,6 +33,7 @@
 #define SCRIPT_REALNAME "hchench"
 #include "../headers/define.h"
 //#include "../headers/<TownName.h>"
+#include "../headers/broken.h"
 
 #define NAME                    SCRIPT_HCHENCH
 #define TOWN_REP_VAR            (GVAR_TOWN_REP_BROKEN_HILLS)
@@ -268,7 +269,7 @@ procedure Node001 begin
    Reply(200);
 
    NOption(201,Node002,004);
-   if ( (global_var(GVAR_BH_CHAD) >= CHAD_SUSPICIOUS) and (global_var(GVAR_BH_CHAD) < CHAD_ARRESTED) ) then
+   if chad_case_open then
       NOption(202,Node003,004);
    NOption(203,Node009,004);
    NOption(204,Node999,004);

@@ -17,6 +17,7 @@
 
 #define SCRIPT_REALNAME "hicdshlf"
 #include "../headers/define.h"
+#include "../headers/broken.h"
 #include "../headers/broken2.h" //mapvars
 
 #define NAME                    SCRIPT_HICDSHLF
@@ -46,8 +47,7 @@ end
 procedure pickup_p_proc begin
    if (local_var(LVAR_Do_Once) == 0 ) then begin
       // No house ambush once Chad is dead, jailed, gone, or the ambush already happened.
-      if ((global_var(GVAR_CHAD_DEAD) == 1) or (map_var(MVAR_House_Encounter) == 2) or
-          (global_var(GVAR_BH_CHAD) >= CHAD_CONFIRMED)) then begin
+      if ((global_var(GVAR_CHAD_DEAD) == 1) or (map_var(MVAR_House_Encounter) == 2) or chad_case_closed) then begin
          script_overrides;
          call Node992;
       end else begin
@@ -103,8 +103,7 @@ procedure Node992 begin
    add_obj_to_inven(dude_obj,item);
    dude_floater(109);
    set_local_var(LVAR_Do_Once,1);
-   if (global_var(GVAR_BH_CHAD) < CHAD_CONFIRMED_BROKENHILLS) then
-      set_global_var(GVAR_BH_CHAD, CHAD_CONFIRMED_BROKENHILLS);
+   advance_chad_case(CHAD_CONFIRMED_BROKENHILLS);
 end
 
 procedure Node993 begin

@@ -47,6 +47,12 @@
 #define MSG_CHAD_DEAD_WITH_EVIDENCE     (193002)
 #define MSG_CHAD_SURRENDERED            (193003)
 
+/* Closing Chad's case. */
+#define MSG_CHAD_CASE_CLOSED            (40000)
+#define MSG_CHAD_GUILTY                 (40003)
+#define MSG_CHAD_GUILTY_DEAD            (40004)
+#define EXP_CHAD_CASE_CLOSED            (1500)
+
 /* Standard Script Procedures */
 procedure start;
 procedure critter_p_proc;
@@ -191,6 +197,7 @@ procedure Node2020; //added by killap - expansion pack
 procedure Node2021; //added by killap - expansion pack
 procedure Put_Chad_In_Jail; //added by killap - expansion pack
 procedure chad_report_option;
+procedure close_chad_case(variable new_state, variable msg_num);
 
 
 procedure Put_Conspiracy_In_Jail;
@@ -344,13 +351,9 @@ procedure timed_event_p_proc begin
          reg_anim_clear( self_obj );
          self_rotate(3);
          //anim(self_obj, ANIMATE_ROTATION, 0 );
-         call Put_Chad_In_Jail;
+         call close_chad_case(CHAD_ARRESTED, MSG_CHAD_GUILTY);
          gfade_in(600);
-         floater(40000);
-         display_msg(mstr(40003));
-         give_xp(1500);
-         inc_general_rep(5);
-         inc_global_var_amt(GVAR_TOWN_REP_BROKEN_HILLS,5);
+         floater(MSG_CHAD_CASE_CLOSED);
       end
    end
    //end added
@@ -971,16 +974,10 @@ end
 procedure Node029b begin
    // Player didn't go to Chad with Marcus.  Simply arrest Chad
    // Send him to Jail
-   set_global_var( GVAR_BH_CHAD, CHAD_ARRESTED );
-   display_msg(mstr(40003));
-   give_xp(1500);
-   inc_general_rep(5);
-   inc_global_var_amt(GVAR_TOWN_REP_BROKEN_HILLS,5);
-
    gfade_out(600);
-   call Put_Chad_In_Jail;
+   call close_chad_case(CHAD_ARRESTED, MSG_CHAD_GUILTY);
    gfade_in(600);
-   floater(40000);
+   floater(MSG_CHAD_CASE_CLOSED);
 
 end
 
@@ -1233,11 +1230,9 @@ end
  * Arresting a living Chad moves him into the caravan center jail, so it needs that map.
  */
 procedure chad_report_option begin
-   variable chad_state := global_var(GVAR_BH_CHAD);
-
-   if (chad_state == CHAD_CONFIRMED_GECKO) then
+   if (chad_case_state == CHAD_CONFIRMED_GECKO) then
       return MSG_CHAD_GECKO_LEAD;
-   if (chad_state != CHAD_CONFIRMED_BROKENHILLS) then
+   if (chad_case_state != CHAD_CONFIRMED_BROKENHILLS) then
       return CHAD_REPORT_NONE;
    if (global_var(GVAR_CHAD_DEAD) == 1) then begin
       if (dude_item_count(PID_BRIEFCASE)) then
@@ -1573,12 +1568,8 @@ end
 
 //added by killap - expansion pack
 procedure Node2020 begin
-   set_global_var(GVAR_BH_CHAD, CHAD_KILLED);
-   display_msg(mstr(40004));
-   give_xp(1500);
-   inc_general_rep(5);
-   inc_global_var_amt(GVAR_TOWN_REP_BROKEN_HILLS,5);
-   floater(40000);
+   call close_chad_case(CHAD_KILLED, MSG_CHAD_GUILTY_DEAD);
+   floater(MSG_CHAD_CASE_CLOSED);
 
    Reply(201);
    NOption(202,Node999,004);
@@ -1586,17 +1577,23 @@ end
 
 procedure Node2021 begin
    gfade_out(600);
-   call Put_Chad_In_Jail;
-   set_global_var(GVAR_BH_CHAD, CHAD_ARRESTED);
-   display_msg(mstr(40004));
-   give_xp(1500);
-   inc_general_rep(5);
-   inc_global_var_amt(GVAR_TOWN_REP_BROKEN_HILLS,5);
+   call close_chad_case(CHAD_ARRESTED, MSG_CHAD_GUILTY);
    gfade_in(600);
-   floater(40000);
+   floater(MSG_CHAD_CASE_CLOSED);
 
    Reply(201);
    NOption(202,Node999,004);
+end
+
+/** Ends Chad's case: jails him when arrested, then rewards the player once. */
+procedure close_chad_case(variable new_state, variable msg_num) begin
+   set_global_var(GVAR_BH_CHAD, new_state);
+   if (new_state == CHAD_ARRESTED) then
+      call Put_Chad_In_Jail;
+   display_msg(mstr(msg_num));
+   give_xp(EXP_CHAD_CASE_CLOSED);
+   inc_general_rep(5);
+   inc_global_var_amt(GVAR_TOWN_REP_BROKEN_HILLS, 5);
 end
 
 procedure Put_Chad_In_Jail begin

@@ -89,9 +89,7 @@ procedure Node012;
 #define LVAR_Told_About_Chad            (7) //added by killap - expansion
 
 /** Chad's case is still open and the player has not heard this guard's story yet. */
-#define can_tell_about_chad \
-   ((global_var(GVAR_BH_CHAD) >= CHAD_SUSPICIOUS) and (global_var(GVAR_BH_CHAD) < CHAD_CONFIRMED) and \
-    (local_var(LVAR_Told_About_Chad) == 0))
+#define can_tell_about_chad             (chad_case_open and (local_var(LVAR_Told_About_Chad) == 0))
 
 
 /* Imported variables from the Map scripts. These should only be
@@ -341,9 +339,7 @@ end
 //added by killap - expansion
 procedure Node007 begin
    set_local_var(LVAR_Told_About_Chad,1);
-   // Only a rumor may become the Gecko lead; later states stay.
-   if (global_var(GVAR_BH_CHAD) < CHAD_CONFIRMED_GECKO) then
-      set_global_var(GVAR_BH_CHAD, CHAD_CONFIRMED_GECKO);
+   advance_chad_case(CHAD_CONFIRMED_GECKO);
 
    Reply(120);
    NOption(121,Node008,004);
