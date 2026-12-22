@@ -216,18 +216,20 @@ procedure critter_p_proc begin
       if (global_var(GVAR_ENEMY_ARROYO) == 1) then begin
          attack(dude_obj);
       end
-      else if (map_var(MVAR_Stealing_From_Shaman) == 1) then begin
-         set_map_var(MVAR_Stealing_From_Shaman,2);
-         floater(300);
-      end
-      else if (map_var(MVAR_Stealing_From_Shaman) == 3) then begin
-         set_map_var(MVAR_Stealing_From_Shaman,4);
-         floater(300);
-      end
-      else if (map_var(MVAR_Stealing_From_Shaman) == 5) then begin
-         set_map_var(MVAR_Stealing_From_Shaman,6);
-         floater(301);
-         set_local_var(LVAR_Hostile,2);
+      else if (cur_map_index == MAP_ARROYO_VILLAGE) then begin
+         if (map_var(MVAR_Stealing_From_Shaman) == 1) then begin
+            set_map_var(MVAR_Stealing_From_Shaman,2);
+            floater(300);
+         end
+         else if (map_var(MVAR_Stealing_From_Shaman) == 3) then begin
+            set_map_var(MVAR_Stealing_From_Shaman,4);
+            floater(300);
+         end
+         else if (map_var(MVAR_Stealing_From_Shaman) == 5) then begin
+            set_map_var(MVAR_Stealing_From_Shaman,6);
+            floater(301);
+            set_local_var(LVAR_Hostile,2);
+         end
       end
       if ((local_var(LVAR_Hostile) == 2)) then begin
          set_local_var(LVAR_Hostile,1);

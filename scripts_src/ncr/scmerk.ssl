@@ -144,6 +144,12 @@ procedure checktime;
 #define MERK_TIMER_STAIRS_TOUCHED 6
 #define MERK_TIMER_ENSURE_NO_STUCK_FIGHT 7 //added by killap
 
+/**
+ * True while the Lenny fight is on. Only checked on NCR Bazaar: Merk also lives on
+ * NCR Council (ncr2), where map var 8 is `MVAR_Fergus_Knows`, not `MVAR_Do_Lenny_Fight`.
+ */
+#define lenny_fight_on ((cur_map_index == MAP_NCR_BAZAAR) and (map_var(MVAR_Do_Lenny_Fight) == 1))
+
 #define set_merk_seed_status(x) set_mss(x)
 //#define set_merk_seed_status(x) set_global_var(GVAR_NCR_SCMERK_SEED_STATUS, (x bwor global_var(GVAR_NCR_SCMERK_SEED_STATUS)))
 
@@ -277,7 +283,7 @@ procedure timed_event_p_proc begin
          call doMerkAttack;
       end
    end else if (fixed_param == MERK_TIMER_ENSURE_NO_STUCK_FIGHT) then begin
-      if ( (map_var(MVAR_Do_Lenny_Fight) == 1) and (not(combat_is_initialized)) ) then begin
+      if ( lenny_fight_on and (not(combat_is_initialized)) ) then begin
          call EndFight;
       end else begin
          add_timer_event(self_obj, game_ticks(4), MERK_TIMER_ENSURE_NO_STUCK_FIGHT);
@@ -367,12 +373,12 @@ procedure critter_p_proc begin
    end
 
    //if ((((map_var(MVAR_Do_Lenny_Fight) == 1) and map_var(MVAR_Lenny_Dead) == 1)) or ((ncr_flag(NCR_KILLED_LENNY_SERUM_FLAG)) and (not(ncr_flag(NCR_MERK_SERUM_FLAG))) and (map_var(MVAR_Do_Lenny_Fight) == 1))) then begin //edit by killap
-   if (map_var(MVAR_Do_Lenny_Fight) == 1) and ( (lenny_obj == -1) or (map_var(MVAR_Lenny_Dead) == 1) or ((ncr_flag(NCR_KILLED_LENNY_SERUM_FLAG)) and (not(ncr_flag(NCR_MERK_SERUM_FLAG)))) ) then begin //edit by killap
+   if lenny_fight_on and ( (lenny_obj == -1) or (map_var(MVAR_Lenny_Dead) == 1) or ((ncr_flag(NCR_KILLED_LENNY_SERUM_FLAG)) and (not(ncr_flag(NCR_MERK_SERUM_FLAG)))) ) then begin //edit by killap
       ndebug("should end fight");
       call EndFight;
       //display_msg("hello!");
    //added by killap
-   end else if ( (map_var(MVAR_Do_Lenny_Fight) == 1) and (not(combat_is_initialized)) ) then begin
+   end else if ( lenny_fight_on and (not(combat_is_initialized)) ) then begin
       if (called_timer == 0) then begin
          called_timer:=1;
          add_timer_event(self_obj, game_ticks(4), MERK_TIMER_ENSURE_NO_STUCK_FIGHT);
@@ -380,7 +386,7 @@ procedure critter_p_proc begin
    end
    //end added
 
-   if (ncr_flag(NCR_KILLED_LENNY_SERUM_FLAG) and (not(ncr_flag(NCR_MERK_SERUM_FLAG))) and (map_var(MVAR_Do_Lenny_Fight) == 0)) then begin //edit by killap
+   if (ncr_flag(NCR_KILLED_LENNY_SERUM_FLAG) and (not(ncr_flag(NCR_MERK_SERUM_FLAG))) and (not lenny_fight_on)) then begin //edit by killap
       if (self_can_see_dude and self_visible) then begin
          set_ncr_flag(NCR_MERK_SERUM_FLAG);
          float_msg(self_obj, mstr(265), FLOAT_MSG_RED);
@@ -501,7 +507,7 @@ procedure talk_p_proc begin
             set_global_var(GVAR_NCR_CAR_JACKED, 0);
             // end added
          end
-         if (map_var(MVAR_Do_Lenny_Fight) == 1) then begin
+         if lenny_fight_on then begin
             call LennyFight;
          end
       end
@@ -1738,7 +1744,7 @@ end
 procedure combat_p_proc begin
          ndebug("Combat p proc");
    //if (Do_Lenny_Fight) then begin
-   if (map_var(MVAR_Do_Lenny_Fight) == 1) then begin //added by killap
+   if lenny_fight_on then begin //added by killap
       ndebug("Lenney fighting");
       //if (is_critter_dead(lenny_obj)) then begin
       if (map_var(MVAR_Lenny_Dead) == 1) then begin
