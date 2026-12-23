@@ -149,8 +149,8 @@ procedure Node053a;
 #define LVAR_Said_48                    (12)
 #define LVAR_Said_8                     (13)
 #define LVAR_Gave_Antidote              (14)
-#define LVAR_Restock_Time               (15) //added by killap
-#define LVAR_Restock_Time_Fix           (16) //added by killap
+#define LVAR_Restock_Time               (15)
+#define LVAR_Restock_Time_Fix           (16)
 
 /* Imported variables from the Map scripts. These should only be
    pointers and variables that need not be saved. If a variable
@@ -177,7 +177,7 @@ procedure map_enter_p_proc begin
    set_self_ai(AI_DOCTOR);
    Doc_Johnson_Ptr:=self_obj;
 
-   //added by killap - expansion
+   // Restock like the other trading doctors, Doc Holiday and Dr. Fung: his dialog offers medical supplies in trade.
    if (unsigned_int_compare(local_var(LVAR_Restock_Time), game_time) < 0) then begin
       ndebug("Should have restocked");
       check_restock_item(PID_STIMPAK, 4, 5, 100)
@@ -185,7 +185,6 @@ procedure map_enter_p_proc begin
       check_restock_item(PID_BOTTLE_CAPS, 123, 200, 50)
       set_local_var(LVAR_Restock_Time, (random(2,6) * ONE_GAME_DAY) + game_time);
    end
-   //end added
 
    ndebug("local_var(LVAR_Gave_Antidote) == "+local_var(LVAR_Gave_Antidote));
 
