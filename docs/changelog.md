@@ -79,7 +79,6 @@ All the same fixes as in [UPU v35](https://github.com/BGforgeNet/Fallout2_Unoffi
   - Removed broken objects from the main EPA maps.
   - Companions return to their lockers' new positions on the updated maps (2.4 only).
   - Cat Jules' broken-limb float no longer shows ["Error"](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/413).
-  - Elevators have proper button hotkeys (requires a current sfall or Fallout CE).
 - San Francisco
   - [Fixed](https://github.com/BGforgeNet/Fallout2_Restoration_Project/issues/378) monsters attacking the wanamingo eggs in the tanker hold, and adjusted Suze's hiding spot.
   - Captain Ron Meyers now talks to a PC he has a good reaction to, not only after the PC has helped his crew.
