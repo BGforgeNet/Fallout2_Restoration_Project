@@ -93,7 +93,7 @@
 {253}{}{If you're looking to win some chips }
 {1253}{}{, you came to the right place.}
 {254}{}{Best casino in New Reno. In the WORLD, even.}
-{255}{}{Lady Luck's in the house tonight... nothing but winners!}
+{265}{}{Lady Luck's in the house tonight... nothing but winners!}
 {266}{}{Step right up, }
 {1266}{}{, win some chips.}
 {267}{}{Need another drink?}

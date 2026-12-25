@@ -314,7 +314,7 @@ procedure Node005 begin //porn star
    if (dude_is_male) then
       call floater_rand_with_check_cust(250, 254, porn_star_name);
    else
-      call floater_rand_with_check_cust(255, 269, porn_star_name);
+      call floater_rand_with_check_cust(265, 269, porn_star_name);
 end
 
 procedure Node006 begin //generic
