@@ -384,7 +384,11 @@ end
                                (x == 250) or (x == 251) or     \
                                (x == 271) or (x == 273) or     \
                                (x == 276) or (x == 280) or     \
-                               ((253<= x) and (x <= 257)))
+                               ((253<= x) and (x <= 257)) or  \
+                               (x == 340) or (x == 343) or     \
+                               (x == 344) or (x == 346) or     \
+                               (x == 347) or (x == 401) or     \
+                               (x == 402) or (x == 404))
 #define floater_rand_with_check_type(x, y, z, f_type)    the_msg := random(x, y);                                       \
                                                          if (is_insert_message(the_msg)) then begin                     \
                                                             float_msg(self_obj, "" + mstr(the_msg) + z + mstr(the_msg+5000), FLOAT_COLOR_NORMAL); \
@@ -431,7 +435,7 @@ procedure Node015 begin
    floater_bad_rand(370, 371);
 end
 procedure Node016 begin
-   floater_bad(mstr(320) + porn_star_name + mstr(5380));
+   floater_type_msg(mstr(320) + porn_star_name + mstr(5380), FLOAT_COLOR_BAD);
 end
 procedure Node017 begin
    floater_bad(390);
