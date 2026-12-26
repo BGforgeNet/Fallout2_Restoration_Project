@@ -206,7 +206,7 @@ end
 procedure look_at_p_proc begin
    script_overrides;
    // if the player has spoken to Mynoc, it will add his name to his description
-   if (local_var(LVAR_HereBefore) == 1) then begin
+   if (local_var(LVAR_HereBefore) >= 1) then begin
        display_msg(mstr(101));
    end else begin
        display_msg(mstr(100));
