@@ -55,7 +55,7 @@ procedure final_fight_lock_doors begin
         obj_close(door);
         obj_lock(door);
     end
-    if (GVAR_ENCLAVE_GRANITE_JOINED != 1) then begin
+    if (global_var(GVAR_ENCLAVE_GRANITE_JOINED) != 1) then begin
         foreach (pid: tile in granite_close) begin
             door := tile_contains_pid_obj(tile, elevation(self_obj), pid);
             obj_close(door);
