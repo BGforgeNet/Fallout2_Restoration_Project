@@ -62,10 +62,10 @@
 {253}{}{Se vuoi vincere qualche fiche, }
 {254}{}{Il miglior casino' di New Reno. Del MONDO, addirittura.}
 {255}{}{Donna Fortuna e' qui da noi, stasera... vincono tutti!}
-{266}{}{Vieni qui, }
-{267}{}{Vuoi un altro bicchiere?}
-{268}{}{Benvenuta nel nostro casino', }
-{269}{}{Ehila', signora Star del Cinema. Vuole spendere lo stipendio?}
+{256}{}{Vieni qui, }
+{257}{}{Vuoi un altro bicchiere?}
+{258}{}{Benvenuta nel nostro casino', }
+{259}{}{Ehila', signora Star del Cinema. Vuole spendere lo stipendio?}
 {270}{}{Ehi, tesoro. Vuoi spendere qualche fiche?}
 {271}{}{Ehi, dolcezza... (strizza l'occhio)... vuoi giocare?}
 {272}{}{Ehi, dolcezza... (sorride)... vuoi tentare la fortuna?}
@@ -220,7 +220,7 @@
 {1251}{}{...(strizza l'occhio)... vuoi giocare?}
 {1252}{}{...(sorride)... vuoi tentare la sorte?}
 {1253}{}{, sei nel posto giusto.}
-{1266}{}{, e vinci qualche fiche.}
-{1268}{}{.}
+{1256}{}{, e vinci qualche fiche.}
+{1258}{}{.}
 {1314}{}{ un nuovo oggetto fa sempre comodo}
 {2699}{}{Balli, stasera?}

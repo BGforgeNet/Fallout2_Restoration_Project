@@ -62,10 +62,10 @@
 {253}{}{If you're looking to win some chips }
 {254}{}{Best casino in New Reno. In the WORLD, even.}
 {255}{}{Lady Luck's in the house tonight... nothing but winners!}
-{266}{}{Step right up, }
-{267}{}{Need another drink?}
-{268}{}{Welcome to the casino, }
-{269}{}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
+{256}{}{Step right up, }
+{257}{}{Need another drink?}
+{258}{}{Welcome to the casino, }
+{259}{}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
 {270}{}{Hey there, sweetie. You looking to spend some chips?}
 {271}{}{Hey, sweetie...(winks)...you looking to gamble?}
 {272}{}{Hey, sweetie...(smiles)...wanna take a chance?}
@@ -220,7 +220,7 @@
 {1251}{}{...(winks)...you looking to gamble?}
 {1252}{}{...(smiles)...wanna take a chance?}
 {1253}{}{, you came to the right place.}
-{1266}{}{, win some chips.}
-{1268}{}{.}
+{1256}{}{, win some chips.}
+{1258}{}{.}
 {1314}{}{ could always use new inventory item}
 {2699}{}{You dancing tonight?}

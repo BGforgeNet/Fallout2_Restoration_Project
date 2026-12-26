@@ -62,10 +62,10 @@
 {253}{}{Jeśli chcesz szybko się wzbogacić }
 {254}{}{To najlepsze kasyno w Nowym Reno, jeśli nie na całym świecie.}
 {255}{}{Dzisiaj szczęście sprzyja wszystkim... mamy mnóstwo wygranych!}
-{266}{}{Zapraszam }
-{267}{}{Chcesz jeszcze coś do picia?}
-{268}{}{Witaj w naszym kasynie, }
-{269}{}{Witaj, gwiazdo filmowa. Chcesz przepuścić trochę pieniędzy?}
+{256}{}{Zapraszam }
+{257}{}{Chcesz jeszcze coś do picia?}
+{258}{}{Witaj w naszym kasynie, }
+{259}{}{Witaj, gwiazdo filmowa. Chcesz przepuścić trochę pieniędzy?}
 {270}{}{Witaj, skarbie. Chcesz przepuścić trochę żetonów?}
 {271}{}{Witaj, skarbie. (mruga) Chcesz spróbować szczęścia?}
 {272}{}{Hej, skarbie... (uśmiecha się) chcesz spróbować swoich sił?}
@@ -211,7 +211,7 @@
 {1251}{}{... (mruga) chcesz spróbować szczęścia?}
 {1252}{}{... (uśmiecha się) chcesz spróbować swoich sił?}
 {1253}{}{, jesteś we właściwym miejscu.}
-{1266}{}{, zabaw się trochę.}
-{1268}{}{.}
+{1256}{}{, zabaw się trochę.}
+{1258}{}{.}
 {1314}{}{ dostanie nowy przedmiot. Ale co z nim zrobi?}
 {2699}{}{Tańczysz dzisiaj?}

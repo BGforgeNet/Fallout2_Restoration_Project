@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-18:19+0000\n"
+"POT-Creation-Date: 2026-12-26-04:12+0000\n"
 "PO-Revision-Date: 2026-10-13 15:18+0000\n"
 "Last-Translator: Andrea Bordoni <a.bordoni85@yahoo.it>\n"
 "Language-Team: Italian <https://hive.bgforge.net/projects/fallout/rp/it/>\n"
@@ -10908,7 +10908,7 @@ msgstr ""
 #: dialog/ncliljes.msg:5343 dialog/ncmason.msg:1305 dialog/ncmason.msg:5765
 #: dialog/ncmcgee.msg:1290 dialog/ncmormen.msg:1210 dialog/ncmormen.msg:1259
 #: dialog/ncmormen.msg:1263 dialog/ncnikki.msg:1214 dialog/ncnikki.msg:1241
-#: dialog/ncnikki.msg:1244 dialog/ncnikki.msg:1268 dialog/ncprosti.msg:2210
+#: dialog/ncnikki.msg:1244 dialog/ncnikki.msg:1258 dialog/ncprosti.msg:2210
 #: dialog/ncprosti.msg:2285 dialog/ncprosti.msg:2295 dialog/ncprosti.msg:2870
 #: dialog/ncprzftr.msg:101 dialog/ncsalvat.msg:5640 dialog/ncsalvat.msg:5645
 #: dialog/ncstulit.msg:1405 dialog/nhmyron.msg:1379 dialog/ocariel.msg:178
@@ -159103,7 +159103,7 @@ msgid "Hey, you...(winks)...you looking to gamble?"
 msgstr "Ehi, tu... (strizza l'occhio)... vuoi giocare?"
 
 #: dialog/ncnikki.msg:214 dialog/ncnikki.msg:241 dialog/ncnikki.msg:244
-#: dialog/ncnikki.msg:268 dialog/zidcegrl.msg:219 dialog/zidcegrl.msg:260
+#: dialog/ncnikki.msg:258 dialog/zidcegrl.msg:219 dialog/zidcegrl.msg:260
 #: dialog/zidcegrl.msg:263 dialog/zidcegrl.msg:277
 msgid "Welcome to the casino, "
 msgstr "Benvenuta nel nostro casino', "
@@ -159170,12 +159170,12 @@ msgstr "Il miglior casino' di New Reno. Del MONDO, addirittura."
 msgid "Lady Luck's in the house tonight... nothing but winners!"
 msgstr "Donna Fortuna e' qui da noi, stasera... vincono tutti!"
 
-#: dialog/ncnikki.msg:239 dialog/ncnikki.msg:266 dialog/zidcegrl.msg:258
+#: dialog/ncnikki.msg:239 dialog/ncnikki.msg:256 dialog/zidcegrl.msg:258
 #: dialog/zidcegrl.msg:275
 msgid "Step right up, "
 msgstr "Vieni qui, "
 
-#: dialog/ncnikki.msg:240 dialog/ncnikki.msg:267 dialog/zidcegrl.msg:259
+#: dialog/ncnikki.msg:240 dialog/ncnikki.msg:257 dialog/zidcegrl.msg:259
 #: dialog/zidcegrl.msg:276
 msgid "Need another drink?"
 msgstr "Vuoi un altro bicchiere?"
@@ -159192,7 +159192,7 @@ msgstr "Ehi, bell'attore. Vuoi spendere qualche fiche?"
 msgid "If you're looking to win some chips "
 msgstr "Se vuoi vincere qualche fiche, "
 
-#: dialog/ncnikki.msg:269
+#: dialog/ncnikki.msg:259
 msgid "Hey there, Mrs. Movie Star. Looking to spend a paycheck?"
 msgstr "Ehila', signora Star del Cinema. Vuole spendere lo stipendio?"
 
@@ -159769,7 +159769,7 @@ msgstr ". Posso aiutarti in... *qualche* modo?"
 msgid ". Looking to spend some chips?"
 msgstr ". Che ne dici di giocare un po'?"
 
-#: dialog/ncnikki.msg:1239 dialog/ncnikki.msg:1266 dialog/zidcegrl.msg:2258
+#: dialog/ncnikki.msg:1239 dialog/ncnikki.msg:1256 dialog/zidcegrl.msg:2258
 msgid ", win some chips."
 msgstr ", e vinci qualche fiche."
 

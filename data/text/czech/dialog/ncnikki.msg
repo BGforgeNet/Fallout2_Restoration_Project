@@ -62,10 +62,10 @@
 {253}{}{Jestli chceš vyhrát nějaké peníze }
 {254}{}{Nejlepší kasíno v New Renu. Dokonce na celém SVĚTĚ.}
 {255}{}{Dnes je tu s námi Paní Štěstěna... dnes vyhrává každý!}
-{266}{}{Přistup blíže, }
-{267}{}{Nechceš ještě něco k pití?}
-{268}{}{Vítej v kasínu, }
-{269}{}{Zdravím, Paní Filmová Hvězdo. Nechceš utratit výplatu?}
+{256}{}{Přistup blíže, }
+{257}{}{Nechceš ještě něco k pití?}
+{258}{}{Vítej v kasínu, }
+{259}{}{Zdravím, Paní Filmová Hvězdo. Nechceš utratit výplatu?}
 {270}{}{Zdravím, zlato. Nechcete utratit nějaké peníze?}
 {271}{}{Zdravím, zlato... (Mrkne na tebe.) ...nechcete si zahrát?}
 {272}{}{Zdravím, zlato... (Usměje se.) ...nechcete zkusit štěstí?}
@@ -211,7 +211,7 @@
 {1251}{}{... (Mrkne na tebe.) ...nechceš si zahrát?}
 {1252}{}{... (Usměje se.) ...nechceš zkusit štěstí?}
 {1253}{}{, tak jsi na správné adrese.}
-{1266}{}{, a vyhraj nějaké peníze.}
-{1268}{}{.}
+{1256}{}{, a vyhraj nějaké peníze.}
+{1258}{}{.}
 {1314}{}{ vždy potřebovat další nová věc v inventář.}
 {2699}{}{Tancuješ dnes?}

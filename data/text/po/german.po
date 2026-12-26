@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-18:19+0000\n"
+"POT-Creation-Date: 2026-12-26-04:12+0000\n"
 "PO-Revision-Date: 2025-01-01 14:40+0000\n"
 "Last-Translator: None <pseudohalogen@proton.me>\n"
 "Language-Team: German <https://hive.bgforge.net/projects/fallout/rp/de/>\n"
@@ -8596,7 +8596,7 @@ msgstr "Ja. Waffen entfremden uns dem Kampf und desensibilisieren uns für die A
 #: dialog/ncliljes.msg:5343 dialog/ncmason.msg:1305 dialog/ncmason.msg:5765
 #: dialog/ncmcgee.msg:1290 dialog/ncmormen.msg:1210 dialog/ncmormen.msg:1259
 #: dialog/ncmormen.msg:1263 dialog/ncnikki.msg:1214 dialog/ncnikki.msg:1241
-#: dialog/ncnikki.msg:1244 dialog/ncnikki.msg:1268 dialog/ncprosti.msg:2210
+#: dialog/ncnikki.msg:1244 dialog/ncnikki.msg:1258 dialog/ncprosti.msg:2210
 #: dialog/ncprosti.msg:2285 dialog/ncprosti.msg:2295 dialog/ncprosti.msg:2870
 #: dialog/ncprzftr.msg:101 dialog/ncsalvat.msg:5640 dialog/ncsalvat.msg:5645
 #: dialog/ncstulit.msg:1405 dialog/nhmyron.msg:1379 dialog/ocariel.msg:178
@@ -36680,8 +36680,7 @@ msgstr "Fort mit dir!"
 #: dialog/eastereg.msg:1050
 msgid "Eeeeeeexcellent. Then take this Java weapon. Use it. Kill indiscriminately. USE YOUR AGGRESSIVE FEELINGS, CHILD! (He hands you a red lightsaber.)"
 msgstr ""
-"Eeeeeeexzellent. Dann nimm diese Java-Waffe. Benutze sie. Töte wahllos. "
-"BEDIENE DICH DEINER AGGRESSIVEN GEFÜHLE, mein Kind!\n"
+"Eeeeeeexzellent. Dann nimm diese Java-Waffe. Benutze sie. Töte wahllos. BEDIENE DICH DEINER AGGRESSIVEN GEFÜHLE, mein Kind!\n"
 " (Er gibt dir ein rotes Lichtschwert.)"
 
 #: dialog/eastereg.msg:1051
@@ -99363,9 +99362,7 @@ msgstr "Junge, versuche erst gar nicht mir das zu erklären. Ich will das nicht 
 msgid ""
 "I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
-msgstr ""
-"Ich kann nicht leugnen, dass mich das ein bisschen anmacht, aber ich muss "
-"tun, was Grisham gewollt hätte. Ihr zwei müsst heiraten und dann gehen."
+msgstr "Ich kann nicht leugnen, dass mich das ein bisschen anmacht, aber ich muss tun, was Grisham gewollt hätte. Ihr zwei müsst heiraten und dann gehen."
 
 #: dialog/mcgrisha.msg:1230
 msgid "You mind explaining what yer doing with my niece?"
@@ -125450,8 +125447,7 @@ msgstr "Äh... Danke, dass ich noch lebe."
 
 #: dialog/nclloyd.msg:1053
 msgid "When you reemerge from the grave Lloyd is nowhere to be seen."
-msgstr ""
-"Wenn du aus deinem Grab wiederauferstehst, wird Lloyd nirgends zu sehen sein."
+msgstr "Wenn du aus deinem Grab wiederauferstehst, wird Lloyd nirgends zu sehen sein."
 
 #: dialog/nclloyd.msg:1054
 msgid "Forget you. This is my money and you aint getting any of it!"
@@ -127618,7 +127614,7 @@ msgid "Hey, you...(winks)...you looking to gamble?"
 msgstr "Hey, du… (winkt) …willst du spielen?"
 
 #: dialog/ncnikki.msg:214 dialog/ncnikki.msg:241 dialog/ncnikki.msg:244
-#: dialog/ncnikki.msg:268 dialog/zidcegrl.msg:219 dialog/zidcegrl.msg:260
+#: dialog/ncnikki.msg:258 dialog/zidcegrl.msg:219 dialog/zidcegrl.msg:260
 #: dialog/zidcegrl.msg:263 dialog/zidcegrl.msg:277
 msgid "Welcome to the casino, "
 msgstr "Willkommen im Kasino, "
@@ -127685,12 +127681,12 @@ msgstr "Das Beste Kasino in New Reno, sogar der ganzen Welt."
 msgid "Lady Luck's in the house tonight... nothing but winners!"
 msgstr "Die Glücksfee ist heute bei uns zu Gast, ihr könnt nur gewinnen!"
 
-#: dialog/ncnikki.msg:239 dialog/ncnikki.msg:266 dialog/zidcegrl.msg:258
+#: dialog/ncnikki.msg:239 dialog/ncnikki.msg:256 dialog/zidcegrl.msg:258
 #: dialog/zidcegrl.msg:275
 msgid "Step right up, "
 msgstr "Komm her, "
 
-#: dialog/ncnikki.msg:240 dialog/ncnikki.msg:267 dialog/zidcegrl.msg:259
+#: dialog/ncnikki.msg:240 dialog/ncnikki.msg:257 dialog/zidcegrl.msg:259
 #: dialog/zidcegrl.msg:276
 msgid "Need another drink?"
 msgstr "Willst du nen Drink?"
@@ -127707,7 +127703,7 @@ msgstr "Hey Filmstar, willst du ein paar Chips verdienen?"
 msgid "If you're looking to win some chips "
 msgstr "Wenn du hier bist um ein paar Chips zu gewinnen "
 
-#: dialog/ncnikki.msg:269
+#: dialog/ncnikki.msg:259
 msgid "Hey there, Mrs. Movie Star. Looking to spend a paycheck?"
 msgstr "Hey Pornoqueen, willst du dein Gehalt verspielen?"
 
@@ -128148,7 +128144,7 @@ msgstr ". Kann ich dir mit... irgendetwas helfen?"
 msgid ". Looking to spend some chips?"
 msgstr ". willst du ein paar Chips setzten?"
 
-#: dialog/ncnikki.msg:1239 dialog/ncnikki.msg:1266 dialog/zidcegrl.msg:2258
+#: dialog/ncnikki.msg:1239 dialog/ncnikki.msg:1256 dialog/zidcegrl.msg:2258
 msgid ", win some chips."
 msgstr ", und gewinn ein paar Chips."
 
@@ -135305,8 +135301,7 @@ msgstr "Wo hast du gelernt, so zu kämpfen? Du bist ja teuflisch gut."
 
 #: dialog/ncsalmen.msg:286
 msgid "You know, Family Salvatore could really use someone like you."
-msgstr ""
-"Weißt du, die Familie Salvatore könnte jemanden wie dich gut gebrauchen."
+msgstr "Weißt du, die Familie Salvatore könnte jemanden wie dich gut gebrauchen."
 
 #: dialog/ncsalmen.msg:287
 msgid "You should talk to Mason about a job."
@@ -227322,13 +227317,8 @@ msgstr "Stealth Boy"
 
 #: game/pro_item.msg:5401
 msgctxt "inactive_item"
-msgid ""
-"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
-"field that transmits the reflected light from one side of an object to the "
-"other."
-msgstr ""
-"Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, "
-"das reflektiertes Licht von einer Seite auf die andere überträgt."
+msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
+msgstr "Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, das reflektiertes Licht von einer Seite auf die andere überträgt."
 
 #: game/pro_item.msg:5500
 msgid "Water Chip"
@@ -228191,13 +228181,8 @@ msgid "Stealth Boy"
 msgstr "Stealth Boy"
 
 #: game/pro_item.msg:21001
-msgid ""
-"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
-"field that transmits the reflected light from one side of an object to the "
-"other."
-msgstr ""
-"Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, "
-"das reflektiertes Licht von einer Seite auf die andere überträgt."
+msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
+msgstr "Persönliche Tarnkappe RobCo Stealth Boy 3001. Erzeugt ein Modulationsfeld, das reflektiertes Licht von einer Seite auf die andere überträgt."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."

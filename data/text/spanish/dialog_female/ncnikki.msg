@@ -62,10 +62,10 @@
 {253}{}{Si buscas ganar algo de pasta, }
 {254}{}{El mejor casino New Reno. En el MUNDO, incluso.}
 {255}{}{La Dama Fortuna está en la casa esta noche… ¡sólo hay ganadores!}
-{266}{}{Adelante, }
-{267}{}{¿Quieres otra copa?}
-{268}{}{Bienvenido al casino, }
-{269}{}{Hola, la Señora de la Estrella de Cine. Busca pasar de un cheque de pago?}
+{256}{}{Adelante, }
+{257}{}{¿Quieres otra copa?}
+{258}{}{Bienvenido al casino, }
+{259}{}{Hola, la Señora de la Estrella de Cine. Busca pasar de un cheque de pago?}
 {270}{}{Oye, cariño. ¿Quieres gastar algunas de tus fichas?}
 {271}{}{Oye, cariño… [guiño]… ¿quieres jugar?}
 {272}{}{Oye, cariño… [sonríe]… ¿te apetece probar?}
@@ -220,7 +220,7 @@
 {1251}{}{...(guiño)...usted está buscando para jugar?}
 {1252}{}{...(sonríe)...quiero tener una oportunidad?}
 {1253}{}{, usted vino al lugar correcto.}
-{1266}{}{, ganas algunas fichas.}
-{1268}{}{.}
+{1256}{}{, ganas algunas fichas.}
+{1258}{}{.}
 {1314}{}{ siempre se puede utilizar elemento nuevo inventario}
 {2699}{}{¿Bailas esta noche?}

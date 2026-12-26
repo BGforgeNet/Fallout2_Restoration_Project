@@ -62,10 +62,10 @@
 {253}{}{Wenn du hier bist um ein paar Chips zu gewinnen }
 {254}{}{Das Beste Kasino in New Reno, sogar der ganzen Welt.}
 {255}{}{Die Glücksfee ist heute bei uns zu Gast, ihr könnt nur gewinnen!}
-{266}{}{Komm her, }
-{267}{}{Willst du nen Drink?}
-{268}{}{Willkommen im Kasino, }
-{269}{}{Hey Pornoqueen, willst du dein Gehalt verspielen?}
+{256}{}{Komm her, }
+{257}{}{Willst du nen Drink?}
+{258}{}{Willkommen im Kasino, }
+{259}{}{Hey Pornoqueen, willst du dein Gehalt verspielen?}
 {270}{}{Hey Süße, willst du ein paar Chips verspielen?}
 {271}{}{Hey, Süße… (winkt) …willst du spielen?}
 {272}{}{Hey, Süße… (lächelt) …willst du dein Glück versuchen?}
@@ -211,7 +211,7 @@
 {1251}{}{…(winkt)…willst du spielen?}
 {1252}{}{…(lächelt)…willst du dein Glück versuchen?}
 {1253}{}{, bist du hier richtig.}
-{1266}{}{, und gewinn ein paar Chips.}
-{1268}{}{.}
+{1256}{}{, und gewinn ein paar Chips.}
+{1258}{}{.}
 {1314}{}{ ich kann immer irgendwelche Gegenstände gebrauchen}
 {2699}{}{Tanzt du heute?}

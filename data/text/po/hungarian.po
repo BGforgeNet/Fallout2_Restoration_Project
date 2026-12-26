@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19-18:19+0000\n"
+"POT-Creation-Date: 2026-12-26-04:12+0000\n"
 "PO-Revision-Date: 2025-12-20 13:18+0000\n"
 "Last-Translator: Gell Zoli <zoltan.gellerfy@gmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -9026,7 +9026,7 @@ msgstr "Igen. A fegyverek csak akadályoznának bennünket a harcban, és gyeng�
 #: dialog/ncliljes.msg:5343 dialog/ncmason.msg:1305 dialog/ncmason.msg:5765
 #: dialog/ncmcgee.msg:1290 dialog/ncmormen.msg:1210 dialog/ncmormen.msg:1259
 #: dialog/ncmormen.msg:1263 dialog/ncnikki.msg:1214 dialog/ncnikki.msg:1241
-#: dialog/ncnikki.msg:1244 dialog/ncnikki.msg:1268 dialog/ncprosti.msg:2210
+#: dialog/ncnikki.msg:1244 dialog/ncnikki.msg:1258 dialog/ncprosti.msg:2210
 #: dialog/ncprosti.msg:2285 dialog/ncprosti.msg:2295 dialog/ncprosti.msg:2870
 #: dialog/ncprzftr.msg:101 dialog/ncsalvat.msg:5640 dialog/ncsalvat.msg:5645
 #: dialog/ncstulit.msg:1405 dialog/nhmyron.msg:1379 dialog/ocariel.msg:178
@@ -99546,18 +99546,13 @@ msgstr "Bánjon jól a gyermekemmel."
 msgid ""
 "Boy, don't even try to explain this. I don't want to hear it. I'm gonna get the preacher, make\n"
 " this all lawful like, and you will leave and take my nephew with you when you go."
-msgstr ""
-"Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, "
-"törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az "
-"unokaöcsémet."
+msgstr "Fiú, ne is próbáld megmagyarázni. Nem akarom hallani. Hívatom a plébánost, törvényes keretet adunk a dolognak, és ha elmész, magaddal viszed az unokaöcsémet."
 
 #: dialog/mcgrisha.msg:1229
 msgid ""
 "I can't say I'm not just a little turned on by this, but I've got to do what Grisham would've\n"
 " wanted. You two are going to have to get hitched and leave."
-msgstr ""
-"Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, amit "
-"Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek."
+msgstr "Nem mondanám, hogy nem izgat fel egy kicsit a dolog, de azt kell tennem, amit Grisham akart volna. Ti ketten összeházasodtok, aztán elmentek."
 
 #: dialog/mcgrisha.msg:1230
 #, fuzzy
@@ -128263,7 +128258,7 @@ msgid "Hey, you...(winks)...you looking to gamble?"
 msgstr "Hé, te... [kacsint] Nem akarsz kockáztatni?"
 
 #: dialog/ncnikki.msg:214 dialog/ncnikki.msg:241 dialog/ncnikki.msg:244
-#: dialog/ncnikki.msg:268 dialog/zidcegrl.msg:219 dialog/zidcegrl.msg:260
+#: dialog/ncnikki.msg:258 dialog/zidcegrl.msg:219 dialog/zidcegrl.msg:260
 #: dialog/zidcegrl.msg:263 dialog/zidcegrl.msg:277
 msgid "Welcome to the casino, "
 msgstr "Köszöntjük a kaszinóban, "
@@ -128334,12 +128329,12 @@ msgstr ""
 msgid "Lady Luck's in the house tonight... nothing but winners!"
 msgstr "Fortuna megvendégelt minket ma este... mindenki csak nyer!"
 
-#: dialog/ncnikki.msg:239 dialog/ncnikki.msg:266 dialog/zidcegrl.msg:258
+#: dialog/ncnikki.msg:239 dialog/ncnikki.msg:256 dialog/zidcegrl.msg:258
 #: dialog/zidcegrl.msg:275
 msgid "Step right up, "
 msgstr "Lépjen ide, "
 
-#: dialog/ncnikki.msg:240 dialog/ncnikki.msg:267 dialog/zidcegrl.msg:259
+#: dialog/ncnikki.msg:240 dialog/ncnikki.msg:257 dialog/zidcegrl.msg:259
 #: dialog/zidcegrl.msg:276
 msgid "Need another drink?"
 msgstr "Tölthetek újra?"
@@ -128356,7 +128351,7 @@ msgstr "Hé maga ott, Sztár úr! Nem szánna néhány dollárt a szórakozásra
 msgid "If you're looking to win some chips "
 msgstr "Ha szeretne pár dolcsival gazdagabb lenni, "
 
-#: dialog/ncnikki.msg:269
+#: dialog/ncnikki.msg:259
 #, fuzzy
 #| msgid "Hey there, Ms. Movie Star. Looking to spend a paycheck?"
 msgid "Hey there, Mrs. Movie Star. Looking to spend a paycheck?"
@@ -128873,7 +128868,7 @@ msgstr "! Segíthetek *valamiben*?"
 msgid ". Looking to spend some chips?"
 msgstr ". Szeretne gazdag lenni?"
 
-#: dialog/ncnikki.msg:1239 dialog/ncnikki.msg:1266 dialog/zidcegrl.msg:2258
+#: dialog/ncnikki.msg:1239 dialog/ncnikki.msg:1256 dialog/zidcegrl.msg:2258
 msgid ", win some chips."
 msgstr ", nyerjen egy kis pénzt!"
 
@@ -226908,13 +226903,8 @@ msgstr ""
 
 #: game/pro_item.msg:5401
 msgctxt "inactive_item"
-msgid ""
-"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
-"field that transmits the reflected light from one side of an object to the "
-"other."
-msgstr ""
-"\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, "
-"amely a visszavert fényt a tárgy másik oldalára irányítja."
+msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
+msgstr "\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja."
 
 #: game/pro_item.msg:5500
 msgid "Water Chip"
@@ -227799,13 +227789,8 @@ msgid "Stealth Boy"
 msgstr ""
 
 #: game/pro_item.msg:21001
-msgid ""
-"A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating "
-"field that transmits the reflected light from one side of an object to the "
-"other."
-msgstr ""
-"\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, "
-"amely a visszavert fényt a tárgy másik oldalára irányítja."
+msgid "A RobCo Stealth Boy 3001 personal stealth device. Generates a modulating field that transmits the reflected light from one side of an object to the other."
+msgstr "\"RobCo Stealth Boy 3001\" személyi álcázó készülék. Olyan mezőt hoz létre, amely a visszavert fényt a tárgy másik oldalára irányítja."
 
 #: game/pro_item.msg:21101
 msgid "You see Ed. Ed's dead."
