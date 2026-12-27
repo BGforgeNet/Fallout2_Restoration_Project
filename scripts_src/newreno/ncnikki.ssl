@@ -124,7 +124,7 @@ procedure play;
 
 #define dude_has_important_rep            ((enclave_destroyed) or (dude_has_porn_star_rep) or (dude_is_prizefighter) or (dude_is_made_man))
 
-#define dude_family_conflict              ((dude_family != self_family) and (self_family != family_none))
+#define dude_family_conflict              ((dude_family != self_family) and (dude_family != family_none))
 #define dude_family_same                  ((dude_family == self_family) and (self_family != family_none))
 
 //#define self_family                       self_family_var // added by killap - expansion pack
