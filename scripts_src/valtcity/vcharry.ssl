@@ -289,8 +289,10 @@ procedure Node001 begin
                 NOption(142, Node012, 004);
             if (dude_caps >= 2000) then
                 BOption(143, Node013, 004);
-        end else
+        end else begin
+            Reply(102);
             NOption(129, Node010, 004);
+        end
     end else begin
         // default
         Reply(102);
