@@ -649,9 +649,8 @@ end
 procedure Node021 begin
    floater(206);
    call Node992; //change AI and make it so hurting him is not bad.
-   set_local_var(LVAR_Hostile,1);
+   set_local_var(LVAR_Hostile,2); // critter_p_proc attacks: the engine ignores attack() during dialog
    set_local_var(LVAR_Personal_Enemy,1);
-   attack(dude_obj);
    //chadd calls for help and accuses player of being a thief
 end
 
