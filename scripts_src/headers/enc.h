@@ -52,10 +52,12 @@ procedure final_fight_lock_doors begin
 
     foreach (pid: tile in always_close) begin
         door := tile_contains_pid_obj(tile, elevation(self_obj), pid);
+        // The door between Granite and exit_grid has no script on the map, so its lock is ignored without this.
+        if (get_script(door) <= 0) then set_script(door, SCRIPT_QIENDDOR);
         obj_close(door);
         obj_lock(door);
     end
-    if (GVAR_ENCLAVE_GRANITE_JOINED != 1) then begin
+    if (global_var(GVAR_ENCLAVE_GRANITE_JOINED) != 1) then begin
         foreach (pid: tile in granite_close) begin
             door := tile_contains_pid_obj(tile, elevation(self_obj), pid);
             obj_close(door);

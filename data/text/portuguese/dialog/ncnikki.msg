@@ -62,10 +62,10 @@
 {253}{}{Se você está querendo ganhar algumas tampas }
 {254}{}{Melhor casino em New Reno. No MUNDO, até.}
 {255}{}{Dona Sorte está em casa esta noite... Somente vencedores!}
-{266}{}{Adiante, }
-{267}{}{Precisa de outra bebida?}
-{268}{}{Bem vindo ao cassino, }
-{269}{}{Olá, Sra. Estrela de Cinema. Vendo onde gastar seu salário?}
+{256}{}{Adiante, }
+{257}{}{Precisa de outra bebida?}
+{258}{}{Bem vindo ao cassino, }
+{259}{}{Olá, Sra. Estrela de Cinema. Vendo onde gastar seu salário?}
 {270}{}{Ei, querida. Você quer gastar algumas tampas?}
 {271}{}{Ei, querida... (pisca)... você quer jogar?}
 {272}{}{Ei, docinho... (sorri)... quer ter uma chance?}
@@ -220,7 +220,7 @@ coisas esquentassem.}
 {1251}{}{...(pisca) ...você quer jogar?}
 {1252}{}{...(sorri)...quer arriscar uma vez?}
 {1253}{}{, você veio ao lugar certo.}
-{1266}{}{, ganhe algumas tampas.}
-{1268}{}{.}
+{1256}{}{, ganhe algumas tampas.}
+{1258}{}{.}
 {1314}{}{ você sempre pode usar um novo item de inventário}
 {2699}{}{Quer dançar essa noite?}

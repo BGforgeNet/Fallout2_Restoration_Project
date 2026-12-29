@@ -62,10 +62,10 @@
 {253}{}{Ha szeretne pár dolcsival gazdagabb lenni, }
 {254}{}{Best casino in New Reno. In the WORLD, even.}
 {255}{}{Fortuna megvendégelt minket ma este... mindenki csak nyer!}
-{266}{}{Lépjen ide, }
-{267}{}{Tölthetek újra?}
-{268}{}{Köszöntjük a kaszinóban, }
-{269}{}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
+{256}{}{Lépjen ide, }
+{257}{}{Tölthetek újra?}
+{258}{}{Köszöntjük a kaszinóban, }
+{259}{}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
 {270}{}{Szia, szívi! El akarsz költeni egy kis pénzt?}
 {271}{}{Hey, sweetie...(winks)...you looking to gamble?}
 {272}{}{Hey, sweetie...(smiles)...wanna take a chance?}
@@ -215,7 +215,7 @@
 {1251}{}{...(winks)...you looking to gamble?}
 {1252}{}{...(smiles)...wanna take a chance?}
 {1253}{}{, you came to the right place.}
-{1266}{}{, nyerjen egy kis pénzt!}
-{1268}{}{ dollár.}
+{1256}{}{, nyerjen egy kis pénzt!}
+{1258}{}{ dollár.}
 {1314}{}{ could always use new inventory item}
 {2699}{}{Táncolsz ma éjjel?}

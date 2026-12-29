@@ -94,12 +94,12 @@
 {1253}{}{, you came to the right place.}
 {254}{}{Best casino in New Reno. In the WORLD, even.}
 {255}{}{Lady Luck's in the house tonight... nothing but winners!}
-{266}{}{Step right up, }
-{1266}{}{, win some chips.}
-{267}{}{Need another drink?}
-{268}{}{Welcome to the casino, }
-{1268}{}{.}
-{269}{}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
+{256}{}{Step right up, }
+{1256}{}{, win some chips.}
+{257}{}{Need another drink?}
+{258}{}{Welcome to the casino, }
+{1258}{}{.}
+{259}{}{Hey there, Mrs. Movie Star. Looking to spend a paycheck?}
 {2699}{}{You dancing tonight?}
 
 # 13. FLOAT [NO REP] (WTG)

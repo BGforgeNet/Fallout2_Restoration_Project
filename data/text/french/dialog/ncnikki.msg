@@ -62,10 +62,10 @@
 {253}{}{Si tu cherches à gagner de l'argent }
 {254}{}{Le meilleur casino de New Reno. Du MONDE, même..}
 {255}{}{Dame Chance est ici ce soir... Rien que des gagnants !}
-{266}{}{Reste là, }
-{267}{}{Tu veux un autre verre ?}
-{268}{}{Bienvenue au casino, }
-{269}{}{Hé là, Mme la star de cinéma. Tu viens dépenser ta paie ?}
+{256}{}{Reste là, }
+{257}{}{Tu veux un autre verre ?}
+{258}{}{Bienvenue au casino, }
+{259}{}{Hé là, Mme la star de cinéma. Tu viens dépenser ta paie ?}
 {270}{}{Hé là, mon coeur. Tu viens pour dépenser un peu de fric ?}
 {271}{}{Hé, mon coeur... ::Clin d'oeil:: ... Tu viens pour parier ?}
 {272}{}{Hé, mon coeur... ::Sourire:: ... Tu veux tenter ta chance ?}
@@ -211,7 +211,7 @@
 {1251}{}{::Clin d'oeil:: Tu viens pour parier ?}
 {1252}{}{::Sourire:: Tu veux tenter ta chance ?}
 {1253}{}{, tu es tombé au bon endroit.}
-{1266}{}{, et gagne un peu d'argent.}
-{1268}{}{.}
+{1256}{}{, et gagne un peu d'argent.}
+{1258}{}{.}
 {1314}{}{ pouvoir toujours utiliser nouveaux trucs.}
 {2699}{}{Tu dances ce soir ?}

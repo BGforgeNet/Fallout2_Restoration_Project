@@ -345,7 +345,7 @@ end
 
 procedure Node008 begin
    talking := 1;
-   float_msg(self_obj, mstr(154 + n7count), FLOAT_MSG_RED);
+   float_msg(self_obj, mstr(154 + n8count), FLOAT_MSG_RED);
    n8count += 1;
    if (n8count > 1) then begin
       n8count := 0;
