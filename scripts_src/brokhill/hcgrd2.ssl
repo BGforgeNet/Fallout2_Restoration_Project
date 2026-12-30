@@ -169,10 +169,7 @@ end
 /* Whenever the critter takes damage of any type, this procedure will be called. Things
    like setting ENEMY_ and LVAR_Personal_Enemy can be set here. */
 procedure damage_p_proc begin
-   if ( ( global_var(GVAR_BH_JAIL) == JAIL_REJECTED ) or
-        ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) ) then begin
-      set_global_var(GVAR_BH_JAIL, JAIL_FORCE);
-   end
+   bh_record_jailbreak_force_attempt;
 
 /* If the player causes damage to this critter, then he will instantly consider the player
    his personal enemy. In Critter_Proc or through dialog, actions will be taken against
@@ -409,13 +406,14 @@ procedure Node012 begin
    add_timer_event(self_obj,game_ticks(10),1);
 end
 
+/** Builds the guard's follow-up options, including cell-access negotiations while a breakout is available. */
 procedure Node013 begin
    Reply(139);
    BOption(140,Node003,004);
    BOption(141,Node004,004);
-   if( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) then
+   if (bh_guard_can_offer_jailbreak) then
       NOption(142,Node005,004);
-   if ( ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) and (dude_charisma >= 7 ) ) then
+   if (bh_guard_can_offer_jailbreak and (dude_charisma >= 7)) then
       GOption(143,Node006,004);
 end
 

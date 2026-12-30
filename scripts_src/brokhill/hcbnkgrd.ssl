@@ -207,10 +207,7 @@ end
 /* Whenever the critter takes damage of any type, this procedure will be called. Things
    like setting ENEMY_ and LVAR_Personal_Enemy can be set here. */
 procedure damage_p_proc begin
-   if ( ( global_var(GVAR_BH_JAIL) == JAIL_REJECTED ) or
-        ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) ) then begin
-      set_global_var(GVAR_BH_JAIL, JAIL_FORCE);
-   end
+   bh_record_jailbreak_force_attempt;
 
 /* If the player causes damage to this critter, then he will instantly consider the player
    his personal enemy. In Critter_Proc or through dialog, actions will be taken against
@@ -250,7 +247,7 @@ procedure talk_p_proc begin
    else if (critter_is_armed(dude_obj)) then begin
       call Node012;
    end
-   else if ( (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) and (global_var(GVAR_BH_CONSPIRACY) != CONSPIRACY_BROKEN_DOUBLECROSS) ) then //added GVAR_BH_CONSPIRACY - killap
+   else if (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_STEALTH)) then
       call Node015;
    else begin
        start_gdialog(NAME,self_obj,4,-1,-1);
@@ -386,6 +383,7 @@ end
 // The Following lines are from the Design Tool
 //~~~~~~~~~~~~~~~~ DESIGN TOOL STARTS HERE
 
+/** Offers the guard's first conversation and allows cell access to be negotiated while a breakout is available. */
 procedure Node001 begin
    Reply(103);
 
@@ -395,9 +393,9 @@ procedure Node001 begin
       NOption(105,Node002,002);
    BOption(106,Node003,004);
    BOption(107,Node004,004);
-   if( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) then
+   if (bh_guard_can_offer_jailbreak) then
       NOption(108,Node005,004);
-   if ( ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) and (dude_charisma >= 7 ) ) then
+   if (bh_guard_can_offer_jailbreak and (dude_charisma >= 7)) then
       NOption(109,Node006,004);
 end
 
@@ -487,13 +485,14 @@ procedure Node012 begin
    add_timer_event(self_obj,game_ticks(10),1);
 end
 
+/** Offers the guard's repeat conversation and checks whether the player can still negotiate cell access. */
 procedure Node013 begin
    Reply(139);
    BOption(140,Node003,004);
    BOption(141,Node004,004);
-   if( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) then
+   if (bh_guard_can_offer_jailbreak) then
       NOption(142,Node005,004);
-   if ( ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) and (dude_charisma >= 7 ) ) then
+   if (bh_guard_can_offer_jailbreak and (dude_charisma >= 7)) then
       GOption(143,Node006,004);
 end
 

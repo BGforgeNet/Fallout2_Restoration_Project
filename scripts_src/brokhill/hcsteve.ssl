@@ -457,8 +457,11 @@ procedure Node012b begin
       call Node012c;
 end
 
+/** Reports a completed force, stealth, or charisma escape while the prisoners remain at large. */
 procedure Node012c begin
-   if ( (global_var(GVAR_BH_JAIL) == JAIL_FORCE) or (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA) ) then begin
+   if (bh_conspirators_at_large and
+       ((global_var(GVAR_BH_JAIL) == JAIL_FORCE) or (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or
+        (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA))) then begin
       Reply(144);
 
       NOption(304, Node012d, 004);

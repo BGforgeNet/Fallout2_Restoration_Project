@@ -149,10 +149,10 @@ procedure talk_p_proc begin
    if (local_var(LVAR_Personal_Enemy) == 1) then begin
        call Node998;
    end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_FORCE) then begin
+   else if (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_FORCE)) then begin
       call Node006;
    end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA) then begin
+   else if (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA)) then begin
       call Node007;
    end
    else if (global_var(GVAR_BH_JAIL) == JAIL_DOUBLECROSS) then begin

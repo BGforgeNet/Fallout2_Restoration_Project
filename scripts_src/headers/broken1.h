@@ -39,14 +39,23 @@
 #define MVAR_Jacob_Told_About_Guns              (21)
 #define MVAR_Basement_Permission                (22)
 #define MVAR_Liz_Dead                           (23)
+/** Records Aileen's death so the arrest scene skips her. */
 #define MVAR_Aileen_Dead                        (24)
+/** Records Jacob's death so the arrest scene skips him. */
 #define MVAR_Jacob_Dead                         (25)
+/** Records Manson's death so escape and arrest scenes skip his movement. */
 #define MVAR_Manson_Dead                        (26)
+/** Records Franc's death so Manson can finish the escape and the arrest scene skips Franc. */
 #define MVAR_Frank_Dead                         (27)
 #define MVAR_Phil_Dead                          (28)
 #define MVAR_Female_Mutant_Dead                 (29)
 #define MVAR_Dwarf_In_Well                      (30)
 
 #define MVAR_Chad_Draw                          (31)
+
+/** Frank's destination at the hideout on the ground level of Broken Hills. */
+#define FRANK_HIDEOUT_TILE                      (29077)
+/** Manson's destination at the hideout on the ground level of Broken Hills. */
+#define MANSON_HIDEOUT_TILE                     (28879)
 
 #endif // BROKEN1_H

@@ -20,6 +20,7 @@
 
 /* Include Files */
 #define SCRIPT_REALNAME "hscrldr"
+#include "../headers/broken.h"
 #include "../headers/broken1.h"
 
 /* Sets whether the door is locked or trapped */
@@ -39,6 +40,7 @@
 procedure timed_event_p_proc;
 procedure key_unlock_door;
 procedure key_lock_door;
+procedure start_jailbreak;
 
 #define custom_start
 #define custom_use_obj_on_p_proc
@@ -118,10 +120,19 @@ procedure use_p_proc begin
           script_overrides;
           display_msg(mstr(203));
       end
-      else if (global_var(GVAR_JAIL_BREAK) == 0) then begin
-         set_global_var(GVAR_JAIL_BREAK, JB_IN_PROGRESS);
-      end
+      else
+         call start_jailbreak;
    end
+end
+
+/** Starts the breakout from an unopened or force-pending state and respects a recorded arrest. */
+procedure start_jailbreak begin
+   if (bh_conspirators_arrested) then
+      return;
+   if (global_var(GVAR_JAIL_BREAK) == JB_FORCE_PENDING) then
+      set_global_var(GVAR_JAIL_BREAK, JB_FORCE_IN_PROGRESS);
+   else if (global_var(GVAR_JAIL_BREAK) == 0) then
+      set_global_var(GVAR_JAIL_BREAK, JB_IN_PROGRESS);
 end
 
 /**********************************************************************************
@@ -233,7 +244,7 @@ procedure damage_p_proc begin
 
   /************ Wood Door ****************/
  if (weapon_dmg_type(target_obj) == DMG_explosion) then begin //added by killap
-   set_global_var(GVAR_JAIL_BREAK, JB_IN_PROGRESS); //added by killap
+   call start_jailbreak;
    if (DOOR_STATUS == STATE_WOOD) then begin
        if (local_var(LVAR_Trapped) == STATE_ACTIVE) then begin
            set_local_var(LVAR_Trapped, STATE_INACTIVE);

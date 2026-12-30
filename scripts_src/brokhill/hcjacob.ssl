@@ -284,7 +284,8 @@ procedure talk_p_proc begin
        gSay_End;
        end_dialogue;
    end
-   else if( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) then begin
+   else if (bh_jailbreak_enlisted or
+            ((global_var(GVAR_BH_JAIL) == JAIL_CHARISMA) and bh_jailbreak_available)) then begin
        start_gdialog(NAME,self_obj,4,-1,-1);
        gSay_Start;
            call Node067;
@@ -298,7 +299,7 @@ procedure talk_p_proc begin
        gSay_End;
        end_dialogue;
    end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_FORCE) then begin
+   else if (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_FORCE)) then begin
        start_gdialog(NAME,self_obj,4,-1,-1);
        gSay_Start;
            call Node038;
@@ -312,7 +313,7 @@ procedure talk_p_proc begin
        gSay_End;
        end_dialogue;
    end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_COINCIDENTAL) then begin
+   else if (bh_jailbreak_incidental) then begin
        start_gdialog(NAME,self_obj,4,-1,-1);
        gSay_Start;
            call Node075;

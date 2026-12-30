@@ -88,6 +88,7 @@ procedure Node021;
 procedure Node022;
 procedure Node023;
 procedure Node024;
+procedure reports_escape;
 procedure Node025;
 procedure Node026;
 procedure Node027;
@@ -256,21 +257,7 @@ procedure talk_p_proc begin
        gSay_End;
        end_dialogue;
    end
-   else if (global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_SUCCESSFUL) then begin
-       start_gdialog(NAME,self_obj,4,-1,-1);
-       gSay_Start;
-           call Node024;
-       gSay_End;
-       end_dialogue;
-   end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) then begin
-       start_gdialog(NAME,self_obj,4,-1,-1);
-       gSay_Start;
-           call Node024;
-       gSay_End;
-       end_dialogue;
-   end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_FORCE) then begin
+   else if (reports_escape()) then begin
        start_gdialog(NAME,self_obj,4,-1,-1);
        gSay_Start;
            call Node024;
@@ -650,8 +637,9 @@ procedure Node022 begin
 end
 
 //added by killap
+/** Mentions the prisoners' original incarceration while the jailbreak is still unresolved. */
 procedure NOde022a begin
-   if ( (global_var(GVAR_BH_JAIL) < JAIL_STEALTH) ) then begin
+   if ((not bh_conspirators_arrested) and (not bh_conspirators_at_large)) then begin
       Reply(1981);
       NOption(1984,Node022b,004);
       NOption(199,Node031,004);
@@ -684,10 +672,17 @@ procedure Node023 begin
    NOption(202, Node025, 004);
 end
 
+/** @return Whether Phil's news dialogue should report an unresolved force or stealth escape. */
+procedure reports_escape begin
+   return (bh_conspirators_at_large and
+           ((global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or (global_var(GVAR_BH_JAIL) == JAIL_FORCE)));
+end
+
+/** Reports the mine's destruction or the active jailbreak when the player asks Phil for news. */
 procedure Node024 begin
    if (global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_SUCCESSFUL) then
       Reply(204);
-   else if ( (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or (global_var(GVAR_BH_JAIL) == JAIL_FORCE) ) then
+   else if (reports_escape()) then
       Reply(203);
    else
       Reply(206);
@@ -751,8 +746,9 @@ end
 
 //added by killap
 
+/** Offers Phil's tip about finding the escapees while their escape remains unresolved. */
 procedure Node029 begin
-   if ( (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or (global_var(GVAR_BH_JAIL) == JAIL_FORCE) or (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA) ) then begin
+   if (reports_escape() or (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA))) then begin
       Reply(221);
       NOption(222,Node030,004);
       NOption(223,Node999,004);

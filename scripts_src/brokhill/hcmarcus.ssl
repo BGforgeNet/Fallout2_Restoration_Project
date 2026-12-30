@@ -201,6 +201,8 @@ procedure close_chad_case(variable new_state, variable msg_num);
 
 
 procedure Put_Conspiracy_In_Jail;
+procedure can_report_escaped_prisoners;
+procedure record_conspiracy_exposed;
 
 #define check_bad_area(map, elev)         ((cur_map_index == map) and ((self_elevation == elev) or (elev == -1)))
 #define marcus_doesnt_like_area            ((check_bad_area(MAP_RAIDERS_CAMP1, -1)) or           \
@@ -247,6 +249,7 @@ procedure Put_Conspiracy_In_Jail;
 #define LVAR_Down_React_6               (16)
 #define LVAR_Up_React_1                 (17)
 #define LVAR_Joined_Party_Before        (18)
+/** Saved at 1 once Marcus runs the arrest scene. Prevents repeat arrests and reports. */
 #define LVAR_Turned_In_Conspiracy       (19)
 
 /* Imported variables from the Map scripts. These should only be
@@ -266,6 +269,7 @@ variable Only_Once:=0;
 variable from3or4:=0;
 variable Perform_Party_Add := 0;
 variable Perform_Party_Remove := 0;
+/** Set by a report to run the arrest scene after the dialogue closes. */
 variable Perform_Jailing := 0;
 variable Perform_Critter_Float := 0;
 variable series := 0;
@@ -798,8 +802,17 @@ procedure Node019 begin
    NOption(171,Node999,004);
 end
 
+/** @return Whether Marcus can take a report on the current escape route. */
+procedure can_report_escaped_prisoners begin
+   return ((local_var(LVAR_Turned_In_Conspiracy) == 0) and
+           (bh_jailbreak_incidental or
+            (bh_conspirators_at_large and
+             ((global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or (global_var(GVAR_BH_JAIL) == JAIL_FORCE)))));
+end
+
+/** Reports an unresolved jailbreak in Marcus's news dialogue or advances to the missing people. */
 procedure Node020 begin
-   if ( (global_var(GVAR_BH_JAIL) == JAIL_STEALTH) or (global_var(GVAR_BH_JAIL) == JAIL_FORCE) or (global_var(GVAR_BH_JAIL) == JAIL_COINCIDENTAL) ) then begin
+   if (can_report_escaped_prisoners()) then begin
       Reply(172);
       NOption(173,Node021,004);
       NOption(174,Node001,004);
@@ -847,6 +860,7 @@ procedure Node022 begin
    NOption(184,Node999,004);
 end
 
+/** Offers Marcus the reports the player can currently make about town events. */
 procedure Node023 begin
    Reply(185);
 
@@ -857,14 +871,8 @@ procedure Node023 begin
    //if( ( global_var(GVAR_BH_MISSING) == MISSING_DISCOVERED_CASH ) or ( global_var(GVAR_BH_MISSING) == MISSING_DISCOVERED_FREE ) ) then
       NOption(400,Node113,004);
 
-   // Jacob and Aileen --edited below by killap
-   /*if( ( local_var( LVAR_Turned_In_Conspiracy ) == 0 ) and
-       ( ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) or
-         ( global_var(GVAR_BH_JAIL) == JAIL_REJECTED ) or
-         ( global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_ACCEPTED ) or
-         ( global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_REJECTED ) ) ) then*/
-
-   if( ( local_var( LVAR_Turned_In_Conspiracy ) == 0 ) and
+   // Jacob and Aileen
+   if( ( local_var( LVAR_Turned_In_Conspiracy ) == 0 ) and (not bh_conspirators_arrested) and
      ( ( ( global_var(GVAR_BH_JAIL) >= JAIL_REJECTED ) and
        ( global_var(GVAR_BH_JAIL) < JAIL_DOUBLECROSS ) ) or
        ( global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_ACCEPTED ) or
@@ -875,13 +883,7 @@ procedure Node023 begin
    if (chad_report_option() != CHAD_REPORT_NONE) then
       NOption(420,Node115,004);
 
-   // Escaped Prisoners
-   //if( ( ( global_var(GVAR_BH_MISSING) >= MISSING_TUNNELS_CASH ) and ( global_var(GVAR_BH_MISSING) != MISSING_REWARDED ) ) and
-     if( ( local_var( LVAR_Turned_In_Conspiracy ) == 0 ) and
-         ( global_var(GVAR_BH_JAIL) != JAIL_CHARISMA ) and
-         ( ( global_var(GVAR_BH_JAIL) == JAIL_STEALTH ) or
-           ( global_var(GVAR_BH_JAIL) == JAIL_FORCE ) or
-           ( global_var(GVAR_BH_JAIL) == JAIL_COINCIDENTAL ) ) ) then
+   if (can_report_escaped_prisoners()) then
       NOption(430,Node116,004);
 
    // Scientist at NCR
@@ -1185,15 +1187,17 @@ procedure Node113 begin
    NOption(502,Node999,004);
 end
 
-procedure Node113a begin
-   // We have just told Marcus where the bodies of the missing people are. If we already
-   // accepted the Conspiracy quest, we have doublecrossed it. Otherwise, we are a hero.
+/** Records a hero or double-cross outcome based on the player's answer to the purifier plot. */
+procedure record_conspiracy_exposed begin
    if( (global_var( GVAR_BH_CONSPIRACY ) == CONSPIRACY_ACCEPTED) or (global_var( GVAR_BH_CONSPIRACY ) == CONSPIRACY_REJECTED) ) then
       set_global_var( GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_DOUBLECROSS );
    else
       set_global_var( GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_HERO );
+end
 
-   // Send Marcus, Franc, Jacob, and Aileen to prison.
+/** Records the conspiracy outcome and handles the report about the missing bodies. */
+procedure Node113a begin
+   call record_conspiracy_exposed;
    call Node025;
 end
 
@@ -1216,12 +1220,9 @@ procedure Node114a begin
    call Node026;
 end
 
+/** Records the exposure of the purifier plot and schedules the conspirators' arrest. */
 procedure Node114b begin
-   if( (global_var( GVAR_BH_CONSPIRACY ) == CONSPIRACY_ACCEPTED) or (global_var( GVAR_BH_CONSPIRACY ) == CONSPIRACY_REJECTED) ) then
-      set_global_var( GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_DOUBLECROSS );
-   else
-      set_global_var( GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_HERO );
-
+   call record_conspiracy_exposed;
    call Node026;
 end
 
@@ -1276,19 +1277,10 @@ procedure Node116 begin
    NOption(502,Node999,004);
 end
 
+/** Records a double-cross and schedules the arrest after the player reveals the escapees' hideout. */
 procedure Node116a begin
-   // We have just told Marcus where the escaped convicts are.
-   if( ( global_var(GVAR_BH_JAIL) == JAIL_STEALTH ) or
-       ( global_var(GVAR_BH_JAIL) == JAIL_FORCE ) or
-       ( global_var(GVAR_BH_JAIL) == JAIL_COINCIDENTAL ) ) then
-      set_global_var( GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_DOUBLECROSS );
-   else
-      set_global_var( GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_HERO );
-
-   set_global_var( GVAR_BH_JAIL, JAIL_DOUBLECROSS ); //added by killap
-
-   // Send Marcus, Franc, Jacob, and Aileen to prison.
-
+   set_global_var(GVAR_BH_CONSPIRACY, CONSPIRACY_BROKEN_DOUBLECROSS);
+   set_global_var(GVAR_BH_JAIL, JAIL_DOUBLECROSS);
    call Node026;
 end
 
@@ -1456,9 +1448,11 @@ procedure Node1103 begin
    NOption(357, Node999, 001);
 end
 
+/** Runs the arrest scene once, clears the force attempt, and returns the surviving conspirators to jail. */
 procedure Put_Conspiracy_In_Jail begin
    if( local_var( LVAR_Turned_In_Conspiracy ) == 0 ) then begin
       set_local_var( LVAR_Turned_In_Conspiracy, 1 );
+      bh_clear_jailbreak_force_attempt;
       gfade_out(600);
       if( map_var( MVAR_Manson_Dead ) == 0 ) then begin
          critter_attempt_placement( Manson_Ptr, 10289, 0 );

@@ -129,15 +129,10 @@ procedure map_enter_p_proc begin
    set_self_team(TEAM_RACIST);
    set_self_ai(AI_TOUGH_CITIZEN);
 
-   if( ( global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_SUCCESSFUL ) or
-       ( ( global_var(GVAR_BH_JAIL) == JAIL_FORCE ) or
-         ( ( global_var(GVAR_BH_JAIL) == JAIL_CHARISMA ) and ( global_var(GVAR_JAIL_BREAK) > 0 ) ) or
-         ( global_var(GVAR_BH_JAIL) == JAIL_STEALTH ) or
-         ( global_var(GVAR_BH_JAIL) == JAIL_COINCIDENTAL ) and
-         ( global_var(GVAR_BH_CONSPIRACY) != CONSPIRACY_BROKEN_DOUBLECROSS ) and
-         ( global_var(GVAR_BH_CONSPIRACY) != CONSPIRACY_BROKEN_HERO ) ) ) then begin
-      move_to( self_obj, 29077, 0 );
-      critter_attempt_placement( self_obj, 29077, 0 );
+   bh_restore_legacy_forced_escape(FRANK_HIDEOUT_TILE);
+   if ((global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_SUCCESSFUL) or bh_conspirators_at_large) then begin
+      move_to(self_obj, FRANK_HIDEOUT_TILE, 0);
+      critter_attempt_placement(self_obj, FRANK_HIDEOUT_TILE, 0);
    end
 end
 
@@ -150,15 +145,15 @@ procedure timed_event_p_proc begin
       gfade_out(600);
 
       set_obj_visibility( self_obj, true );
-      move_to( self_obj, 29077, 0 );
+      move_to(self_obj, FRANK_HIDEOUT_TILE, 0);
       set_obj_visibility( self_obj, false );
-      critter_attempt_placement( self_obj, 29077, 0 );
+      critter_attempt_placement(self_obj, FRANK_HIDEOUT_TILE, 0);
 
       if( map_var( MVAR_Manson_Dead ) == 0 ) then begin
          set_obj_visibility( Manson_Ptr, true );
-         move_to( Manson_Ptr, 28879, 0 );
+         move_to(Manson_Ptr, MANSON_HIDEOUT_TILE, 0);
          set_obj_visibility( Manson_Ptr, false );
-         critter_attempt_placement( Manson_Ptr, 28879, 0 );
+         critter_attempt_placement(Manson_Ptr, MANSON_HIDEOUT_TILE, 0);
       end
 
       move_to( dude_obj, 28887, 0 );
@@ -185,22 +180,8 @@ procedure critter_p_proc begin
        set_local_var(LVAR_Hostile,1);
        attack(dude_obj);
    end
-   else if (global_var(GVAR_JAIL_BREAK) == JB_IN_PROGRESS) then begin
-      if (global_var(GVAR_JAIL_BREAK) != JB_SUCCESSFUL) then begin
-         set_global_var(GVAR_JAIL_BREAK, JB_SUCCESSFUL);
-         if ( (global_var(GVAR_BH_JAIL) == JAIL_ENLISTED) or
-              (global_var(GVAR_BH_JAIL) == JAIL_REJECTED) ) then begin
-            //if not charisma or force then must have used stealth
-            set_global_var(GVAR_BH_JAIL, JAIL_STEALTH);
-         end
-         else if( global_var(GVAR_BH_JAIL) == 0 ) then
-            set_global_var(GVAR_BH_JAIL, JAIL_COINCIDENTAL);
-      end
-
-      display_msg( mstr(153) );
-      give_xp( EXP_JAILBREAK_SUCCESS );
-      set_global_var( GVAR_TOWN_REP_BROKEN_HILLS, (global_var(GVAR_TOWN_REP_BROKEN_HILLS) + REP_TOWN_JAILBREAK_SUCCESS ) );
-      inc_general_rep( REP_BONUS_JAILBREAK_SUCCEEDS );
+   else if (bh_jailbreak_in_progress) then begin
+      bh_complete_jailbreak(153);
       game_ui_disable;
       floater(152);
       add_timer_event( self_obj, game_ticks(3), 1 );
@@ -241,7 +222,7 @@ procedure talk_p_proc begin
    if (local_var(LVAR_Personal_Enemy) == 1) then begin
        call Node998;
    end
-   else if (global_var(GVAR_JAIL_BREAK) == JB_IN_PROGRESS) then begin
+   else if (bh_jailbreak_in_progress) then begin
       floater(148);
    end
    else if ( (global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_BROKEN_DOUBLECROSS) or
@@ -273,16 +254,14 @@ procedure talk_p_proc begin
    else if (global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_ACCEPTED) then begin
       call Node016;
    end
-   else if ( ( global_var(GVAR_BH_JAIL) == JAIL_ENLISTED ) or
-             ( ( global_var(GVAR_BH_JAIL) == JAIL_CHARISMA ) and ( global_var( GVAR_JAIL_BREAK ) == 0 ) ) or
-             ( ( global_var(GVAR_BH_JAIL) == JAIL_FORCE ) and ( global_var( GVAR_JAIL_BREAK ) == 0 ) ) ) then begin
+   else if (bh_prisoners_expect_rescue) then begin
        start_gdialog(NAME,self_obj,4,-1,-1);
        gSay_Start;
            call Node013;
        gSay_End;
        end_dialogue;
    end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_COINCIDENTAL) then begin
+   else if (bh_jailbreak_incidental) then begin
        start_gdialog(NAME,self_obj,4,-1,-1);
        gSay_Start;
            call Node020;

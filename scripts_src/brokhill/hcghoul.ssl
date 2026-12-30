@@ -162,10 +162,10 @@ procedure talk_p_proc begin
       call Node005;
    end
 
-   else if (global_var(GVAR_BH_JAIL) == JAIL_FORCE) then begin
+   else if (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_FORCE)) then begin
       call Node006;
    end
-   else if (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA) then begin
+   else if (bh_conspirators_at_large and (global_var(GVAR_BH_JAIL) == JAIL_CHARISMA)) then begin
       call Node007;
    end
    else if ( (global_var(GVAR_BH_JAIL) == JAIL_DOUBLECROSS) or (global_var(GVAR_BH_CONSPIRACY) == CONSPIRACY_BROKEN_DOUBLECROSS) ) then begin

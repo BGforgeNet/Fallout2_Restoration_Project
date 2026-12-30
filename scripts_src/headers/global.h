@@ -301,7 +301,9 @@
 #define GVAR_BH_CHAD                         (300)
 #define GVAR_BH_FTM                          (301) // Fight The Mutants? RP quest, mostly cut. Var used to tell Marcus about Dr. Henry's serum.
 #define GVAR_BH_MINE                         (302)
+/** Saved recruitment progress, escape method, or jailbreak double-cross. */
 #define GVAR_BH_JAIL                         (303)
+/** Saved progress and outcome of the Broken Hills purifier plot. */
 #define GVAR_BH_CONSPIRACY                   (304)
 #define GVAR_BH_MISSING                      (305)
 #define GVAR_BH_MIGHTY_MAN                   (306)
@@ -315,6 +317,7 @@
 #define GVAR_BH_CARAVAN                      (330)
 #define GVAR_BH_RANK_KILLED                  (331)
 #define GVAR_KNOW_DOC_HOLIDAY                (368)
+/** Saved jailbreak phase. Zero is the initial state and JB_* values record progress. */
 #define GVAR_JAIL_BREAK                      (443)
 #define GVAR_GIMP_FLAG                       (489)
 #define GVAR_READ_FRANCIS_NOTE               (524)
@@ -323,6 +326,7 @@
 #define GVAR_BH_POWER                        (542)
 #define GVAR_BROKEN_HILLS_CARAVAN_POOCH_SCREW (562)
 #define GVAR_CHAD_DEAD                       (563)
+/** Records whether the bank guards consider the player an enemy. */
 #define GVAR_ENEMY_BANK_GUARDS               (567)
 #define GVAR_TYPHON_QUEST_STATUS             (598)
 
@@ -768,6 +772,7 @@
 #define GVAR_TOWN_REP_GECKO                 (51)
 #define GVAR_TOWN_REP_MODOC                 (52)
 #define GVAR_TOWN_REP_SIERRA_BASE           (53)
+/** The player's reputation in Broken Hills. Quest events can add to or subtract from it. */
 #define GVAR_TOWN_REP_BROKEN_HILLS          (54)
 #define GVAR_TOWN_REP_NEW_RENO              (55)
 #define GVAR_TOWN_REP_REDDING               (56)
@@ -991,9 +996,16 @@
 #define PERSON_SEX                          bit_12
 
 //GVAR_JAIL_BREAK (BROKEN HILLS)
+/** The breakout has started and a surviving prisoner can complete it. */
 #define JB_IN_PROGRESS                      (1)
+/** A prisoner completed the breakout and the reward has been granted. */
 #define JB_SUCCESSFUL                       (2)
+/** A completed escape whose initial breakout processing has ended. */
 #define JB_OVER                             (3)
+/** Force was recorded while the jailbreak was still waiting for a cell-door trigger. */
+#define JB_FORCE_PENDING                    (4)
+/** The breakout has started with a force attempt on record. */
+#define JB_FORCE_IN_PROGRESS                (5)
 
 //GVAR_NAVARRO_BASE_ALERT (NAVARRO)
 #define NAVARRO_SECURITY_OFF                (0)
