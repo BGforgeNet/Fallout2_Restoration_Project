@@ -152,7 +152,6 @@ procedure Node071;
 procedure Node072;
 procedure Node073;
 procedure Node074;
-procedure Node075;
 procedure Node076;
 
 //RP content - killap
@@ -345,10 +344,6 @@ procedure critter_p_proc begin
          //Lenny is mad that you destroyed the power plant
          call Node074;
          ndebug("Destroyed Plant");
-      end
-      else if (dude_charisma <= 1) then begin
-         call Node075;
-         ndebug("Player Ugly");
       end
       else if ((cur_town == AREA_GECKO) and (REP_ENEMY_GECKO)) then begin
          call Node076;
@@ -1252,12 +1247,6 @@ procedure Node074 begin
       floater(370);
    set_self_abandon_party;
    set_self_team(TEAM_GECKO);
-end
-
-procedure Node075 begin
-   if (self_visible) then
-      floater(371);
-   set_self_abandon_party;
 end
 
 procedure Node076 begin
